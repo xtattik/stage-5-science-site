@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Speed formula triangle</title>
+  <desc id="d">A triangle split into three parts: d at the top, v and t at the bottom. So distance equals speed times time, speed equals distance divided by time, and time equals distance divided by speed.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+  </defs>
+  <rect width="500" height="400" rx="16" fill="#fafafa"/>
+  <text x="250" y="38" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >The speed formula triangle</text>
+  <polygon points="250,70 60,330 440,330" fill="#e8f5e9" stroke="#2d6a4f" stroke-width="4"/>
+  <line x1="140" y1="220" x2="360" y2="220" stroke="#2d6a4f" stroke-width="4"/>
+  <line x1="250" y1="220" x2="250" y2="330" stroke="#2d6a4f" stroke-width="4"/>
+  <text x="250" y="190" font-size="56" fill="#263238" text-anchor="middle" font-weight="700" font-style="italic">d</text>
+  <text x="185" y="300" font-size="56" fill="#263238" text-anchor="middle" font-weight="700" font-style="italic">v</text>
+  <text x="315" y="300" font-size="56" fill="#263238" text-anchor="middle" font-weight="700" font-style="italic">t</text>
+  <text x="110" y="372" font-size="20" fill="#263238" text-anchor="middle" font-weight="400" >d = v × t</text>
+  <text x="250" y="372" font-size="20" fill="#263238" text-anchor="middle" font-weight="400" >v = d ÷ t</text>
+  <text x="390" y="372" font-size="20" fill="#263238" text-anchor="middle" font-weight="400" >t = d ÷ v</text>
+
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Newton's third law force pairs</title>
+  <desc id="d">Three examples. A swimmer's hands push water backwards and the water pushes the swimmer forwards. A rocket pushes exhaust gas down and the gas pushes the rocket up. A person pushes a wall and the wall pushes back on the person with an equal force.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="900" height="420" rx="16" fill="#fafafa"/>
+  <text x="450" y="38" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Newton's third law: equal and opposite force pairs</text>
+  <rect x="20" y="60" width="270" height="300" rx="12" fill="#ffffff" stroke="#cfd8dc" stroke-width="2"/>
+  <text x="155" y="92" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >Swimming</text>
+  <rect x="30" y="250" width="250" height="100" fill="#bbdefb"/>
+  <ellipse cx="155" cy="235" rx="70" ry="18" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <circle cx="232" cy="230" r="15" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <line x1="140" y1="290" x2="60" y2="290" stroke="#c62828" stroke-width="6" marker-end="url(#ahg)"/>
+  <text x="100" y="320" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >hands push</text>
+  <text x="100" y="337" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >water back</text>
+  <line x1="170" y1="190" x2="250" y2="190" stroke="#1565c0" stroke-width="6" marker-end="url(#ahb)"/>
+  <text x="210" y="150" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="700" >water pushes</text>
+  <text x="210" y="167" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="700" >swimmer forward</text>
+  <rect x="315" y="60" width="270" height="300" rx="12" fill="#ffffff" stroke="#cfd8dc" stroke-width="2"/>
+  <text x="450" y="92" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >Rocket</text>
+  <path d="M450,110 L475,150 L475,250 L425,250 L425,150 Z" fill="#eceff1" stroke="#263238" stroke-width="2.5"/>
+  <path d="M432,252 L450,300 L468,252 Z" fill="#ff8a65"/>
+  <line x1="405" y1="262" x2="405" y2="345" stroke="#c62828" stroke-width="6" marker-end="url(#ahg)"/>
+  <text x="395" y="290" font-size="14" fill="#c62828" text-anchor="end" font-weight="700" >rocket</text>
+  <text x="395" y="308" font-size="14" fill="#c62828" text-anchor="end" font-weight="700" >pushes gas</text>
+  <text x="395" y="326" font-size="14" fill="#c62828" text-anchor="end" font-weight="700" >down</text>
+  <line x1="510" y1="240" x2="510" y2="140" stroke="#1565c0" stroke-width="6" marker-end="url(#ahb)"/>
+  <text x="560" y="200" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="700" >gas pushes</text>
+  <text x="560" y="218" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="700" >rocket up</text>
+  <rect x="610" y="60" width="270" height="300" rx="12" fill="#ffffff" stroke="#cfd8dc" stroke-width="2"/>
+  <text x="745" y="92" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >Pushing a wall</text>
+  <rect x="820" y="110" width="45" height="240" fill="#bcaaa4" stroke="#263238" stroke-width="2"/>
+  <circle cx="690" cy="160" r="18" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <path d="M690,178 L690,270 M690,200 L815,205 M690,270 L665,345 M690,270 L715,345" stroke="#263238" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <line x1="760" y1="230" x2="818" y2="230" stroke="#c62828" stroke-width="6" marker-end="url(#ahg)"/>
+  <text x="780" y="260" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >you push wall</text>
+  <line x1="812" y1="170" x2="740" y2="170" stroke="#1565c0" stroke-width="6" marker-end="url(#ahb)"/>
+  <text x="745" y="142" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="700" >wall pushes you</text>
+  <text x="450" y="395" font-size="17" fill="#263238" text-anchor="middle" font-weight="400" >The two forces are the same size, point opposite ways, and act on different objects.</text>
+
+</svg>

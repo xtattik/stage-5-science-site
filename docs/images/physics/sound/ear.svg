@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Simplified diagram of the ear</title>
+  <desc id="d">Sound waves enter the pinna and travel down the ear canal to the eardrum. In the middle ear, three small bones pass the vibrations to the snail-shaped cochlea in the inner ear. The auditory nerve carries signals from the cochlea to the brain.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="900" height="370" rx="16" fill="#fafafa"/>
+  <text x="450" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Inside the ear (simplified)</text>
+  <path d="M112,176 Q70,70 45,120 Q25,200 55,280 Q85,320 112,224 Z" fill="#ffcc80" stroke="#263238" stroke-width="3"/>
+  <path d="M110,175 L330,175 M110,225 L330,225" stroke="#263238" stroke-width="3"/>
+  <rect x="110" y="176" width="220" height="48" fill="#fff3e0"/>
+  <path d="M140,185 q8,15 0,30" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <path d="M170,185 q8,15 0,30" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <path d="M200,185 q8,15 0,30" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <path d="M230,185 q8,15 0,30" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <ellipse cx="335" cy="200" rx="7" ry="40" fill="#ef9a9a" stroke="#263238" stroke-width="2"/>
+  <path d="M345,195 L390,180 L410,200 L440,190 L460,205" fill="none" stroke="#8d6e63" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M460,205 L495,205" stroke="#263238" stroke-width="3"/>
+  <path d="M585.0,200.0 L584.7,203.2 L584.2,206.3 L583.4,209.4 L582.4,212.4 L581.3,215.3 L579.9,218.1 L578.3,220.8 L576.6,223.4 L574.7,225.8 L572.6,228.0 L570.4,230.2 L568.0,232.1 L565.6,233.8 L563.0,235.4 L560.3,236.8 L557.6,237.9 L554.8,238.9 L551.9,239.7 L549.0,240.2 L546.1,240.6 L543.2,240.7 L540.3,240.6 L537.4,240.3 L534.6,239.9 L531.8,239.2 L529.1,238.3 L526.5,237.3 L524.0,236.0 L521.6,234.6 L519.3,233.1 L517.1,231.3 L515.0,229.5 L513.1,227.5 L511.4,225.4 L509.8,223.2 L508.4,220.9 L507.2,218.5 L506.2,216.0 L505.3,213.5 L504.6,210.9 L504.1,208.4 L503.8,205.8 L503.7,203.2 L503.8,200.6 L504.0,198.0 L504.4,195.5 L505.0,193.0 L505.8,190.6 L506.8,188.3 L507.9,186.0 L509.1,183.9 L510.5,181.8 L512.0,179.9 L513.7,178.1 L515.4,176.4 L517.3,174.9 L519.3,173.5 L521.3,172.2 L523.4,171.1 L525.6,170.2 L527.8,169.5 L530.1,168.9 L532.4,168.4 L534.7,168.2 L537.0,168.1 L539.2,168.1 L541.5,168.4 L543.7,168.7 L545.9,169.3 L548.0,170.0 L550.1,170.8 L552.0,171.8 L553.9,172.9 L555.7,174.1 L557.4,175.4 L558.9,176.9 L560.4,178.4 L561.7,180.1 L562.9,181.8 L564.0,183.6 L564.9,185.4 L565.7,187.3 L566.4,189.3 L566.9,191.2 L567.3,193.2 L567.5,195.2 L567.5,197.2 L567.5,199.1 L567.3,201.1 L566.9,203.0 L566.5,204.9 L565.9,206.7 L565.1,208.4 L564.3,210.1 L563.3,211.7 L562.3,213.2 L561.1,214.7 L559.9,216.0 L558.5,217.2 L557.1,218.4 L555.6,219.4 L554.1,220.3 L552.5,221.1 L550.9,221.7 L549.3,222.3 L547.6,222.7 L545.9,223.0 L544.2,223.1 L542.6,223.2 L540.9,223.1 L539.3,222.9 L537.7,222.6 L536.1,222.2 L534.6,221.7 L533.1,221.0 L531.7,220.3 L530.4,219.5 L529.1,218.6 L528.0,217.6 L526.9,216.5 L525.9,215.4 L524.9,214.2 L524.1,213.0 L523.4,211.7 L522.8,210.4 L522.3,209.1 L521.8,207.7 L521.5,206.4 L521.3,205.0 L521.2,203.6 L521.2,202.2 L521.3,200.9 L521.5,199.6 L521.7,198.3 L522.1,197.0 L522.6,195.8 L523.1,194.6 L523.7,193.5 L524.4,192.5 L525.1,191.5 L525.9,190.5 L526.8,189.7 L527.7,188.9 L528.7,188.2 L529.7,187.6 L530.7,187.0 L531.7,186.6 L532.8,186.2 L533.9,185.9 L535.0,185.7 L536.0,185.6 L537.1,185.5 L538.2,185.5 L539.2,185.7 L540.2,185.8 L541.2,186.1 L542.2,186.4 L543.1,186.8 L544.0,187.2 L544.8,187.7 L545.6,188.3 L546.3,188.9 L546.9,189.5 L547.5,190.2 L548.1,190.9 L548.6,191.6 L549.0,192.4 L549.3,193.2 L549.6,193.9 L549.9,194.7 L550.0,195.5 L550.1,196.3 L550.2,197.1 L550.2,197.9 L550.1,198.6 L550.0,199.4 L549.8,200.1 L549.6,200.8 L549.3,201.4 L549.0,202.0 L548.6,202.6 L548.2,203.1 L547.8,203.6 L547.4,204.1 L546.9,204.5 L546.4,204.8 L545.9,205.1 L545.4,205.4 L544.8,205.6 L544.3,205.8 L543.8,205.9 L543.2,206.0 L542.7,206.0 L542.2,206.0 L541.7,206.0 L541.3,205.9 L540.8,205.8 L540.4,205.6 L540.0,205.4" fill="none" stroke="#7e57c2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M580,200 Q680,170 760,210" fill="none" stroke="#fbc02d" stroke-width="7"/>
+  <ellipse cx="820" cy="215" rx="55" ry="45" fill="#f8bbd0" stroke="#263238" stroke-width="2"/>
+  <text x="820" y="221" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >brain</text>
+  <text x="60" y="95" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >pinna</text>
+  <text x="220" y="160" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >ear canal</text>
+  <text x="335" y="270" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >eardrum</text>
+  <text x="420" y="155" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >3 small bones</text>
+  <text x="540" y="275" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >cochlea</text>
+  <text x="670" y="160" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >auditory nerve</text>
+  <text x="130" y="345" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="700" >OUTER EAR</text>
+  <text x="400" y="345" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="700" >MIDDLE EAR</text>
+  <text x="560" y="345" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="700" >INNER EAR</text>
+
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" width="620" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Ohm's law graph</title>
+  <desc id="d">A graph of current in amps against voltage in volts for a 20 ohm resistor. Six measured points lie close to a straight line of best fit that passes through the origin, reaching 0.6 A at 12 V.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="620" height="420" rx="16" fill="#fafafa"/>
+  <text x="330" y="36" font-size="20" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Current against voltage for a 20 Ω resistor</text>
+  <line x1="100.0" y1="60" x2="100.0" y2="340" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="100.0" y="364" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >0</text>
+  <line x1="176.66666666666666" y1="60" x2="176.66666666666666" y2="340" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="176.66666666666666" y="364" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >2</text>
+  <line x1="253.33333333333331" y1="60" x2="253.33333333333331" y2="340" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="253.33333333333331" y="364" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >4</text>
+  <line x1="330.0" y1="60" x2="330.0" y2="340" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="330.0" y="364" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >6</text>
+  <line x1="406.66666666666663" y1="60" x2="406.66666666666663" y2="340" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="406.66666666666663" y="364" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >8</text>
+  <line x1="483.33333333333337" y1="60" x2="483.33333333333337" y2="340" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="483.33333333333337" y="364" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >10</text>
+  <line x1="560.0" y1="60" x2="560.0" y2="340" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="560.0" y="364" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >12</text>
+  <line x1="100" y1="340.0" x2="560" y2="340.0" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="90" y="345.0" font-size="15" fill="#263238" text-anchor="end" font-weight="400" >0.0</text>
+  <line x1="100" y1="293.3333333333333" x2="560" y2="293.3333333333333" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="90" y="298.3333333333333" font-size="15" fill="#263238" text-anchor="end" font-weight="400" >0.1</text>
+  <line x1="100" y1="246.66666666666666" x2="560" y2="246.66666666666666" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="90" y="251.66666666666666" font-size="15" fill="#263238" text-anchor="end" font-weight="400" >0.2</text>
+  <line x1="100" y1="199.99999999999997" x2="560" y2="199.99999999999997" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="90" y="204.99999999999997" font-size="15" fill="#263238" text-anchor="end" font-weight="400" >0.3</text>
+  <line x1="100" y1="153.33333333333331" x2="560" y2="153.33333333333331" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="90" y="158.33333333333331" font-size="15" fill="#263238" text-anchor="end" font-weight="400" >0.4</text>
+  <line x1="100" y1="106.66666666666666" x2="560" y2="106.66666666666666" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="90" y="111.66666666666666" font-size="15" fill="#263238" text-anchor="end" font-weight="400" >0.5</text>
+  <line x1="100" y1="59.99999999999994" x2="560" y2="59.99999999999994" stroke="#e0e0e0" stroke-width="1.5"/>
+  <text x="90" y="64.99999999999994" font-size="15" fill="#263238" text-anchor="end" font-weight="400" >0.6</text>
+  <line x1="100" y1="340" x2="560" y2="340" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="100" y1="340" x2="100" y2="60" stroke="#263238" stroke-width="3" fill="none"/>
+  <text x="330.0" y="392" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" >Voltage (V)</text>
+  <text x="38" y="200.0" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" transform="rotate(-90 38 200.0)">Current (A)</text>
+  <line x1="100.0" y1="340.0" x2="560.0" y2="60.0" stroke="#1565c0" stroke-width="3"/>
+  <path d="M170.66666666666666,282.6666666666667 L182.66666666666666,294.6666666666667 M170.66666666666666,294.6666666666667 L182.66666666666666,282.6666666666667" stroke="#c62828" stroke-width="3"/>
+  <path d="M247.33333333333331,245.33333333333331 L259.3333333333333,257.3333333333333 M247.33333333333331,257.3333333333333 L259.3333333333333,245.33333333333331" stroke="#c62828" stroke-width="3"/>
+  <path d="M324.0,189.33333333333331 L336.0,201.33333333333331 M324.0,201.33333333333331 L336.0,189.33333333333331" stroke="#c62828" stroke-width="3"/>
+  <path d="M400.66666666666663,147.33333333333331 L412.66666666666663,159.33333333333331 M400.66666666666663,159.33333333333331 L412.66666666666663,147.33333333333331" stroke="#c62828" stroke-width="3"/>
+  <path d="M477.33333333333337,105.33333333333334 L489.33333333333337,117.33333333333334 M477.33333333333337,117.33333333333334 L489.33333333333337,105.33333333333334" stroke="#c62828" stroke-width="3"/>
+  <path d="M554.0,54.0 L566.0,66.0 M554.0,66.0 L566.0,54.0" stroke="#c62828" stroke-width="3"/>
+
+</svg>

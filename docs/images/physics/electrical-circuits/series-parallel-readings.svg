@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Series and parallel circuit meter readings</title>
+  <desc id="d">Left, a series circuit: a 6 V battery and two identical lamps in one loop. Ammeters read 0.5 A everywhere and voltmeters read 3 V across each lamp. Right, a parallel circuit: two identical lamps on separate branches. Each branch ammeter reads 0.5 A, the main ammeter reads 1 A, and each lamp has 6 V across it.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="900" height="420" rx="16" fill="#fafafa"/>
+  <text x="450" y="34" font-size="20" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Meter readings with a 6 V battery and two identical lamps</text>
+  <text x="230" y="72" font-size="19" fill="#263238" text-anchor="middle" font-weight="700" >Series</text>
+  <line x1="200" y1="300" x2="216" y2="300" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="216" y1="280" x2="216" y2="320" stroke="#263238" stroke-width="3"/>
+  <line x1="224" y1="290" x2="224" y2="310" stroke="#263238" stroke-width="6"/>
+  <line x1="236" y1="280" x2="236" y2="320" stroke="#263238" stroke-width="3"/>
+  <line x1="244" y1="290" x2="244" y2="310" stroke="#263238" stroke-width="6"/>
+  <line x1="244" y1="300" x2="260" y2="300" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="60" y1="300" x2="200" y2="300" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="260" y1="300" x2="400" y2="300" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="60" y1="120" x2="60" y2="300" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="400" y1="120" x2="400" y2="300" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="60" y1="120" x2="400" y2="120" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="100" cy="120" r="15" fill="#ffffff" stroke="#1565c0" stroke-width="3"/>
+  <text x="100" y="126" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="700" >A</text>
+  <text x="100" y="98" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" >0.5 A</text>
+  <circle cx="170" cy="120" r="16" fill="#fff59d" stroke="#263238" stroke-width="3"/>
+  <line x1="158.8" y1="108.8" x2="181.2" y2="131.2" stroke="#263238" stroke-width="2.5"/>
+  <line x1="158.8" y1="131.2" x2="181.2" y2="108.8" stroke="#263238" stroke-width="2.5"/>
+  <circle cx="230" cy="120" r="15" fill="#ffffff" stroke="#1565c0" stroke-width="3"/>
+  <text x="230" y="126" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="700" >A</text>
+  <text x="230" y="98" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" >0.5 A</text>
+  <circle cx="300" cy="120" r="16" fill="#fff59d" stroke="#263238" stroke-width="3"/>
+  <line x1="288.8" y1="108.8" x2="311.2" y2="131.2" stroke="#263238" stroke-width="2.5"/>
+  <line x1="288.8" y1="131.2" x2="311.2" y2="108.8" stroke="#263238" stroke-width="2.5"/>
+  <circle cx="360" cy="120" r="15" fill="#ffffff" stroke="#1565c0" stroke-width="3"/>
+  <text x="360" y="126" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="700" >A</text>
+  <text x="360" y="98" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" >0.5 A</text>
+  <path d="M135,120 L135,190 L205,190 L205,120" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="135" cy="120" r="4" fill="#263238"/><circle cx="205" cy="120" r="4" fill="#263238"/>
+  <circle cx="170" cy="190" r="15" fill="#ffffff" stroke="#c62828" stroke-width="3"/>
+  <text x="170" y="196" font-size="16" fill="#c62828" text-anchor="middle" font-weight="700" >V</text>
+  <text x="170" y="230" font-size="15" fill="#c62828" text-anchor="middle" font-weight="700" >3 V</text>
+  <path d="M265,120 L265,190 L335,190 L335,120" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="265" cy="120" r="4" fill="#263238"/><circle cx="335" cy="120" r="4" fill="#263238"/>
+  <circle cx="300" cy="190" r="15" fill="#ffffff" stroke="#c62828" stroke-width="3"/>
+  <text x="300" y="196" font-size="16" fill="#c62828" text-anchor="middle" font-weight="700" >V</text>
+  <text x="300" y="230" font-size="15" fill="#c62828" text-anchor="middle" font-weight="700" >3 V</text>
+  <text x="230" y="345" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" >Current: same everywhere (0.5 A)</text>
+  <text x="230" y="367" font-size="15" fill="#c62828" text-anchor="middle" font-weight="700" >Voltage: shared, 3 V + 3 V = 6 V</text>
+  <text x="670" y="72" font-size="19" fill="#263238" text-anchor="middle" font-weight="700" >Parallel</text>
+  <line x1="640" y1="330" x2="656" y2="330" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="656" y1="310" x2="656" y2="350" stroke="#263238" stroke-width="3"/>
+  <line x1="664" y1="320" x2="664" y2="340" stroke="#263238" stroke-width="6"/>
+  <line x1="676" y1="310" x2="676" y2="350" stroke="#263238" stroke-width="3"/>
+  <line x1="684" y1="320" x2="684" y2="340" stroke="#263238" stroke-width="6"/>
+  <line x1="684" y1="330" x2="700" y2="330" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="500" y1="330" x2="640" y2="330" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="700" y1="330" x2="840" y2="330" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="500" y1="100" x2="500" y2="330" stroke="#263238" stroke-width="3" fill="none"/>
+  <line x1="840" y1="100" x2="840" y2="330" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="500" cy="280" r="15" fill="#ffffff" stroke="#1565c0" stroke-width="3"/>
+  <text x="500" y="286" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="700" >A</text>
+  <text x="500" y="258" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" ></text>
+  <text x="462" y="285" font-size="15" fill="#1565c0" text-anchor="end" font-weight="700" >1 A</text>
+  <line x1="500" y1="100" x2="840" y2="100" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="580" cy="100" r="15" fill="#ffffff" stroke="#1565c0" stroke-width="3"/>
+  <text x="580" y="106" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="700" >A</text>
+  <text x="580" y="78" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" >0.5 A</text>
+  <circle cx="690" cy="100" r="16" fill="#fff59d" stroke="#263238" stroke-width="3"/>
+  <line x1="678.8" y1="88.8" x2="701.2" y2="111.2" stroke="#263238" stroke-width="2.5"/>
+  <line x1="678.8" y1="111.2" x2="701.2" y2="88.8" stroke="#263238" stroke-width="2.5"/>
+  <path d="M650,100 L650,145 L730,145 L730,100" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="650" cy="100" r="4" fill="#263238"/><circle cx="730" cy="100" r="4" fill="#263238"/>
+  <circle cx="790" cy="145" r="0" />
+  <circle cx="690" cy="145" r="14" fill="#ffffff" stroke="#c62828" stroke-width="3"/>
+  <text x="690" y="151" font-size="15" fill="#c62828" text-anchor="middle" font-weight="700" >V</text>
+  <text x="760" y="151" font-size="15" fill="#c62828" text-anchor="start" font-weight="700" >6 V</text>
+  <line x1="500" y1="200" x2="840" y2="200" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="500" cy="200" r="4" fill="#263238"/><circle cx="840" cy="200" r="4" fill="#263238"/>
+  <circle cx="580" cy="200" r="15" fill="#ffffff" stroke="#1565c0" stroke-width="3"/>
+  <text x="580" y="206" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="700" >A</text>
+  <text x="580" y="178" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" >0.5 A</text>
+  <circle cx="690" cy="200" r="16" fill="#fff59d" stroke="#263238" stroke-width="3"/>
+  <line x1="678.8" y1="188.8" x2="701.2" y2="211.2" stroke="#263238" stroke-width="2.5"/>
+  <line x1="678.8" y1="211.2" x2="701.2" y2="188.8" stroke="#263238" stroke-width="2.5"/>
+  <path d="M650,200 L650,245 L730,245 L730,200" stroke="#263238" stroke-width="3" fill="none"/>
+  <circle cx="650" cy="200" r="4" fill="#263238"/><circle cx="730" cy="200" r="4" fill="#263238"/>
+  <circle cx="790" cy="245" r="0" />
+  <circle cx="690" cy="245" r="14" fill="#ffffff" stroke="#c62828" stroke-width="3"/>
+  <text x="690" y="251" font-size="15" fill="#c62828" text-anchor="middle" font-weight="700" >V</text>
+  <text x="760" y="251" font-size="15" fill="#c62828" text-anchor="start" font-weight="700" >6 V</text>
+  <text x="670" y="375" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="700" >Current: splits, 0.5 A + 0.5 A = 1 A</text>
+  <text x="670" y="397" font-size="15" fill="#c62828" text-anchor="middle" font-weight="700" >Voltage: full 6 V across each branch</text>
+
+</svg>

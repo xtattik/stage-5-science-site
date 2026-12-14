@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Turbine and generator flow chart</title>
+  <desc id="d">Flow chart. Fuel burns (coal or gas) or uranium splits, water boils into steam, steam spins the turbine, the turbine spins the generator, and electricity goes to the grid. Wind or falling water from a dam can spin the turbine directly.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="900" height="330" rx="16" fill="#fafafa"/>
+  <text x="450" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >How most power stations make electricity</text>
+  <rect x="20" y="70" width="150" height="100" rx="12" fill="#ffccbc" stroke="#263238" stroke-width="2"/>
+  <text x="95" y="105" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" >Fuel burns</text>
+  <text x="95" y="130" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >(coal, gas) or</text>
+  <text x="95" y="150" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >uranium splits</text>
+  <line x1="172" y1="120" x2="194" y2="120" stroke="#263238" stroke-width="4" marker-end="url(#ah)"/>
+  <rect x="196" y="70" width="150" height="100" rx="12" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+  <text x="271" y="105" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" >Water boils</text>
+  <text x="271" y="130" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >into high-</text>
+  <text x="271" y="150" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >pressure steam</text>
+  <line x1="348" y1="120" x2="370" y2="120" stroke="#263238" stroke-width="4" marker-end="url(#ah)"/>
+  <rect x="372" y="70" width="150" height="100" rx="12" fill="#e3f2fd" stroke="#263238" stroke-width="2"/>
+  <text x="447" y="105" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" >Steam spins</text>
+  <text x="447" y="130" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >the turbine</text>
+  <text x="447" y="150" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" ></text>
+  <line x1="524" y1="120" x2="546" y2="120" stroke="#263238" stroke-width="4" marker-end="url(#ah)"/>
+  <rect x="548" y="70" width="150" height="100" rx="12" fill="#e8f5e9" stroke="#263238" stroke-width="2"/>
+  <text x="623" y="105" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" >Turbine spins</text>
+  <text x="623" y="130" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >the generator</text>
+  <text x="623" y="150" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" ></text>
+  <line x1="700" y1="120" x2="722" y2="120" stroke="#263238" stroke-width="4" marker-end="url(#ah)"/>
+  <rect x="724" y="70" width="150" height="100" rx="12" fill="#fff9c4" stroke="#263238" stroke-width="2"/>
+  <text x="799" y="105" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" >Electricity</text>
+  <text x="799" y="130" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >goes to the</text>
+  <text x="799" y="150" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >grid</text>
+  <text x="450" y="215" font-size="17" fill="#263238" text-anchor="middle" font-weight="700" >Wind and hydro skip the first two steps:</text>
+  <rect x="110" y="235" width="250" height="70" rx="12" fill="#e1f5fe" stroke="#263238" stroke-width="2"/>
+  <text x="235" y="265" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Wind pushes the blades</text>
+  <text x="235" y="287" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >or falling water from a dam</text>
+  <line x1="362" y1="270" x2="545" y2="270" stroke="#263238" stroke-width="4" marker-end="url(#ah)"/>
+  <text x="453" y="260" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >spins the turbine</text>
+  <rect x="548" y="235" width="250" height="70" rx="12" fill="#e8f5e9" stroke="#263238" stroke-width="2"/>
+  <text x="673" y="265" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Turbine spins the generator</text>
+  <text x="673" y="287" font-size="15" fill="#263238" text-anchor="middle" font-weight="400" >→ electricity</text>
+
+</svg>

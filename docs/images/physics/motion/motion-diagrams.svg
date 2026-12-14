@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Motion diagrams</title>
+  <desc id="d">Three rows of dots, one dot per second. Constant speed: evenly spaced dots. Speeding up: the gaps between dots get bigger. Slowing down: the gaps get smaller.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+  </defs>
+  <rect width="800" height="400" rx="16" fill="#fafafa"/>
+  <text x="400" y="38" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Motion diagrams: one dot every second</text>
+  <text x="30" y="106" font-size="18" fill="#263238" text-anchor="start" font-weight="700" >Constant speed</text>
+  <line x1="200" y1="100" x2="760" y2="100" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="220" cy="100" r="9" fill="#1565c0"/>
+  <circle cx="300" cy="100" r="9" fill="#1565c0"/>
+  <circle cx="380" cy="100" r="9" fill="#1565c0"/>
+  <circle cx="460" cy="100" r="9" fill="#1565c0"/>
+  <circle cx="540" cy="100" r="9" fill="#1565c0"/>
+  <circle cx="620" cy="100" r="9" fill="#1565c0"/>
+  <circle cx="700" cy="100" r="9" fill="#1565c0"/>
+  <text x="760" y="134" font-size="16" fill="#546e7a" text-anchor="end" font-weight="400" >even gaps</text>
+  <text x="30" y="196" font-size="18" fill="#263238" text-anchor="start" font-weight="700" >Speeding up</text>
+  <line x1="200" y1="190" x2="760" y2="190" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="220" cy="190" r="9" fill="#1565c0"/>
+  <circle cx="240" cy="190" r="9" fill="#1565c0"/>
+  <circle cx="280" cy="190" r="9" fill="#1565c0"/>
+  <circle cx="340" cy="190" r="9" fill="#1565c0"/>
+  <circle cx="420" cy="190" r="9" fill="#1565c0"/>
+  <circle cx="520" cy="190" r="9" fill="#1565c0"/>
+  <circle cx="640" cy="190" r="9" fill="#1565c0"/>
+  <text x="760" y="224" font-size="16" fill="#546e7a" text-anchor="end" font-weight="400" >gaps get bigger</text>
+  <text x="30" y="286" font-size="18" fill="#263238" text-anchor="start" font-weight="700" >Slowing down</text>
+  <line x1="200" y1="280" x2="760" y2="280" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="220" cy="280" r="9" fill="#1565c0"/>
+  <circle cx="340" cy="280" r="9" fill="#1565c0"/>
+  <circle cx="440" cy="280" r="9" fill="#1565c0"/>
+  <circle cx="520" cy="280" r="9" fill="#1565c0"/>
+  <circle cx="580" cy="280" r="9" fill="#1565c0"/>
+  <circle cx="620" cy="280" r="9" fill="#1565c0"/>
+  <circle cx="640" cy="280" r="9" fill="#1565c0"/>
+  <text x="760" y="314" font-size="16" fill="#546e7a" text-anchor="end" font-weight="400" >gaps get smaller</text>
+  <line x1="220" y1="360" x2="420" y2="360" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="320" y="385" font-size="16" fill="#263238" text-anchor="middle" font-weight="400" >direction of motion</text>
+
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Distance and displacement</title>
+  <desc id="d">A path goes 40 m up from the start, turns right and goes 30 m to the finish. Total distance is 70 m. A dashed straight arrow from start to finish shows the displacement, 50 m.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+  </defs>
+  <rect width="600" height="520" rx="16" fill="#fafafa"/>
+  <text x="300" y="38" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Distance follows the path. Displacement goes straight.</text>
+  <circle cx="150" cy="420" r="9" fill="#2d6a4f"/>
+  <text x="150" y="452" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >Start</text>
+  <circle cx="390" cy="100" r="9" fill="#2d6a4f"/>
+  <text x="440" y="92" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >Finish</text>
+  <path d="M150,420 L150,100 L376,100" fill="none" stroke="#1565c0" stroke-width="6" marker-end="url(#ah)"/>
+  <text x="130" y="265" font-size="20" fill="#1565c0" text-anchor="end" font-weight="700" >40 m</text>
+  <text x="270" y="86" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="700" >30 m</text>
+  <line x1="156" y1="412" x2="382" y2="111" stroke="#c62828" stroke-width="5" stroke-dasharray="14 9" marker-end="url(#ahg)"/>
+  <text x="300" y="290" font-size="20" fill="#c62828" text-anchor="middle" font-weight="700" transform="rotate(-53 300 290)">Displacement = 50 m</text>
+  <text x="300" y="495" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="700" >Distance = 40 m + 30 m = 70 m</text>
+
+</svg>
