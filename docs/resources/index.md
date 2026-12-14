@@ -1,0 +1,7 @@
+# Resources
+
+Extra tools to help you study Stage 5 Science.
+
+- [AI study prompt builder](ai-study-prompt-builder/index.md): choose a topic and the kind of help you want, and get a prompt to paste into the AI tool your school allows. It can be a tutor that asks you questions, or a practice quiz that scores your answers out of 5.
+- Practical report support (Word documents): a [blank report scaffold](../files/science-practical-report-scaffold-blank.docx), the [scaffold with a checklist](../files/science-practical-report-scaffold-with-checklist.docx) and the [report checklist](../files/science-practical-report-checklist.docx) on its own.
+- [NESA periodic table](../files/nesa-periodic-table.pdf) (PDF, from the NESA HSC Chemistry data sheet): a printable periodic table.

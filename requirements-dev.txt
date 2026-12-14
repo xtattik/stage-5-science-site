@@ -1,0 +1,2 @@
+pytest
+Pillow>=10
