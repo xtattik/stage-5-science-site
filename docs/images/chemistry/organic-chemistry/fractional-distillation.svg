@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Fractional distillation of crude oil</title>
+  <desc id="d">A fractionating column, cool at the top and hot at the bottom. Heated crude oil enters at the bottom. Fractions are drawn off at different heights. From top to bottom: refinery gas for bottled gas, 1 to 4 carbons; petrol for cars, 5 to 10; kerosene for jet fuel, 10 to 16; diesel for trucks and trains, 14 to 20; fuel oil for ships and power stations, 20 to 40; bitumen for roads, 40 or more. An arrow shows smaller molecules with lower boiling points rise higher.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="560" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Fractional distillation of crude oil</text>
+  <defs><linearGradient id="hc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bbdefb"/><stop offset="1" stop-color="#ffab91"/></linearGradient></defs>
+  <rect x="305.0" y="70" width="150" height="450" rx="12" fill="url(#hc)" stroke="#263238" stroke-width="4"/>
+  <line x1="455.0" y1="105" x2="525.0" y2="105" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="535.0" y="103" font-size="16" fill="#263238" text-anchor="start" font-weight="700" >refinery gas</text>
+  <text x="535.0" y="122" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >bottled gas (LPG)</text>
+  <text x="755.0" y="111" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >1–4 C</text>
+  <line x1="305.0" y1="147" x2="455.0" y2="147" stroke="#263238" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="455.0" y1="177" x2="525.0" y2="177" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="535.0" y="175" font-size="16" fill="#263238" text-anchor="start" font-weight="700" >petrol</text>
+  <text x="535.0" y="194" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >cars</text>
+  <text x="755.0" y="183" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >5–10 C</text>
+  <line x1="305.0" y1="219" x2="455.0" y2="219" stroke="#263238" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="455.0" y1="249" x2="525.0" y2="249" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="535.0" y="247" font-size="16" fill="#263238" text-anchor="start" font-weight="700" >kerosene</text>
+  <text x="535.0" y="266" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >jet fuel</text>
+  <text x="755.0" y="255" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >10–16 C</text>
+  <line x1="305.0" y1="291" x2="455.0" y2="291" stroke="#263238" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="455.0" y1="321" x2="525.0" y2="321" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="535.0" y="319" font-size="16" fill="#263238" text-anchor="start" font-weight="700" >diesel</text>
+  <text x="535.0" y="338" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >trucks, trains</text>
+  <text x="755.0" y="327" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >14–20 C</text>
+  <line x1="305.0" y1="363" x2="455.0" y2="363" stroke="#263238" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="455.0" y1="393" x2="525.0" y2="393" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="535.0" y="391" font-size="16" fill="#263238" text-anchor="start" font-weight="700" >fuel oil</text>
+  <text x="535.0" y="410" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >ships, power stations</text>
+  <text x="755.0" y="399" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >20–40 C</text>
+  <line x1="305.0" y1="435" x2="455.0" y2="435" stroke="#263238" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="455.0" y1="465" x2="525.0" y2="465" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="535.0" y="463" font-size="16" fill="#263238" text-anchor="start" font-weight="700" >bitumen</text>
+  <text x="535.0" y="482" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >roads, roofing</text>
+  <text x="755.0" y="471" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >40+ C</text>
+  <text x="755.0" y="75" font-size="14" fill="#263238" text-anchor="start" font-weight="700" >carbons</text>
+  <line x1="150" y1="495" x2="301.0" y2="495" stroke="#c62828" stroke-width="4" marker-end="url(#ahg)"/>
+  <text x="150" y="478" font-size="15" fill="#c62828" text-anchor="start" font-weight="700" >heated crude oil</text>
+  <text x="380" y="62" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="700" >cool (~25 °C)</text>
+  <text x="380" y="542" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >hot (~350 °C)</text>
+  <line x1="110" y1="430" x2="110" y2="110" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="95" y="270" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" transform="rotate(-90 95 270)">smaller molecules, lower boiling points</text>
+
+</svg>

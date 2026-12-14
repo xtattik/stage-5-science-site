@@ -55,14 +55,14 @@ The site is organised by branch, not by focus area, so each point is mapped to t
 
 | Page | Source | Syllabus points |
 |---|---|---|
-| [Atoms and bonding](../docs/chemistry/atoms-and-bonding.md) | To write | MAT-05, MAT-06, MAT-07, MAT-08, MAT-09, MAT-11 |
-| [Chemical formulas and naming](../docs/chemistry/formulas-and-naming.md) | To write | MAT-10, RXN-04 |
-| [Chemical reactions and equations](../docs/chemistry/chemical-reactions.md) | To write | RXN-01, RXN-02, RXN-03, RXN-05, RXN-06, RXN-07, RXN-19 |
-| [Acids, bases and pH](../docs/chemistry/acids-and-bases.md) | To write | RXN-08, RXN-09 |
-| [Rates of reaction](../docs/chemistry/rates-of-reaction.md) | To write | RXN-10, RXN-11 |
-| [Hydrocarbons and organic chemistry](../docs/chemistry/organic-chemistry.md) | To write | MAT-12, MAT-13, MAT-14, MAT-15, MAT-16, MAT-17 |
-| [Polymers and plastics](../docs/chemistry/polymers.md) | To write | MAT-18, MAT-19, MAT-20, MAT-21, MAT-22, MAT-23 |
-| [Radioactivity and nuclear reactions](../docs/chemistry/nuclear-reactions.md) | To write | RXN-13, RXN-14, RXN-15, RXN-16, RXN-17, RXN-18 |
+| [Atoms and bonding](../docs/chemistry/atoms-and-bonding.md) | Written | MAT-05, MAT-06, MAT-07, MAT-08, MAT-09, MAT-11 |
+| [Chemical formulas and naming](../docs/chemistry/formulas-and-naming.md) | Written | MAT-10, RXN-04 |
+| [Chemical reactions and equations](../docs/chemistry/chemical-reactions.md) | Written | RXN-01, RXN-02, RXN-03, RXN-05, RXN-06, RXN-07, RXN-19 |
+| [Acids, bases and pH](../docs/chemistry/acids-and-bases.md) | Written | RXN-08, RXN-09 |
+| [Rates of reaction](../docs/chemistry/rates-of-reaction.md) | Written | RXN-10, RXN-11 |
+| [Hydrocarbons and organic chemistry](../docs/chemistry/organic-chemistry.md) | Written | MAT-12, MAT-13, MAT-14, MAT-15, MAT-16, MAT-17 |
+| [Polymers and plastics](../docs/chemistry/polymers.md) | Written | MAT-18, MAT-19, MAT-20, MAT-21, MAT-22, MAT-23 |
+| [Radioactivity and nuclear reactions](../docs/chemistry/nuclear-reactions.md) | Written | RXN-13, RXN-14, RXN-15, RXN-16, RXN-17, RXN-18 |
 
 ### Physics
 

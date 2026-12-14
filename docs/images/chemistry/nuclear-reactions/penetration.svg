@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 385" width="1000" height="385" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Penetrating power of alpha, beta and gamma radiation</title>
+  <desc id="d">Three arrows from a radioactive source travel right. The red alpha arrow is stopped by a sheet of paper. The blue beta arrow passes through paper but is stopped by a few millimetres of aluminium. The green gamma arrow passes through paper and aluminium and comes out of thick lead weaker.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="385" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Penetrating power of radiation</text>
+  <rect x="40" y="110" width="90" height="200" rx="10" fill="#fff3e0" stroke="#ef6c00" stroke-width="3"/>
+  <text x="85" y="200" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >source</text>
+  <rect x="330" y="80" width="10" height="250" fill="#fafafa" stroke="#263238" stroke-width="2"/>
+  <text x="335.0" y="360" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >paper</text>
+  <rect x="560" y="80" width="26" height="250" fill="#b0bec5" stroke="#263238" stroke-width="2"/>
+  <text x="573.0" y="360" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >aluminium (few mm)</text>
+  <rect x="790" y="80" width="60" height="250" fill="#546e7a" stroke="#263238" stroke-width="2"/>
+  <text x="820.0" y="360" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >thick lead</text>
+  <line x1="135" y1="140" x2="325" y2="140" stroke="#c62828" stroke-width="5" marker-end="url(#ahg)"/>
+  <text x="150" y="128" font-size="16" fill="#c62828" text-anchor="start" font-weight="700" >alpha (α)</text>
+  <line x1="135" y1="210" x2="555" y2="210" stroke="#1565c0" stroke-width="5" marker-end="url(#ahb)"/>
+  <text x="150" y="198" font-size="16" fill="#1565c0" text-anchor="start" font-weight="700" >beta (β)</text>
+  <text x="150" y="268" font-size="16" fill="#2d6a4f" text-anchor="start" font-weight="700" >gamma (γ)</text>
+  <line x1="135" y1="280" x2="790" y2="280" stroke="#2d6a4f" stroke-width="5"/>
+  <line x1="850" y1="280" x2="960" y2="280" stroke="#2d6a4f" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ahgr)"/>
+  <text x="905" y="265" font-size="13" fill="#2d6a4f" text-anchor="middle" font-weight="700" >weaker</text>
+
+</svg>

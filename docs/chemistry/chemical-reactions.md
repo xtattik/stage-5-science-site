@@ -1,20 +1,161 @@
 # Chemical reactions and equations
 
-<!-- PLACEHOLDER. Write this page from docs/_template/page-template.md.
-Syllabus content it covers (codes from specs/stage-5-syllabus-map.md, paraphrased;
-* = likely hard for D-C / lower B students, so scaffold it heavily in the core text):
-  - RXN-01: Explain the law of conservation of mass
-  - RXN-02: Demonstrate conservation of mass in a reaction by experiment
-  - RXN-03: Explain how mass is conserved in closed systems
-  - RXN-05 *: Predict products and write word and balanced equations with states
-  - RXN-06: Model reactions to show atoms rearranging and mass conserved
-  - RXN-07: Carry out synthesis, decomposition, displacement and neutralisation reactions to find their features
-  - RXN-19: In context: a chemical or nuclear reaction used in industry to make an important product
--->
+**In a chemical reaction, atoms are rearranged to make new substances. No atoms are created or destroyed, so the total mass stays the same. A balanced equation shows this: it has the same number of each type of atom on both sides.**
 
-!!! note "Coming soon"
-    This page is still being written. When it is finished, it will help you:
+!!! info "Before you start"
+    - A **chemical change** makes a new substance; a physical change doesn't (see the Stage 4 [Chemical reactions](https://stage-4-science-help.xtattik.workers.dev/chemistry/chemical-reactions/) page).
+    - You can read a **chemical formula** like H₂O (see [Chemical formulas and naming](formulas-and-naming.md)).
+    - **Reactants** are the starting substances; **products** are the new substances made.
 
-    - Explain the law of conservation of mass.
-    - Write word equations and balance simple chemical equations.
-    - Describe synthesis, decomposition, displacement and neutralisation reactions.
+<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
+  RXN-01 law of conservation of mass
+  RXN-02 demonstrating conservation of mass by experiment
+  RXN-03 mass conserved in closed systems
+  RXN-05 predicting products; word and balanced equations with states (hard)
+  RXN-06 modelling reactions: atoms rearrange, mass conserved
+  RXN-07 synthesis, decomposition, displacement and neutralisation reactions
+  RXN-19 in context: an industrial reaction (Haber process) -->
+
+## Atoms are rearranged, not lost
+
+In a reaction, the bonds between atoms break and new bonds form. The atoms swap partners, but **every atom you start with is still there at the end**.
+
+<figure markdown="span">
+  ![A particle model. On the left, two hydrogen molecules (each two white balls) and one oxygen molecule (two red balls). An arrow points right to two water molecules, each one red ball joined to two white balls. Both sides have 4 hydrogen atoms and 2 oxygen atoms](../images/chemistry/chemical-reactions/water-particle-model.svg)
+  <figcaption>Hydrogen and oxygen react to make water. The same 6 atoms are on both sides.</figcaption>
+</figure>
+
+## The law of conservation of mass
+
+> **In a chemical reaction, the total mass of the products equals the total mass of the reactants.**
+
+This is because atoms are only rearranged. If you start with 10 g of reactants, you will make 10 g of products.
+
+### Open and closed systems
+
+Sometimes it **looks** as if mass changes.
+
+| | Open system | Closed system |
+| --- | --- | --- |
+| What it is | Substances can get in or out (an open beaker) | Nothing can get in or out (a sealed flask or bag) |
+| Vinegar + bicarb soda | Carbon dioxide gas **escapes**, so the mass on the balance **goes down** | The gas is **trapped**, so the mass **stays the same** |
+| Burning steel wool | Oxygen from the air **joins** the iron, so the mass **goes up** | The oxygen was already inside, so the mass **stays the same** |
+
+**Demonstrating it:** put vinegar in a conical flask and bicarb soda in a balloon. Stretch the balloon over the neck, weigh the whole thing, then tip the bicarb in. The balloon inflates, but the reading on the balance doesn't change.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** When wood burns, the mass disappears because only a little ash is left.
+
+    **Actually:** Most of the atoms in the wood have joined with oxygen to make **gases** (carbon dioxide and water vapour) that escaped into the air. If you could trap and weigh all the products, the mass would equal the wood plus the oxygen used.
+
+## Writing equations
+
+### Word equations
+
+A **word equation** names the reactants and products. The arrow means "react to make".
+
+**magnesium + oxygen → magnesium oxide**
+
+### Balanced equations
+
+A **balanced (symbol) equation** uses formulas, and has the **same number of each type of atom on both sides**. You balance an equation by putting numbers (**coefficients**) **in front of** formulas.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** To balance an equation, you can change the small numbers in a formula, for example change H₂O to H₂O₂.
+
+    **Actually:** Changing a subscript changes the **substance** (H₂O₂ is hydrogen peroxide, not water). Only change the big numbers **in front**.
+
+### Worked example: balancing hydrogen + oxygen → water
+
+1. **Write the formulas:** H₂ + O₂ → H₂O
+2. **Count atoms on each side.** Left: 2 H, 2 O. Right: 2 H, **1** O. Oxygen isn't balanced.
+3. **Balance oxygen:** put a 2 in front of H₂O: H₂ + O₂ → **2**H₂O. Now right has 4 H, 2 O.
+4. **Balance hydrogen:** put a 2 in front of H₂: **2**H₂ + O₂ → 2H₂O. Left: 4 H, 2 O. Right: 4 H, 2 O. ✓
+5. **Add states:** **2H₂(g) + O₂(g) → 2H₂O(l)**
+
+| State symbol | Meaning |
+| --- | --- |
+| (s) | solid |
+| (l) | liquid |
+| (g) | gas |
+| (aq) | aqueous: dissolved in water |
+
+### Your turn
+
+Balance: Mg + O₂ → MgO
+
+??? success "Answer"
+    Oxygen: 2 on the left, 1 on the right, so put 2 in front of MgO. Then magnesium: 1 on the left, 2 on the right, so put 2 in front of Mg. **2Mg(s) + O₂(g) → 2MgO(s)**
+
+## Types of reactions
+
+| Type | Pattern | Example |
+| --- | --- | --- |
+| **Synthesis** (combination) | A + B → AB. Two or more substances join to make one. | 2Mg(s) + O₂(g) → 2MgO(s) |
+| **Decomposition** | AB → A + B. One substance breaks down into two or more, often by heating. | CuCO₃(s) → CuO(s) + CO₂(g) |
+| **Displacement** | A + BC → AC + B. A more reactive metal pushes a less reactive metal out of its compound. | Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s) |
+| **Neutralisation** | acid + base → salt + water | HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) |
+
+### Predicting displacement: the reactivity series
+
+A metal can only displace a metal that is **less reactive** than itself (lower in the list).
+
+**Most reactive** potassium > sodium > calcium > magnesium > aluminium > zinc > iron > lead > copper > silver > gold **least reactive**
+
+- Zinc + copper sulfate: zinc is **above** copper, so it **does** react. The blue solution fades and brown copper coats the zinc.
+- Copper + zinc sulfate: copper is **below** zinc, so there's **no reaction**.
+
+### Investigating the four types
+
+| Reaction | What you might do | What you'd observe |
+| --- | --- | --- |
+| Synthesis | Burn a small piece of magnesium ribbon in a crucible (don't look directly at the flame) | Bright white light; white powder forms |
+| Decomposition | Heat green copper carbonate in a test tube | Turns black (copper oxide); the gas turns limewater milky (CO₂) |
+| Displacement | Put an iron nail in copper sulfate solution | Brown copper coats the nail; blue colour fades |
+| Neutralisation | Add dilute acid to a base with universal indicator | Colour moves towards green (neutral); the mixture warms slightly |
+
+See [Lab safety](../skills/lab-safety.md) before doing any of these.
+
+## In context: making ammonia (the Haber process)
+
+**Ammonia** (NH₃) is used to make **fertilisers** and explosives for mining. Around half of the world's food depends on fertilisers made from ammonia. In Australia, ammonia is made at large plants such as the one on Kooragang Island in Newcastle.
+
+It is made by the **Haber process**, a synthesis reaction:
+
+**nitrogen + hydrogen ⇌ ammonia**
+
+**N₂(g) + 3H₂(g) ⇌ 2NH₃(g)**
+
+- Nitrogen comes from the **air**, and hydrogen usually comes from **natural gas**.
+- The ⇌ arrow means the reaction is **reversible**: ammonia can also break back down. Chemists use high pressure, a temperature of about 450 °C and an **iron catalyst** to get a good amount of ammonia quickly (see [Rates of reaction](rates-of-reaction.md)).
+- Making hydrogen from natural gas releases a lot of carbon dioxide. Australia is researching **green hydrogen**, made by splitting water using electricity from solar and wind, to make "green ammonia".
+
+??? extension "Extension: balancing harder equations"
+
+    Try balancing methane burning: CH₄ + O₂ → CO₂ + H₂O.
+    A good strategy is to balance the elements that appear in only one substance on each side first (C, then H), and leave elements that appear on their own (like O₂) until last.
+
+    1. C: 1 and 1. Balanced.
+    2. H: 4 on the left, 2 on the right, so put 2 in front of H₂O.
+    3. O: right side now has 2 (in CO₂) + 2 (in 2H₂O) = 4, so put 2 in front of O₂.
+
+    **CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)**
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Reactant | A substance you start with in a reaction. |
+| Product | A new substance made in a reaction. |
+| Law of conservation of mass | The total mass of products equals the total mass of reactants. |
+| Open system | A system where substances can get in or out. |
+| Closed system | A sealed system where nothing can get in or out. |
+| Word equation | An equation using the names of the substances. |
+| Balanced equation | An equation with the same number of each type of atom on both sides. |
+| Coefficient | A number in front of a formula in an equation. |
+| State symbol | (s), (l), (g) or (aq), showing the state of a substance. |
+| Synthesis | A reaction where substances join to make one product. |
+| Decomposition | A reaction where one substance breaks into simpler substances. |
+| Displacement | A reaction where a more reactive metal replaces a less reactive one in a compound. |
+| Neutralisation | A reaction between an acid and a base, making a salt and water. |
+| Reactivity series | A list of metals from most to least reactive. |

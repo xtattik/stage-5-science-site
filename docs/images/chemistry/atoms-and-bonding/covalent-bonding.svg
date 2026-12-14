@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Covalent bonding</title>
+  <desc id="d">Three molecules shown as overlapping circles, outer shells only. Hydrogen, H2: two hydrogen atoms share one pair of electrons. Chlorine, Cl2: two chlorine atoms share one pair, and each also has six other outer electrons. Water, H2O: an oxygen atom shares one pair with each of two hydrogen atoms.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="360" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Covalent bonding: sharing electrons</text>
+  <circle cx="110" cy="170" r="42" fill="#e8f5e9" fill-opacity="0.6" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="110" y="176" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >H</text>
+  <circle cx="180" cy="170" r="42" fill="#e8f5e9" fill-opacity="0.6" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="180" y="176" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >H</text>
+  <circle cx="145.0" cy="160.0" r="6" fill="#1565c0"/>
+  <circle cx="145.0" cy="180.0" r="6" fill="#c62828"/>
+  <text x="145" y="260" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Hydrogen, H₂</text>
+  <text x="145" y="280" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >1 shared pair</text>
+  <circle cx="370" cy="170" r="55" fill="#e8f5e9" fill-opacity="0.6" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="370" y="176" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >Cl</text>
+  <circle cx="460" cy="170" r="55" fill="#e8f5e9" fill-opacity="0.6" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="460" y="176" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >Cl</text>
+  <circle cx="415.0" cy="160.0" r="6" fill="#1565c0"/>
+  <circle cx="415.0" cy="180.0" r="6" fill="#c62828"/>
+  <circle cx="363.0" cy="126.0" r="6" fill="#1565c0"/>
+  <circle cx="377.0" cy="126.0" r="6" fill="#1565c0"/>
+  <circle cx="326.0" cy="177.0" r="6" fill="#1565c0"/>
+  <circle cx="326.0" cy="163.0" r="6" fill="#1565c0"/>
+  <circle cx="377.0" cy="214.0" r="6" fill="#1565c0"/>
+  <circle cx="363.0" cy="214.0" r="6" fill="#1565c0"/>
+  <circle cx="453.0" cy="126.0" r="6" fill="#c62828"/>
+  <circle cx="467.0" cy="126.0" r="6" fill="#c62828"/>
+  <circle cx="504.0" cy="163.0" r="6" fill="#c62828"/>
+  <circle cx="504.0" cy="177.0" r="6" fill="#c62828"/>
+  <circle cx="467.0" cy="214.0" r="6" fill="#c62828"/>
+  <circle cx="453.0" cy="214.0" r="6" fill="#c62828"/>
+  <text x="415" y="260" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Chlorine, Cl₂</text>
+  <text x="415" y="280" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >1 shared pair</text>
+  <circle cx="760" cy="180" r="55" fill="#e8f5e9" fill-opacity="0.6" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="760" y="186" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >O</text>
+  <circle cx="690" cy="125" r="38" fill="#e8f5e9" fill-opacity="0.6" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="690" y="131" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >H</text>
+  <circle cx="830" cy="125" r="38" fill="#e8f5e9" fill-opacity="0.6" stroke="#2d6a4f" stroke-width="3"/>
+  <text x="830" y="131" font-size="18" fill="#263238" text-anchor="middle" font-weight="700" >H</text>
+  <circle cx="722.0" cy="142.0" r="6" fill="#c62828"/>
+  <circle cx="730.0" cy="130.0" r="6" fill="#1565c0"/>
+  <circle cx="798.0" cy="142.0" r="6" fill="#c62828"/>
+  <circle cx="790.0" cy="130.0" r="6" fill="#1565c0"/>
+  <circle cx="752.0" cy="225.0" r="6" fill="#c62828"/>
+  <circle cx="768.0" cy="225.0" r="6" fill="#c62828"/>
+  <circle cx="715.0" cy="190.0" r="6" fill="#c62828"/>
+  <circle cx="805.0" cy="190.0" r="6" fill="#c62828"/>
+  <text x="760" y="270" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Water, H₂O</text>
+  <text x="760" y="290" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >2 shared pairs</text>
+  <circle cx="380.0" cy="330.0" r="6" fill="#1565c0"/>
+  <text x="392" y="335" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >electron from one atom</text>
+  <circle cx="580.0" cy="330.0" r="6" fill="#c62828"/>
+  <text x="592" y="335" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >electron from the other atom</text>
+
+</svg>

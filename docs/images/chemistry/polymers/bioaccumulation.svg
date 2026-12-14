@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 335" width="1000" height="335" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Microplastics building up in a food chain</title>
+  <desc id="d">A marine food chain from left to right: plankton, small fish, larger fish, then a seabird, joined by arrows meaning is eaten by. Each organism contains more red dots, representing microplastics, than the one before.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="335" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Microplastics building up in a food chain</text>
+  <ellipse cx="80" cy="170" rx="40" ry="28.0" fill="#c8e6c9" stroke="#2d6a4f" stroke-width="3"/>
+  <circle cx="86" cy="176" r="4" fill="#c62828"/>
+  <circle cx="95" cy="181" r="4" fill="#c62828"/>
+  <circle cx="92" cy="180" r="4" fill="#c62828"/>
+  <text x="80" y="270" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >plankton</text>
+  <ellipse cx="300" cy="170" rx="60" ry="30.0" fill="#bbdefb" stroke="#1565c0" stroke-width="3"/>
+  <path d="M244,170 l-30.0,-21.0 l0,42.0z" fill="#bbdefb" stroke="#1565c0" stroke-width="3"/>
+  <circle cx="263" cy="169" r="4" fill="#c62828"/>
+  <circle cx="335" cy="175" r="4" fill="#c62828"/>
+  <circle cx="331" cy="156" r="4" fill="#c62828"/>
+  <circle cx="298" cy="161" r="4" fill="#c62828"/>
+  <circle cx="303" cy="173" r="4" fill="#c62828"/>
+  <circle cx="262" cy="160" r="4" fill="#c62828"/>
+  <circle cx="283" cy="185" r="4" fill="#c62828"/>
+  <circle cx="321" cy="158" r="4" fill="#c62828"/>
+  <circle cx="323" cy="157" r="4" fill="#c62828"/>
+  <text x="300" y="270" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >small fish</text>
+  <ellipse cx="540" cy="170" rx="80" ry="40.0" fill="#bbdefb" stroke="#1565c0" stroke-width="3"/>
+  <path d="M464,170 l-40.0,-28.0 l0,56.0z" fill="#bbdefb" stroke="#1565c0" stroke-width="3"/>
+  <circle cx="552" cy="152" r="4" fill="#c62828"/>
+  <circle cx="488" cy="188" r="4" fill="#c62828"/>
+  <circle cx="510" cy="156" r="4" fill="#c62828"/>
+  <circle cx="590" cy="188" r="4" fill="#c62828"/>
+  <circle cx="518" cy="192" r="4" fill="#c62828"/>
+  <circle cx="544" cy="179" r="4" fill="#c62828"/>
+  <circle cx="509" cy="191" r="4" fill="#c62828"/>
+  <circle cx="560" cy="192" r="4" fill="#c62828"/>
+  <circle cx="581" cy="160" r="4" fill="#c62828"/>
+  <circle cx="526" cy="154" r="4" fill="#c62828"/>
+  <circle cx="503" cy="149" r="4" fill="#c62828"/>
+  <circle cx="519" cy="175" r="4" fill="#c62828"/>
+  <circle cx="488" cy="179" r="4" fill="#c62828"/>
+  <circle cx="523" cy="161" r="4" fill="#c62828"/>
+  <circle cx="573" cy="169" r="4" fill="#c62828"/>
+  <circle cx="521" cy="169" r="4" fill="#c62828"/>
+  <circle cx="561" cy="149" r="4" fill="#c62828"/>
+  <circle cx="589" cy="147" r="4" fill="#c62828"/>
+  <circle cx="566" cy="187" r="4" fill="#c62828"/>
+  <circle cx="490" cy="184" r="4" fill="#c62828"/>
+  <text x="540" y="270" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >larger fish</text>
+  <ellipse cx="800" cy="175" rx="95" ry="57.0" fill="#eceff1" stroke="#263238" stroke-width="3"/>
+  <circle cx="890" cy="125" r="26" fill="#eceff1" stroke="#263238" stroke-width="3"/><path d="M913,120 l30,8 l-30,6z" fill="#f9a825" stroke="#263238" stroke-width="2"/>
+  <circle cx="783" cy="174" r="4" fill="#c62828"/>
+  <circle cx="739" cy="144" r="4" fill="#c62828"/>
+  <circle cx="761" cy="196" r="4" fill="#c62828"/>
+  <circle cx="763" cy="185" r="4" fill="#c62828"/>
+  <circle cx="853" cy="195" r="4" fill="#c62828"/>
+  <circle cx="781" cy="162" r="4" fill="#c62828"/>
+  <circle cx="803" cy="186" r="4" fill="#c62828"/>
+  <circle cx="752" cy="184" r="4" fill="#c62828"/>
+  <circle cx="837" cy="191" r="4" fill="#c62828"/>
+  <circle cx="743" cy="195" r="4" fill="#c62828"/>
+  <circle cx="750" cy="161" r="4" fill="#c62828"/>
+  <circle cx="814" cy="194" r="4" fill="#c62828"/>
+  <circle cx="780" cy="194" r="4" fill="#c62828"/>
+  <circle cx="806" cy="159" r="4" fill="#c62828"/>
+  <circle cx="777" cy="152" r="4" fill="#c62828"/>
+  <circle cx="748" cy="150" r="4" fill="#c62828"/>
+  <circle cx="823" cy="198" r="4" fill="#c62828"/>
+  <circle cx="758" cy="144" r="4" fill="#c62828"/>
+  <circle cx="860" cy="172" r="4" fill="#c62828"/>
+  <circle cx="788" cy="155" r="4" fill="#c62828"/>
+  <circle cx="812" cy="189" r="4" fill="#c62828"/>
+  <circle cx="795" cy="166" r="4" fill="#c62828"/>
+  <circle cx="745" cy="194" r="4" fill="#c62828"/>
+  <circle cx="742" cy="170" r="4" fill="#c62828"/>
+  <circle cx="842" cy="149" r="4" fill="#c62828"/>
+  <circle cx="829" cy="196" r="4" fill="#c62828"/>
+  <circle cx="816" cy="186" r="4" fill="#c62828"/>
+  <circle cx="751" cy="166" r="4" fill="#c62828"/>
+  <circle cx="757" cy="190" r="4" fill="#c62828"/>
+  <circle cx="775" cy="167" r="4" fill="#c62828"/>
+  <circle cx="862" cy="190" r="4" fill="#c62828"/>
+  <circle cx="859" cy="167" r="4" fill="#c62828"/>
+  <circle cx="799" cy="183" r="4" fill="#c62828"/>
+  <circle cx="797" cy="158" r="4" fill="#c62828"/>
+  <circle cx="788" cy="150" r="4" fill="#c62828"/>
+  <circle cx="785" cy="198" r="4" fill="#c62828"/>
+  <circle cx="857" cy="177" r="4" fill="#c62828"/>
+  <circle cx="800" cy="161" r="4" fill="#c62828"/>
+  <circle cx="749" cy="157" r="4" fill="#c62828"/>
+  <circle cx="835" cy="191" r="4" fill="#c62828"/>
+  <text x="800" y="270" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >seabird</text>
+  <line x1="130" y1="170" x2="205" y2="170" stroke="#2d6a4f" stroke-width="3" marker-end="url(#ahgr)"/>
+  <line x1="370" y1="170" x2="425" y2="170" stroke="#2d6a4f" stroke-width="3" marker-end="url(#ahgr)"/>
+  <line x1="630" y1="170" x2="690" y2="170" stroke="#2d6a4f" stroke-width="3" marker-end="url(#ahgr)"/>
+  <text x="500" y="310" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >Arrows show "is eaten by". Red dots: microplastics.</text>
+
+</svg>

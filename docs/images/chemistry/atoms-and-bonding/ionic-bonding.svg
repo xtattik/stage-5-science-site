@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Ionic bonding in sodium chloride</title>
+  <desc id="d">A sodium atom, 2, 8, 1, gives its one outer electron to a chlorine atom, 2, 8, 7. This forms a sodium ion, Na plus, with configuration 2, 8, and a chloride ion, Cl minus, with configuration 2, 8, 8. Both have full outer shells and the opposite charges attract.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="380" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Ionic bonding: sodium chloride</text>
+  <circle cx="130" cy="170" r="18" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="130" y="176" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Na</text>
+  <circle cx="130" cy="170" r="32" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="130.0" cy="138.0" r="6" fill="#263238"/>
+  <circle cx="130.0" cy="202.0" r="6" fill="#263238"/>
+  <circle cx="130" cy="170" r="54" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="150.7" cy="120.1" r="6" fill="#263238"/>
+  <circle cx="179.9" cy="149.3" r="6" fill="#263238"/>
+  <circle cx="179.9" cy="190.7" r="6" fill="#263238"/>
+  <circle cx="150.7" cy="219.9" r="6" fill="#263238"/>
+  <circle cx="109.3" cy="219.9" r="6" fill="#263238"/>
+  <circle cx="80.1" cy="190.7" r="6" fill="#263238"/>
+  <circle cx="80.1" cy="149.3" r="6" fill="#263238"/>
+  <circle cx="109.3" cy="120.1" r="6" fill="#263238"/>
+  <circle cx="130" cy="170" r="76" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="130.0" cy="94.0" r="6" fill="#c62828"/>
+  <circle cx="370" cy="170" r="18" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="370" y="176" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Cl</text>
+  <circle cx="370" cy="170" r="32" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="370.0" cy="138.0" r="6" fill="#1565c0"/>
+  <circle cx="370.0" cy="202.0" r="6" fill="#1565c0"/>
+  <circle cx="370" cy="170" r="54" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="390.7" cy="120.1" r="6" fill="#1565c0"/>
+  <circle cx="419.9" cy="149.3" r="6" fill="#1565c0"/>
+  <circle cx="419.9" cy="190.7" r="6" fill="#1565c0"/>
+  <circle cx="390.7" cy="219.9" r="6" fill="#1565c0"/>
+  <circle cx="349.3" cy="219.9" r="6" fill="#1565c0"/>
+  <circle cx="320.1" cy="190.7" r="6" fill="#1565c0"/>
+  <circle cx="320.1" cy="149.3" r="6" fill="#1565c0"/>
+  <circle cx="349.3" cy="120.1" r="6" fill="#1565c0"/>
+  <circle cx="370" cy="170" r="76" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="370.0" cy="94.0" r="6" fill="#1565c0"/>
+  <circle cx="429.4" cy="122.6" r="6" fill="#1565c0"/>
+  <circle cx="444.1" cy="186.9" r="6" fill="#1565c0"/>
+  <circle cx="403.0" cy="238.5" r="6" fill="#1565c0"/>
+  <circle cx="337.0" cy="238.5" r="6" fill="#1565c0"/>
+  <circle cx="295.9" cy="186.9" r="6" fill="#1565c0"/>
+  <circle cx="310.6" cy="122.6" r="6" fill="#1565c0"/>
+  <text x="130" y="300" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >sodium atom</text>
+  <text x="130" y="320" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >2, 8, 1</text>
+  <text x="370" y="300" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >chlorine atom</text>
+  <text x="370" y="320" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >2, 8, 7</text>
+  <path d="M130,92 C190,55 290,55 362,90" fill="none" stroke="#c62828" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ahg)"/>
+  <text x="245" y="50" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >1 electron moves</text>
+  <line x1="470" y1="170" x2="530" y2="170" stroke="#263238" stroke-width="4" marker-end="url(#ah)"/>
+  <circle cx="640" cy="170" r="18" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="640" y="176" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Na</text>
+  <circle cx="640" cy="170" r="32" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="640.0" cy="138.0" r="6" fill="#263238"/>
+  <circle cx="640.0" cy="202.0" r="6" fill="#263238"/>
+  <circle cx="640" cy="170" r="54" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="660.7" cy="120.1" r="6" fill="#263238"/>
+  <circle cx="689.9" cy="149.3" r="6" fill="#263238"/>
+  <circle cx="689.9" cy="190.7" r="6" fill="#263238"/>
+  <circle cx="660.7" cy="219.9" r="6" fill="#263238"/>
+  <circle cx="619.3" cy="219.9" r="6" fill="#263238"/>
+  <circle cx="590.1" cy="190.7" r="6" fill="#263238"/>
+  <circle cx="590.1" cy="149.3" r="6" fill="#263238"/>
+  <circle cx="619.3" cy="120.1" r="6" fill="#263238"/>
+  <text x="640" y="300" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >sodium ion, Na⁺</text>
+  <text x="640" y="320" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >2, 8</text>
+  <circle cx="860" cy="170" r="18" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="860" y="176" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Cl</text>
+  <circle cx="860" cy="170" r="32" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="860.0" cy="138.0" r="6" fill="#1565c0"/>
+  <circle cx="860.0" cy="202.0" r="6" fill="#1565c0"/>
+  <circle cx="860" cy="170" r="54" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="880.7" cy="120.1" r="6" fill="#1565c0"/>
+  <circle cx="909.9" cy="149.3" r="6" fill="#1565c0"/>
+  <circle cx="909.9" cy="190.7" r="6" fill="#1565c0"/>
+  <circle cx="880.7" cy="219.9" r="6" fill="#1565c0"/>
+  <circle cx="839.3" cy="219.9" r="6" fill="#1565c0"/>
+  <circle cx="810.1" cy="190.7" r="6" fill="#1565c0"/>
+  <circle cx="810.1" cy="149.3" r="6" fill="#1565c0"/>
+  <circle cx="839.3" cy="120.1" r="6" fill="#1565c0"/>
+  <circle cx="860" cy="170" r="76" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="889.1" cy="99.8" r="6" fill="#1565c0"/>
+  <circle cx="930.2" cy="140.9" r="6" fill="#1565c0"/>
+  <circle cx="930.2" cy="199.1" r="6" fill="#1565c0"/>
+  <circle cx="889.1" cy="240.2" r="6" fill="#1565c0"/>
+  <circle cx="830.9" cy="240.2" r="6" fill="#1565c0"/>
+  <circle cx="789.8" cy="199.1" r="6" fill="#1565c0"/>
+  <circle cx="789.8" cy="140.9" r="6" fill="#1565c0"/>
+  <circle cx="830.9" cy="99.8" r="6" fill="#c62828"/>
+  <text x="860" y="300" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >chloride ion, Cl⁻</text>
+  <text x="860" y="320" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >2, 8, 8</text>
+  <text x="705" y="95" font-size="30" fill="#c62828" text-anchor="middle" font-weight="700" >+</text>
+  <text x="950" y="95" font-size="30" fill="#1565c0" text-anchor="middle" font-weight="700" >−</text>
+  <text x="750" y="355" font-size="16" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Opposite charges attract: an ionic bond</text>
+
+</svg>

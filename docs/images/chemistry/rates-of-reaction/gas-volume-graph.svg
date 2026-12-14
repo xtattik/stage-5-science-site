@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" width="960" height="455" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Volume of gas against time at two temperatures</title>
+  <desc id="d">A graph of volume of carbon dioxide collected, in millilitres, against time, in seconds, from 0 to 300. Both lines start at zero, rise and level off at 90 millilitres. The 40 degree line is steeper at the start and levels off sooner than the 20 degree line.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="960" height="455" rx="16" fill="#fafafa"/>
+  <text x="480" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Gas given off: marble chips + acid</text>
+  <line x1="100" y1="380" x2="100" y2="70" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="100" y1="380" x2="880" y2="380" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="88" y="385.0" font-size="14" fill="#263238" text-anchor="end" font-weight="400" >0</text>
+  <text x="88" y="325.0" font-size="14" fill="#263238" text-anchor="end" font-weight="400" >20</text>
+  <text x="88" y="265.0" font-size="14" fill="#263238" text-anchor="end" font-weight="400" >40</text>
+  <text x="88" y="205.0" font-size="14" fill="#263238" text-anchor="end" font-weight="400" >60</text>
+  <text x="88" y="145.0" font-size="14" fill="#263238" text-anchor="end" font-weight="400" >80</text>
+  <text x="88" y="85.0" font-size="14" fill="#263238" text-anchor="end" font-weight="400" >100</text>
+  <text x="100.0" y="404" font-size="14" fill="#263238" text-anchor="middle" font-weight="400" >0</text>
+  <text x="252.0" y="404" font-size="14" fill="#263238" text-anchor="middle" font-weight="400" >60</text>
+  <text x="404.0" y="404" font-size="14" fill="#263238" text-anchor="middle" font-weight="400" >120</text>
+  <text x="556.0" y="404" font-size="14" fill="#263238" text-anchor="middle" font-weight="400" >180</text>
+  <text x="708.0" y="404" font-size="14" fill="#263238" text-anchor="middle" font-weight="400" >240</text>
+  <text x="860.0" y="404" font-size="14" fill="#263238" text-anchor="middle" font-weight="400" >300</text>
+  <polyline points="100.0,380.0 107.6,353.1 115.2,328.9 122.8,307.0 130.4,287.4 138.0,269.7 145.6,253.8 153.2,239.5 160.8,226.6 168.4,214.9 176.0,204.5 183.6,195.1 191.2,186.6 198.8,179.0 206.4,172.1 214.0,165.9 221.6,160.3 229.2,155.3 236.8,150.8 244.4,146.7 252.0,143.1 259.6,139.8 267.2,136.8 274.8,134.1 282.4,131.7 290.0,129.6 297.6,127.6 305.2,125.9 312.8,124.3 320.4,122.9 328.0,121.6 335.6,120.4 343.2,119.4 350.8,118.4 358.4,117.6 366.0,116.8 373.6,116.2 381.2,115.5 388.8,115.0 396.4,114.5 404.0,114.0 411.6,113.6 419.2,113.3 426.8,113.0 434.4,112.7 442.0,112.4 449.6,112.2 457.2,111.9 464.8,111.7 472.4,111.6 480.0,111.4 487.6,111.3 495.2,111.1 502.8,111.0 510.4,110.9 518.0,110.8 525.6,110.8 533.2,110.7 540.8,110.6 548.4,110.6 556.0,110.5 563.6,110.4 571.2,110.4 578.8,110.4 586.4,110.3 594.0,110.3 601.6,110.3 609.2,110.2 616.8,110.2 624.4,110.2 632.0,110.2 639.6,110.2 647.2,110.1 654.8,110.1 662.4,110.1 670.0,110.1 677.6,110.1 685.2,110.1 692.8,110.1 700.4,110.1 708.0,110.1 715.6,110.1 723.2,110.0 730.8,110.0 738.4,110.0 746.0,110.0 753.6,110.0 761.2,110.0 768.8,110.0 776.4,110.0 784.0,110.0 791.6,110.0 799.2,110.0 806.8,110.0 814.4,110.0 822.0,110.0 829.6,110.0 837.2,110.0 844.8,110.0 852.4,110.0 860.0,110.0" fill="none" stroke="#c62828" stroke-width="5"/>
+  <text x="252.0" y="104.0" font-size="16" fill="#c62828" text-anchor="start" font-weight="700" >40 °C</text>
+  <polyline points="100.0,380.0 107.6,364.3 115.2,349.5 122.8,335.5 130.4,322.4 138.0,310.0 145.6,298.4 153.2,287.4 160.8,277.1 168.4,267.3 176.0,258.2 183.6,249.5 191.2,241.4 198.8,233.8 206.4,226.6 214.0,219.8 221.6,213.4 229.2,207.4 236.8,201.7 244.4,196.4 252.0,191.3 259.6,186.6 267.2,182.1 274.8,177.9 282.4,174.0 290.0,170.2 297.6,166.7 305.2,163.4 312.8,160.3 320.4,157.4 328.0,154.6 335.6,152.0 343.2,149.6 350.8,147.3 358.4,145.1 366.0,143.1 373.6,141.1 381.2,139.3 388.8,137.6 396.4,136.0 404.0,134.5 411.6,133.1 419.2,131.7 426.8,130.5 434.4,129.3 442.0,128.1 449.6,127.1 457.2,126.1 464.8,125.2 472.4,124.3 480.0,123.4 487.6,122.7 495.2,121.9 502.8,121.2 510.4,120.6 518.0,120.0 525.6,119.4 533.2,118.8 540.8,118.3 548.4,117.8 556.0,117.4 563.6,116.9 571.2,116.5 578.8,116.2 586.4,115.8 594.0,115.5 601.6,115.1 609.2,114.8 616.8,114.6 624.4,114.3 632.0,114.0 639.6,113.8 647.2,113.6 654.8,113.4 662.4,113.2 670.0,113.0 677.6,112.8 685.2,112.7 692.8,112.5 700.4,112.4 708.0,112.2 715.6,112.1 723.2,112.0 730.8,111.9 738.4,111.7 746.0,111.6 753.6,111.6 761.2,111.5 768.8,111.4 776.4,111.3 784.0,111.2 791.6,111.1 799.2,111.1 806.8,111.0 814.4,111.0 822.0,110.9 829.6,110.9 837.2,110.8 844.8,110.8 852.4,110.7 860.0,110.7" fill="none" stroke="#1565c0" stroke-width="5"/>
+  <text x="404.0" y="194.0" font-size="16" fill="#1565c0" text-anchor="start" font-weight="700" >20 °C</text>
+  <line x1="100" y1="110" x2="860" y2="110" stroke="#90a4ae" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="860" y="100.0" font-size="14" fill="#546e7a" text-anchor="end" font-weight="700" >same final volume: reactant used up</text>
+  <text x="45" y="230" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" transform="rotate(-90 45 230)">Gas (mL)</text>
+  <text x="480" y="435" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Time (s)</text>
+
+</svg>
