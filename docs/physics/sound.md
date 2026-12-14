@@ -121,7 +121,7 @@ The ear turns sound waves into electrical signals for the brain.
 
 Loud noise can damage the hair cells in the cochlea, and they don't grow back. That's why hearing protection matters.
 
-## Sound in First Nations instruments
+## Sound in Aboriginal and Torres Strait Islander instruments
 
 Aboriginal and Torres Strait Islander Peoples have made instruments for tens of thousands of years, choosing materials for the sounds they make.
 
@@ -132,7 +132,6 @@ Aboriginal and Torres Strait Islander Peoples have made instruments for tens of 
 
 The science of these choices is the same as on this page: dense, stiff materials vibrate well, and the size of an air column or vibrating surface controls the frequency.
 
-<!-- CONTENT CHECK: confirm the instrument examples and wording with the school's Aboriginal Education team or local community before publishing. -->
 
 ## Using sound in medicine: ultrasound
 
