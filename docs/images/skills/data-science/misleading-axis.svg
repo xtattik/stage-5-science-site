@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A misleading graph axis</title>
+  <desc id="d">Two column graphs of the same data: drink A sales 50, drink B sales 52, in thousands. On the left, the vertical axis starts at zero and the columns look almost the same height. On the right, the vertical axis starts at 49, so drink B's column looks three times taller than drink A's.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="460" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Same data, different picture</text>
+  <text x="240" y="75" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Axis starts at 0</text>
+  <text x="240" y="95" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >honest: almost no difference</text>
+  <line x1="100" y1="380" x2="100" y2="110" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="100" y1="380" x2="420" y2="380" stroke="#263238" stroke-width="2.5"/>
+  <text x="90" y="385.0" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >0</text>
+  <text x="90" y="337.72727272727275" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >10</text>
+  <text x="90" y="290.45454545454544" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >20</text>
+  <text x="90" y="243.1818181818182" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >30</text>
+  <text x="90" y="195.9090909090909" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >40</text>
+  <text x="90" y="148.63636363636365" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >50</text>
+  <rect x="135" y="143.6" width="90" height="236.4" fill="#1565c0"/>
+  <text x="180" y="402" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >drink A</text>
+  <text x="180" y="135.63636363636365" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >50</text>
+  <rect x="285" y="134.2" width="90" height="245.8" fill="#c62828"/>
+  <text x="330" y="402" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >drink B</text>
+  <text x="330" y="126.18181818181819" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >52</text>
+  <text x="740" y="75" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Axis starts at 49</text>
+  <text x="740" y="95" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >misleading: B looks 3× bigger</text>
+  <line x1="600" y1="380" x2="600" y2="110" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="600" y1="380" x2="920" y2="380" stroke="#263238" stroke-width="2.5"/>
+  <text x="590" y="385.0" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >49</text>
+  <text x="590" y="320.0" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >50</text>
+  <text x="590" y="255.0" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >51</text>
+  <text x="590" y="190.0" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >52</text>
+  <text x="590" y="125.0" font-size="13" fill="#263238" text-anchor="end" font-weight="400" >53</text>
+  <rect x="635" y="315.0" width="90" height="65.0" fill="#1565c0"/>
+  <text x="680" y="402" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >drink A</text>
+  <text x="680" y="307.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >50</text>
+  <rect x="785" y="185.0" width="90" height="195.0" fill="#c62828"/>
+  <text x="830" y="402" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >drink B</text>
+  <text x="830" y="177.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >52</text>
+  <text x="500" y="440" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="700" >Sales (thousands)</text>
+
+</svg>

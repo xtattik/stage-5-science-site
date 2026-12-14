@@ -161,6 +161,35 @@ A good rule of thumb is a **maximum of 10 words per slide**, unless it's an esse
 
 The other option is a self-guided presentation, where you are not there to speak and support your slides. In this case you can include all the text you need. It's a good idea to support the text with images and other data, so it's not slide after slide of text. This can be a great way to make sure your graphs or key points get full-screen attention.
 
+## Stage 5: going further
+
+<!-- Stage 5 additions: WS-26 evidence-based arguments, WS-35 arguments for an audience, WS-36 types of scientific texts, WS-37 how texts position the reader -->
+
+### Evidence-based arguments
+
+Combine your own data with information from reliable sources into a **scientific argument**: a **claim**, the **evidence** that supports it, and the **reasoning** that links them (see [Data science](data-science.md#claim-evidence-and-reasoning)). Use correct scientific terms, and match your language to your **audience**: a report for a scientist uses more technical words than a poster for Year 7.
+
+### Types of scientific texts
+
+| Text type | Purpose | Example |
+| --- | --- | --- |
+| **Report** | Describe what you did and found | A practical report |
+| **Explanation** | Explain how or why something happens | How vaccines work |
+| **Argument** (persuasive) | Convince the reader of a position using evidence | Should Australia build nuclear power stations? |
+| **Evaluation** | Judge the strengths and weaknesses of findings or solutions | Evaluating a method or a proposed solution |
+
+### How texts position the reader
+
+Writers make choices that **position** (push) the reader to accept their view. Look for:
+
+- **Word choice:** "toxic chemicals" vs "approved ingredients"; "only 10% failed" vs "90% succeeded".
+- **What's left out:** only one side of the story; no mention of limitations.
+- **Images and graphs:** dramatic photos; graphs with cut-off axes (see [How data can be distorted](data-science.md#how-data-can-be-distorted)).
+- **Authority:** quoting one expert, or an unnamed "scientist".
+- **Emotion:** fear, guilt or excitement instead of evidence.
+
+When you read, ask: *Who wrote this, and what do they want me to think?* When you write, be fair: show the evidence, and admit the limitations.
+
 ## Key words
 
 | Term | Meaning |

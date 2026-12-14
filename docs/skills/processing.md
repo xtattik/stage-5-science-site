@@ -335,6 +335,59 @@ Using our tomato plant and fertiliser example, an appropriate conclusion could r
 
 *"In conclusion, our research and hypothesis predicted that the high phosphorus content of the RichGro fertiliser would improve the quality of the tomato plants. Our results showed that all of the fertilisers produced bigger tomatoes than the control (no fertiliser), but there was very little difference between RichGro and the cheaper generic fertilisers, so we conclude that cheaper, generic fertilisers are just as effective at producing quality tomato plants."*
 
+## Stage 5: going further
+
+<!-- Stage 5 additions: WS-18 SI units, WS-19 supports or refutes, WS-20 improving data quality, WS-24 interpolate and extrapolate, WS-27 uncertainty and other explanations -->
+
+### SI units
+
+Scientists around the world use the **SI** (International System of Units), so results can be compared.
+
+| Quantity | SI unit | Symbol |
+| --- | --- | --- |
+| Length | metre | m |
+| Mass | kilogram | kg |
+| Time | second | s |
+| Temperature | kelvin (°C is used in school labs) | K |
+| Electric current | ampere | A |
+
+Use prefixes for very large or small amounts: **kilo-** (k) = 1000, **centi-** (c) = 1/100, **milli-** (m) = 1/1000. Always include units in tables (in the column heading) and in answers.
+
+### Interpolating and extrapolating
+
+Once you have a line of best fit, you can use it to **predict** values you didn't measure.
+
+- **Interpolation** means reading a value **between** your measured points. It's usually reliable.
+- **Extrapolation** means **extending** the line **beyond** your measured points. It's less reliable, because the pattern might change.
+
+**Worked example:** you measured how far a spring stretches with masses of 100, 200, 300 and 400 g, and the line of best fit is straight.
+
+1. **Interpolate:** to predict the stretch for 250 g, go up from 250 g on the horizontal axis to the line, then across to read the stretch.
+2. **Extrapolate:** to predict the stretch for 800 g, extend the line (use a dashed line) and read off the value. But be careful: the spring might stretch permanently or break, so the pattern may not continue.
+
+### Does the data support or refute the hypothesis?
+
+- **Supports:** the results match the prediction (for example, time went down as temperature went up).
+- **Refutes:** the results go against the prediction.
+- **Inconclusive:** no clear pattern, or the differences are smaller than the variation between trials.
+
+Use the words "supports" or "does not support". Avoid "proves": one investigation can't prove a hypothesis is always true.
+
+### Improving the quality of data
+
+- More **repeat trials** (improves reliability).
+- A wider **range** and more values of the independent variable.
+- More **precise** equipment (for example, a data logger instead of a hand-held stopwatch).
+- Better **control** of variables.
+
+### Uncertainty and other explanations
+
+When you evaluate a conclusion, say **how confident** you are, and consider **other explanations**:
+
+- How much did repeat trials vary? Large variation means more **uncertainty**.
+- Could a variable you didn't control explain the results?
+- Do your results agree with other sources (other groups, published data)?
+
 ## Key words
 
 | Term | Meaning |

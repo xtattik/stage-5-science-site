@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Correlation on scatter graphs</title>
+  <desc id="d">Three scatter graphs. Positive correlation: points go up from left to right. Negative correlation: points go down from left to right. No correlation: points are scattered with no pattern.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="380" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Correlation on scatter graphs</text>
+  <line x1="70" y1="300" x2="70" y2="80" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="70" y1="300" x2="330" y2="300" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="189" cy="200" r="6" fill="#2d6a4f"/>
+  <circle cx="298" cy="132" r="6" fill="#2d6a4f"/>
+  <circle cx="202" cy="190" r="6" fill="#2d6a4f"/>
+  <circle cx="127" cy="242" r="6" fill="#2d6a4f"/>
+  <circle cx="230" cy="162" r="6" fill="#2d6a4f"/>
+  <circle cx="107" cy="266" r="6" fill="#2d6a4f"/>
+  <circle cx="106" cy="243" r="6" fill="#2d6a4f"/>
+  <circle cx="244" cy="186" r="6" fill="#2d6a4f"/>
+  <circle cx="311" cy="101" r="6" fill="#2d6a4f"/>
+  <circle cx="235" cy="166" r="6" fill="#2d6a4f"/>
+  <circle cx="121" cy="269" r="6" fill="#2d6a4f"/>
+  <circle cx="207" cy="211" r="6" fill="#2d6a4f"/>
+  <circle cx="129" cy="254" r="6" fill="#2d6a4f"/>
+  <circle cx="92" cy="268" r="6" fill="#2d6a4f"/>
+  <circle cx="186" cy="188" r="6" fill="#2d6a4f"/>
+  <circle cx="204" cy="186" r="6" fill="#2d6a4f"/>
+  <circle cx="200" cy="188" r="6" fill="#2d6a4f"/>
+  <circle cx="190" cy="212" r="6" fill="#2d6a4f"/>
+  <circle cx="314" cy="97" r="6" fill="#2d6a4f"/>
+  <circle cx="278" cy="134" r="6" fill="#2d6a4f"/>
+  <circle cx="158" cy="235" r="6" fill="#2d6a4f"/>
+  <circle cx="151" cy="247" r="6" fill="#2d6a4f"/>
+  <text x="200" y="335" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Positive correlation</text>
+  <text x="200" y="357" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >as one goes up, so does the other</text>
+  <line x1="390" y1="300" x2="390" y2="80" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="390" y1="300" x2="650" y2="300" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="581" cy="240" r="6" fill="#c62828"/>
+  <circle cx="600" cy="253" r="6" fill="#c62828"/>
+  <circle cx="625" cy="249" r="6" fill="#c62828"/>
+  <circle cx="405" cy="132" r="6" fill="#c62828"/>
+  <circle cx="614" cy="259" r="6" fill="#c62828"/>
+  <circle cx="630" cy="273" r="6" fill="#c62828"/>
+  <circle cx="422" cy="124" r="6" fill="#c62828"/>
+  <circle cx="584" cy="248" r="6" fill="#c62828"/>
+  <circle cx="425" cy="140" r="6" fill="#c62828"/>
+  <circle cx="627" cy="254" r="6" fill="#c62828"/>
+  <circle cx="432" cy="148" r="6" fill="#c62828"/>
+  <circle cx="428" cy="154" r="6" fill="#c62828"/>
+  <circle cx="588" cy="255" r="6" fill="#c62828"/>
+  <circle cx="534" cy="206" r="6" fill="#c62828"/>
+  <circle cx="449" cy="137" r="6" fill="#c62828"/>
+  <circle cx="435" cy="132" r="6" fill="#c62828"/>
+  <circle cx="432" cy="140" r="6" fill="#c62828"/>
+  <circle cx="454" cy="162" r="6" fill="#c62828"/>
+  <circle cx="628" cy="253" r="6" fill="#c62828"/>
+  <circle cx="475" cy="148" r="6" fill="#c62828"/>
+  <circle cx="453" cy="156" r="6" fill="#c62828"/>
+  <circle cx="602" cy="242" r="6" fill="#c62828"/>
+  <text x="520" y="335" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Negative correlation</text>
+  <text x="520" y="357" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >as one goes up, the other goes down</text>
+  <line x1="710" y1="300" x2="710" y2="80" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="710" y1="300" x2="970" y2="300" stroke="#263238" stroke-width="2.5" marker-end="url(#ah)"/>
+  <circle cx="748" cy="111" r="6" fill="#1565c0"/>
+  <circle cx="774" cy="236" r="6" fill="#1565c0"/>
+  <circle cx="903" cy="224" r="6" fill="#1565c0"/>
+  <circle cx="793" cy="268" r="6" fill="#1565c0"/>
+  <circle cx="746" cy="181" r="6" fill="#1565c0"/>
+  <circle cx="781" cy="178" r="6" fill="#1565c0"/>
+  <circle cx="810" cy="203" r="6" fill="#1565c0"/>
+  <circle cx="946" cy="198" r="6" fill="#1565c0"/>
+  <circle cx="857" cy="132" r="6" fill="#1565c0"/>
+  <circle cx="767" cy="254" r="6" fill="#1565c0"/>
+  <circle cx="934" cy="141" r="6" fill="#1565c0"/>
+  <circle cx="782" cy="248" r="6" fill="#1565c0"/>
+  <circle cx="895" cy="120" r="6" fill="#1565c0"/>
+  <circle cx="770" cy="118" r="6" fill="#1565c0"/>
+  <circle cx="928" cy="177" r="6" fill="#1565c0"/>
+  <circle cx="822" cy="263" r="6" fill="#1565c0"/>
+  <circle cx="734" cy="116" r="6" fill="#1565c0"/>
+  <circle cx="780" cy="160" r="6" fill="#1565c0"/>
+  <circle cx="784" cy="140" r="6" fill="#1565c0"/>
+  <circle cx="862" cy="230" r="6" fill="#1565c0"/>
+  <circle cx="765" cy="157" r="6" fill="#1565c0"/>
+  <circle cx="741" cy="241" r="6" fill="#1565c0"/>
+  <text x="840" y="335" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >No correlation</text>
+  <text x="840" y="357" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >no pattern</text>
+
+</svg>

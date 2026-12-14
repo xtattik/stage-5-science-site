@@ -106,6 +106,47 @@ Your method should also be aware of possible hazards, risks and other dangers. T
 
 Safety goes with you through every stage of an investigation. For the details of safe lab behaviour, see [Lab safety](lab-safety.md).
 
+## Stage 5: going further
+
+<!-- Stage 5 additions: WS-07 type of data, WS-08 fieldwork and lab methods, WS-09 ethics, WS-10 changing an investigation -->
+
+### What type of data do you need?
+
+| Type | What it is | Example |
+| --- | --- | --- |
+| **Quantitative** | Numbers, measured with units | Height of plants in cm; time in s; temperature in °C |
+| **Qualitative** | Descriptions or categories, not numbers | Colour of a solution; type of leaf; "fizzed a lot" |
+
+Quantitative data is usually easier to compare and graph, so choose a dependent variable you can **measure** whenever possible. Decide also **how much** data you need: how many trials, and over what range of the independent variable (at least 5 different values is a good guide for a line graph).
+
+### Lab work or fieldwork?
+
+| | Lab work | Fieldwork |
+| --- | --- | --- |
+| Where | In the classroom or laboratory | Outdoors, in the real environment (a creek, bushland, the school grounds) |
+| Strength | Easier to **control** variables, so tests are fairer | Shows what happens in **real** conditions |
+| Weakness | May not match real life | Harder to control variables (weather, time of day) |
+| Example | Testing how temperature affects enzyme activity | Counting how many species live in quadrats in shade and in sun |
+
+**Fieldwork tips:** use random sampling (for example, throw a quadrat without looking), take many samples, record conditions such as weather and time, and visit at the same time of day.
+
+### Ethics in investigations
+
+**Ethics** is about doing what's right. Before you start, consider:
+
+- **People:** anyone taking part in a survey or test must agree (give **consent**), be able to stop at any time, and have their data kept private.
+- **Animals:** avoid harming animals; observe them in their habitat rather than collecting them. Schools follow strict animal ethics rules.
+- **Environment:** take only what you need, leave places as you found them, and dispose of chemicals safely.
+- **Honesty:** record what actually happened, even if it doesn't match your prediction.
+
+### Choosing materials and technology
+
+Choose equipment that is **precise** enough for what you're measuring (a measuring cylinder, not a beaker, for volumes; a data logger to record temperature every second). See [Using equipment](using-equipment.md).
+
+### Changing an investigation when new evidence appears
+
+Investigations don't always go to plan. If a trial run shows a problem (the reaction is too fast to time, or the change is too small to measure), **change the plan**: adjust the range, the amount of reactant or the measuring tool. Record what you changed and why. This is good science, not a failure.
+
 ## Key words
 
 | Term | Meaning |

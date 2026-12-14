@@ -106,6 +106,20 @@ For example, a photo should have a label of the date, time and location, as well
 6. Wipe down your bench.
 7. Remove your PPE last, then wash your hands.
 
+## Noticing and responding to errors
+
+<!-- Stage 5 addition: WS-13 follow the procedure, notice and respond to errors -->
+
+While you work, keep checking that things are going as planned.
+
+| Type of error | What it is | Example | What to do |
+| --- | --- | --- | --- |
+| **Mistake** | Doing something wrong | Reading the wrong line on the scale; spilling some liquid | Redo that trial and note it in your results |
+| **Random error** | Unpredictable small differences between trials | Reaction times vary; starting the stopwatch slightly late | Do repeat trials and calculate an average |
+| **Systematic error** | The same error every time, pushing all results one way | A balance that reads 2 g too high; reading the meniscus from above | Check and calibrate (zero) equipment; read scales at eye level |
+
+**If a result looks very different from the others** (an outlier), check for a mistake straight away, while you can still repeat it. Note it in your results table, and explain it in your discussion.
+
 ## Key words
 
 | Term | Meaning |

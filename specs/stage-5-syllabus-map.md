@@ -29,15 +29,15 @@ The site is organised by branch, not by focus area, so each point is mapped to t
 
 | Page | Source | Syllabus points |
 |---|---|---|
-| [Proposing: questions and hypotheses](../docs/skills/proposing.md) | To write | WS-03, WS-04, DA2-01 |
-| [Planning](../docs/skills/planning.md) | Copied from Stage 4, check against Stage 5 points | WS-05, WS-06, WS-07, WS-08, WS-09, WS-10 |
-| [Performing](../docs/skills/performing.md) | Copied from Stage 4, check against Stage 5 points | WS-12, WS-13, WS-14 |
-| [Processing](../docs/skills/processing.md) | Copied from Stage 4, check against Stage 5 points | WS-16, WS-17, WS-18, WS-19, WS-20, WS-21, WS-22, WS-23, WS-24, WS-25, WS-27 |
-| [Problem solving and evaluating claims](../docs/skills/problem-solving.md) | To write | WS-28, WS-29, WS-30, WS-31, WS-32, WS-33, WS-34 |
-| [Presenting](../docs/skills/presenting.md) | Copied from Stage 4, check against Stage 5 points | WS-15, WS-26, WS-35, WS-36, WS-37 |
-| [Data science: claims, pseudoscience and big data](../docs/skills/data-science.md) | To write | DA2-02, DA2-03, DA2-04, DA2-05, DA2-06, DA2-07, DA2-08, DA2-09, DA2-10, DA2-11, DA2-12, DA2-13, DA2-14, DA2-15, DA2-16, DA2-17 |
-| [Lab safety](../docs/skills/lab-safety.md) | Copied from Stage 4, check against Stage 5 points | WS-11 |
-| [Using equipment](../docs/skills/using-equipment.md) | Copied from Stage 4, check against Stage 5 points | WS-01, WS-02 |
+| [Proposing: questions and hypotheses](../docs/skills/proposing.md) | Copied from Stage 4, Stage 5 additions made | WS-03, WS-04, DA2-01 |
+| [Planning](../docs/skills/planning.md) | Copied from Stage 4, Stage 5 additions made | WS-05, WS-06, WS-07, WS-08, WS-09, WS-10 |
+| [Performing](../docs/skills/performing.md) | Copied from Stage 4, Stage 5 additions made | WS-12, WS-13, WS-14 |
+| [Processing](../docs/skills/processing.md) | Copied from Stage 4, Stage 5 additions made | WS-16, WS-17, WS-18, WS-19, WS-20, WS-21, WS-22, WS-23, WS-24, WS-25, WS-27 |
+| [Problem solving and evaluating claims](../docs/skills/problem-solving.md) | Copied from Stage 4, Stage 5 additions made | WS-28, WS-29, WS-30, WS-31, WS-32, WS-33, WS-34 |
+| [Presenting](../docs/skills/presenting.md) | Copied from Stage 4, Stage 5 additions made | WS-15, WS-26, WS-35, WS-36, WS-37 |
+| [Data science: claims, pseudoscience and big data](../docs/skills/data-science.md) | Written | DA2-02, DA2-03, DA2-04, DA2-05, DA2-06, DA2-07, DA2-08, DA2-09, DA2-10, DA2-11, DA2-12, DA2-13, DA2-14, DA2-15, DA2-16, DA2-17 |
+| [Lab safety](../docs/skills/lab-safety.md) | Copied from Stage 4, already covers the Stage 5 points | WS-11 |
+| [Using equipment](../docs/skills/using-equipment.md) | Copied from Stage 4, already covers the Stage 5 points | WS-01, WS-02 |
 
 ### Biology
 
@@ -81,10 +81,10 @@ The site is organised by branch, not by focus area, so each point is mapped to t
 
 | Page | Source | Syllabus points |
 |---|---|---|
-| [Earth's resources](../docs/earth-and-space/resources.md) | To write | MAT-01, MAT-02, MAT-03, MAT-04 |
-| [Climate and the greenhouse effect](../docs/earth-and-space/climate-and-greenhouse-effect.md) | To write | ENV-03, ENV-04, ENV-05, ENV-06, ENV-07, ENV-08 |
-| [Climate change and its impacts](../docs/earth-and-space/climate-change.md) | To write | ENV-09, ENV-10, ENV-11, ENV-12 |
-| [Sustainability, pollution and recycling](../docs/earth-and-space/sustainability.md) | To write | ENV-01, ENV-02, ENV-13, ENV-14, ENV-15, ENV-16, ENV-17, ENV-18 |
+| [Earth's resources](../docs/earth-and-space/resources.md) | Written | MAT-01, MAT-02, MAT-03, MAT-04 |
+| [Climate and the greenhouse effect](../docs/earth-and-space/climate-and-greenhouse-effect.md) | Written | ENV-03, ENV-04, ENV-05, ENV-06, ENV-07, ENV-08 |
+| [Climate change and its impacts](../docs/earth-and-space/climate-change.md) | Written | ENV-09, ENV-10, ENV-11, ENV-12 |
+| [Sustainability, pollution and recycling](../docs/earth-and-space/sustainability.md) | Written | ENV-01, ENV-02, ENV-13, ENV-14, ENV-15, ENV-16, ENV-17, ENV-18 |
 | [The Universe and stars](../docs/earth-and-space/universe.md) | Written | RXN-12, WAM-17 |
 
 ## Content points by focus area
