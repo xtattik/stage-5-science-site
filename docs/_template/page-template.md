@@ -4,8 +4,11 @@ This file is excluded from the build (exclude_docs: _template/) and is not in th
 Copy it to docs/<branch>/<slug>.md, replace the example text, and delete these comments.
 Shape carried over from the Stage 4 site (its pilot page was chemistry/density.md there).
 
-Writing for Years 9-10 (ages about 14-16): short sentences, plain friendly words, define a
-word the first time it is used, keep the good teaching analogies ("Think of it like this...").
+Writing for Years 9-10 (ages about 14-16). The core text is for students working at D-C and
+lower B: short sentences, plain friendly words, define a word the first time it is used, keep
+the good teaching analogies ("Think of it like this..."), and use worked examples and diagrams
+for the harder points (marked * in each page's syllabus comment). All syllabus content stays in
+the core text; only depth beyond it goes in a collapsible `??? extension` box.
 No practice questions, "Check yourself" blocks, tiers or syllabus-mapping boxes.
 -->
 

@@ -1,8 +1,9 @@
 # Earth and Space
 
-Earth and space science is the study of **our planet and the Universe beyond it**.
+Earth and space science is the study of **our planet and the Universe beyond it**: Earth's resources, its climate, and how the Universe began.
 
-!!! note "Pages coming soon"
-    This branch is being written from the current NESA Science 7-10 Syllabus (2023), Stage 5 content. Topic pages will be listed here as they are added.
-
-- [Topics coming soon](placeholder-topic.md)
+- [Earth's resources](resources.md): Australia's minerals and resources, how they are used, and the impact of extracting them.
+- [Climate and the greenhouse effect](climate-and-greenhouse-effect.md): weather and climate, the natural and enhanced greenhouse effect, and emissions data.
+- [Climate change and its impacts](climate-change.md): how climate change affects the water cycle and ecosystems, and how satellites monitor it.
+- [Sustainability, pollution and recycling](sustainability.md): the goals of sustainability, pollution, recycling, and First Nations sustainable practices.
+- [The Universe and stars](universe.md): the Big Bang, how the first elements formed, and how light tells us about stars.

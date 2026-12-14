@@ -31,63 +31,381 @@
       notesHint: "e.g. “I keep mixing up speed and acceleration” or “I'd like help balancing equations”.", // GUESS: update to Stage 5 topics
       focusAreas: [
         // ---------- Skills ----------
-        // PLACEHOLDER: replace with one entry per real Skills page once
-        // content is written from the NESA Science 7-10 (2023) Stage 5 content.
         {
-          code: "skills/placeholder-topic",
-          name: "Working scientifically (topics coming soon)",
+          code: "skills/proposing",
+          name: "Proposing: questions and hypotheses",
           branch: "Skills",
           points: [
-            "Describe the main ideas covered in Stage 5 Working scientifically so far.",
-            "Explain one idea from Stage 5 Working scientifically using an everyday example."
+            "Tell the difference between a question science can investigate and one it can't.",
+            "Write a hypothesis in an 'If... then... because...' form that can be tested.",
+            "Make a prediction using what I already know and what I have observed."
+          ]
+        },
+        {
+          code: "skills/planning",
+          name: "Planning",
+          branch: "Skills",
+          points: [
+            "Identify the independent, dependent and controlled variables in a fair test, and say why uncontrolled variables matter.",
+            "Write a clear step-by-step method, including a control, and draw a scientific diagram of the set-up.",
+            "Plan for safety by reading the risks and choosing the right protective equipment (PPE)."
+          ]
+        },
+        {
+          code: "skills/performing",
+          name: "Performing",
+          branch: "Skills",
+          points: [
+            "Get ready with a checklist and follow the method carefully and safely.",
+            "Record results in a results table as you go, and explain why repeating trials matters.",
+            "Pack up safely and leave the work area clean."
+          ]
+        },
+        {
+          code: "skills/processing",
+          name: "Processing",
+          branch: "Skills",
+          points: [
+            "Clean your data (spot outliers) and calculate the mean, median, mode and range.",
+            "Choose the right type of graph, put the variables on the correct axes, and draw a line of best fit.",
+            "Explain accuracy, reliability and validity, and compare your results with published values (percentage difference) to decide whether you can trust them.",
+            "Write a discussion that links the results to the aim or hypothesis, and a conclusion."
+          ]
+        },
+        {
+          code: "skills/problem-solving",
+          name: "Problem solving and evaluating claims",
+          branch: "Skills",
+          points: [
+            "Use a step-by-step strategy to solve a science problem.",
+            "Write criteria and use them to judge which solution is best.",
+            "Check whether a claim or a website is reliable using scientific knowledge."
+          ]
+        },
+        {
+          code: "skills/presenting",
+          name: "Presenting",
+          branch: "Skills",
+          points: [
+            "Write a science report in the right order: title, aim, hypothesis, equipment, method, results, discussion and conclusion.",
+            "Present your work as a poster or a slideshow in a clear and honest way.",
+            "Acknowledge your sources with a reference, and avoid plagiarism."
+          ]
+        },
+        {
+          code: "skills/data-science",
+          name: "Data science: claims, pseudoscience and big data",
+          branch: "Skills",
+          points: [
+            "Explain the difference between science and pseudoscience, with examples.",
+            "Explain why a correlation between two things does not prove that one causes the other.",
+            "Use evidence and reasoning to support or reject a claim.",
+            "Describe what large datasets are and how scientists use statistics to find patterns in them."
+          ]
+        },
+        {
+          code: "skills/lab-safety",
+          name: "Lab safety",
+          branch: "Skills",
+          points: [
+            "Handle hot equipment safely, and put away a Bunsen burner correctly.",
+            "Know what to do about spills and broken glass, and why you tell your teacher.",
+            "Smell chemicals only when told to, by wafting."
+          ]
+        },
+        {
+          code: "skills/using-equipment",
+          name: "Using equipment",
+          branch: "Skills",
+          points: [
+            "Measure liquids with the right piece of equipment, reading the meniscus at eye level.",
+            "Measure mass with a balance (using tare) and length with a ruler, and choose the best tool for the job.",
+            "Read a thermometer correctly, and compare measuring devices by range, sensitivity and accuracy.",
+            "Set up and use a power pack and meters (ammeter, voltmeter, multimeter), and use Bunsen burners and hot plates safely."
           ]
         },
         // ---------- Biology ----------
-        // PLACEHOLDER: replace with one entry per real Biology page once
-        // content is written from the NESA Science 7-10 (2023) Stage 5 content.
         {
-          code: "biology/placeholder-topic",
-          name: "Biology (topics coming soon)",
+          code: "biology/coordination-and-homeostasis",
+          name: "Coordination and homeostasis",
           branch: "Biology",
           points: [
-            "Describe the main ideas covered in Stage 5 Biology so far.",
-            "Explain one idea from Stage 5 Biology using an everyday example."
+            "Explain what homeostasis is and why the body keeps conditions like temperature and blood sugar stable.",
+            "Describe a feedback loop, such as how the body controls its temperature.",
+            "Compare the nervous system and the endocrine (hormone) system."
+          ]
+        },
+        {
+          code: "biology/disease",
+          name: "Disease",
+          branch: "Biology",
+          points: [
+            "Tell the difference between infectious and non-infectious diseases, with examples.",
+            "Name the types of pathogens (bacteria, viruses, fungi, parasites) that cause infectious disease.",
+            "Explain the difference between an epidemic, an endemic disease and a pandemic, and how diseases spread."
+          ]
+        },
+        {
+          code: "biology/immunity-and-prevention",
+          name: "Immunity and preventing disease",
+          branch: "Biology",
+          points: [
+            "Describe how the body stops pathogens getting in, and how white blood cells fight those that do.",
+            "Explain how a vaccine helps the body make antibodies.",
+            "Describe ways to reduce the spread of infectious disease and the risk of non-infectious disease."
+          ]
+        },
+        {
+          code: "biology/dna-and-genes",
+          name: "DNA and genes",
+          branch: "Biology",
+          points: [
+            "Explain the difference between DNA, a gene, a chromosome and a genome.",
+            "Describe the double helix structure of DNA and the base pairs.",
+            "Describe how scientists, including Rosalind Franklin, Watson and Crick, discovered the structure of DNA."
+          ]
+        },
+        {
+          code: "biology/inheritance",
+          name: "Inheritance and variation",
+          branch: "Biology",
+          points: [
+            "Explain how sexual and asexual reproduction pass on genetic information.",
+            "Use the words genotype, phenotype, dominant and recessive correctly.",
+            "Use a Punnett square to predict the chance of offspring having a trait.",
+            "Explain how mutations cause variation."
+          ]
+        },
+        {
+          code: "biology/genetic-technologies",
+          name: "Genetic technologies",
+          branch: "Biology",
+          points: [
+            "Give examples of genetic technologies, such as genetic testing and genetic engineering.",
+            "Describe uses of genetic technology in medicine, farming, industry and conservation.",
+            "Discuss the ethical issues of a genetic technology, giving more than one point of view."
+          ]
+        },
+        {
+          code: "biology/evolution",
+          name: "Evolution and natural selection",
+          branch: "Biology",
+          points: [
+            "Explain natural selection step by step: variation, competition, survival and passing on traits.",
+            "Describe evidence for evolution, such as fossils.",
+            "Describe how the theory of evolution was developed by scientists such as Darwin."
           ]
         },
         // ---------- Chemistry ----------
-        // PLACEHOLDER: replace with one entry per real Chemistry page once
-        // content is written from the NESA Science 7-10 (2023) Stage 5 content.
         {
-          code: "chemistry/placeholder-topic",
-          name: "Chemistry (topics coming soon)",
+          code: "chemistry/atoms-and-bonding",
+          name: "Atoms and bonding",
           branch: "Chemistry",
           points: [
-            "Describe the main ideas covered in Stage 5 Chemistry so far.",
-            "Explain one idea from Stage 5 Chemistry using an everyday example."
+            "Describe how electrons are arranged in shells and why atoms want a full outer shell.",
+            "Explain how ions form when atoms lose or gain electrons.",
+            "Compare ionic, covalent and metallic bonding and the properties they give substances."
+          ]
+        },
+        {
+          code: "chemistry/formulas-and-naming",
+          name: "Chemical formulas and naming",
+          branch: "Chemistry",
+          points: [
+            "Name simple ionic and covalent compounds.",
+            "Write the chemical formula of a simple ionic compound using the charges on its ions.",
+            "Read a chemical formula to say which atoms are in a compound and how many."
+          ]
+        },
+        {
+          code: "chemistry/chemical-reactions",
+          name: "Chemical reactions and equations",
+          branch: "Chemistry",
+          points: [
+            "Explain the law of conservation of mass.",
+            "Write word equations and balance simple chemical equations.",
+            "Describe synthesis, decomposition, displacement and neutralisation reactions."
+          ]
+        },
+        {
+          code: "chemistry/acids-and-bases",
+          name: "Acids, bases and pH",
+          branch: "Chemistry",
+          points: [
+            "Use the pH scale to say whether a substance is acidic, neutral or basic.",
+            "Use indicators to test pH.",
+            "Explain what happens in a neutralisation reaction."
+          ]
+        },
+        {
+          code: "chemistry/rates-of-reaction",
+          name: "Rates of reaction",
+          branch: "Chemistry",
+          points: [
+            "Name the factors that change the rate of a reaction.",
+            "Use collision theory to explain why each factor changes the rate.",
+            "Plan a fair test on reaction rate and graph the results."
+          ]
+        },
+        {
+          code: "chemistry/organic-chemistry",
+          name: "Hydrocarbons and organic chemistry",
+          branch: "Chemistry",
+          points: [
+            "Explain what hydrocarbons are and how crude oil is separated into useful products.",
+            "Name and draw simple alkanes such as methane, ethane and propane.",
+            "Compare complete and incomplete combustion."
+          ]
+        },
+        {
+          code: "chemistry/polymers",
+          name: "Polymers and plastics",
+          branch: "Chemistry",
+          points: [
+            "Explain what a polymer is and what it is made from.",
+            "Compare the properties and uses of different polymers.",
+            "Explain why microplastics are a problem in the environment."
+          ]
+        },
+        {
+          code: "chemistry/nuclear-reactions",
+          name: "Radioactivity and nuclear reactions",
+          branch: "Chemistry",
+          points: [
+            "Explain what makes a nucleus unstable and what radioactive decay is.",
+            "Describe alpha and beta decay and what half-life means.",
+            "Compare nuclear fission and fusion, and describe uses and risks of radioisotopes."
           ]
         },
         // ---------- Physics ----------
-        // PLACEHOLDER: replace with one entry per real Physics page once
-        // content is written from the NESA Science 7-10 (2023) Stage 5 content.
         {
-          code: "physics/placeholder-topic",
-          name: "Physics (topics coming soon)",
+          code: "physics/energy",
+          name: "Energy and efficiency",
           branch: "Physics",
           points: [
-            "Describe the main ideas covered in Stage 5 Physics so far.",
-            "Explain one idea from Stage 5 Physics using an everyday example."
+            "Use the law of conservation of energy to explain energy transfers.",
+            "Draw a simple energy flow (Sankey) diagram and calculate efficiency.",
+            "Describe ways to make energy use more efficient."
+          ]
+        },
+        {
+          code: "physics/electrical-circuits",
+          name: "Electrical circuits",
+          branch: "Physics",
+          points: [
+            "Draw circuit diagrams and explain series and parallel circuits.",
+            "Measure current and voltage, and describe how they behave in series and parallel circuits.",
+            "Use Ohm's law (V = IR) to relate voltage, current and resistance."
+          ]
+        },
+        {
+          code: "physics/energy-sources",
+          name: "Energy sources and the future",
+          branch: "Physics",
+          points: [
+            "Describe how electricity is generated from different energy sources.",
+            "Compare the advantages and disadvantages of renewable and non-renewable energy.",
+            "Use data to describe trends in energy use and why alternative energy is being developed."
+          ]
+        },
+        {
+          code: "physics/waves",
+          name: "Waves",
+          branch: "Physics",
+          points: [
+            "Describe how waves transfer energy, and compare transverse and longitudinal waves.",
+            "Label amplitude and wavelength on a wave, and use v = fλ.",
+            "Name the parts of the electromagnetic spectrum and give a use for each."
+          ]
+        },
+        {
+          code: "physics/sound",
+          name: "Sound",
+          branch: "Physics",
+          points: [
+            "Explain how sound travels as compressions and rarefactions.",
+            "Explain how frequency affects pitch and amplitude affects volume.",
+            "Describe how the ear hears sound and how ultrasound is used in medicine."
+          ]
+        },
+        {
+          code: "physics/light",
+          name: "Light",
+          branch: "Physics",
+          points: [
+            "Describe reflection, refraction, absorption and scattering of light.",
+            "Give everyday examples of reflection and refraction.",
+            "Describe how the eye detects light."
+          ]
+        },
+        {
+          code: "physics/motion",
+          name: "Motion",
+          branch: "Physics",
+          points: [
+            "Tell the difference between distance and displacement, and speed and velocity.",
+            "Use v = d/t to calculate speed, and calculate acceleration.",
+            "Read and draw distance-time graphs."
+          ]
+        },
+        {
+          code: "physics/forces-and-newtons-laws",
+          name: "Forces and Newton's laws",
+          branch: "Physics",
+          points: [
+            "Draw a force diagram and work out the net force in a straight line.",
+            "Use F = ma to relate force, mass and acceleration.",
+            "Explain Newton's three laws of motion with everyday examples."
           ]
         },
         // ---------- Earth and Space ----------
-        // PLACEHOLDER: replace with one entry per real Earth and Space page once
-        // content is written from the NESA Science 7-10 (2023) Stage 5 content.
         {
-          code: "earth-and-space/placeholder-topic",
-          name: "Earth and Space (topics coming soon)",
+          code: "earth-and-space/resources",
+          name: "Earth's resources",
           branch: "Earth and Space",
           points: [
-            "Describe the main ideas covered in Stage 5 Earth and Space so far.",
-            "Explain one idea from Stage 5 Earth and Space using an everyday example."
+            "Explain why minerals and fossil fuels are finite (non-renewable) resources.",
+            "Describe products made from Australian minerals and resources.",
+            "Describe environmental impacts of mining and using a resource."
+          ]
+        },
+        {
+          code: "earth-and-space/climate-and-greenhouse-effect",
+          name: "Climate and the greenhouse effect",
+          branch: "Earth and Space",
+          points: [
+            "Tell the difference between weather and climate.",
+            "Explain the natural greenhouse effect and the enhanced greenhouse effect.",
+            "Use data to describe the link between greenhouse gas emissions and rising temperatures."
+          ]
+        },
+        {
+          code: "earth-and-space/climate-change",
+          name: "Climate change and its impacts",
+          branch: "Earth and Space",
+          points: [
+            "Describe the main characteristics and consequences of climate change.",
+            "Explain how climate change affects the water cycle and ecosystems.",
+            "Describe how satellites collect data about the climate."
+          ]
+        },
+        {
+          code: "earth-and-space/sustainability",
+          name: "Sustainability, pollution and recycling",
+          branch: "Earth and Space",
+          points: [
+            "Explain what sustainability means and give examples of sustainable practices.",
+            "Describe causes and effects of a type of pollution.",
+            "Explain reduce, reuse and recycle, and how materials are recycled."
+          ]
+        },
+        {
+          code: "earth-and-space/universe",
+          name: "The Universe and stars",
+          branch: "Earth and Space",
+          points: [
+            "Outline the Big Bang theory and how the first elements formed.",
+            "Explain how scientists use light and the electromagnetic spectrum to learn about stars."
           ]
         }
       ]

@@ -64,19 +64,54 @@ nav:
   - Home: index.md
   - Skills:
       - skills/index.md
-      - Topics coming soon: skills/placeholder-topic.md
+      - Scientific process:
+          - "Proposing: questions and hypotheses": skills/proposing.md
+          - "Planning": skills/planning.md
+          - "Performing": skills/performing.md
+          - "Processing": skills/processing.md
+          - "Problem solving and evaluating claims": skills/problem-solving.md
+          - "Presenting": skills/presenting.md
+      - Thinking like a scientist:
+          - "Data science: claims, pseudoscience and big data": skills/data-science.md
+      - Good lab practices:
+          - "Lab safety": skills/lab-safety.md
+          - "Using equipment": skills/using-equipment.md
   - Biology:
       - biology/index.md
-      - Topics coming soon: biology/placeholder-topic.md
+      - "Coordination and homeostasis": biology/coordination-and-homeostasis.md
+      - "Disease": biology/disease.md
+      - "Immunity and preventing disease": biology/immunity-and-prevention.md
+      - "DNA and genes": biology/dna-and-genes.md
+      - "Inheritance and variation": biology/inheritance.md
+      - "Genetic technologies": biology/genetic-technologies.md
+      - "Evolution and natural selection": biology/evolution.md
   - Chemistry:
       - chemistry/index.md
-      - Topics coming soon: chemistry/placeholder-topic.md
+      - "Atoms and bonding": chemistry/atoms-and-bonding.md
+      - "Chemical formulas and naming": chemistry/formulas-and-naming.md
+      - "Chemical reactions and equations": chemistry/chemical-reactions.md
+      - "Acids, bases and pH": chemistry/acids-and-bases.md
+      - "Rates of reaction": chemistry/rates-of-reaction.md
+      - "Hydrocarbons and organic chemistry": chemistry/organic-chemistry.md
+      - "Polymers and plastics": chemistry/polymers.md
+      - "Radioactivity and nuclear reactions": chemistry/nuclear-reactions.md
   - Physics:
       - physics/index.md
-      - Topics coming soon: physics/placeholder-topic.md
+      - "Energy and efficiency": physics/energy.md
+      - "Electrical circuits": physics/electrical-circuits.md
+      - "Energy sources and the future": physics/energy-sources.md
+      - "Waves": physics/waves.md
+      - "Sound": physics/sound.md
+      - "Light": physics/light.md
+      - "Motion": physics/motion.md
+      - "Forces and Newton's laws": physics/forces-and-newtons-laws.md
   - Earth and Space:
       - earth-and-space/index.md
-      - Topics coming soon: earth-and-space/placeholder-topic.md
+      - "Earth's resources": earth-and-space/resources.md
+      - "Climate and the greenhouse effect": earth-and-space/climate-and-greenhouse-effect.md
+      - "Climate change and its impacts": earth-and-space/climate-change.md
+      - "Sustainability, pollution and recycling": earth-and-space/sustainability.md
+      - "The Universe and stars": earth-and-space/universe.md
   - Resources:
       - resources/index.md
       - AI study prompt builder: resources/ai-study-prompt-builder/index.md

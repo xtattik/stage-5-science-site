@@ -1,8 +1,21 @@
 # Skills
 
-Working scientifically: the skills scientists use to ask questions, plan and run investigations, and make sense of data.
+Working scientifically: how scientists ask questions, plan and run investigations, make sense of data and share what they find.
 
-!!! note "Pages coming soon"
-    This branch is being written from the current NESA Science 7-10 Syllabus (2023), Stage 5 content. Topic pages will be listed here as they are added.
+## Scientific process
 
-- [Topics coming soon](placeholder-topic.md)
+- [Proposing: questions and hypotheses](proposing.md): writing questions you can investigate, and turning them into testable hypotheses and predictions.
+- [Planning](planning.md): designing a fair test: variables, the control, writing a method, scientific diagrams and planning for safety.
+- [Performing](performing.md): carrying out the experiment: getting ready, repeating trials, recording results and packing up.
+- [Processing](processing.md): making sense of results: averages, graphs, trends, and whether you can trust your results (accuracy, reliability and validity).
+- [Problem solving and evaluating claims](problem-solving.md): solving problems step by step, judging solutions with criteria, and checking claims and sources.
+- [Presenting](presenting.md): writing science reports, referencing your sources, and making posters and slideshows.
+
+## Thinking like a scientist
+
+- [Data science: claims, pseudoscience and big data](data-science.md): testing claims, spotting pseudoscience and misleading data, correlation versus causation, and working with large datasets.
+
+## Good lab practices
+
+- [Lab safety](lab-safety.md): handling hot equipment, Bunsen burners, spills and smelling chemicals safely.
+- [Using equipment](using-equipment.md): measuring volume, mass, length and temperature, power packs and meters, and heating equipment.

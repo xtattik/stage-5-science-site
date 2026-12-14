@@ -1,8 +1,12 @@
 # Chemistry
 
-Chemistry is the study of **matter**: what substances are made of, and how they change.
+Chemistry is the study of **matter**: how atoms bond, what materials are made of, and how substances react.
 
-!!! note "Pages coming soon"
-    This branch is being written from the current NESA Science 7-10 Syllabus (2023), Stage 5 content. Topic pages will be listed here as they are added.
-
-- [Topics coming soon](placeholder-topic.md)
+- [Atoms and bonding](atoms-and-bonding.md): electrons, ions, and ionic, covalent and metallic bonding, and how bonding explains properties.
+- [Chemical formulas and naming](formulas-and-naming.md): naming compounds and writing their chemical formulas.
+- [Chemical reactions and equations](chemical-reactions.md): conservation of mass, word and balanced equations, and types of reactions.
+- [Acids, bases and pH](acids-and-bases.md): the pH scale, indicators, and neutralisation.
+- [Rates of reaction](rates-of-reaction.md): how concentration, surface area, temperature and catalysts change how fast reactions happen.
+- [Hydrocarbons and organic chemistry](organic-chemistry.md): crude oil, alkanes, naming organic compounds, and combustion.
+- [Polymers and plastics](polymers.md): how polymers are made, their properties, biodegradability, and microplastics.
+- [Radioactivity and nuclear reactions](nuclear-reactions.md): unstable nuclei, alpha and beta decay, half-life, fission and fusion, and uses of radioisotopes.
