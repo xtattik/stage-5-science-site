@@ -41,6 +41,11 @@ A **pathogen** is any organism or particle that causes disease. There are severa
 
 Antibiotics kill bacteria but **don't work on viruses**. Using antibiotics when they're not needed helps bacteria become resistant to them.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Scanning_electron_micrograph_of_Methicillin-resistant_Staphylococcus_aureus_%28MRSA%29_and_a_dead_Human_neutrophil_-_NIAID.jpg/960px-Scanning_electron_micrograph_of_Methicillin-resistant_Staphylococcus_aureus_%28MRSA%29_and_a_dead_Human_neutrophil_-_NIAID.jpg" alt="A coloured electron microscope image of round yellow bacteria on a red white blood cell" width="960" height="685" loading="lazy">
+  <figcaption>Golden Staph bacteria (yellow) on a white blood cell, magnified thousands of times. Colours added.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Scanning_electron_micrograph_of_Methicillin-resistant_Staphylococcus_aureus_%28MRSA%29_and_a_dead_Human_neutrophil_-_NIAID.jpg">NIAID</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### How infectious diseases spread
 
 Pathogens need to get from one host to the next. This is called **transmission**.
@@ -51,6 +56,11 @@ Pathogens need to get from one host to the next. This is called **transmission**
 - **Contaminated food or water:** *Salmonella*, cholera, giardia.
 - **Vectors:** animals that carry pathogens from host to host, such as mosquitoes (malaria, dengue, Ross River virus) and ticks.
 - **Body fluids:** blood, for example from shared needles (hepatitis C, HIV).
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Aedes_aegypti_mosquito.jpg/960px-Aedes_aegypti_mosquito.jpg" alt="A black-and-white striped mosquito feeding on human skin" width="960" height="720" loading="lazy">
+  <figcaption>Aedes aegypti mosquitoes spread dengue fever in northern Queensland.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Aedes_aegypti_mosquito.jpg">John Ragai</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WsZS4RCWpcE?rel=0" title="What Are Pathogens? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 

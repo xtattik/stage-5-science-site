@@ -62,6 +62,11 @@ The wasted energy hasn't disappeared. It went into heating the kettle itself, th
 | Speaker | Electrical | Sound | Thermal |
 | Phone charger | Electrical | Electrical (chemical in battery) | Thermal |
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg/960px-Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg" alt="An old-style light bulb with a glowing filament on a desk at night" width="960" height="800" loading="lazy">
+  <figcaption>An old-style (incandescent) bulb: most of its energy is wasted as heat, not light.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Incandescent_bulb_lamp_glowing_on_a_desk_at_night.jpg">Sihyeon0621</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Um04eHOqGlM?rel=0" title="Conservation Of Energy (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Conservation Of Energy</strong> (FuseSchool; 3:33)</p>

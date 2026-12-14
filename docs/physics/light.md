@@ -48,6 +48,11 @@ The colour of an object depends on which colours of light it **reflects** and wh
 
     **Actually:** It removes (absorbs) every colour except red, and reflects only the red. In pure blue light, a red apple looks **black**, because there's no red light for it to reflect.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Dispersion_of_White_Light_Through_a_Prism.jpg/960px-Dispersion_of_White_Light_Through_a_Prism.jpg" alt="A rainbow band of colours on a surface, made by light passing through a prism" width="960" height="924" loading="lazy">
+  <figcaption>A prism splits white light into all the colours that it's made of.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dispersion_of_White_Light_Through_a_Prism.jpg">Aligatorigiganti</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Reflection
 
 When light reflects off a smooth, shiny surface such as a mirror, it follows the **law of reflection**:
@@ -71,6 +76,11 @@ A **smooth** surface like a mirror or calm water reflects all the rays the same 
 - Reflective strips on road signs, bikes and safety vests, which shine car headlight beams back to the driver.
 - Periscopes use two mirrors to see over things.
 - Solar farms use mirrors to concentrate sunlight.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Glencoe_Lochan_reflections_3_20211022.jpg/960px-Glencoe_Lochan_reflections_3_20211022.jpg" alt="A still lake reflecting a forest and mountain like a mirror" width="960" height="388" loading="lazy">
+  <figcaption>Very still water is smooth enough to reflect a clear image, like a mirror.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Glencoe_Lochan_reflections_3_20211022.jpg">Daniel Kraft</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Refraction
 
@@ -98,6 +108,11 @@ Light travels at different speeds in different materials. It is fastest in a vac
 - **Lenses** in glasses, contact lenses, cameras, microscopes and telescopes bend light to focus it. A **convex** lens (thicker in the middle) brings rays together. A **concave** lens (thinner in the middle) spreads them apart.
 - **Optical fibres** carry internet and phone data as pulses of light. The light bounces along inside the glass fibre without escaping, even around bends. Doctors use bundles of them in **endoscopes** to see inside the body.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pencil_in_glass_of_water_showing_refraction.JPG/960px-Pencil_in_glass_of_water_showing_refraction.JPG" alt="A pencil in a glass of water that looks bent where it enters the water" width="960" height="1280" loading="lazy">
+  <figcaption>The pencil looks bent because light refracts as it passes from water into air.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pencil_in_glass_of_water_showing_refraction.JPG">Meganbeckett27</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/BL2MtP7j-xk?rel=0" title="Wave Behaviour (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Wave Behaviour</strong> (FuseSchool; 4:15)</p>
@@ -114,6 +129,11 @@ Other examples of scattering:
 
 - You can see a torch or laser beam in fog, smoke or dusty air, because the particles scatter some of the light towards your eyes.
 - Clouds look white because their water droplets are large enough to scatter all colours equally.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Red_sunset.jpg/960px-Red_sunset.jpg" alt="A bright red and orange sunset over dark hills" width="960" height="520" loading="lazy">
+  <figcaption>At sunset, light travels through more air. Blue light is scattered away, leaving reds and oranges.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Red_sunset.jpg">Fir0002</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## How the eye sees
 
@@ -139,6 +159,11 @@ The eye is a living camera. It focuses light onto a light-sensitive layer and se
     **Wrong idea:** We see things because light comes out of our eyes.
 
     **Actually:** Light travels **into** our eyes. Light from a source, like the Sun or a lamp, reflects off objects and enters the eye. In a completely dark room, you can't see anything at all.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Human_eye_close_up%2C_anterior_view.jpg/960px-Human_eye_close_up%2C_anterior_view.jpg" alt="A close-up of a human eye showing a brown iris and black pupil" width="960" height="960" loading="lazy">
+  <figcaption>The pupil is a hole that lets light in. The coloured iris changes its size.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Human_eye_close_up%2C_anterior_view.jpg">Rapidreflex</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TY1giZgddAs?rel=0" title="The Visual System: How Your Eyes Work (National Eye Institute)" loading="lazy" allowfullscreen></iframe></div>
 

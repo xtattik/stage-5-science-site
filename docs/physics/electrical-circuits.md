@@ -28,6 +28,11 @@ Every working circuit needs:
 
 If there's a gap anywhere in the loop, no current flows anywhere in that loop.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Electric_guide_3%C3%972.5_mm.jpg/960px-Electric_guide_3%C3%972.5_mm.jpg" alt="The end of an electrical cable cut open to show three copper wires inside coloured plastic insulation" width="960" height="689" loading="lazy">
+  <figcaption>Inside a power cable: copper wires conduct the current, and plastic insulation stops it escaping.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Electric_guide_3%C3%972.5_mm.jpg">Petar Milošević</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Drawing circuit diagrams
 
 Scientists draw circuits with standard **symbols**, so anyone in the world can read them.
@@ -203,6 +208,11 @@ The same 2 kW heater runs for 0.5 hours. Electricity costs 30 cents per kWh.
 
 - Energy \(= 2\ \text{kW} \times 0.5\ \text{h} = 1\ \text{kWh}\)
 - Cost \(= 1 \times 30\) = **30 cents**
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Kos-Kos_city-Electricity_meter-01ASD.jpg/960px-Kos-Kos_city-Electricity_meter-01ASD.jpg" alt="Three electricity meters on the outside wall of a house" width="960" height="638" loading="lazy">
+  <figcaption>Electricity meters count how many kilowatt-hours a home uses. The power bill is worked out from these readings.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kos-Kos_city-Electricity_meter-01ASD.jpg">Asurnipal</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Energy ratings
 

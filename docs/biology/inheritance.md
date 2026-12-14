@@ -44,6 +44,11 @@ In humans, each sperm and each egg carries **23** chromosomes, one from each pai
 - **Most traits are controlled by many genes** working together, such as height, skin colour and eye colour. These traits show a smooth range of values, not just a few types.
 - The **environment** also affects most traits. Height depends on genes, but also on diet and health. A plant's size depends on light, water and soil. Identical twins have the same genes, but can still differ in weight or fitness because of their lifestyle.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Hydrangea_macrophylla_pink_and_blue.jpg/960px-Hydrangea_macrophylla_pink_and_blue.jpg" alt="Hydrangea bushes with both pink and blue flower heads" width="960" height="1004" loading="lazy">
+  <figcaption>Hydrangeas with the same genes can flower pink or blue, depending on the soil. That's the environment at work.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_pink_and_blue.jpg">Gustamons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Mutations and variation
 
 A **mutation** is a change in the DNA code. Mutations can happen by chance when DNA is copied, or be caused by **mutagens** such as UV light, X-rays, some chemicals and cigarette smoke.
@@ -57,6 +62,11 @@ Mutations are the original source of all new versions of genes. Their effect can
 | **Little or no effect** | Most mutations change a part of the DNA that doesn't change the protein, or change it only slightly. |
 
 Only mutations in **sex cells** (sperm and eggs) are passed on to offspring. A mutation in a skin cell affects only that person.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/White_Kangaroo-Caversham_Wildlife_Park.jpg/960px-White_Kangaroo-Caversham_Wildlife_Park.jpg" alt="A pure white kangaroo" width="960" height="1280" loading="lazy">
+  <figcaption>A white kangaroo. A mutation stops its body from making the normal brown pigment.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:White_Kangaroo-Caversham_Wildlife_Park.jpg">Wikimedia Commons contributor</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/vl6Vlf2thvI?rel=0" title="Mutations (Updated) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
 

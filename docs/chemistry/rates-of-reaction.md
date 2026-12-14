@@ -21,6 +21,11 @@ We measure rate by measuring how fast a **product appears** or a **reactant is u
 - the mass lost as gas escapes from an open flask
 - the time taken for a solution to go cloudy or change colour.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Rusty_Iron_Chain_-_Kolkata_2011-04-01_0186.JPG/960px-Rusty_Iron_Chain_-_Kolkata_2011-04-01_0186.JPG" alt="A heavy iron chain covered in orange-brown rust" width="960" height="1450" loading="lazy">
+  <figcaption>Rusting is a slow reaction: it takes months or years.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Rusty_Iron_Chain_-_Kolkata_2011-04-01_0186.JPG">Biswarup Ganguly</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Collision theory
 
 For particles to react, they must:

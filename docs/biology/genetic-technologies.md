@@ -57,6 +57,11 @@ People with type 1 diabetes need to inject **insulin** (see [Coordination and ho
 | **Industry** | GM microbes make enzymes for washing powder and cheese-making. DNA profiling is used in forensic science to solve crimes and identify remains. |
 | **Conservation** | Scientists use DNA to check how much genetic variation is left in endangered populations, and plan breeding programs to keep it high. **Environmental DNA (eDNA)** in water or soil samples can show whether a rare animal, such as a platypus, lives in an area without anyone seeing it. Frozen cells and sperm are stored in "frozen zoos" to protect species for the future. |
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Golden_Rice.jpg/960px-Golden_Rice.jpg" alt="A bowl of yellow golden rice next to a bowl of white rice" width="960" height="637" loading="lazy">
+  <figcaption>Golden rice (yellow) has been genetically modified to make vitamin A. Ordinary white rice is beside it.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg">International Rice Research Institute (IRRI)</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Genetic testing: benefits and concerns
 
 **Genetic testing** reads a person's DNA. Examples include the newborn screening test (a heel-prick blood test given to babies in Australia), testing adults who have a family history of a disease, and carrier screening for couples planning a family.
@@ -81,6 +86,11 @@ Her cells were unusual: they kept dividing in the lab, again and again, and neve
 - In 2013, scientists published the HeLa **genome** without the family's consent. Because it contained information about her relatives' DNA, it was later restricted, and the family was given a say in who can use it.
 
 The HeLa story raises questions that still matter today: Should people be asked before their cells or DNA are used? Who should benefit from discoveries made with them? How should privacy be protected for relatives?
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/HeLa-I.jpg/960px-HeLa-I.jpg" alt="A fluorescence microscope image of cells with blue nuclei and green and orange structures" width="960" height="799" loading="lazy">
+  <figcaption>HeLa cells under a fluorescence microscope. Scientists still grow and study them today.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:HeLa-I.jpg">National Institutes of Health (NIH)</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/22lGbAVWhro?rel=0" title="The immortal cells of Henrietta Lacks (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 

@@ -75,6 +75,11 @@ A **vaccine** contains a harmless version of a pathogen, or just a part of it. I
 
     **Actually:** Most vaccines can't cause the disease at all, because they contain only dead pathogens, parts of a pathogen, or instructions for one antigen. A sore arm or mild fever afterwards is your immune system responding, not the disease.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/COVID-19_Vaccine_vial_and_syringe_-_US_Census.jpg/960px-COVID-19_Vaccine_vial_and_syringe_-_US_Census.jpg" alt="Gloved hands drawing vaccine from a small vial into a syringe" width="960" height="541" loading="lazy">
+  <figcaption>Preparing a dose of COVID-19 vaccine.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:COVID-19_Vaccine_vial_and_syringe_-_US_Census.jpg">United States Census Bureau</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rb7TVW77ZCs?rel=0" title="How do vaccines work? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>How do vaccines work?</strong> (TED-Ed; 4:36)</p>
@@ -98,6 +103,11 @@ Every method below works by **breaking the chain of transmission** (see [How inf
 | **Sterilising equipment** | Hospitals sterilise tools; never share needles. | Needs equipment and training. |
 
 When you **assess** a method, ask: How well does it work? How much does it cost? Is it easy for people to do? Who does it help, and who might it miss?
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Washing_hands_with_soap_%281%29.jpg/960px-Washing_hands_with_soap_%281%29.jpg" alt="Hands being washed with soap under a running tap" width="960" height="720" loading="lazy">
+  <figcaption>Washing with soap removes pathogens from your hands.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Washing_hands_with_soap_%281%29.jpg">Beat Ruest</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Reducing the risk of non-infectious disease
 
@@ -150,6 +160,11 @@ Australian scientists have developed technology that is used around the world.
 ??? extension "Extension: why do we need a new flu vaccine every year?"
 
     Flu viruses **mutate** quickly. Small changes to their genes change the shape of their antigens. Antibodies and memory cells made against last year's flu may no longer fit this year's antigens, so they don't recognise the new virus. Each year, scientists track which flu strains are spreading and update the vaccine to match. Measles, by contrast, hardly changes, so two doses give protection for life.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Cochlear_implant_2.jpg" alt="A model ear wearing a cochlear implant sound processor" width="800" height="1019" loading="lazy">
+  <figcaption>A cochlear implant on a model ear in a museum. The bionic ear was developed in Australia.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cochlear_implant_2.jpg">Tiia Monto</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

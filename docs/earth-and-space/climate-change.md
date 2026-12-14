@@ -34,6 +34,11 @@ The climate has changed naturally in the past, for example during ice ages, but 
 
     **Actually:** Sea ice is already floating, so when it melts it barely changes sea level (like ice melting in a glass of water). Sea level rises mainly because warmer water **expands**, and because ice **on land** (glaciers and ice sheets) melts and flows into the sea.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/2019_Black_Summer_Bushfires_from_Blue_Mountains%2C_New_South_Wales_05.jpg/960px-2019_Black_Summer_Bushfires_from_Blue_Mountains%2C_New_South_Wales_05.jpg" alt="Thick smoke haze over forested mountains" width="960" height="640" loading="lazy">
+  <figcaption>Smoke over the Blue Mountains during the 2019–20 Black Summer bushfires.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:2019_Black_Summer_Bushfires_from_Blue_Mountains%2C_New_South_Wales_05.jpg">MDRX</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Effects on the water cycle
 
 A warmer climate speeds up the water cycle.
@@ -42,6 +47,11 @@ A warmer climate speeds up the water cycle.
 - **More water vapour:** warmer air can hold more water vapour (about 7% more for each 1 °C). When it rains, rain can be **heavier**, causing more **floods**.
 - **Less snow:** less snow falls in the Australian Alps, and it melts earlier, reducing water flowing into rivers like the Murray.
 - **Changing patterns:** rain belts are shifting, so some farming regions are getting less reliable rainfall.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Damming_the_River_Murray_during_drought%2C_Waikerie_-_Horses_and_cart_in_the_water%28GN09242%29.jpg/960px-Damming_the_River_Murray_during_drought%2C_Waikerie_-_Horses_and_cart_in_the_water%28GN09242%29.jpg" alt="An old black-and-white photo of horses and a cart in a shallow river" width="960" height="720" loading="lazy">
+  <figcaption>The River Murray during a drought in the early 1900s, so low that horses and carts worked in the riverbed. Climate change is expected to make droughts like this more common.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Damming_the_River_Murray_during_drought%2C_Waikerie_-_Horses_and_cart_in_the_water%28GN09242%29.jpg">State Library of South Australia</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Effects on ecosystems
 
@@ -52,6 +62,11 @@ A warmer climate speeds up the water cycle.
 | **Low islands** | Rising seas flood homes, wash away land and make water salty. | Communities on low-lying Torres Strait islands are facing erosion and flooding. The Bramble Cay melomys, a small rodent from a Torres Strait island, was declared extinct in 2019, the first mammal extinction linked to climate change. |
 | **Forests** | Longer, hotter fire seasons. | The 2019 to 2020 "Black Summer" bushfires burned more than 24 million hectares and killed or displaced an estimated 3 billion animals. |
 | **Everywhere** | Species shift where they live, and the timing of events like flowering, breeding and migration changes. | Some fish species are moving south down the east coast of Australia as water warms. |
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Coral_Reef_Bleaching.jpg/960px-Coral_Reef_Bleaching.jpg" alt="An underwater view of coral, with some pale and white bleached patches" width="960" height="600" loading="lazy">
+  <figcaption>Bleached coral on the Great Barrier Reef. Water that's too warm makes coral lose the algae that feed it.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Coral_Reef_Bleaching.jpg">Jay Galvin</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ELBrybrYrGo?rel=0" title="What is coral bleaching? (Great Barrier Reef Foundation)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -97,6 +112,11 @@ The data is used to test **climate models**, which help predict future change, p
     - **Permafrost feedback:** frozen ground in the Arctic contains huge amounts of old plant material. As it thaws, microbes break it down and release CO₂ and methane, adding to the greenhouse effect.
 
     Feedback loops are one reason scientists are concerned about **tipping points**, where a change becomes hard to reverse.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Australia_and_New_Zealand_topic_image_Satellite_image.jpg/960px-Australia_and_New_Zealand_topic_image_Satellite_image.jpg" alt="A satellite image of Australia and New Zealand from space" width="960" height="640" loading="lazy">
+  <figcaption>Australia and New Zealand seen by satellite.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Australia_and_New_Zealand_topic_image_Satellite_image.jpg">NASA Goddard Space Flight Center</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

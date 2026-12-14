@@ -48,6 +48,11 @@ Some numbers for humans:
 
     **Actually:** They're both made of **DNA**. A chromosome is a very long piece of DNA, and a gene is a short section along that chromosome. Each chromosome carries hundreds to thousands of genes.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Human_karyotype_%28248_27%29_Human_karyotype.jpg/960px-Human_karyotype_%28248_27%29_Human_karyotype.jpg" alt="A microscope image of purple-stained human chromosomes from one cell" width="960" height="614" loading="lazy">
+  <figcaption>Human chromosomes from a single dividing cell, stained so they show up under a microscope.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Human_karyotype_%28248_27%29_Human_karyotype.jpg">Josef Reischig</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## The structure of DNA: a double helix
 
 A DNA molecule looks like a **ladder that has been twisted** into a spiral. This shape is called a **double helix**.
@@ -62,6 +67,11 @@ A DNA molecule looks like a **ladder that has been twisted** into a spiral. This
 </figure>
 
 *Memory hook:* **A**pple in the **T**ree, **C**ar in the **G**arage.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/20251019_Replica_DNA_double_helix_model_Berlin_03.jpg/960px-20251019_Replica_DNA_double_helix_model_Berlin_03.jpg" alt="A metal rod-and-plate model of the DNA double helix in a museum" width="960" height="960" loading="lazy">
+  <figcaption>A replica of Watson and Crick's 1953 metal model of DNA.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:20251019_Replica_DNA_double_helix_model_Berlin_03.jpg">Flocci Nivis</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Worked example: finding the other strand
 

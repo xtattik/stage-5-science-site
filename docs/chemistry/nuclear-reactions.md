@@ -53,6 +53,11 @@ An unstable nucleus gives out **radiation** to become more stable. A radioactive
 
     **Actually:** Alpha can't get **into** your body from outside, but if an alpha source is **breathed in or swallowed**, it is the **most** damaging, because it ionises cells very strongly at close range.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Geiger_counter.jpg/960px-Geiger_counter.jpg" alt="A yellow Geiger counter with a dial and a probe on a cable" width="960" height="713" loading="lazy">
+  <figcaption>A Geiger counter clicks each time it detects radiation.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Geiger_counter.jpg">Boffy b</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5oUagoF_viQ?rel=0" title="Types Of Radiation (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Types Of Radiation</strong> (FuseSchool; 3:17)</p>
@@ -180,6 +185,11 @@ Australia currently has no nuclear power stations. Whether it should is debated,
 ??? extension "Extension: E = mc²"
 
     Albert Einstein's equation **E = mc²** explains where nuclear energy comes from. E is energy (joules), m is mass (kilograms) and c is the speed of light (3 × 10⁸ m/s). Because c² is so enormous (9 × 10¹⁶), even a tiny loss of mass releases a huge amount of energy. If you add up the masses of the products of fission or fusion, they are slightly **less** than the mass of the reactants. That "missing" mass has become energy.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg/960px-Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg" alt="A large cooling tower releasing white water vapour" width="960" height="640" loading="lazy">
+  <figcaption>A nuclear power plant cooling tower in Switzerland. The cloud is water vapour, not smoke.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg">Christian David</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

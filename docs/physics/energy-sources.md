@@ -60,9 +60,19 @@ What spins the turbine depends on the source:
 | Hydro | Water falling from a dam | gravitational potential → kinetic → electrical |
 | Geothermal | Steam from water heated by hot rocks | thermal → kinetic → electrical |
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Dampfturbine_Laeufer01.jpg/960px-Dampfturbine_Laeufer01.jpg" alt="A worker fitting blades onto the huge rotor of a steam turbine in a factory" width="960" height="960" loading="lazy">
+  <figcaption>A steam turbine rotor being built. High-pressure steam pushes on hundreds of blades to spin it.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dampfturbine_Laeufer01.jpg">Siemens Pressebild</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Solar panels: no turbine
 
 **Solar panels** (photovoltaic or PV cells) are different. They have no moving parts. Sunlight hitting a special material (usually silicon) knocks electrons loose and pushes them around a circuit, turning **light energy directly into electrical energy**.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mount_Majura_solar_farm_and_Majura_Parkway.jpg/960px-Mount_Majura_solar_farm_and_Majura_Parkway.jpg" alt="Rows of solar panels in a grassy field beside a highway" width="960" height="720" loading="lazy">
+  <figcaption>Mount Majura solar farm in Canberra turns sunlight straight into electricity.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mount_Majura_solar_farm_and_Majura_Parkway.jpg">Grahamec</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/sAO9gYaMZkg?rel=0" title="How electricity is generated (3D Animation) (ScienceWorld)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -89,6 +99,11 @@ When you **evaluate** energy sources, compare them using clear **criteria**, suc
 - **environmental impact**: greenhouse gases, pollution and land use
 - **technology**: whether the technology is ready and available.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Collector_Wind_Farm%2C_Collector%2C_New_South_Wales%2C_2021.jpg/960px-Collector_Wind_Farm%2C_Collector%2C_New_South_Wales%2C_2021.jpg" alt="Wind turbines on a ridge behind open farmland" width="960" height="720" loading="lazy">
+  <figcaption>Collector Wind Farm in the NSW Southern Tablelands.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Collector_Wind_Farm%2C_Collector%2C_New_South_Wales%2C_2021.jpg">Grahamec</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### The problem of storage
 
 Solar and wind change with the weather and time of day, but people need electricity all the time. So we need ways to **store** energy for later:
@@ -96,6 +111,11 @@ Solar and wind change with the weather and time of day, but people need electric
 - **Big batteries** store electrical energy as chemical energy.
 - **Pumped hydro** uses spare electricity to pump water uphill into a dam, then lets it flow back down through turbines when needed. Snowy 2.0 in NSW is a large pumped hydro project.
 - **Home batteries** store energy from rooftop solar for use at night.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Tesla_Megapack_set_of_4_with_solar_canopy.webp/960px-Tesla_Megapack_set_of_4_with_solar_canopy.webp" alt="Four large white battery cabinets in a row under a roof of solar panels" width="960" height="392" loading="lazy">
+  <figcaption>Big battery units like these store electricity from solar and wind for when it's needed later.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tesla_Megapack_set_of_4_with_solar_canopy.webp">Wikideas1</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Energy use: past, present and future
 
@@ -109,6 +129,11 @@ In 2025, about 40% of Australia's electricity came from renewable sources. Aroun
 </figure>
 
 **Reading the data:** fossil fuels (coal, gas and oil) still made about 60% of our electricity in 2025, but renewables (solar, wind and hydro) made about 40%. A lot of the solar is on **household rooftops**, and the share is different in each state.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Bayswater_Power_Station_2015.jpg/960px-Bayswater_Power_Station_2015.jpg" alt="Two large cooling towers of a coal-fired power station giving off steam" width="960" height="659" loading="lazy">
+  <figcaption>Bayswater Power Station in the Hunter Valley, NSW, burns coal to make electricity.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bayswater_Power_Station_2015.jpg">Jeremy Buckingham</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Why demand keeps growing
 

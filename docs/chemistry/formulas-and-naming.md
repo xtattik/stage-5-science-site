@@ -32,6 +32,11 @@ A formula is a short way of writing a compound.
 
     **Actually:** A subscript only applies to the symbol **just before it**. CO₂ has **one** carbon and **two** oxygens.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Copper_Sulfate_Crystals.jpg/960px-Copper_Sulfate_Crystals.jpg" alt="A dish of bright blue copper sulfate crystals" width="960" height="540" loading="lazy">
+  <figcaption>Copper(II) sulfate, CuSO₄, forms bright blue crystals.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Copper_Sulfate_Crystals.jpg">Crystal Titan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Common ions
 
 You'll need these charges to write formulas. Many can be worked out from the group number (see [Valency](atoms-and-bonding.md#valency)).
@@ -51,6 +56,11 @@ You'll need these charges to write formulas. Many can be worked out from the gro
 | Aluminium, Al³⁺ | 3+ | Phosphate, PO₄³⁻ | 3− |
 
 Ions made of a group of atoms, such as OH⁻ and SO₄²⁻, are called **polyatomic ions**. They stay together as one unit. Some metals, like iron and copper, can form more than one ion, so a Roman numeral shows the charge: iron(III) means Fe³⁺.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg/960px-Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg" alt="A row of flames, each a different colour: red, orange, yellow, green, purple" width="960" height="720" loading="lazy">
+  <figcaption>Different metal ions give flames different colours. Fireworks use this.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg">Hegelrast</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Naming ionic compounds
 

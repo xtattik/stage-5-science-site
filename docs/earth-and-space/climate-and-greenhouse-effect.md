@@ -30,6 +30,11 @@
 
     **Actually:** One cold day or season is **weather**. Climate change is about the **long-term average** over decades. A warming climate still has cold days, just fewer of them, and more hot extremes.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Tuggeranong_%28Isabella_Plains%29_Automatic_Weather_Station.jpg/960px-Tuggeranong_%28Isabella_Plains%29_Automatic_Weather_Station.jpg" alt="A small white weather station enclosure and mast in a grassy field" width="960" height="641" loading="lazy">
+  <figcaption>An automatic weather station in Canberra. Decades of readings like these tell us about climate.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tuggeranong_%28Isabella_Plains%29_Automatic_Weather_Station.jpg">Bidgee</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/au/">CC BY-SA 2.5 au</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## The natural greenhouse effect
 
 Earth's atmosphere contains small amounts of **greenhouse gases**: water vapour, carbon dioxide (CO₂), methane (CH₄) and nitrous oxide (N₂O).
@@ -89,6 +94,11 @@ More greenhouse gases trap **more** heat, so Earth's average temperature rises. 
 
 **In Australia**, the Bureau of Meteorology and CSIRO report that the average temperature has risen by about **1.5 °C since 1910**, with more extreme heat days and longer fire seasons.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Mauna_Loa_Observatory_north_flank_of_Mauna_Loa.jpg/960px-Mauna_Loa_Observatory_north_flank_of_Mauna_Loa.jpg" alt="Aerial view of a small group of buildings on a bare volcanic slope" width="960" height="536" loading="lazy">
+  <figcaption>Mauna Loa Observatory in Hawaii has measured carbon dioxide in the air since 1958.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mauna_Loa_Observatory_north_flank_of_Mauna_Loa.jpg">Brian Vasel/NOAA</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Analysing data: a checklist
 
 1. **Read the axes:** what's being measured, and in what units?
@@ -114,6 +124,11 @@ See also [Energy sources and the future](../physics/energy-sources.md).
 ??? extension "Extension: why are some gases greenhouse gases?"
 
     Nitrogen (N₂) and oxygen (O₂) make up 99% of the air, but they **aren't** greenhouse gases. Molecules with **three or more atoms**, like CO₂, H₂O and CH₄, can bend and stretch in ways that absorb infrared radiation. When they absorb it, they vibrate, and then give the energy out again in a random direction, some of it back towards Earth. Methane traps much more heat per molecule than CO₂ (around 80 times more over 20 years), but there's much less of it and it breaks down faster.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg/960px-Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg" alt="An electric car plugged in to a charging point" width="960" height="1440" loading="lazy">
+  <figcaption>Electric cars produce no exhaust. They're cleanest when charged with renewable electricity.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg">CEphoto, Uwe Aranas</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

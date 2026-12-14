@@ -276,6 +276,11 @@ A car is travelling at 60 km/h. The driver's reaction time is 1.5 s. How far doe
 
 Anything that slows reactions, such as a phone, tiredness, alcohol or drugs, makes the reaction distance longer. A higher speed makes **both** parts longer. That's the science behind school-zone speed limits.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/40_kmh_School_Zone_sign_on_a_dead_end_street.jpg/960px-40_kmh_School_Zone_sign_on_a_dead_end_street.jpg" alt="A 40 km/h school zone sign beside a suburban street" width="960" height="720" loading="lazy">
+  <figcaption>A school zone in Wagga Wagga, NSW. Lower speed means a much shorter stopping distance.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:40_kmh_School_Zone_sign_on_a_dead_end_street.jpg">Bidgee</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Key words
 
 | Term | Meaning |

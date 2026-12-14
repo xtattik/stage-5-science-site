@@ -59,6 +59,11 @@ Other atoms react so they can end up with a full outer shell, the same as the ne
 - **gain** electrons (non-metals reacting with metals)
 - **share** electrons (non-metals reacting with non-metals).
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Geissler_tubes_%28switched_on%29.jpg/960px-Geissler_tubes_%28switched_on%29.jpg" alt="Twisted glass tubes glowing in different colours" width="960" height="1015" loading="lazy">
+  <figcaption>Gas discharge tubes glow when electricity passes through noble gases such as neon and argon.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Geissler_tubes_%28switched_on%29.jpg">Paul Downey</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Valency
 
 **Valency** is the number of electrons an atom needs to lose, gain or share to get a full outer shell. It's the "combining power" of an atom.
@@ -107,6 +112,11 @@ A metal atom **transfers** electrons to a non-metal atom. This makes a positive 
 
 In a solid ionic compound, millions of ions are packed in a repeating 3D pattern called a **crystal lattice**. Table salt (sodium chloride) is an example.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Halite-rock-salt-inowroclaw-poland.jpg/960px-Halite-rock-salt-inowroclaw-poland.jpg" alt="A cluster of pale green cube-shaped salt crystals" width="960" height="636" loading="lazy">
+  <figcaption>Halite (rock salt) is sodium chloride. Its ions stack into cube-shaped crystals.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Halite-rock-salt-inowroclaw-poland.jpg">Zbynek Burival</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Covalent bonding: non-metal + non-metal
 
 Non-metal atoms **share** pairs of electrons. Each shared pair is one **covalent bond**. The atoms join into a small group called a **molecule**.
@@ -121,6 +131,11 @@ Non-metal atoms **share** pairs of electrons. Each shared pair is one **covalent
 **H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂**
 
 *Memory hook:* "**H**ave **N**o **F**ear **O**f **I**ce **C**old **Br**ews" (H, N, F, O, I, Cl, Br).
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Raw_light_brown_diamond_crystal_cut_in_half_5.jpg" alt="A small rough light-brown diamond crystal" width="800" height="800" loading="lazy">
+  <figcaption>A raw diamond: carbon atoms covalently bonded in a giant network, so it's extremely hard.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Raw_light_brown_diamond_crystal_cut_in_half_5.jpg">W.carter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Metallic bonding: metal + metal
 

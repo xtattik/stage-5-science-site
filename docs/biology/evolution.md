@@ -44,6 +44,11 @@ Natural selection always follows the same steps. Learn them in order: **V-O-C-S-
 
     **Actually:** **Populations** evolve, over many **generations**. An individual can't evolve.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Cane_toad_%28Bufo_marinus%29.jpg/960px-Cane_toad_%28Bufo_marinus%29.jpg" alt="A large brown warty cane toad sitting on leaf litter" width="960" height="640" loading="lazy">
+  <figcaption>Cane toads were brought to Queensland in 1935. Toads at the invasion front have evolved longer legs.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cane_toad_%28Bufo_marinus%29.jpg">Charles J. Sharp</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7VM9YxmULuo?rel=0" title="Natural Selection (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Natural Selection</strong> (Amoeba Sisters; 7:23)</p>
@@ -58,6 +63,11 @@ New species form when one population is split into groups that **can't breed wit
 4. After a very long time, the groups are so different that they **can't breed together** even if they meet. They are now **separate species**.
 
 **An Australian example:** about 12 000 years ago, rising sea levels flooded Bass Strait and cut Tasmania off from the mainland. Animals on either side have evolved separately since then. Some Tasmanian populations, such as the Tasmanian wedge-tailed eagle, are now different enough to be counted as a separate **subspecies**: a step along the way to becoming a new species. Islands like the Galápagos have many species found nowhere else for the same reason.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Darwin%27s_finches_by_Gould.jpg/960px-Darwin%27s_finches_by_Gould.jpg" alt="Drawings of four finch heads with different beak shapes" width="960" height="725" loading="lazy">
+  <figcaption>Four Galápagos finches drawn for Darwin in 1845. Each beak suits a different food.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg">John Gould</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/udZUaNKXbJA?rel=0" title="Speciation (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -78,6 +88,11 @@ New species form when one population is split into groups that **can't breed wit
   <figcaption>Comparative anatomy: the same bones in the same order, used for grasping, flying and swimming. This suggests a common ancestor.</figcaption>
 </figure>
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/960px-Berlin_Archaeopteryx.jpg" alt="A fossil in limestone showing a skeleton with wings, feathers and a long bony tail" width="960" height="1147" loading="lazy">
+  <figcaption>The Berlin Archaeopteryx fossil: feathers like a bird, but teeth, claws and a bony tail like a dinosaur.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg">Emily Willoughby</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Life over geological time
 
 Earth is about **4.6 billion years old**. Fossils show that life started simple and became more complex and diverse over time.
@@ -88,6 +103,11 @@ Earth is about **4.6 billion years old**. Fossils show that life started simple 
 </figure>
 
 There have also been **mass extinctions**, when most species died out quickly, such as when the dinosaurs (apart from the birds) died out 66 million years ago. After each one, surviving groups evolved to fill the empty spaces.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Stromatolites_at_Hamelin_Pool_in_Shark_Bay_-_Western_Australia_-_27_Aug._2014.jpg/960px-Stromatolites_at_Hamelin_Pool_in_Shark_Bay_-_Western_Australia_-_27_Aug._2014.jpg" alt="Dark rounded rock-like mounds in shallow water along a beach" width="960" height="320" loading="lazy">
+  <figcaption>Living stromatolites at Shark Bay, WA. Fossil stromatolites are some of the oldest evidence of life, about 3.5 billion years old.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Stromatolites_at_Hamelin_Pool_in_Shark_Bay_-_Western_Australia_-_27_Aug._2014.jpg">Bryn Pinzgauer</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/iYr3sYS9e0w?rel=0" title="Fossils & Evidence For Evolution (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -128,6 +148,11 @@ This shows how science works: ideas are tested against evidence, the wrong parts
 ??? extension "Extension: is evolution 'just a theory'?"
 
     In everyday language, a "theory" means a guess. In science, a **theory** is a well-tested explanation that is supported by a large amount of evidence from many different fields. The theory of evolution is supported by fossils, anatomy, DNA, embryos and direct observation, all pointing to the same conclusion. It is as well supported as the theory that diseases are caused by germs.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Charles_Darwin_by_Julia_Margaret_Cameron%2C_c._1868.jpg/960px-Charles_Darwin_by_Julia_Margaret_Cameron%2C_c._1868.jpg" alt="An old photograph of Charles Darwin, an older man with a long white beard" width="960" height="1193" loading="lazy">
+  <figcaption>Charles Darwin, photographed around 1868.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_Julia_Margaret_Cameron%2C_c._1868.jpg">Julia Margaret Cameron</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

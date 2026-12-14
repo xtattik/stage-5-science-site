@@ -26,6 +26,11 @@
 
 When the monomers join, the **double bond opens up** and links to the next monomer. This is called **addition polymerisation**. The name of the polymer is "poly" + the monomer's name: ethene → **poly**ethene (also called polyethylene or polythene).
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Plastic_pellets.jpg/960px-Plastic_pellets.jpg" alt="An open sack full of small blue plastic pellets" width="960" height="720" loading="lazy">
+  <figcaption>Plastic pellets ('nurdles'): the raw material that's melted and moulded into plastic products.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Plastic_pellets.jpg">SuSanA Secretariat</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/sk6h4oaArE0?rel=0" title="Polymerisation of Ethene (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Polymerisation of Ethene</strong> (FuseSchool; 3:45)</p>
@@ -91,6 +96,11 @@ Weigh each dry sample, bury it in moist soil in labelled containers, then dig it
 
     **Actually:** Some "degradable" plastic bags only break into tiny pieces, which become **microplastics**. Only truly **biodegradable** or **compostable** materials are broken down by living things, and many only break down in the hot conditions of an industrial compost facility.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/004_Beach_pollution_in_Tenerife_-_Atlantic_Ocean_beach_plastic_garbage_debris.jpg/960px-004_Beach_pollution_in_Tenerife_-_Atlantic_Ocean_beach_plastic_garbage_debris.jpg" alt="A beach of dark stones littered with pieces of coloured plastic" width="960" height="640" loading="lazy">
+  <figcaption>Most plastics don't biodegrade, so they build up on beaches and in the ocean.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:004_Beach_pollution_in_Tenerife_-_Atlantic_Ocean_beach_plastic_garbage_debris.jpg">Marek Ślusarczyk (Tupungato)</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Microplastics and bioaccumulation
 
 **Microplastics** are plastic pieces smaller than 5 mm. They come from broken-down litter, synthetic clothing fibres released in the wash, and tyre wear.
@@ -105,6 +115,11 @@ Weigh each dry sample, bury it in moist soil in labelled containers, then dig it
 **Case study: flesh-footed shearwaters on Lord Howe Island.** These seabirds feed at sea and bring food back to their chicks. Australian scientists have found that many shearwater chicks have pieces of plastic in their stomachs, fed to them by parents who mistake floating plastic for food. Chicks with more plastic tend to be in poorer condition.
 
 **Case study: seafood.** Studies around the world have found microplastics in mussels, oysters and fish sold for food. Scientists are still researching the effects on human health.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Microplastics-_an_emerging_pollutant_in_an_aquatic_ecosystem.png" alt="Tiny coloured fragments of plastic spread out on a white surface" width="800" height="737" loading="lazy">
+  <figcaption>Microplastics: pieces of plastic smaller than 5 mm.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Microplastics-_an_emerging_pollutant_in_an_aquatic_ecosystem.png">Rachel M. Sorensen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/lQRsqMiBTsI?rel=0" title="3 surprising ways microplastics can enter your body (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 

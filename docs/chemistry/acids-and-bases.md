@@ -26,6 +26,11 @@ A base that **dissolves in water** is called an **alkali**. Sodium hydroxide is 
 !!! warning "Safety"
     Never taste or touch lab chemicals to test them. Strong acids **and** strong bases can burn skin and damage eyes. Wear safety glasses and see [Lab safety](../skills/lab-safety.md).
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lemon.jpg/960px-Lemon.jpg" alt="A whole lemon and a lemon cut in half" width="960" height="678" loading="lazy">
+  <figcaption>Lemons taste sour because they contain citric acid.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lemon.jpg">André Karwath</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## The pH scale
 
 <figure markdown="span">
@@ -55,6 +60,11 @@ A base that **dissolves in water** is called an **alkali**. Sodium hydroxide is 
 | **Universal indicator** | A mixture of indicators that turns a different **colour** for each pH (see the scale above). | Gives an approximate pH; colours can be hard to judge. |
 | **Natural indicators** | Red cabbage juice changes colour with pH (red in acid, green-yellow in strong base). | Cheap and safe; less exact. |
 | **pH meter or probe** | An electronic probe gives a reading on a screen. | Most accurate; can log data over time; needs calibrating. |
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Universal_indicator_paper.jpg/960px-Universal_indicator_paper.jpg" alt="A roll of universal indicator paper with a colour chart from red to purple" width="960" height="829" loading="lazy">
+  <figcaption>Universal indicator paper changes colour to show the pH.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Universal_indicator_paper.jpg">Bordercolliez</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Neutralisation
 
@@ -100,6 +110,11 @@ If you slowly add a base to an acid and measure the pH after each addition, the 
     - **acid + carbonate → salt + water + carbon dioxide**. Example: calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide. Test: CO₂ turns limewater milky.
 
     Acid rain dissolves limestone and marble statues by this second reaction.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Antacid-L478.jpg/960px-Antacid-L478.jpg" alt="A bottle of chalky antacid tablets spilling out" width="960" height="640" loading="lazy">
+  <figcaption>Antacid tablets contain a base that neutralises extra stomach acid.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Antacid-L478.jpg">Midnightcomm</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-fyev2aWcLs?rel=0" title="Neutralisation of Alkalis (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 

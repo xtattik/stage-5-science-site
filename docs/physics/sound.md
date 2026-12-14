@@ -29,6 +29,11 @@ Each layer of particles pushes on the next, so the compressions and rarefactions
   <figcaption>A speaker makes compressions and rarefactions in the air. A pressure graph turns them into a wave shape.</figcaption>
 </figure>
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tuning_forks_-_Various_frequencies.jpg/960px-Tuning_forks_-_Various_frequencies.jpg" alt="A row of metal tuning forks of different sizes" width="960" height="934" loading="lazy">
+  <figcaption>Tuning forks vibrate at one frequency. Smaller forks vibrate faster and give a higher pitch.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tuning_forks_-_Various_frequencies.jpg">K.Venkataramana</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Sound needs a medium
 
 Because sound passes from particle to particle, it **can't travel through a vacuum**. In space, nobody can hear you scream. Astronauts talk by radio, which uses EM waves.
@@ -90,6 +95,11 @@ A **microphone** connected to an **oscilloscope** (or a sound app on a phone) tu
 
     **Actually:** Pitch and loudness are separate. Pitch depends on **frequency** and loudness depends on **amplitude**. A mosquito makes a high but soft sound. A truck makes a low but loud sound.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sine_wave_10_kHz_displayed_on_analog_oscilloscope.jpg/960px-Sine_wave_10_kHz_displayed_on_analog_oscilloscope.jpg" alt="A green wavy line on the screen of an oscilloscope" width="960" height="775" loading="lazy">
+  <figcaption>A real oscilloscope screen showing a smooth sound-like wave.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sine_wave_10_kHz_displayed_on_analog_oscilloscope.jpg">Pittigrilli</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## The Doppler effect
 
 Have you noticed how an ambulance siren sounds higher as it comes towards you, then suddenly drops lower as it passes and drives away? This is the **Doppler effect**.
@@ -107,6 +117,11 @@ The siren itself doesn't change. Only the sound you hear does.
 You can investigate this by swinging a buzzer around on a string, or by recording the sound of a car driving past at a steady speed and looking at the frequency on a phone app.
 
 The Doppler effect happens with all waves, including light. Police radar guns and weather radar use it to measure speeds. Astronomers use it to tell how fast stars and galaxies are moving towards or away from us (see [The Universe and stars](../earth-and-space/universe.md)).
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/St_John_ambulance_Dunedin.jpg/960px-St_John_ambulance_Dunedin.jpg" alt="An ambulance driving with its lights flashing" width="960" height="775" loading="lazy">
+  <figcaption>A siren sounds higher as an ambulance comes towards you and lower as it moves away.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:St_John_ambulance_Dunedin.jpg">Benchill</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/h4OnBYrbCjY?rel=0" title="The Doppler Effect: what does motion do to waves? (Alt Shift X)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -154,6 +169,11 @@ The science of these choices is the same as on this page: dense, stiff materials
 3. The probe detects the echoes. A computer uses **how long** each echo took to return to work out **how deep** the boundary is, and builds up a picture.
 
 Ultrasound is used to check on unborn babies, look at the heart (an echocardiogram), and find problems in organs like the liver and kidneys. Doppler ultrasound measures how fast blood is flowing. Because ultrasound is just sound, it is much safer than X-rays.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg/960px-Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg" alt="A monitor showing a black-and-white ultrasound image of a baby's profile in the womb" width="960" height="598" loading="lazy">
+  <figcaption>An ultrasound image of a 20-week-old fetus, made from echoes of high-frequency sound.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg">Goleisureintl</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

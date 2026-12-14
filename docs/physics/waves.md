@@ -30,6 +30,11 @@ Think about a Mexican wave at a stadium. The wave travels all the way around, bu
 
     **Actually:** Out at sea, a floating ball mostly bobs up and down as waves pass under it. It doesn't ride along with the wave. The **energy** moves towards the shore, not the water. (Near the beach, waves "break" and the water does wash forward, but that's a different effect.)
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Big_wave_breaking_in_Santa_Cruz.jpg/960px-Big_wave_breaking_in_Santa_Cruz.jpg" alt="A large ocean wave curling over and breaking with a surfer in front" width="960" height="640" loading="lazy">
+  <figcaption>Ocean waves carry energy across the sea. The water itself mostly moves up and down.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Big_wave_breaking_in_Santa_Cruz.jpg">Brocken Inaglory</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Mechanical and electromagnetic waves
 
 There are two big groups of waves.
@@ -152,6 +157,11 @@ The pattern: **higher frequency** EM waves carry **more energy**. That's why UV,
 
     **Actually:** "Radiation" just means energy spreading out from a source. Radio waves and visible light are radiation, and they're harmless at normal levels. Only the high-energy end of the spectrum (UV, X-rays, gamma) can damage cells.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/960px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg" alt="An old X-ray image showing the bones of a hand and a ring on one finger" width="960" height="1380" loading="lazy">
+  <figcaption>One of the first X-ray images ever taken (1895): the hand of Anna Bertha Röntgen, with her ring.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg">Wilhelm Röntgen</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/508ZsmsIlno?rel=0" title="Electromagnetic Waves (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Electromagnetic Waves</strong> (FuseSchool; 3:02)</p>
@@ -166,6 +176,11 @@ Waves are behind many of the biggest changes in how people live.
 - **Astronomy:** telescopes that detect radio, infrared, X-rays and gamma rays have shown us parts of the Universe we could never see with visible light alone (see [The Universe and stars](../earth-and-space/universe.md)).
 
 When you're asked to **structure an argument** about how waves have changed society, pick a clear position, give two or three examples like these as evidence, and explain both benefits and problems (such as privacy, screen time or radiation risks).
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Parkes_Radio_Telescope_09.jpg/960px-Parkes_Radio_Telescope_09.jpg" alt="A huge dish-shaped radio telescope pointing up at the sky" width="960" height="1038" loading="lazy">
+  <figcaption>The Parkes radio telescope in NSW helped broadcast pictures of the 1969 Moon landing to the world.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Parkes_Radio_Telescope_09.jpg">Diceman Stephen West</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

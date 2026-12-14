@@ -65,6 +65,11 @@ There are three main types of neuron:
 
 Where two neurons meet there's a tiny gap called a **synapse**. The electrical signal is passed across the gap by chemicals called **neurotransmitters**.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Histology_of_thalamic_neuron.jpg/960px-Histology_of_thalamic_neuron.jpg" alt="A microscope image of stained brain tissue with purple nerve cells" width="960" height="718" loading="lazy">
+  <figcaption>Brain tissue under a microscope. The larger purple cells are neurons.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Histology_of_thalamic_neuron.jpg">Mikael Häggström</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Reflexes
 
 A **reflex** is a fast, automatic response that you don't have to think about. Reflexes protect you from harm. Examples are pulling your hand from something hot, blinking when something flies at your eye, and the knee-jerk reflex.
@@ -152,6 +157,11 @@ In **type 1 diabetes**, the pancreas can't make insulin, so people inject insuli
 ??? extension "Extension: positive feedback"
 
     In **positive feedback**, the response makes the change **bigger** instead of reversing it. It's much rarer in the body. One example is childbirth: contractions push the baby down, which causes the release of the hormone oxytocin, which causes stronger contractions, and so on, until the baby is born.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Device_to_check_for_diabetes_2.jpg" alt="A person holding a small blood glucose meter next to a finger" width="800" height="774" loading="lazy">
+  <figcaption>People with diabetes check their blood glucose level with a small meter.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Device_to_check_for_diabetes_2.jpg">Tomwsulcer</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Iz0Q9nTZCw4?rel=0" title="Homeostasis and Negative/Positive Feedback (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
 

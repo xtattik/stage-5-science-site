@@ -241,3 +241,16 @@
 [data-md-color-scheme="slate"][data-md-color-accent="custom"] {
   --md-accent-fg-color: #95d5b2;
 }
+
+/* Real-world photos (Wikimedia Commons) */
+figure.photo img {
+  max-width: min(100%, 640px);
+  max-height: 440px;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+}
+figure.photo .credit {
+  font-size: 0.75em;
+  opacity: 0.8;
+}

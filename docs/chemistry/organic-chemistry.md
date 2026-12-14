@@ -36,6 +36,11 @@ A **hydrocarbon** is a compound made of **hydrogen and carbon only**.
 
 **Crude oil** is a thick, dark mixture of thousands of hydrocarbons. It formed over millions of years from the remains of tiny sea organisms buried under mud and rock. Crude oil, natural gas and coal are **fossil fuels**, and they are **non-renewable**.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Petroleum_sample.jpg/960px-Petroleum_sample.jpg" alt="A flask and a beaker of thick dark brown crude oil" width="960" height="960" loading="lazy">
+  <figcaption>Crude oil is a mixture of many different hydrocarbons.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Petroleum_sample.jpg">Nefronus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Fractional distillation
 
 Crude oil is separated into groups of hydrocarbons with similar boiling points, called **fractions**, in a tall **fractionating column**.
@@ -136,6 +141,11 @@ A Bunsen burner shows this: with the air hole **open**, you get a hot blue flame
 
 !!! warning "Safety"
     Gas heaters and barbecues used indoors or in poorly ventilated spaces can produce deadly carbon monoxide. Never use them in a closed room or tent.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Gas_stove_blue_flames.jpg" alt="A ring of blue flames on a gas stove" width="800" height="703" loading="lazy">
+  <figcaption>Natural gas (mostly methane) burning completely with plenty of oxygen gives a blue flame.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gas_stove_blue_flames.jpg">Marina Burity</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## How our use of hydrocarbons has changed
 

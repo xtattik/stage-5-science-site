@@ -24,6 +24,11 @@ Minerals, metal ores and fossil fuels formed over **millions of years**, by proc
 
     **Actually:** Australia has very large reserves, but they are still **finite**. Every tonne mined is one less in the ground, and it won't be replaced on any human timescale.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kalgoorlie_Super_Pit%2C_October_2023_01.jpg/960px-Kalgoorlie_Super_Pit%2C_October_2023_01.jpg" alt="A huge open-cut gold mine with terraced walls" width="960" height="432" loading="lazy">
+  <figcaption>The Super Pit gold mine at Kalgoorlie, WA, is about 3.5 km long.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kalgoorlie_Super_Pit%2C_October_2023_01.jpg">Chuq</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ## Australian resources and the products made from them
 
 Mining is one of Australia's biggest export industries.
@@ -47,6 +52,11 @@ Mining is one of Australia's biggest export industries.
 <figure markdown="span">
   ![Four steps from left to right. 1: bauxite ore is mined from the ground in an open-cut mine. 2: at a refinery, the bauxite is treated with chemicals to get white alumina powder (aluminium oxide). 3: at a smelter, a huge electric current splits the alumina to make molten aluminium metal. 4: the aluminium is rolled into sheets and made into cans, foil and car parts](../images/earth-and-space/resources/rock-to-product.svg)
   <figcaption>Turning bauxite into aluminium uses large amounts of energy, especially at the smelter.</figcaption>
+</figure>
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Pisolitic_bauxite_%28Alcoa_Bauxite_Mine%2C_Arkansas%2C_USA%29_8.jpg/960px-Pisolitic_bauxite_%28Alcoa_Bauxite_Mine%2C_Arkansas%2C_USA%29_8.jpg" alt="A lump of pale rock with small round brownish grains" width="960" height="643" loading="lazy">
+  <figcaption>Bauxite: the rock that aluminium is made from. Australia mines more than any other country.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisolitic_bauxite_%28Alcoa_Bauxite_Mine%2C_Arkansas%2C_USA%29_8.jpg">James St. John</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
 ## Aboriginal and Torres Strait Islander Peoples' use of minerals and resources
@@ -76,6 +86,11 @@ Every stage of using a resource can affect the environment and people.
 **Rehabilitation:** mining companies in Australia must plan to **rehabilitate** sites when mining ends: reshaping land, replacing topsoil and replanting native species.
 
 **Case study: Juukan Gorge.** In 2020, a mining company destroyed rock shelters at Juukan Gorge in the Pilbara to expand an iron ore mine. The site showed around 46 000 years of continuous human occupation and was deeply significant to the Puutu Kunti Kurrama and Pinikura Peoples. The destruction was legal under the state law at the time, which led to a national inquiry and calls for stronger protection of cultural heritage.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CSIRO_ScienceImage_924_Revegetation_project.jpg/960px-CSIRO_ScienceImage_924_Revegetation_project.jpg" alt="Rows of young tree seedlings in plastic guards among older gum trees" width="960" height="643" loading="lazy">
+  <figcaption>Revegetation: planting native seedlings to repair damaged land.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_924_Revegetation_project.jpg">Nick Pitsas, CSIRO</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ### Writing an evaluation report
 

@@ -104,6 +104,11 @@ Balance: Mg + O₂ → MgO
 | **Displacement** | A + BC → AC + B. A more reactive metal pushes a less reactive metal out of its compound. | Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s) |
 | **Neutralisation** | acid + base → salt + water | HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) |
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Magnesium_ribbon_burning.jpg/960px-Magnesium_ribbon_burning.jpg" alt="A strip of magnesium burning with a very bright white flame" width="960" height="640" loading="lazy">
+  <figcaption>Magnesium burning in air: a synthesis reaction that makes magnesium oxide.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Magnesium_ribbon_burning.jpg">Capt. John Yossarian</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Predicting displacement: the reactivity series
 
 A metal can only displace a metal that is **less reactive** than itself (lower in the list).
@@ -116,6 +121,11 @@ A metal can only displace a metal that is **less reactive** than itself (lower i
 <figure markdown="span">
   ![The reactivity series as a ladder from potassium at the top to gold at the bottom, with zinc and copper highlighted. Zinc displaces copper from copper sulfate; copper does not react with zinc sulfate](../images/chemistry/chemical-reactions/reactivity-series.svg)
   <figcaption>A metal can only push out a metal that is lower on the ladder.</figcaption>
+</figure>
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Substitution_reaction_between_silver_nitrate_and_copper.jpg/960px-Substitution_reaction_between_silver_nitrate_and_copper.jpg" alt="Shiny silver crystals growing in a blue-green solution" width="960" height="1028" loading="lazy">
+  <figcaption>Copper displaces silver from silver nitrate solution. Silver crystals grow and the solution turns blue.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Substitution_reaction_between_silver_nitrate_and_copper.jpg">Юрий Д.К.</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
 ### Investigating the four types
@@ -153,6 +163,11 @@ It is made by the **Haber process**, a synthesis reaction:
     3. O: right side now has 2 (in CO₂) + 2 (in 2H₂O) = 4, so put 2 in front of O₂.
 
     **CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)**
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Severnside_fertilizer_works_-_geograph.org.uk_-_189990.jpg" alt="An industrial chemical plant with tall towers and pipes" width="800" height="600" loading="lazy">
+  <figcaption>A fertiliser factory that makes ammonia and ammonium nitrate.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Severnside_fertilizer_works_-_geograph.org.uk_-_189990.jpg">Sharon Loxton</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

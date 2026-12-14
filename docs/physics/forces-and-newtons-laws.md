@@ -146,6 +146,11 @@ Only change one variable at a time, and repeat each trial (see [Planning](../ski
 
 A 60 kg student has a weight of \(60 \times 9.8 = 588\ \text{N}\) on Earth. On the Moon, where \(g\) is about \(1.6\ \text{m/s}^2\), their weight is only about 96 N, but their mass is still 60 kg.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Cernan_Jump_Salutes_Flag_-_GPN-2000-001273.jpg/960px-Cernan_Jump_Salutes_Flag_-_GPN-2000-001273.jpg" alt="An astronaut in a white spacesuit standing beside a flag on the grey surface of the Moon" width="960" height="960" loading="lazy">
+  <figcaption>Apollo 17 astronaut Eugene Cernan on the Moon. His mass was the same as on Earth, but his weight was about one-sixth.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cernan_Jump_Salutes_Flag_-_GPN-2000-001273.jpg">NASA / Harrison H. Schmitt</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0efXaBr_JcU?rel=0" title="Newton's Second Law (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Newton's Second Law</strong> (FuseSchool; 4:47)</p>
@@ -172,6 +177,11 @@ You may have heard this as "every action has an equal and opposite reaction". Th
 
     **Actually:** The two forces act on **different objects**, so they don't cancel. When you push off a wall on a skateboard, the wall's force acts on **you** and makes you move. Your force acts on the **wall**, which is fixed to the building.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/960px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg" alt="A tall white rocket standing upright on its launch pad by the sea" width="960" height="640" loading="lazy">
+  <figcaption>A rocket pushes hot gas down; the gas pushes the rocket up. That's Newton's third law.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg">SpaceX</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eU3ULRgS8Vk?rel=0" title="Newton's Third Law (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Newton's Third Law</strong> (FuseSchool; 4:48)</p>
@@ -187,6 +197,11 @@ Car safety features are designed around Newton's laws.
 ??? extension "Extension: momentum"
 
     **Momentum** is mass × velocity (\(p = mv\)), measured in kg m/s. A heavy truck and a fast bullet both have a lot of momentum. Newton actually wrote his second law in terms of momentum: the net force equals how quickly the momentum changes. This is why airbags work: stopping your momentum over a longer time needs a smaller force.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Crash-test-with-airbag-and-safty-belt.jpg/960px-Crash-test-with-airbag-and-safty-belt.jpg" alt="Crash test dummies inside a car after a crash test, with airbags inflated" width="960" height="652" loading="lazy">
+  <figcaption>A 40 km/h crash test by Transport for NSW. Seatbelts and airbags slow the dummies down more gently.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg">Transport for NSW</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 

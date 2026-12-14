@@ -119,6 +119,11 @@ The sorted materials are then baled and sent to be made into new products: glass
 
 **Container deposit schemes** (such as Return and Earn in NSW) refund 10 cents for each eligible drink container returned, which has greatly increased recycling rates and reduced litter.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Materials_recovery_facility_3.jpg/960px-Materials_recovery_facility_3.jpg" alt="Workers sorting plastic waste in a large recycling plant" width="960" height="720" loading="lazy">
+  <figcaption>Sorting plastics at a materials recovery facility.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Materials_recovery_facility_3.jpg">Michal Maňas</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7CFE5tD1CCI?rel=0" title="How does a Material Recovery Facility (MRF) work? (RecycleRightNC)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>How does a Material Recovery Facility (MRF) work?</strong> (RecycleRightNC; 2:51)</p>
@@ -132,6 +137,11 @@ Scientists and engineers are developing new ways to keep materials in use.
 - **Chemical recycling:** breaking plastics back down into the chemicals they were made from, so they can be made into new, high-quality plastic.
 - **Enzymes that eat plastic:** scientists have found and improved bacterial enzymes that can break down PET plastic.
 - **Battery recycling:** recovering lithium, cobalt and nickel from used batteries to make new ones.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Ewaste-pile.jpg/960px-Ewaste-pile.jpg" alt="A pile of old computers, monitors and a television" width="960" height="1280" loading="lazy">
+  <figcaption>E-waste contains valuable metals like gold and copper that can be recovered.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ewaste-pile.jpg">AvWijk</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## In context: farm fertiliser and algal blooms
 
@@ -157,6 +167,11 @@ On the Great Barrier Reef, nutrient runoff from farms in Queensland is linked to
 ??? extension "Extension: the circular economy"
 
     Most of our economy is **linear**: take resources, make products, use them, then throw them away. A **circular economy** designs waste out from the start. Products are made to last, to be repaired and to be taken apart so their materials can be recovered and used again. For example, some companies take back old phones, carpets or clothes and make them into new products. The aim is to keep materials in use for as long as possible, which reduces mining, energy use and pollution.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Lakeburrinjuck_oli_202141.jpg" alt="A satellite image of a winding lake with bright green water" width="800" height="533" loading="lazy">
+  <figcaption>A blue-green algal bloom across Lake Burrinjuck, NSW, in 2021, seen from space.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lakeburrinjuck_oli_202141.jpg">NASA Earth Observatory / Lauren Dauphin</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6LAT1gLMPu4?rel=0" title="What Is Eutrophication (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 

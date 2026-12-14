@@ -20,6 +20,11 @@ The **Big Bang theory** says the Universe started about **13.8 billion years ago
 
     **Actually:** The Big Bang wasn't an explosion **in** space. **Space itself** started expanding everywhere at once, and is still expanding today, carrying galaxies further apart.
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/960px-Hubble_ultra_deep_field.jpg" alt="A black sky crowded with thousands of small galaxies of different shapes and colours" width="960" height="960" loading="lazy">
+  <figcaption>The Hubble Ultra Deep Field. Almost every dot is a galaxy, some seen as they were over 13 billion years ago.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg">NASA and ESA</a>, Public domain, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Evidence for the Big Bang
 
 | Evidence | What scientists found | Why it supports the Big Bang |
@@ -72,6 +77,11 @@ A star's **colour** tells us its surface **temperature**. Hotter stars give off 
 | Orange | About 4000 °C | Arcturus |
 | Red | Coolest (about 3000 °C) | Betelgeuse, Proxima Centauri |
 
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Orion_Head_to_Toe.jpg/960px-Orion_Head_to_Toe.jpg" alt="A long-exposure photo of the Orion constellation with glowing red and blue nebulae" width="960" height="1480" loading="lazy">
+  <figcaption>The Orion constellation. Its red star Betelgeuse is cooler than its blue-white star Rigel.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Orion_Head_to_Toe.jpg">Rogelio Bernal Andreo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
+
 ### Spectra show what stars are made of
 
 When starlight is split into a **spectrum** (a rainbow) using a prism or a device called a spectroscope, it shows thin **dark lines**. Each element absorbs light of its own particular colours, so each element makes its own pattern of lines, like a **barcode** or **fingerprint**.
@@ -109,6 +119,11 @@ Different objects give off different types of radiation, so astronomers use diff
 ??? extension "Extension: Hubble's law"
 
     In 1929, Edwin Hubble (building on measurements by Vesto Slipher and Henrietta Leavitt) showed that the further away a galaxy is, the faster it is moving away from us. This is **Hubble's law**: speed = H₀ × distance, where H₀ is the **Hubble constant**. If you divide distance by speed, you get a time: roughly how long ago all the galaxies were together. This gives an age of the Universe of around 14 billion years, which matches other evidence. Scientists are still trying to measure H₀ more precisely, because different methods give slightly different values.
+
+<figure class="photo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/MWA_32T_Tile.jpg/960px-MWA_32T_Tile.jpg" alt="A grid of small spider-like metal antennas on red desert ground" width="960" height="721" loading="lazy">
+  <figcaption>One tile of the Murchison Widefield Array in WA, a radio telescope made of thousands of small antennas.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:MWA_32T_Tile.jpg">Natasha Hurley-Walker</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
+</figure>
 
 ## Key words
 
