@@ -86,6 +86,10 @@ Waves are also sorted by which way the particles vibrate compared with the direc
 
     **Actually:** Amplitude is measured from the **middle** (the rest position) to the top of a crest. Trough-to-crest is **double** the amplitude.
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html" title="Wave on a String (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Wave on a String</strong>. Try this: Change the frequency and amplitude. Measure the wavelength with the ruler. <a href="https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## The wave equation
 
 The speed, frequency and wavelength of a wave are linked:

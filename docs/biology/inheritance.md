@@ -160,6 +160,17 @@ A Punnett square for Ff × Ff shows that each child of these parents has a **1 i
 
 <p class="video-caption">🎥 <strong>Pedigrees</strong> (Amoeba Sisters; 9:38)</p>
 
+## Games: breed your own
+
+These free online games let you test what you've learned about genes, alleles and Punnett squares by breeding animals and predicting their offspring.
+
+- **[Pigeonetics](https://learn.genetics.utah.edu/content/pigeons/pigeonetics/)** (Learn.Genetics, University of Utah): solve breeding puzzles to work out how pigeon traits such as feather colour and pattern are inherited. No account needed.
+- **[Geniventure](https://geniventure.concord.org/#/home)** (Concord Consortium): breed dragons in a story-based game about genes, alleles, dominant and recessive traits. Plays in the browser without an account.
+- **[Dragonbred](https://dragonbred.com/)**: a dragon-breeding game with real dominant and recessive inheritance and the odds shown for every egg.
+
+!!! warning "Dragonbred needs an account"
+    Dragonbred asks you to sign up with an email address and password. Check with your teacher before you create an account. It also has an in-game market for trading dragons.
+
 ## Key words
 
 | Term | Meaning |

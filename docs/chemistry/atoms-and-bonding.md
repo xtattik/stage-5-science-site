@@ -49,6 +49,10 @@ Fill the shells from the inside out. We write the arrangement as numbers separat
 
 **Shortcut:** for groups 1, 2 and 13 to 18, the number of outer-shell electrons matches the group. Group 1 has 1, group 2 has 2, group 13 has 3, and so on up to group 17 with 7.
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html" title="Build an Atom (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Build an Atom</strong>. Try this: Add protons, neutrons and electrons. Can you build sodium with its electrons in the right shells? <a href="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## Why atoms bond: the noble gases
 
 The **noble gases** (group 18: helium, neon, argon) have **full outer shells**. They are very **stable**: they hardly ever react with anything.
@@ -136,6 +140,10 @@ Non-metal atoms **share** pairs of electrons. Each shared pair is one **covalent
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Raw_light_brown_diamond_crystal_cut_in_half_5.jpg" alt="A small rough light-brown diamond crystal" width="800" height="800" loading="lazy">
   <figcaption>A raw diamond: carbon atoms covalently bonded in a giant network, so it's extremely hard.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Raw_light_brown_diamond_crystal_cut_in_half_5.jpg">W.carter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_all.html" title="Build a Molecule (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Build a Molecule</strong>. Try this: Join atoms to make water, carbon dioxide and methane. <a href="https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ### Metallic bonding: metal + metal
 

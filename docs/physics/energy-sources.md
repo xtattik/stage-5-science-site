@@ -65,6 +65,10 @@ What spins the turbine depends on the source:
   <figcaption>A steam turbine rotor being built. High-pressure steam pushes on hundreds of blades to spin it.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dampfturbine_Laeufer01.jpg">Siemens Pressebild</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/generator/latest/generator_all.html" title="Generator (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Generator</strong>. Try this: Turn on the water to spin the turbine. How does the speed of the magnet change the brightness of the bulb? <a href="https://phet.colorado.edu/sims/html/generator/latest/generator_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ### Solar panels: no turbine
 
 **Solar panels** (photovoltaic or PV cells) are different. They have no moving parts. Sunlight hitting a special material (usually silicon) knocks electrons loose and pushes them around a circuit, turning **light energy directly into electrical energy**.

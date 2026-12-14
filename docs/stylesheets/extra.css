@@ -151,7 +151,14 @@
   font-size: 0.72rem;
   opacity: 0.8;
 }
-.md-typeset .video iframe {
+.md-typeset .sim {
+  position: relative;
+  aspect-ratio: 834 / 504;
+  width: 100%;
+  margin: 1em 0;
+}
+.md-typeset .video iframe,
+.md-typeset .sim iframe {
   position: absolute;
   inset: 0;
   width: 100%;

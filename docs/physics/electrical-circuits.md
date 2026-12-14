@@ -119,6 +119,10 @@ Two lamps are connected in parallel. One branch has a current of 0.3 A and the o
 
 <p class="video-caption">🎥 <strong>Series and Parallel Circuits</strong> (FuseSchool; 4:56)</p>
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html" title="Circuit Construction Kit: DC (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Circuit Construction Kit: DC</strong>. Try this: Build a series and a parallel circuit with two bulbs. Which bulbs are brighter? What happens when you remove one? <a href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## Ohm's law
 
 For many components, such as a resistor or a length of wire at a steady temperature, the current is **directly proportional** to the voltage: double the voltage and the current doubles. The link is **Ohm's law**:
@@ -155,6 +159,10 @@ The current through a lamp is 0.5 A when the voltage across it is 6 V. What is i
 - **Equation:** \(R = \dfrac{V}{I}\)
 - **Substitute:** \(R = \dfrac{6}{0.5}\)
 - **Solve:** **\(R = 12\ \Omega\)**
+
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_all.html" title="Ohm's Law (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Ohm's Law</strong>. Try this: Change the voltage and the resistance and watch what happens to the current. <a href="https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ### Investigating Ohm's law
 

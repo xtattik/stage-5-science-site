@@ -55,6 +55,10 @@ The natural greenhouse effect is **essential for life**.
 
 <p class="video-caption">🎥 <strong>What Is the Greenhouse Effect?</strong> (NASA Space Place; 2:30)</p>
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_all.html" title="The Greenhouse Effect (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: The Greenhouse Effect</strong>. Try this: Add greenhouse gases and watch what happens to the infrared light and the temperature. <a href="https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## The enhanced greenhouse effect
 
 Since the **Industrial Revolution** (from about 1750 to 1850), humans have added extra greenhouse gases to the atmosphere:

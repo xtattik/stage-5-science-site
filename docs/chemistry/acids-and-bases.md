@@ -52,6 +52,10 @@ A base that **dissolves in water** is called an **alkali**. Sodium hydroxide is 
 
 <p class="video-caption">🎥 <strong>What Is The pH Scale</strong> (FuseSchool; 3:11)</p>
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_all.html" title="pH Scale: Basics (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: pH Scale: Basics</strong>. Try this: Test everyday liquids. What happens to the pH when you add water? <a href="https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## Measuring pH
 
 | Method | How it works | Pros and cons |

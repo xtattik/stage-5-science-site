@@ -53,6 +53,10 @@ The colour of an object depends on which colours of light it **reflects** and wh
   <figcaption>A prism splits white light into all the colours that it's made of.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dispersion_of_White_Light_Through_a_Prism.jpg">Aligatorigiganti</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_all.html" title="Color Vision (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Color Vision</strong>. Try this: Mix red, green and blue light. What colours can you make? <a href="https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## Reflection
 
 When light reflects off a smooth, shiny surface such as a mirror, it follows the **law of reflection**:
@@ -116,6 +120,10 @@ Light travels at different speeds in different materials. It is fastest in a vac
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/BL2MtP7j-xk?rel=0" title="Wave Behaviour (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Wave Behaviour</strong> (FuseSchool; 4:15)</p>
+
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_all.html" title="Bending Light (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Bending Light</strong>. Try this: Shine the laser from air into water and glass. Which way does the ray bend? <a href="https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ## Scattering
 

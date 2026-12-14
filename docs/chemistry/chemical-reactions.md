@@ -95,6 +95,10 @@ Balance: Mg + O₂ → MgO
 ??? success "Answer"
     Oxygen: 2 on the left, 1 on the right, so put 2 in front of MgO. Then magnesium: 1 on the left, 2 on the right, so put 2 in front of Mg. **2Mg(s) + O₂(g) → 2MgO(s)**
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_all.html" title="Balancing Chemical Equations (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Balancing Chemical Equations</strong>. Try this: Balance each equation by changing the numbers in front of the formulas, then try the game. <a href="https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## Types of reactions
 
 | Type | Pattern | Example |

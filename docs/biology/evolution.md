@@ -28,6 +28,10 @@ Natural selection always follows the same steps. Learn them in order: **V-O-C-S-
   <figcaption>Natural selection in four steps: brown beetles are better camouflaged, so they become more common.</figcaption>
 </figure>
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html" title="Natural Selection (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Natural Selection</strong>. Try this: Add a mutation (brown fur) and a selection agent (wolves). Watch the population change over generations. <a href="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ### Australian examples
 
 - **Rabbits and myxomatosis.** In 1950, the myxoma virus was released in Australia to control rabbits. At first it killed more than 99% of infected rabbits. A few rabbits had genes that helped them survive. They bred, and within a few decades many rabbits were resistant.

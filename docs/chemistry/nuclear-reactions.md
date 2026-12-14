@@ -33,6 +33,10 @@ A nucleus is **unstable** if it has:
 
 An unstable nucleus gives out **radiation** to become more stable. A radioactive isotope is called a **radioisotope**.
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/build-a-nucleus/latest/build-a-nucleus_all.html" title="Build a Nucleus (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Build a Nucleus</strong>. Try this: Add protons and neutrons. Which combinations are stable and which decay? <a href="https://phet.colorado.edu/sims/html/build-a-nucleus/latest/build-a-nucleus_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## Three types of radiation
 
 | | Alpha (α) | Beta (β) | Gamma (γ) |
@@ -80,6 +84,12 @@ The nucleus loses 2 protons and 2 neutrons, so:
 3. Atomic number 90 is thorium (check the periodic table).
 4. **²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He**
 5. **Check:** top: 238 = 234 + 4 ✓. Bottom: 92 = 90 + 2 ✓.
+
+??? extension "Extension: Alpha Decay simulation"
+
+    <div class="sim"><iframe src="https://phet.colorado.edu/sims/html/alpha-decay/latest/alpha-decay_all.html" title="Alpha Decay (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+    <p class="video-caption">🧪 <strong>Simulation: Alpha Decay</strong>. Try this: Watch nuclei decay one at a time, then with a big sample. Can you predict when one will decay? <a href="https://phet.colorado.edu/sims/html/alpha-decay/latest/alpha-decay_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ### Beta decay
 

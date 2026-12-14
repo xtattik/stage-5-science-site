@@ -82,6 +82,10 @@ A star's **colour** tells us its surface **temperature**. Hotter stars give off 
   <figcaption>The Orion constellation. Its red star Betelgeuse is cooler than its blue-white star Rigel.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Orion_Head_to_Toe.jpg">Rogelio Bernal Andreo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/blackbody-spectrum/latest/blackbody-spectrum_all.html" title="Blackbody Spectrum (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🧪 <strong>Simulation: Blackbody Spectrum</strong>. Try this: Change the temperature of a star. How do its colour and brightness change? <a href="https://phet.colorado.edu/sims/html/blackbody-spectrum/latest/blackbody-spectrum_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ### Spectra show what stars are made of
 
 When starlight is split into a **spectrum** (a rainbow) using a prism or a device called a spectroscope, it shows thin **dark lines**. Each element absorbs light of its own particular colours, so each element makes its own pattern of lines, like a **barcode** or **fingerprint**.

@@ -94,6 +94,12 @@ DNA has three main jobs, and its structure suits each one.
 | **Copy itself** | Before a cell divides, the two strands "unzip". Each strand is used as a template to build a new partner, because A only fits T and G only fits C. This makes two identical copies. |
 | **Stay stable** | The bases are tucked **inside** the helix, protected by the strong backbone on the outside, so the code isn't easily damaged. |
 
+??? extension "Extension: Gene Expression Essentials simulation"
+
+    <div class="sim"><iframe src="https://phet.colorado.edu/sims/html/gene-expression-essentials/latest/gene-expression-essentials_all.html" title="Gene Expression Essentials (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+
+    <p class="video-caption">🧪 <strong>Simulation: Gene Expression Essentials</strong>. Try this: See how a cell reads a gene to make a protein. <a href="https://phet.colorado.edu/sims/html/gene-expression-essentials/latest/gene-expression-essentials_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
 ## Who discovered the double helix?
 
 The structure of DNA was worked out in the early 1950s by several scientists, each adding a piece of the puzzle.
