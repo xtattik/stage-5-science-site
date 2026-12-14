@@ -83,7 +83,7 @@ There have also been **mass extinctions**, when most species died out quickly, s
 Aboriginal Peoples have lived in Australia for more than 65 000 years, so they lived alongside megafauna. Rock art records animals and plants that have since changed or disappeared:
 
 - Rock paintings in **Arnhem Land** show **thylacines** (Tasmanian tigers), which died out on the mainland thousands of years ago.
-- A painting at **Nawarla Gabarnmang**, in Arnhem Land, shows a large bird that some researchers think is *Genyornis*. If so, it could be among the oldest artworks in the world. Scientists still debate this.
+- A painting at **Nawarla Gabarnmang**, in Arnhem Land, shows a large flightless bird that some researchers think is *Genyornis*. If so, the painting would have to be around 40 000 years old or more, making it one of the oldest artworks in the world. **The age of the painting is still debated**: it hasn't been dated directly, and some scientists think the bird could be an emu painted much more recently.
 - Some rock art in the **Kimberley** may show megafauna such as the marsupial lion, though this is also debated.
 
 These artworks are **evidence**, recorded by people who saw the animals, that fits with what fossils tell us. They belong to the communities whose Country they are on, and their meanings may be culturally sensitive. When studying them, use sources that the Traditional Owners have approved.

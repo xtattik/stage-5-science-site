@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 290" width="1040" height="290" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">From rock to product: aluminium</title>
+  <desc id="d">Four steps from left to right. 1: bauxite ore is mined in an open-cut mine. 2: at a refinery, the bauxite is treated to get white alumina powder, aluminium oxide. 3: at a smelter, a huge electric current splits the alumina to make molten aluminium. 4: the aluminium is made into products such as cans, foil and car parts.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1040" height="290" rx="16" fill="#fafafa"/>
+  <text x="520" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >From rock to product: aluminium</text>
+  <path d="M40,120 L80,120 L100,150 L180,150 L200,120 L240,120 L240,200 L40,200 Z" fill="#a1887f" stroke="#263238" stroke-width="3"/>
+  <path d="M100,150 L120,175 L160,175 L180,150" fill="#d84315" stroke="#263238" stroke-width="2"/>
+  <text x="140" y="240" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >1. Mine bauxite</text>
+  <text x="140" y="260" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >open-cut mine</text>
+  <line x1="250" y1="160" x2="295" y2="160" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <rect x="305" y="110" width="170" height="100" rx="10" fill="#eceff1" stroke="#263238" stroke-width="3"/>
+  <ellipse cx="390" cy="175" rx="55" ry="18" fill="#ffffff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="390" y="145" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >refinery</text>
+  <text x="390" y="240" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >2. Refine to alumina</text>
+  <text x="390" y="260" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >white powder, Al₂O₃</text>
+  <line x1="485" y1="160" x2="530" y2="160" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <rect x="540" y="110" width="170" height="100" rx="10" fill="#fff3e0" stroke="#ef6c00" stroke-width="3"/>
+  <text x="625" y="145" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >smelter</text>
+  <path d="M610,155 l-12,22 h14 l-10,22 l26,-30 h-14 l10,-14 z" fill="#fdd835" stroke="#263238" stroke-width="1.5"/>
+  <text x="625" y="240" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >3. Smelt with electricity</text>
+  <text x="625" y="260" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >molten aluminium</text>
+  <line x1="720" y1="160" x2="765" y2="160" stroke="#263238" stroke-width="3" marker-end="url(#ah)"/>
+  <rect x="790" y="120" width="44" height="76" rx="8" fill="#cfd8dc" stroke="#263238" stroke-width="3"/>
+  <rect x="850" y="140" width="90" height="56" fill="#e0e0e0" stroke="#263238" stroke-width="3"/>
+  <text x="865" y="240" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >4. Make products</text>
+  <text x="865" y="260" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >cans, foil, car parts</text>
+
+</svg>

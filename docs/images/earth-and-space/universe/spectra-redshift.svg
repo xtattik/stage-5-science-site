@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Reading star spectra</title>
+  <desc id="d">Three spectra from violet on the left to red on the right, each with four dark lines. Top: hydrogen measured in a lab. Middle: a nearby star with lines in the same places, so it contains hydrogen. Bottom: a distant galaxy with the same pattern of lines shifted towards the red end, showing it is moving away.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Reading star spectra</text>
+  <defs><linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#6a1b9a"/><stop offset="0.2" stop-color="#1e88e5"/><stop offset="0.4" stop-color="#43a047"/><stop offset="0.6" stop-color="#fdd835"/><stop offset="0.8" stop-color="#fb8c00"/><stop offset="1" stop-color="#d32f2f"/></linearGradient></defs>
+  <rect x="230" y="80" width="700" height="50" fill="url(#rb)"/>
+  <rect x="353" y="80" width="6" height="50" fill="#111"/>
+  <rect x="458" y="80" width="6" height="50" fill="#111"/>
+  <rect x="591" y="80" width="6" height="50" fill="#111"/>
+  <rect x="724" y="80" width="6" height="50" fill="#111"/>
+  <text x="215" y="102" font-size="16" fill="#263238" text-anchor="end" font-weight="700" >hydrogen</text>
+  <text x="215" y="122" font-size="13" fill="#546e7a" text-anchor="end" font-weight="400" >measured in a lab</text>
+  <rect x="230" y="175" width="700" height="50" fill="url(#rb)"/>
+  <rect x="353" y="175" width="6" height="50" fill="#111"/>
+  <rect x="458" y="175" width="6" height="50" fill="#111"/>
+  <rect x="591" y="175" width="6" height="50" fill="#111"/>
+  <rect x="724" y="175" width="6" height="50" fill="#111"/>
+  <text x="215" y="197" font-size="16" fill="#263238" text-anchor="end" font-weight="700" >nearby star</text>
+  <text x="215" y="217" font-size="13" fill="#546e7a" text-anchor="end" font-weight="400" >same lines: has hydrogen</text>
+  <rect x="230" y="270" width="700" height="50" fill="url(#rb)"/>
+  <rect x="437" y="270" width="6" height="50" fill="#111"/>
+  <rect x="542" y="270" width="6" height="50" fill="#111"/>
+  <rect x="675" y="270" width="6" height="50" fill="#111"/>
+  <rect x="808" y="270" width="6" height="50" fill="#111"/>
+  <text x="215" y="292" font-size="16" fill="#263238" text-anchor="end" font-weight="700" >distant galaxy</text>
+  <text x="215" y="312" font-size="13" fill="#546e7a" text-anchor="end" font-weight="400" >lines shifted to red</text>
+  <line x1="356" y1="135" x2="356" y2="270" stroke="#90a4ae" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="461" y1="135" x2="461" y2="270" stroke="#90a4ae" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="594" y1="135" x2="594" y2="270" stroke="#90a4ae" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="727" y1="135" x2="727" y2="270" stroke="#90a4ae" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="469.0" y1="345" x2="541.0" y2="345" stroke="#c62828" stroke-width="3" marker-end="url(#ahg)"/>
+  <text x="559.0" y="350" font-size="14" fill="#c62828" text-anchor="start" font-weight="700" >redshift: moving away</text>
+  <text x="230" y="380" font-size="13" fill="#546e7a" text-anchor="start" font-weight="400" >blue (short wavelength)</text>
+  <text x="930" y="380" font-size="13" fill="#546e7a" text-anchor="end" font-weight="400" >red (long wavelength)</text>
+
+</svg>

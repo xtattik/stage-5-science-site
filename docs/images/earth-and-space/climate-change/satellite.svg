@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Measuring Earth from space</title>
+  <desc id="d">A satellite in orbit above Earth sends a radar pulse down to the ocean surface and times how long it takes to bounce back, to measure the height of the sea. A list shows satellites also measure sea surface temperature, sea ice and glaciers, carbon dioxide and methane, vegetation and fires, and clouds and rainfall.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="440" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Measuring Earth from space</text>
+  <path d="M0,420 Q500,250 1000,420 L1000,440 L0,440 Z" fill="#1e88e5"/>
+  <path d="M0,420 Q500,250 1000,420" fill="none" stroke="#0d47a1" stroke-width="3"/>
+  <path d="M260,260 Q500,-20 740,260" fill="none" stroke="#90a4ae" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="750" y="255" font-size="14" fill="#546e7a" text-anchor="start" font-weight="400" >orbit</text>
+  <rect x="480" y="105" width="40" height="30" fill="#cfd8dc" stroke="#263238" stroke-width="2"/>
+  <rect x="410" y="112" width="62" height="16" fill="#1565c0" stroke="#263238" stroke-width="2"/><rect x="528" y="112" width="62" height="16" fill="#1565c0" stroke="#263238" stroke-width="2"/>
+  <text x="500" y="95" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >satellite</text>
+  <line x1="492" y1="138" x2="492" y2="325" stroke="#c62828" stroke-width="3" marker-end="url(#ahg)"/>
+  <line x1="508" y1="330" x2="508" y2="142" stroke="#c62828" stroke-width="3" marker-end="url(#ahg)"/>
+  <text x="520" y="240" font-size="14" fill="#c62828" text-anchor="start" font-weight="700" >radar pulse down and back:</text>
+  <text x="520" y="258" font-size="14" fill="#c62828" text-anchor="start" font-weight="400" >time taken gives sea height</text>
+  <text x="40" y="90" font-size="15" fill="#2d6a4f" text-anchor="start" font-weight="700" >Satellites also measure:</text>
+  <text x="50" y="115" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >• sea surface temperature</text>
+  <text x="50" y="137" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >• sea ice and glaciers</text>
+  <text x="50" y="159" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >• carbon dioxide and methane</text>
+  <text x="50" y="181" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >• vegetation and fires</text>
+  <text x="50" y="203" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >• clouds and rainfall</text>
+
+</svg>

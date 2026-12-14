@@ -85,7 +85,7 @@ The site is organised by branch, not by focus area, so each point is mapped to t
 | [Climate and the greenhouse effect](../docs/earth-and-space/climate-and-greenhouse-effect.md) | To write | ENV-03, ENV-04, ENV-05, ENV-06, ENV-07, ENV-08 |
 | [Climate change and its impacts](../docs/earth-and-space/climate-change.md) | To write | ENV-09, ENV-10, ENV-11, ENV-12 |
 | [Sustainability, pollution and recycling](../docs/earth-and-space/sustainability.md) | To write | ENV-01, ENV-02, ENV-13, ENV-14, ENV-15, ENV-16, ENV-17, ENV-18 |
-| [The Universe and stars](../docs/earth-and-space/universe.md) | To write | RXN-12, WAM-17 |
+| [The Universe and stars](../docs/earth-and-space/universe.md) | Written | RXN-12, WAM-17 |
 
 ## Content points by focus area
 
