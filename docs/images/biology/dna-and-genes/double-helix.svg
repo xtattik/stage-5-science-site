@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480" width="940" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The structure of DNA</title>
+  <desc id="d">On the left, DNA drawn untwisted as a ladder. The two sides are the sugar and phosphate backbone. The rungs are base pairs: A with T and G with C. On the right, the same ladder twisted into a double helix. A key shows A pairs with T and G pairs with C.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="940" height="480" rx="16" fill="#fafafa"/>
+  <text x="450" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >The structure of DNA</text>
+  <line x1="120" y1="70" x2="120" y2="380" stroke="#263238" stroke-width="7"/>
+  <line x1="280" y1="70" x2="280" y2="380" stroke="#263238" stroke-width="7"/>
+  <rect x="124" y="81" width="74" height="18" fill="#e53935"/>
+  <rect x="202" y="81" width="74" height="18" fill="#fbc02d"/>
+  <text x="161" y="96" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+  <text x="239" y="96" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >T</text>
+  <rect x="124" y="111" width="74" height="18" fill="#fbc02d"/>
+  <rect x="202" y="111" width="74" height="18" fill="#e53935"/>
+  <text x="161" y="126" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >T</text>
+  <text x="239" y="126" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+  <rect x="124" y="141" width="74" height="18" fill="#1e88e5"/>
+  <rect x="202" y="141" width="74" height="18" fill="#43a047"/>
+  <text x="161" y="156" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >G</text>
+  <text x="239" y="156" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >C</text>
+  <rect x="124" y="171" width="74" height="18" fill="#43a047"/>
+  <rect x="202" y="171" width="74" height="18" fill="#1e88e5"/>
+  <text x="161" y="186" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >C</text>
+  <text x="239" y="186" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >G</text>
+  <rect x="124" y="201" width="74" height="18" fill="#1e88e5"/>
+  <rect x="202" y="201" width="74" height="18" fill="#43a047"/>
+  <text x="161" y="216" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >G</text>
+  <text x="239" y="216" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >C</text>
+  <rect x="124" y="231" width="74" height="18" fill="#fbc02d"/>
+  <rect x="202" y="231" width="74" height="18" fill="#e53935"/>
+  <text x="161" y="246" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >T</text>
+  <text x="239" y="246" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+  <rect x="124" y="261" width="74" height="18" fill="#e53935"/>
+  <rect x="202" y="261" width="74" height="18" fill="#fbc02d"/>
+  <text x="161" y="276" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+  <text x="239" y="276" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >T</text>
+  <rect x="124" y="291" width="74" height="18" fill="#43a047"/>
+  <rect x="202" y="291" width="74" height="18" fill="#1e88e5"/>
+  <text x="161" y="306" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >C</text>
+  <text x="239" y="306" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >G</text>
+  <rect x="124" y="321" width="74" height="18" fill="#e53935"/>
+  <rect x="202" y="321" width="74" height="18" fill="#fbc02d"/>
+  <text x="161" y="336" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+  <text x="239" y="336" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >T</text>
+  <rect x="124" y="351" width="74" height="18" fill="#fbc02d"/>
+  <rect x="202" y="351" width="74" height="18" fill="#e53935"/>
+  <text x="161" y="366" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >T</text>
+  <text x="239" y="366" font-size="15" fill="#fff" text-anchor="middle" font-weight="700" >A</text>
+  <text x="200" y="420" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Untwisted: a ladder</text>
+  <text x="105" y="120" font-size="15" fill="#263238" text-anchor="end" font-weight="700" >backbone</text>
+  <text x="105" y="138" font-size="14" fill="#546e7a" text-anchor="end" font-weight="400" >(sugar +</text>
+  <text x="105" y="154" font-size="14" fill="#546e7a" text-anchor="end" font-weight="400" >phosphate)</text>
+  <line x1="108" y1="165" x2="116" y2="190" stroke="#263238" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="295" y="255" font-size="15" fill="#263238" text-anchor="start" font-weight="700" >base pair</text>
+  <line x1="292" y1="250" x2="270" y2="242" stroke="#263238" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="643.4" y1="83.9" x2="620" y2="83.9" stroke="#e53935" stroke-width="7"/>
+  <line x1="620" y1="83.9" x2="596.6" y2="83.9" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="683.2" y1="101.7" x2="620" y2="101.7" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="620" y1="101.7" x2="556.8" y2="101.7" stroke="#e53935" stroke-width="7"/>
+  <line x1="703.7" y1="119.4" x2="620" y2="119.4" stroke="#1e88e5" stroke-width="7"/>
+  <line x1="620" y1="119.4" x2="536.3" y2="119.4" stroke="#43a047" stroke-width="7"/>
+  <line x1="698.8" y1="137.2" x2="620" y2="137.2" stroke="#43a047" stroke-width="7"/>
+  <line x1="620" y1="137.2" x2="541.2" y2="137.2" stroke="#1e88e5" stroke-width="7"/>
+  <line x1="670.0" y1="155.0" x2="620" y2="155.0" stroke="#1e88e5" stroke-width="7"/>
+  <line x1="620" y1="155.0" x2="570.0" y2="155.0" stroke="#43a047" stroke-width="7"/>
+  <line x1="625.9" y1="172.8" x2="620" y2="172.8" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="620" y1="172.8" x2="614.1" y2="172.8" stroke="#e53935" stroke-width="7"/>
+  <line x1="580.1" y1="190.6" x2="620" y2="190.6" stroke="#e53935" stroke-width="7"/>
+  <line x1="620" y1="190.6" x2="659.9" y2="190.6" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="546.4" y1="208.3" x2="620" y2="208.3" stroke="#43a047" stroke-width="7"/>
+  <line x1="620" y1="208.3" x2="693.6" y2="208.3" stroke="#1e88e5" stroke-width="7"/>
+  <line x1="535.1" y1="226.1" x2="620" y2="226.1" stroke="#e53935" stroke-width="7"/>
+  <line x1="620" y1="226.1" x2="704.9" y2="226.1" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="549.5" y1="243.9" x2="620" y2="243.9" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="620" y1="243.9" x2="690.5" y2="243.9" stroke="#e53935" stroke-width="7"/>
+  <line x1="585.4" y1="261.7" x2="620" y2="261.7" stroke="#e53935" stroke-width="7"/>
+  <line x1="620" y1="261.7" x2="654.6" y2="261.7" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="631.8" y1="279.4" x2="620" y2="279.4" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="620" y1="279.4" x2="608.2" y2="279.4" stroke="#e53935" stroke-width="7"/>
+  <line x1="674.6" y1="297.2" x2="620" y2="297.2" stroke="#1e88e5" stroke-width="7"/>
+  <line x1="620" y1="297.2" x2="565.4" y2="297.2" stroke="#43a047" stroke-width="7"/>
+  <line x1="700.8" y1="315.0" x2="620" y2="315.0" stroke="#43a047" stroke-width="7"/>
+  <line x1="620" y1="315.0" x2="539.2" y2="315.0" stroke="#1e88e5" stroke-width="7"/>
+  <line x1="702.5" y1="332.8" x2="620" y2="332.8" stroke="#1e88e5" stroke-width="7"/>
+  <line x1="620" y1="332.8" x2="537.5" y2="332.8" stroke="#43a047" stroke-width="7"/>
+  <line x1="679.0" y1="350.6" x2="620" y2="350.6" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="620" y1="350.6" x2="561.0" y2="350.6" stroke="#e53935" stroke-width="7"/>
+  <line x1="637.7" y1="368.3" x2="620" y2="368.3" stroke="#e53935" stroke-width="7"/>
+  <line x1="620" y1="368.3" x2="602.3" y2="368.3" stroke="#fbc02d" stroke-width="7"/>
+  <line x1="590.9" y1="386.1" x2="620" y2="386.1" stroke="#43a047" stroke-width="7"/>
+  <line x1="620" y1="386.1" x2="649.1" y2="386.1" stroke="#1e88e5" stroke-width="7"/>
+  <polyline points="620.0,75.0 615.7,76.6 611.5,78.2 607.2,79.8 603.0,81.4 598.9,83.0 594.8,84.6 590.7,86.2 586.7,87.8 582.8,89.4 579.1,91.0 575.4,92.6 571.8,94.2 568.3,95.8 565.0,97.4 561.8,99.0 558.8,100.6 555.9,102.2 553.2,103.8 550.6,105.4 548.2,107.0 546.0,108.6 544.0,110.2 542.2,111.8 540.6,113.4 539.2,115.0 537.9,116.6 536.9,118.2 536.1,119.8 535.5,121.4 535.2,123.0 535.0,124.6 535.1,126.2 535.3,127.8 535.8,129.4 536.5,131.0 537.4,132.6 538.5,134.2 539.8,135.8 541.4,137.4 543.1,139.0 545.0,140.6 547.1,142.2 549.4,143.8 551.9,145.4 554.5,147.0 557.3,148.6 560.3,150.2 563.4,151.8 566.6,153.4 570.0,155.0 573.6,156.6 577.2,158.2 580.9,159.8 584.8,161.4 588.7,163.0 592.7,164.6 596.8,166.2 600.9,167.8 605.1,169.4 609.3,171.0 613.6,172.6 617.9,174.2 622.1,175.8 626.4,177.4 630.7,179.0 634.9,180.6 639.1,182.2 643.2,183.8 647.3,185.4 651.3,187.0 655.2,188.6 659.1,190.2 662.8,191.8 666.4,193.4 670.0,195.0 673.4,196.6 676.6,198.2 679.7,199.8 682.7,201.4 685.5,203.0 688.1,204.6 690.6,206.2 692.9,207.8 695.0,209.4 696.9,211.0 698.6,212.6 700.2,214.2 701.5,215.8 702.6,217.4 703.5,219.0 704.2,220.6 704.7,222.2 704.9,223.8 705.0,225.4 704.8,227.0 704.5,228.6 703.9,230.2 703.1,231.8 702.1,233.4 700.8,235.0 699.4,236.6 697.8,238.2 696.0,239.8 694.0,241.4 691.8,243.0 689.4,244.6 686.8,246.2 684.1,247.8 681.2,249.4 678.2,251.0 675.0,252.6 671.7,254.2 668.2,255.8 664.6,257.4 660.9,259.0 657.2,260.6 653.3,262.2 649.3,263.8 645.2,265.4 641.1,267.0 637.0,268.6 632.8,270.2 628.5,271.8 624.3,273.4 620.0,275.0 615.7,276.6 611.5,278.2 607.2,279.8 603.0,281.4 598.9,283.0 594.8,284.6 590.7,286.2 586.7,287.8 582.8,289.4 579.1,291.0 575.4,292.6 571.8,294.2 568.3,295.8 565.0,297.4 561.8,299.0 558.8,300.6 555.9,302.2 553.2,303.8 550.6,305.4 548.2,307.0 546.0,308.6 544.0,310.2 542.2,311.8 540.6,313.4 539.2,315.0 537.9,316.6 536.9,318.2 536.1,319.8 535.5,321.4 535.2,323.0 535.0,324.6 535.1,326.2 535.3,327.8 535.8,329.4 536.5,331.0 537.4,332.6 538.5,334.2 539.8,335.8 541.4,337.4 543.1,339.0 545.0,340.6 547.1,342.2 549.4,343.8 551.9,345.4 554.5,347.0 557.3,348.6 560.3,350.2 563.4,351.8 566.6,353.4 570.0,355.0 573.6,356.6 577.2,358.2 580.9,359.8 584.8,361.4 588.7,363.0 592.7,364.6 596.8,366.2 600.9,367.8 605.1,369.4 609.3,371.0 613.6,372.6 617.9,374.2 622.1,375.8 626.4,377.4 630.7,379.0 634.9,380.6 639.1,382.2 643.2,383.8 647.3,385.4 651.3,387.0 655.2,388.6 659.1,390.2 662.8,391.8 666.4,393.4 670.0,395.0" fill="none" stroke="#546e7a" stroke-width="7"/>
+  <polyline points="620.0,75.0 624.3,76.6 628.5,78.2 632.8,79.8 637.0,81.4 641.1,83.0 645.2,84.6 649.3,86.2 653.3,87.8 657.2,89.4 660.9,91.0 664.6,92.6 668.2,94.2 671.7,95.8 675.0,97.4 678.2,99.0 681.2,100.6 684.1,102.2 686.8,103.8 689.4,105.4 691.8,107.0 694.0,108.6 696.0,110.2 697.8,111.8 699.4,113.4 700.8,115.0 702.1,116.6 703.1,118.2 703.9,119.8 704.5,121.4 704.8,123.0 705.0,124.6 704.9,126.2 704.7,127.8 704.2,129.4 703.5,131.0 702.6,132.6 701.5,134.2 700.2,135.8 698.6,137.4 696.9,139.0 695.0,140.6 692.9,142.2 690.6,143.8 688.1,145.4 685.5,147.0 682.7,148.6 679.7,150.2 676.6,151.8 673.4,153.4 670.0,155.0 666.4,156.6 662.8,158.2 659.1,159.8 655.2,161.4 651.3,163.0 647.3,164.6 643.2,166.2 639.1,167.8 634.9,169.4 630.7,171.0 626.4,172.6 622.1,174.2 617.9,175.8 613.6,177.4 609.3,179.0 605.1,180.6 600.9,182.2 596.8,183.8 592.7,185.4 588.7,187.0 584.8,188.6 580.9,190.2 577.2,191.8 573.6,193.4 570.0,195.0 566.6,196.6 563.4,198.2 560.3,199.8 557.3,201.4 554.5,203.0 551.9,204.6 549.4,206.2 547.1,207.8 545.0,209.4 543.1,211.0 541.4,212.6 539.8,214.2 538.5,215.8 537.4,217.4 536.5,219.0 535.8,220.6 535.3,222.2 535.1,223.8 535.0,225.4 535.2,227.0 535.5,228.6 536.1,230.2 536.9,231.8 537.9,233.4 539.2,235.0 540.6,236.6 542.2,238.2 544.0,239.8 546.0,241.4 548.2,243.0 550.6,244.6 553.2,246.2 555.9,247.8 558.8,249.4 561.8,251.0 565.0,252.6 568.3,254.2 571.8,255.8 575.4,257.4 579.1,259.0 582.8,260.6 586.7,262.2 590.7,263.8 594.8,265.4 598.9,267.0 603.0,268.6 607.2,270.2 611.5,271.8 615.7,273.4 620.0,275.0 624.3,276.6 628.5,278.2 632.8,279.8 637.0,281.4 641.1,283.0 645.2,284.6 649.3,286.2 653.3,287.8 657.2,289.4 660.9,291.0 664.6,292.6 668.2,294.2 671.7,295.8 675.0,297.4 678.2,299.0 681.2,300.6 684.1,302.2 686.8,303.8 689.4,305.4 691.8,307.0 694.0,308.6 696.0,310.2 697.8,311.8 699.4,313.4 700.8,315.0 702.1,316.6 703.1,318.2 703.9,319.8 704.5,321.4 704.8,323.0 705.0,324.6 704.9,326.2 704.7,327.8 704.2,329.4 703.5,331.0 702.6,332.6 701.5,334.2 700.2,335.8 698.6,337.4 696.9,339.0 695.0,340.6 692.9,342.2 690.6,343.8 688.1,345.4 685.5,347.0 682.7,348.6 679.7,350.2 676.6,351.8 673.4,353.4 670.0,355.0 666.4,356.6 662.8,358.2 659.1,359.8 655.2,361.4 651.3,363.0 647.3,364.6 643.2,366.2 639.1,367.8 634.9,369.4 630.7,371.0 626.4,372.6 622.1,374.2 617.9,375.8 613.6,377.4 609.3,379.0 605.1,380.6 600.9,382.2 596.8,383.8 592.7,385.4 588.7,387.0 584.8,388.6 580.9,390.2 577.2,391.8 573.6,393.4 570.0,395.0" fill="none" stroke="#263238" stroke-width="7"/>
+  <text x="620" y="440" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Twisted: a double helix</text>
+  <line x1="370" y1="235" x2="500" y2="235" stroke="#2d6a4f" stroke-width="4" marker-end="url(#ahgr)"/>
+  <text x="435" y="222" font-size="15" fill="#2d6a4f" text-anchor="middle" font-weight="700" >twist</text>
+  <rect x="760" y="130" width="30" height="20" fill="#e53935"/><rect x="794" y="130" width="30" height="20" fill="#fbc02d"/>
+  <text x="835" y="146" font-size="15" fill="#263238" text-anchor="start" font-weight="700" >A pairs with T</text>
+  <rect x="760" y="180" width="30" height="20" fill="#1e88e5"/><rect x="794" y="180" width="30" height="20" fill="#43a047"/>
+  <text x="835" y="196" font-size="15" fill="#263238" text-anchor="start" font-weight="700" >G pairs with C</text>
+
+</svg>

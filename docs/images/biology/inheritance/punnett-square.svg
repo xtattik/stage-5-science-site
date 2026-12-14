@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Punnett square for Pp crossed with Pp</title>
+  <desc id="d">A two by two Punnett square. Parent 1, Pp, is across the top and parent 2, Pp, is down the side. The four boxes are PP, Pp, Pp and pp. The three boxes with a capital P are shaded purple and labelled purple. The pp box is white and labelled white.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="660" height="400" rx="16" fill="#fafafa"/>
+  <text x="330" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Punnett square: Pp × Pp</text>
+  <text x="340" y="72" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Parent 1 (Pp)</text>
+  <text x="145" y="250" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >Parent 2</text>
+  <text x="145" y="270" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >(Pp)</text>
+  <text x="280.0" y="115" font-size="26" fill="#1565c0" text-anchor="middle" font-weight="700" >P</text>
+  <text x="198" y="199.0" font-size="26" fill="#c62828" text-anchor="middle" font-weight="700" >P</text>
+  <text x="400.0" y="115" font-size="26" fill="#1565c0" text-anchor="middle" font-weight="700" >p</text>
+  <text x="198" y="319.0" font-size="26" fill="#c62828" text-anchor="middle" font-weight="700" >p</text>
+  <rect x="220" y="130" width="120" height="120" rx="0" fill="#d1c4e9" stroke="#263238" stroke-width="3"/>
+  <text x="280.0" y="188.0" font-size="28" fill="#263238" text-anchor="middle" font-weight="700" >PP</text>
+  <text x="280.0" y="214.0" font-size="15" fill="#7e57c2" text-anchor="middle" font-weight="400" >purple</text>
+  <rect x="340" y="130" width="120" height="120" rx="0" fill="#d1c4e9" stroke="#263238" stroke-width="3"/>
+  <text x="400.0" y="188.0" font-size="28" fill="#263238" text-anchor="middle" font-weight="700" >Pp</text>
+  <text x="400.0" y="214.0" font-size="15" fill="#7e57c2" text-anchor="middle" font-weight="400" >purple</text>
+  <rect x="220" y="250" width="120" height="120" rx="0" fill="#d1c4e9" stroke="#263238" stroke-width="3"/>
+  <text x="280.0" y="308.0" font-size="28" fill="#263238" text-anchor="middle" font-weight="700" >Pp</text>
+  <text x="280.0" y="334.0" font-size="15" fill="#7e57c2" text-anchor="middle" font-weight="400" >purple</text>
+  <rect x="340" y="250" width="120" height="120" rx="0" fill="#ffffff" stroke="#263238" stroke-width="3"/>
+  <text x="400.0" y="308.0" font-size="28" fill="#263238" text-anchor="middle" font-weight="700" >pp</text>
+  <text x="400.0" y="334.0" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >white</text>
+
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 370" width="1000" height="370" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Life over geological time</title>
+  <desc id="d">Two timelines. The top line runs from 4.6 billion years ago, when Earth formed, to today. The first simple cells appear about 3.5 billion years ago and the first complex cells about 2 billion years ago. Only the last short section, the last 600 million years, is shaded green. The bottom line zooms in on that section: many-celled animals about 600 million years ago, fish and land plants about 450 million, dinosaurs appear about 230 million, dinosaurs die out 66 million years ago, and modern humans appear about 300 thousand years ago.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="370" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Life over geological time</text>
+  <line x1="90" y1="120" x2="910" y2="120" stroke="#263238" stroke-width="6"/>
+  <rect x="803" y="111" width="107" height="18" fill="#2d6a4f"/>
+  <circle cx="90" cy="120" r="7" fill="#c62828"/>
+  <text x="90.0" y="80" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >Earth forms</text>
+  <text x="90.0" y="98" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >4.6 billion years ago</text>
+  <circle cx="286" cy="120" r="7" fill="#c62828"/>
+  <text x="286.0869565217391" y="152" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >first simple cells</text>
+  <text x="286.0869565217391" y="170" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >3.5 billion</text>
+  <circle cx="553" cy="120" r="7" fill="#c62828"/>
+  <text x="553.4782608695652" y="80" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >first complex cells</text>
+  <text x="553.4782608695652" y="98" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >2 billion</text>
+  <text x="910" y="98" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >today</text>
+  <line x1="803" y1="130" x2="90" y2="280" stroke="#2d6a4f" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="910" y1="130" x2="910" y2="280" stroke="#2d6a4f" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="895" y="178" font-size="15" fill="#2d6a4f" text-anchor="end" font-weight="700" >Zoom in on the green part:</text>
+  <text x="895" y="198" font-size="15" fill="#2d6a4f" text-anchor="end" font-weight="700" >the last 600 million years</text>
+  <line x1="90" y1="290" x2="910" y2="290" stroke="#2d6a4f" stroke-width="6"/>
+  <circle cx="90" cy="290" r="7" fill="#c62828"/>
+  <text x="90.0" y="322" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >many-celled animals</text>
+  <text x="90.0" y="340" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >600 million</text>
+  <circle cx="295" cy="290" r="7" fill="#c62828"/>
+  <text x="295.0" y="322" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >fish, land plants</text>
+  <text x="295.0" y="340" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >450 million</text>
+  <circle cx="596" cy="290" r="7" fill="#c62828"/>
+  <text x="595.6666666666667" y="322" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >dinosaurs appear</text>
+  <text x="595.6666666666667" y="340" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >230 million</text>
+  <circle cx="820" cy="290" r="7" fill="#c62828"/>
+  <text x="819.8" y="250" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >dinosaurs die out</text>
+  <text x="819.8" y="268" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >66 million</text>
+  <circle cx="910" cy="290" r="7" fill="#c62828"/>
+  <text x="909.59" y="322" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >modern humans</text>
+  <text x="909.59" y="340" font-size="13" fill="#546e7a" text-anchor="middle" font-weight="400" >300 thousand</text>
+
+</svg>

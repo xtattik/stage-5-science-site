@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A reflex arc</title>
+  <desc id="d">A hand touches a hot pan. A receptor in the skin sends a signal along a sensory neuron to the spinal cord. An interneuron in the spinal cord passes it to a motor neuron, which carries it to an arm muscle. The muscle contracts and pulls the hand away.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="480" rx="16" fill="#fafafa"/>
+  <text x="450" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >A reflex arc</text>
+  <ellipse cx="700" cy="220" rx="110" ry="85" fill="#eceff1" stroke="#263238" stroke-width="3"/>
+  <path d="M660,170 Q700,215 660,270 Q700,240 740,270 Q700,215 740,170 Q700,200 660,170 Z" fill="#cfd8dc" stroke="#90a4ae" stroke-width="2"/>
+  <text x="700" y="330" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >spinal cord (CNS)</text>
+  <rect x="40" y="300" width="120" height="30" rx="6" fill="#ef5350" stroke="#263238" stroke-width="2"/>
+  <text x="100" y="352" font-size="15" fill="#c62828" text-anchor="middle" font-weight="700" >hot pan (stimulus)</text>
+  <ellipse cx="110" cy="275" rx="55" ry="24" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <circle cx="90" cy="272" r="7" fill="#c62828"/>
+  <text x="60" y="245" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >receptor</text>
+  <path d="M95,268 C200,200 420,150 640,190" fill="none" stroke="#1565c0" stroke-width="5" marker-end="url(#ahb)"/>
+  <text x="330" y="150" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="700" >1. sensory neuron</text>
+  <path d="M650,195 Q700,215 700,245" fill="none" stroke="#7e57c2" stroke-width="5" marker-end="url(#ah)"/>
+  <text x="830" y="210" font-size="16" fill="#7e57c2" text-anchor="start" font-weight="700" >2. interneuron</text>
+  <path d="M690,255 C560,330 420,380 300,390" fill="none" stroke="#2d6a4f" stroke-width="5" marker-end="url(#ahgr)"/>
+  <text x="520" y="405" font-size="16" fill="#2d6a4f" text-anchor="middle" font-weight="700" >3. motor neuron</text>
+  <ellipse cx="250" cy="395" rx="55" ry="22" fill="#e57373" stroke="#263238" stroke-width="2"/>
+  <text x="250" y="440" font-size="15" fill="#263238" text-anchor="middle" font-weight="700" >arm muscle (effector)</text>
+  <text x="250" y="462" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400" >contracts: hand pulls away</text>
+
+</svg>

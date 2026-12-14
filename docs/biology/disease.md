@@ -1,18 +1,142 @@
 # Disease
 
-<!-- PLACEHOLDER. Write this page from docs/_template/page-template.md.
-Syllabus content it covers (codes from specs/stage-5-syllabus-map.md, paraphrased;
-* = likely hard for D-C / lower B students, so scaffold it heavily in the core text):
-  - DIS-06: Distinguish infectious and non-infectious diseases
-  - DIS-07: Identify causes of infectious and non-infectious diseases
-  - DIS-08: Compare epidemics, endemics and pandemics
-  - DIS-09: Investigate data on a common non-infectious disease in Australia
-  - DIS-10: Model how infectious diseases spread
--->
+**A disease is anything that stops the body working normally. Infectious diseases are caused by pathogens and can spread from person to person. Non-infectious diseases can't be caught, and are caused by things like genes, lifestyle and the environment.**
 
-!!! note "Coming soon"
-    This page is still being written. When it is finished, it will help you:
+!!! info "Before you start"
+    - **Microbes** are living things too small to see without a microscope. Microbes that cause disease are called **pathogens** (see the Stage 4 [Microbes and disease](https://stage-4-science-help.xtattik.workers.dev/biology/microbes-and-disease/) page).
+    - The body is made of **cells**, which can be damaged.
+    - You can read data from a **table** or a **graph** (see [Processing](../skills/processing.md)).
 
-    - Tell the difference between infectious and non-infectious diseases, with examples.
-    - Name the types of pathogens (bacteria, viruses, fungi, parasites) that cause infectious disease.
-    - Explain the difference between an epidemic, an endemic disease and a pandemic, and how diseases spread.
+<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
+  DIS-06 infectious vs non-infectious diseases
+  DIS-07 causes of infectious and non-infectious diseases
+  DIS-08 epidemics, endemics and pandemics
+  DIS-09 data on a common non-infectious disease in Australia
+  DIS-10 modelling how infectious diseases spread -->
+
+## Two kinds of disease
+
+| | Infectious disease | Non-infectious disease |
+| --- | --- | --- |
+| Cause | A **pathogen** (a germ) | Genes, lifestyle, environment, or getting older |
+| Can you catch it? | **Yes**, it can spread from one person (or animal) to another | **No**, it can't spread from person to person |
+| Examples | Flu, COVID-19, measles, tuberculosis, malaria, tinea | Heart disease, type 2 diabetes, most cancers, asthma, cystic fibrosis |
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** If lots of people in a family have a disease, it must be catching.
+
+    **Actually:** Families share **genes**, diets and homes, so non-infectious diseases like heart disease and type 2 diabetes often run in families without being infectious at all.
+
+## Causes of infectious disease: pathogens
+
+A **pathogen** is any organism or particle that causes disease. There are several types:
+
+| Pathogen | What it is | Example diseases |
+| --- | --- | --- |
+| **Bacteria** | Single-celled living things. Some release toxins (poisons) that damage cells. | Tuberculosis, whooping cough, food poisoning (*Salmonella*), tetanus |
+| **Viruses** | Tiny particles that can only reproduce inside living cells. They take over the cell and burst out. | Flu, COVID-19, measles, chickenpox, the common cold |
+| **Fungi** | Moulds and yeasts that grow on or in the body. | Tinea (athlete's foot), thrush, ringworm |
+| **Protists** (protozoa) | Single-celled organisms with a nucleus. | Malaria (spread by mosquitoes), giardia |
+| **Parasites** (larger) | Worms and other animals that live on or in a host. | Tapeworm, head lice, scabies |
+
+Antibiotics kill bacteria but **don't work on viruses**. Using antibiotics when they're not needed helps bacteria become resistant to them.
+
+### How infectious diseases spread
+
+Pathogens need to get from one host to the next. This is called **transmission**.
+
+- **Through the air:** droplets from coughs and sneezes (flu, COVID-19, measles).
+- **Direct contact:** touching, kissing or sexual contact (cold sores, some STIs, scabies).
+- **Indirect contact:** touching surfaces, such as door handles, that an infected person touched.
+- **Contaminated food or water:** *Salmonella*, cholera, giardia.
+- **Vectors:** animals that carry pathogens from host to host, such as mosquitoes (malaria, dengue, Ross River virus) and ticks.
+- **Body fluids:** blood, for example from shared needles (hepatitis C, HIV).
+
+## Causes of non-infectious disease
+
+Non-infectious diseases usually have more than one cause. Things that make a disease more likely are called **risk factors**.
+
+- **Genetic (inherited):** caused by a faulty gene passed from parents, such as cystic fibrosis and haemophilia (see [Inheritance and variation](inheritance.md)).
+- **Lifestyle:** smoking, vaping, poor diet, lack of exercise, too much alcohol and too much sun exposure.
+- **Environment:** air pollution, asbestos, UV radiation.
+- **Age:** the risk of many diseases, such as many cancers and heart disease, goes up as people get older.
+- **Deficiency diseases:** caused by a lack of a nutrient, such as scurvy (vitamin C) or anaemia (iron).
+
+Some risk factors can be changed (like smoking and diet) and some can't (like genes and age).
+
+## Epidemics, endemics and pandemics
+
+These words describe **how widely** an infectious disease is spreading.
+
+| Term | Meaning | Example |
+| --- | --- | --- |
+| **Endemic** | Always present in a particular region at a fairly steady level. | Malaria in parts of Africa; Ross River virus in parts of Australia |
+| **Epidemic** | A sudden increase in cases, well above normal, in one region or country. | A bad flu season in one country |
+| **Pandemic** | An epidemic that spreads across many countries and continents. | COVID-19 (from 2020), the 1918 "Spanish" flu |
+
+*Memory hook:* **en**demic is always **in** the area; **epi**demic is a sudden **up**; **pan**demic is every**where** ("pan" means "all").
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** A pandemic means a disease is very deadly.
+
+    **Actually:** "Pandemic" is about **how far** a disease has spread, not how deadly it is. A mild disease can be a pandemic if it spreads across the world.
+
+## Modelling how diseases spread
+
+Scientists use **models** to predict how fast a disease will spread and to test ways to slow it down.
+
+**A simple classroom model:** each student gets a cup of water. Secretly, one cup has a little sodium hydroxide in it (the "infected" person). Students mix half their cup with a partner's cup, three times, with different partners. At the end, an indicator (phenolphthalein) is added. Cups that turn pink were "infected". Working backwards, the class can try to find the first case, just like disease detectives do.
+
+**Another model:** a dice game. Each "infected" person rolls a die each round. On a 1 or 2, they infect a new person. Count the infected people each round and graph the results. Then change the rules to model a vaccine (some people can't be infected) and compare the graphs.
+
+<figure markdown="span">
+  ![A graph of number of infected people against time. A tall, sharp curve shows fast spread with no protection. A lower, flatter curve shows slower spread with hand washing, distancing and vaccines. A dashed line shows the number of hospital beds available](../images/biology/disease/flatten-the-curve.svg)
+  <figcaption>Slowing the spread "flattens the curve", so hospitals can cope.</figcaption>
+</figure>
+
+**What models show:**
+
+- Each infected person passes the disease to a number of others. If that number is **more than 1**, cases grow quickly. If it's **less than 1**, the outbreak shrinks.
+- Vaccination, hand washing, masks and staying home when sick all **lower** this number.
+- Slowing the spread doesn't just mean fewer people get sick. It also spreads the cases out over time, so hospitals aren't overwhelmed.
+
+Models are only as good as the information put into them, and real people don't behave exactly like dice. Scientists update their models as new data comes in.
+
+## A non-infectious disease in Australia: type 2 diabetes
+
+**Type 2 diabetes** is one of the fastest-growing chronic diseases in Australia. More than 1 million Australians have been diagnosed with type 2 diabetes, and many more have it without knowing.
+
+In type 2 diabetes, the body's cells stop responding properly to **insulin**, so the blood sugar level stays too high (see [Coordination and homeostasis](coordination-and-homeostasis.md#controlling-blood-sugar)). Over time, high blood sugar damages blood vessels, nerves, eyes, kidneys and the heart.
+
+**Risk factors** include:
+
+- being overweight, especially around the waist
+- lack of physical activity
+- a diet high in sugar, processed foods and saturated fat
+- family history (genes)
+- getting older.
+
+**Reading the data:** when you analyse data about a disease like this, look for **trends** (is it increasing over time?), **patterns** (which age groups or regions have more cases?) and **relationships** (do people with a risk factor have more cases?). Remember that a relationship (correlation) between two things doesn't prove that one causes the other.
+
+The good news is that type 2 diabetes can often be **prevented or delayed** by staying active, eating well and keeping a healthy weight (see [Immunity and preventing disease](immunity-and-prevention.md)).
+
+??? extension "Extension: the reproduction number, R"
+
+    Epidemiologists (scientists who study the spread of disease) use the **basic reproduction number**, R₀ ("R-nought"). It's the average number of people one infected person passes the disease to, in a population with no immunity. Measles has an R₀ of about 12 to 18, which is why it spreads so fast and why very high vaccination rates are needed to stop it. Seasonal flu is about 1 to 2.
+
+## Key words
+
+| Term | Meaning |
+| --- | --- |
+| Disease | A condition that stops part of the body working normally. |
+| Infectious disease | A disease caused by a pathogen that can spread between people or animals. |
+| Non-infectious disease | A disease that can't be caught, caused by genes, lifestyle, environment or age. |
+| Pathogen | An organism or particle that causes disease, such as a bacterium or virus. |
+| Transmission | How a pathogen spreads from one host to another. |
+| Vector | An animal, such as a mosquito, that carries a pathogen between hosts. |
+| Risk factor | Something that makes a disease more likely. |
+| Endemic | A disease that is always present in a region at a fairly steady level. |
+| Epidemic | A sudden rise in cases of a disease in one region or country. |
+| Pandemic | An epidemic that spreads across many countries and continents. |
+| Model | A simplified version of something real, used to explain or predict. |
+| Type 2 diabetes | A non-infectious disease where the body stops responding properly to insulin. |

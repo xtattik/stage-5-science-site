@@ -43,13 +43,13 @@ The site is organised by branch, not by focus area, so each point is mapped to t
 
 | Page | Source | Syllabus points |
 |---|---|---|
-| [Coordination and homeostasis](../docs/biology/coordination-and-homeostasis.md) | To write | DIS-01, DIS-02, DIS-03, DIS-04, DIS-05 |
-| [Disease](../docs/biology/disease.md) | To write | DIS-06, DIS-07, DIS-08, DIS-09, DIS-10 |
-| [Immunity and preventing disease](../docs/biology/immunity-and-prevention.md) | To write | DIS-11, DIS-12, DIS-13, DIS-14, DIS-15, DIS-16, DIS-17 |
-| [DNA and genes](../docs/biology/dna-and-genes.md) | To write | GEV-01, GEV-02, GEV-03, GEV-04 |
-| [Inheritance and variation](../docs/biology/inheritance.md) | To write | GEV-05, GEV-06, GEV-07, GEV-08, GEV-09 |
-| [Genetic technologies](../docs/biology/genetic-technologies.md) | To write | GEV-10, GEV-11, GEV-12, GEV-17 |
-| [Evolution and natural selection](../docs/biology/evolution.md) | To write | GEV-13, GEV-14, GEV-15, GEV-16 |
+| [Coordination and homeostasis](../docs/biology/coordination-and-homeostasis.md) | Written | DIS-01, DIS-02, DIS-03, DIS-04, DIS-05 |
+| [Disease](../docs/biology/disease.md) | Written | DIS-06, DIS-07, DIS-08, DIS-09, DIS-10 |
+| [Immunity and preventing disease](../docs/biology/immunity-and-prevention.md) | Written | DIS-11, DIS-12, DIS-13, DIS-14, DIS-15, DIS-16, DIS-17 |
+| [DNA and genes](../docs/biology/dna-and-genes.md) | Written | GEV-01, GEV-02, GEV-03, GEV-04 |
+| [Inheritance and variation](../docs/biology/inheritance.md) | Written | GEV-05, GEV-06, GEV-07, GEV-08, GEV-09 |
+| [Genetic technologies](../docs/biology/genetic-technologies.md) | Written | GEV-10, GEV-11, GEV-12, GEV-17 |
+| [Evolution and natural selection](../docs/biology/evolution.md) | Written | GEV-13, GEV-14, GEV-15, GEV-16 |
 
 ### Chemistry
 
@@ -68,14 +68,14 @@ The site is organised by branch, not by focus area, so each point is mapped to t
 
 | Page | Source | Syllabus points |
 |---|---|---|
-| [Energy and efficiency](../docs/physics/energy.md) | To write | EGY-01, EGY-02, EGY-03 |
-| [Electrical circuits](../docs/physics/electrical-circuits.md) | To write | EGY-07, EGY-08, EGY-09, EGY-10, EGY-11, EGY-12 |
-| [Energy sources and the future](../docs/physics/energy-sources.md) | To write | EGY-04, EGY-05, EGY-06, EGY-13, EGY-14, EGY-15, EGY-16 |
-| [Waves](../docs/physics/waves.md) | To write | WAM-01, WAM-02, WAM-03, WAM-04, WAM-05, WAM-06, WAM-07, WAM-25 |
-| [Sound](../docs/physics/sound.md) | To write | WAM-08, WAM-09, WAM-10, WAM-11, WAM-12, WAM-13 |
-| [Light](../docs/physics/light.md) | To write | WAM-14, WAM-15, WAM-16 |
-| [Motion](../docs/physics/motion.md) | To write | WAM-18, WAM-19, WAM-20, WAM-24 |
-| [Forces and Newton's laws](../docs/physics/forces-and-newtons-laws.md) | To write | WAM-21, WAM-22, WAM-23 |
+| [Energy and efficiency](../docs/physics/energy.md) | Written | EGY-01, EGY-02, EGY-03 |
+| [Electrical circuits](../docs/physics/electrical-circuits.md) | Written | EGY-07, EGY-08, EGY-09, EGY-10, EGY-11, EGY-12 |
+| [Energy sources and the future](../docs/physics/energy-sources.md) | Written | EGY-04, EGY-05, EGY-06, EGY-13, EGY-14, EGY-15, EGY-16 |
+| [Waves](../docs/physics/waves.md) | Written | WAM-01, WAM-02, WAM-03, WAM-04, WAM-05, WAM-06, WAM-07, WAM-25 |
+| [Sound](../docs/physics/sound.md) | Written | WAM-08, WAM-09, WAM-10, WAM-11, WAM-12, WAM-13 |
+| [Light](../docs/physics/light.md) | Written | WAM-14, WAM-15, WAM-16 |
+| [Motion](../docs/physics/motion.md) | Written | WAM-18, WAM-19, WAM-20, WAM-24 |
+| [Forces and Newton's laws](../docs/physics/forces-and-newtons-laws.md) | Written | WAM-21, WAM-22, WAM-23 |
 
 ### Earth and Space
 

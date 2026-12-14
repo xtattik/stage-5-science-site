@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Pedigree for cystic fibrosis</title>
+  <desc id="d">A pedigree with two generations. In generation I, an unshaded father (square) and an unshaded mother (circle) are joined by a line. In generation II, they have three children: an unshaded son, a shaded daughter who has cystic fibrosis, and an unshaded son. A key shows squares are male, circles are female and shaded shapes have the trait.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="760" height="380" rx="16" fill="#fafafa"/>
+  <text x="360" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Pedigree: cystic fibrosis in one family</text>
+  <text x="60" y="128" font-size="22" fill="#263238" text-anchor="middle" font-weight="700" >I</text>
+  <text x="60" y="278" font-size="22" fill="#263238" text-anchor="middle" font-weight="700" >II</text>
+  <rect x="242.0" y="92.0" width="56" height="56" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <circle cx="450" cy="120" r="28.0" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <line x1="298" y1="120" x2="422" y2="120" stroke="#263238" stroke-width="3"/>
+  <line x1="360" y1="120" x2="360" y2="195" stroke="#263238" stroke-width="3"/>
+  <line x1="200" y1="195" x2="520" y2="195" stroke="#263238" stroke-width="3"/>
+  <line x1="200" y1="195" x2="200" y2="242.0" stroke="#263238" stroke-width="3"/>
+  <rect x="172.0" y="242.0" width="56" height="56" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <line x1="360" y1="195" x2="360" y2="242.0" stroke="#263238" stroke-width="3"/>
+  <circle cx="360" cy="270" r="28.0" fill="#263238" stroke="#263238" stroke-width="3"/>
+  <line x1="520" y1="195" x2="520" y2="242.0" stroke="#263238" stroke-width="3"/>
+  <rect x="492.0" y="242.0" width="56" height="56" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <text x="270" y="172" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >father</text>
+  <text x="450" y="172" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >mother</text>
+  <text x="200" y="322" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >son</text>
+  <text x="360" y="322" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >daughter</text>
+  <text x="520" y="322" font-size="15" fill="#546e7a" text-anchor="middle" font-weight="400" >son</text>
+  <text x="360" y="342" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >(has cystic fibrosis)</text>
+  <text x="610" y="90" font-size="16" fill="#263238" text-anchor="start" font-weight="700" >Key</text>
+  <rect x="610" y="104" width="26" height="26" fill="#fff" stroke="#263238" stroke-width="2"/>  <text x="646" y="123" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >male</text>
+  <circle cx="623" cy="157" r="13" fill="#fff" stroke="#263238" stroke-width="2"/>  <text x="646" y="162" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >female</text>
+  <rect x="610" y="182" width="26" height="26" fill="#263238" stroke="#263238" stroke-width="2"/>  <text x="646" y="201" font-size="14" fill="#263238" text-anchor="start" font-weight="400" >has the trait</text>
+
+</svg>
