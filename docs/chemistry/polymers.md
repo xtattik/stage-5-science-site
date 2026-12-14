@@ -26,6 +26,10 @@
 
 When the monomers join, the **double bond opens up** and links to the next monomer. This is called **addition polymerisation**. The name of the polymer is "poly" + the monomer's name: ethene → **poly**ethene (also called polyethylene or polythene).
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/sk6h4oaArE0?rel=0" title="Polymerisation of Ethene (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Polymerisation of Ethene</strong> (FuseSchool; 3:45)</p>
+
 ## Raw materials for polymers
 
 | Type | Raw material | Examples |
@@ -101,6 +105,10 @@ Weigh each dry sample, bury it in moist soil in labelled containers, then dig it
 **Case study: flesh-footed shearwaters on Lord Howe Island.** These seabirds feed at sea and bring food back to their chicks. Australian scientists have found that many shearwater chicks have pieces of plastic in their stomachs, fed to them by parents who mistake floating plastic for food. Chicks with more plastic tend to be in poorer condition.
 
 **Case study: seafood.** Studies around the world have found microplastics in mussels, oysters and fish sold for food. Scientists are still researching the effects on human health.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/lQRsqMiBTsI?rel=0" title="3 surprising ways microplastics can enter your body (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>3 surprising ways microplastics can enter your body</strong> (TED-Ed; 6:10)</p>
 
 ## In context: alternatives to crude-oil plastics
 

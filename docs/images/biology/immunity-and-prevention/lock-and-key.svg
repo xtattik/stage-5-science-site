@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Antibodies and phagocytes</title>
+  <desc id="d">Left: a round pathogen covered in triangle-shaped antigens. Blue Y-shaped antibodies have a notch that fits the triangle antigens exactly. A grey antibody with a square notch is labelled wrong shape, doesn't fit. Right: a phagocyte, a large purple white blood cell, wraps around a clump of pathogens stuck together by antibodies and digests them.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#263238"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ahgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2d6a4f"/></marker>
+  </defs>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700" >Antibodies and phagocytes working together</text>
+  <rect x="20" y="55" width="470" height="330" rx="12" fill="#ffffff" stroke="#90a4ae" stroke-width="2"/>
+  <rect x="510" y="55" width="470" height="330" rx="12" fill="#ffffff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="255" y="85" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >1. Antibodies fit antigens like a key in a lock</text>
+  <circle cx="225" cy="225" r="58" fill="#c5e1a5" stroke="#263238" stroke-width="2"/>
+  <polygon points="280.1,245.3 297.5,239.7 283.6,227.7" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="249.5,278.3 265.9,286.7 264.5,268.4" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="204.7,280.1 210.3,297.5 222.3,283.6" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="171.7,249.5 163.3,265.9 181.6,264.5" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="169.9,204.7 152.5,210.3 166.4,222.3" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="200.5,171.7 184.1,163.3 185.5,181.6" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="245.3,169.9 239.7,152.5 227.7,166.4" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <polygon points="278.3,200.5 286.7,184.1 268.4,185.5" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <g transform="translate(332.6,222.8) rotate(-78.5) scale(0.62)"><path d="M0,60 L0,0 L-38,-22 L-38,-40 M0,0 L38,-22 L38,-40" fill="none" stroke="#1565c0" stroke-width="7" stroke-linejoin="round"/><polygon points="-61,-40 -61,-76 -52.5,-76 -38,-50 -23.5,-76 -15,-76 -15,-40" fill="#1565c0"/><polygon points="15,-40 15,-76 23.5,-76 38,-50 52.5,-76 61,-76 61,-40" fill="#1565c0"/></g>
+  <g transform="translate(150.5,302.7) rotate(56.5) scale(0.62)"><path d="M0,60 L0,0 L-38,-22 L-38,-40 M0,0 L38,-22 L38,-40" fill="none" stroke="#1565c0" stroke-width="7" stroke-linejoin="round"/><polygon points="-61,-40 -61,-76 -52.5,-76 -38,-50 -23.5,-76 -15,-76 -15,-40" fill="#1565c0"/><polygon points="15,-40 15,-76 23.5,-76 38,-50 52.5,-76 61,-76 61,-40" fill="#1565c0"/></g>
+  <g transform="translate(147.3,150.5) rotate(146.5) scale(0.62)"><path d="M0,60 L0,0 L-38,-22 L-38,-40 M0,0 L38,-22 L38,-40" fill="none" stroke="#1565c0" stroke-width="7" stroke-linejoin="round"/><polygon points="-61,-40 -61,-76 -52.5,-76 -38,-50 -23.5,-76 -15,-76 -15,-40" fill="#1565c0"/><polygon points="15,-40 15,-76 23.5,-76 38,-50 52.5,-76 61,-76 61,-40" fill="#1565c0"/></g>
+  <text x="225" y="230" font-size="14" fill="#263238" text-anchor="middle" font-weight="700" >pathogen</text>
+  <g transform="translate(381.4,159.0) rotate(-180.0) scale(0.62)"><path d="M0,60 L0,0 L-38,-22 L-38,-40 M0,0 L38,-22 L38,-40" fill="none" stroke="#90a4ae" stroke-width="7" stroke-linejoin="round"/><polygon points="-61,-40 -61,-76 -51,-76 -51,-60 -25,-60 -25,-76 -15,-76 -15,-40" fill="#90a4ae"/><polygon points="15,-40 15,-76 25,-76 25,-60 51,-60 51,-76 61,-76 61,-40" fill="#90a4ae"/></g>
+  <polygon points="396.0,150.0 405.0,166.0 414.0,150.0" fill="#ef6c00" stroke="#263238" stroke-width="1.5"/>
+  <text x="405" y="250" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >wrong shape:</text>
+  <text x="405" y="268" font-size="14" fill="#c62828" text-anchor="middle" font-weight="700" >doesn't fit</text>
+  <text x="130" y="368" font-size="13" fill="#ef6c00" text-anchor="start" font-weight="700" >orange = antigens (on the pathogen)</text>
+  <text x="130" y="348" font-size="13" fill="#1565c0" text-anchor="start" font-weight="700" >blue Y = antibodies (made by lymphocytes)</text>
+  <text x="745" y="85" font-size="16" fill="#263238" text-anchor="middle" font-weight="700" >2. A phagocyte engulfs and digests them</text>
+  <path d="M600,330 C560,280 570,190 640,170 C680,158 700,190 690,215 C660,225 655,275 690,290 C730,300 760,290 780,270 C800,250 820,240 840,260 C870,300 840,350 780,360 C700,372 630,365 600,330 Z" fill="#e1bee7" stroke="#7b1fa2" stroke-width="3"/>
+  <circle cx="650" cy="320" r="24" fill="#ce93d8" stroke="#7b1fa2" stroke-width="2"/>
+  <text x="650" y="325" font-size="11" fill="#263238" text-anchor="middle" font-weight="400" >nucleus</text>
+  <circle cx="703" cy="250" r="17" fill="#c5e1a5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="734" cy="233" r="17" fill="#c5e1a5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="728" cy="272" r="17" fill="#c5e1a5" stroke="#263238" stroke-width="1.5"/>
+  <path d="M716,239 l8,-5 M710,265 l6,-3 M738,251 l-2,6" stroke="#1565c0" stroke-width="5"/>
+  <text x="870" y="175" font-size="13" fill="#263238" text-anchor="middle" font-weight="400" >pathogens clumped</text>
+  <text x="870" y="192" font-size="13" fill="#263238" text-anchor="middle" font-weight="400" >by antibodies</text>
+  <line x1="835" y1="200" x2="755" y2="228" stroke="#263238" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="745" y="375" font-size="14" fill="#7b1fa2" text-anchor="middle" font-weight="700" >phagocyte (a white blood cell)</text>
+  <line x1="830" y1="300" x2="790" y2="275" stroke="#7b1fa2" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="880" y="318" font-size="13" fill="#263238" text-anchor="middle" font-weight="400" >wraps around</text>
+  <text x="880" y="334" font-size="13" fill="#263238" text-anchor="middle" font-weight="400" >and digests</text>
+
+</svg>

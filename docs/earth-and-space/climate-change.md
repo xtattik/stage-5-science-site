@@ -53,6 +53,10 @@ A warmer climate speeds up the water cycle.
 | **Forests** | Longer, hotter fire seasons. | The 2019 to 2020 "Black Summer" bushfires burned more than 24 million hectares and killed or displaced an estimated 3 billion animals. |
 | **Everywhere** | Species shift where they live, and the timing of events like flowering, breeding and migration changes. | Some fish species are moving south down the east coast of Australia as water warms. |
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ELBrybrYrGo?rel=0" title="What is coral bleaching? (Great Barrier Reef Foundation)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What is coral bleaching?</strong> (Great Barrier Reef Foundation; 4:04)</p>
+
 ## Investigating a consequence: report structure
 
 When you investigate and report on a consequence of climate change:

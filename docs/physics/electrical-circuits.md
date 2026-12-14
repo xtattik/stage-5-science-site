@@ -110,6 +110,10 @@ Two lamps are connected in parallel. One branch has a current of 0.3 A and the o
 - In parallel, the branch currents add up to the total: \(0.3 + 0.2\)
 - **\(I_{\text{total}} = 0.5\ \text{A}\)**
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Z0jhQeYDUE?rel=0" title="Series and Parallel Circuits (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Series and Parallel Circuits</strong> (FuseSchool; 4:56)</p>
+
 ## Ohm's law
 
 For many components, such as a resistor or a length of wire at a steady temperature, the current is **directly proportional** to the voltage: double the voltage and the current doubles. The link is **Ohm's law**:

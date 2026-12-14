@@ -75,6 +75,10 @@ Aboriginal and Torres Strait Islander Peoples have cared for Country and Sea Cou
 
 **Cultural protocols:** this knowledge belongs to the communities that hold it. When learning about or using it, follow **Cultural protocols**: seek permission from Traditional Owners or Elders, acknowledge where knowledge comes from, don't share knowledge that is restricted, and make sure communities benefit and keep control of their knowledge.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-meDcXoIhjE?rel=0" title="Cultural burning used for fire management on Walbanga country (ABC Australia)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Cultural burning used for fire management on Walbanga country</strong> (ABC Australia; 3:11)</p>
+
 ## Reduce, reuse, recycle
 
 The **waste hierarchy** puts the options in order, from best to worst:
@@ -86,6 +90,11 @@ The **waste hierarchy** puts the options in order, from best to worst:
 | 3 | **Recycle** | Turn waste materials into new products |
 | 4 | **Recover energy** | Burn waste that can't be recycled to make electricity |
 | 5 (worst) | **Dispose** | Landfill |
+
+<figure markdown="span">
+  ![An upside-down pyramid of five layers from best to worst: avoid and reduce, reuse, recycle, recover energy, dispose in landfill](../images/earth-and-space/sustainability/waste-hierarchy.svg)
+  <figcaption>Start at the top: the best waste is the waste that's never made.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Recycling is the best thing we can do with waste.
@@ -109,6 +118,10 @@ The sorted materials are then baled and sent to be made into new products: glass
 **Contamination** (wrong items in the bin, or food left in containers) can ruin whole loads. Soft plastics, batteries and gas bottles must never go in the kerbside recycling bin. Batteries can start fires.
 
 **Container deposit schemes** (such as Return and Earn in NSW) refund 10 cents for each eligible drink container returned, which has greatly increased recycling rates and reduced litter.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7CFE5tD1CCI?rel=0" title="How does a Material Recovery Facility (MRF) work? (RecycleRightNC)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How does a Material Recovery Facility (MRF) work?</strong> (RecycleRightNC; 2:51)</p>
 
 ## New ways to recycle
 
@@ -144,6 +157,10 @@ On the Great Barrier Reef, nutrient runoff from farms in Queensland is linked to
 ??? extension "Extension: the circular economy"
 
     Most of our economy is **linear**: take resources, make products, use them, then throw them away. A **circular economy** designs waste out from the start. Products are made to last, to be repaired and to be taken apart so their materials can be recovered and used again. For example, some companies take back old phones, carpets or clothes and make them into new products. The aim is to keep materials in use for as long as possible, which reduces mining, energy use and pollution.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6LAT1gLMPu4?rel=0" title="What Is Eutrophication (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Is Eutrophication</strong> (FuseSchool; 1:55)</p>
 
 ## Key words
 

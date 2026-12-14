@@ -64,6 +64,10 @@ What spins the turbine depends on the source:
 
 **Solar panels** (photovoltaic or PV cells) are different. They have no moving parts. Sunlight hitting a special material (usually silicon) knocks electrons loose and pushes them around a circuit, turning **light energy directly into electrical energy**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/sAO9gYaMZkg?rel=0" title="How electricity is generated (3D Animation) (ScienceWorld)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How electricity is generated (3D Animation)</strong> (ScienceWorld; 4:58)</p>
+
 ## Comparing energy sources
 
 No energy source is perfect. Each one has advantages and disadvantages.

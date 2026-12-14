@@ -35,6 +35,10 @@ Scientific knowledge isn't just one person's opinion. It's checked in several wa
 
     **Actually:** Changing ideas when new evidence appears is how science **works**. A field that never changes its ideas, no matter what the evidence says, isn't behaving scientifically.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rOCQZ7QnoN0?rel=0" title="Peer Review in 3 Minutes (NC State Libraries)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Peer Review in 3 Minutes</strong> (NC State Libraries; 3:15)</p>
+
 ## Judging online content
 
 Anyone can post anything online. Use these criteria to decide if content is **valid** (accurate) and **reliable** (trustworthy and consistent).
@@ -104,6 +108,14 @@ Watch for these warning signs in ads and posts:
 
     **Actually:** One person's story isn't a fair test. They might have got better anyway, or it might be the **placebo effect** (feeling better because you expect to). Only a controlled test with many people can show whether something really works.
 
+??? extension "Extension: Karl Popper and testable ideas"
+
+    The philosopher Karl Popper argued that a scientific idea must be **falsifiable**: there must be some result that could show it is wrong. This video explains his idea and how it separates science from pseudoscience.
+
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-X8Xfl0JdTQ?rel=0" title="Karl Popper, Science, & Pseudoscience (CrashCourse)" loading="lazy" allowfullscreen></iframe></div>
+
+    <p class="video-caption">🎥 <strong>Karl Popper, Science, & Pseudoscience</strong> (CrashCourse; 8:57)</p>
+
 ## How data can be distorted
 
 Data can be presented in ways that mislead, sometimes by accident and sometimes on purpose.
@@ -121,6 +133,10 @@ Data can be presented in ways that mislead, sometimes by accident and sometimes 
 | **Missing comparison** | "Sales up 200%!" (from 1 to 3) | Compared with what? What are the actual numbers? |
 | **No control group** | Showing improvement without comparing to people who didn't use the product | Was there a fair comparison? |
 | **Correlation as causation** | Claiming one thing causes another because they happen together | Could something else cause both? |
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/E91bGT9BjYk?rel=0" title="How to spot a misleading graph (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How to spot a misleading graph</strong> (TED-Ed; 4:10)</p>
 
 ## Big data
 
@@ -185,6 +201,10 @@ To show causation, scientists need:
 - a **fair test** where only one variable is changed (when possible)
 - a **scientific explanation** for how one causes the other
 - results that are **repeated** in many studies and large datasets.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8B271L3NtAw?rel=0" title="The danger of mixing up causality and correlation (TEDx Talks)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The danger of mixing up causality and correlation</strong> (TEDx Talks; 5:57)</p>
 
 ### Using a large dataset
 

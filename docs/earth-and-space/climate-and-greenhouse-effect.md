@@ -46,6 +46,10 @@ Earth's atmosphere contains small amounts of **greenhouse gases**: water vapour,
 
 The natural greenhouse effect is **essential for life**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SN5-DnOHQmE?rel=0" title="What Is the Greenhouse Effect? (NASA Space Place)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Is the Greenhouse Effect?</strong> (NASA Space Place; 2:30)</p>
+
 ## The enhanced greenhouse effect
 
 Since the **Industrial Revolution** (from about 1750 to 1850), humans have added extra greenhouse gases to the atmosphere:
@@ -63,6 +67,10 @@ More greenhouse gases trap **more** heat, so Earth's average temperature rises. 
     **Wrong idea:** The greenhouse effect is caused by the hole in the ozone layer.
 
     **Actually:** These are two **different** problems. The ozone layer blocks harmful UV light; damage to it was caused by CFC chemicals, which are now banned. Global warming is caused by **greenhouse gases** trapping **infrared** heat.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/MLDSG7yR1sI?rel=0" title="Climate change and the enhanced greenhouse effect (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Climate change and the enhanced greenhouse effect</strong> (FuseSchool; 3:54)</p>
 
 ## What the data shows
 

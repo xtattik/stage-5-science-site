@@ -26,6 +26,11 @@
 
 In humans, each sperm and each egg carries **23** chromosomes, one from each pair. At fertilisation they join, so the fertilised egg has **46** chromosomes again: 23 from the mother and 23 from the father.
 
+<figure markdown="span">
+  ![Mitosis: a body cell with 46 chromosomes divides into two identical cells with 46. Meiosis: a body cell divides into four different sex cells with 23 each. A sperm with 23 and an egg with 23 join at fertilisation to make a fertilised egg with 46](../images/biology/inheritance/mitosis-meiosis.svg)
+  <figcaption>Mitosis makes identical copies. Meiosis halves the chromosome number, and fertilisation brings it back to 46.</figcaption>
+</figure>
+
 !!! misconception "Common mix-up"
     **Wrong idea:** You get exactly half your looks from your mum and half from your dad, so you should look like a blend of both.
 
@@ -52,6 +57,10 @@ Mutations are the original source of all new versions of genes. Their effect can
 | **Little or no effect** | Most mutations change a part of the DNA that doesn't change the protein, or change it only slightly. |
 
 Only mutations in **sex cells** (sperm and eggs) are passed on to offspring. A mutation in a skin cell affects only that person.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/vl6Vlf2thvI?rel=0" title="Mutations (Updated) (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Mutations (Updated)</strong> (Amoeba Sisters; 7:14)</p>
 
 ## Genotype and phenotype
 
@@ -102,6 +111,10 @@ A purple pea plant that is **Pp** is crossed with a white plant (**pp**). What p
 ??? success "Answer"
     The boxes are Pp, Pp, pp and pp. So 2 in 4, or **50%**, are expected to be white.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/i-0rSv6oxSY?rel=0" title="Monohybrids and the Punnett Square Guinea Pigs (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Monohybrids and the Punnett Square Guinea Pigs</strong> (Amoeba Sisters; 6:28)</p>
+
 ## Pedigrees
 
 A **pedigree** is a family tree that shows who has a trait across several generations.
@@ -132,6 +145,10 @@ A Punnett square for Ff × Ff shows that each child of these parents has a **1 i
 ??? extension "Extension: sex-linked traits"
 
     The 23rd pair of chromosomes are the **sex chromosomes**. Females have **XX** and males have **XY**. The Y chromosome is small and carries few genes, so alleles on the X chromosome have no partner in males. If a male inherits a recessive allele on his X chromosome, he will show the trait. This is why red-green colour blindness and haemophilia are much more common in males. In a pedigree, these traits often skip a generation and appear mostly in males, passed on through carrier mothers.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Gd09V2AkZv4?rel=0" title="Pedigrees (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Pedigrees</strong> (Amoeba Sisters; 9:38)</p>
 
 ## Key words
 

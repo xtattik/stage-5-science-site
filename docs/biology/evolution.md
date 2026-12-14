@@ -44,6 +44,10 @@ Natural selection always follows the same steps. Learn them in order: **V-O-C-S-
 
     **Actually:** **Populations** evolve, over many **generations**. An individual can't evolve.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7VM9YxmULuo?rel=0" title="Natural Selection (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Natural Selection</strong> (Amoeba Sisters; 7:23)</p>
+
 ## From one species to two: isolation
 
 New species form when one population is split into groups that **can't breed with each other**. This is called **isolation**.
@@ -55,6 +59,10 @@ New species form when one population is split into groups that **can't breed wit
 
 **An Australian example:** about 12 000 years ago, rising sea levels flooded Bass Strait and cut Tasmania off from the mainland. Animals on either side have evolved separately since then. Some Tasmanian populations, such as the Tasmanian wedge-tailed eagle, are now different enough to be counted as a separate **subspecies**: a step along the way to becoming a new species. Islands like the Galápagos have many species found nowhere else for the same reason.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/udZUaNKXbJA?rel=0" title="Speciation (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Speciation</strong> (Amoeba Sisters; 7:08)</p>
+
 ## Evidence for evolution
 
 | Evidence | What it shows |
@@ -64,6 +72,11 @@ New species form when one population is split into groups that **can't breed wit
 | **DNA** | Closely related species have more similar DNA. Human and chimpanzee DNA is about 98% the same. |
 | **Embryos** | Early embryos of fish, birds and mammals look very alike, suggesting common ancestry. |
 | **Evolution we can see** | Antibiotic resistance and myxomatosis resistance happen fast enough to measure. |
+
+<figure markdown="span">
+  ![A human arm, a bat wing and a whale flipper side by side, each with one upper arm bone, two forearm bones, wrist bones and five sets of finger bones, coloured the same in each](../images/biology/evolution/homologous-limbs.svg)
+  <figcaption>Comparative anatomy: the same bones in the same order, used for grasping, flying and swimming. This suggests a common ancestor.</figcaption>
+</figure>
 
 ### Life over geological time
 
@@ -76,6 +89,10 @@ Earth is about **4.6 billion years old**. Fossils show that life started simple 
 
 There have also been **mass extinctions**, when most species died out quickly, such as when the dinosaurs (apart from the birds) died out 66 million years ago. After each one, surviving groups evolved to fill the empty spaces.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/iYr3sYS9e0w?rel=0" title="Fossils & Evidence For Evolution (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Fossils & Evidence For Evolution</strong> (FuseSchool; 3:42)</p>
+
 ## Megafauna in Aboriginal and Torres Strait Islander art
 
 **Megafauna** were giant animals that lived in Australia until about 40 000 years ago. They included *Diprotodon* (a wombat relative the size of a car), giant kangaroos, the marsupial lion (*Thylacoleo*) and a large flightless bird called *Genyornis*.
@@ -87,6 +104,10 @@ Aboriginal Peoples have lived in Australia for more than 65 000 years, so they l
 - Some rock art in the **Kimberley** may show megafauna such as the marsupial lion, though this is also debated.
 
 These artworks are **evidence**, recorded by people who saw the animals, that fits with what fossils tell us. They belong to the communities whose Country they are on, and their meanings may be culturally sensitive. When studying them, use sources that the Traditional Owners have approved.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/xxa6wB-6jvc?rel=0" title="Extinction of Australia's Megafauna (Behind the News (ABC))" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Extinction of Australia's Megafauna</strong> (Behind the News (ABC); 4:29)</p>
 
 ## How the theory was developed
 

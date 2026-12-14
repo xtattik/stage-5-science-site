@@ -50,6 +50,10 @@ Crude oil is separated into groups of hydrocarbons with similar boiling points, 
 3. Each fraction **condenses** (turns back to liquid) when it reaches a level that is cooler than its boiling point, and is piped off.
 4. **Small** molecules have **low** boiling points, so they rise to the top. **Large** molecules have **high** boiling points and condense near the bottom.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/PYMWUz7TC3A?rel=0" title="Fractional Distillation (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Fractional Distillation</strong> (FuseSchool; 4:05)</p>
+
 ## Alkanes
 
 The **alkanes** are the simplest family of hydrocarbons. Every carbon atom is joined to others by **single bonds** only. Their general formula is:
@@ -101,6 +105,10 @@ Write the molecular formula of heptane, and say how many hydrogens are attached 
 
 ??? success "Answer"
     Heptane has 7 carbons, so H = 2 × 7 + 2 = 16: **C₇H₁₆**. Each middle carbon has **2** hydrogens (and each end carbon has 3).
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Sfm3eHe57PU?rel=0" title="Alkanes & Alkenes (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Alkanes & Alkenes</strong> (FuseSchool; 5:54)</p>
 
 ## Combustion of hydrocarbons
 

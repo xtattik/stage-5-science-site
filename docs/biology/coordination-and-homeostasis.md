@@ -71,6 +71,10 @@ A **reflex** is a fast, automatic response that you don't have to think about. R
 
 In a reflex, the message often goes only as far as the **spinal cord** and straight back out to the muscle. This path is called a **reflex arc**. Because it skips the brain, it's much faster. Your brain finds out what happened a moment later, which is when you feel the pain.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Nn2RHLWST-k?rel=0" title="What is a Reflex Arc (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What is a Reflex Arc</strong> (FuseSchool; 2:35)</p>
+
 ## The endocrine system
 
 The **endocrine system** is made of **glands** that release chemical messengers called **hormones** into the **blood**. The blood carries the hormones all around the body, but each hormone only affects certain **target cells** or organs.
@@ -82,6 +86,10 @@ The **endocrine system** is made of **glands** that release chemical messengers 
 | Pancreas | Insulin and glucagon | Control blood sugar levels |
 | Adrenal glands (on the kidneys) | Adrenaline | "Fight or flight": speeds up heart rate and breathing in an emergency |
 | Ovaries / testes | Oestrogen and progesterone / testosterone | Puberty and reproduction |
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/emvHaBiRY8Q?rel=0" title="Endocrine System (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Endocrine System</strong> (Amoeba Sisters; 9:24)</p>
 
 ## Nervous and endocrine systems compared
 
@@ -144,6 +152,10 @@ In **type 1 diabetes**, the pancreas can't make insulin, so people inject insuli
 ??? extension "Extension: positive feedback"
 
     In **positive feedback**, the response makes the change **bigger** instead of reversing it. It's much rarer in the body. One example is childbirth: contractions push the baby down, which causes the release of the hormone oxytocin, which causes stronger contractions, and so on, until the baby is born.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Iz0Q9nTZCw4?rel=0" title="Homeostasis and Negative/Positive Feedback (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Homeostasis and Negative/Positive Feedback</strong> (Amoeba Sisters; 6:24)</p>
 
 ## Key words
 

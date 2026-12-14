@@ -70,6 +70,10 @@ A DNA molecule looks like a **ladder that has been twisted** into a spiral. This
 1. Swap each base for its partner: A → T, T → A, G → C, C → G.
 2. A T G C C A becomes **T A C G G T**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0_b80fHmuWw?rel=0" title="The twisting tale of DNA (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The twisting tale of DNA</strong> (TED-Ed; 4:27)</p>
+
 ## How the structure matches its jobs
 
 DNA has three main jobs, and its structure suits each one.
@@ -96,6 +100,10 @@ In 1962, Watson, Crick and Wilkins received the Nobel Prize. Franklin had died i
 ??? extension "Extension: how does the code make a protein?"
 
     The bases are read in groups of three, called **codons** (for example, ATG or GCC). Each codon stands for one **amino acid**. A gene is a long string of codons, so it gives the order of amino acids in a protein. The protein then folds into a shape that lets it do its job, such as carrying oxygen (haemoglobin) or making a pigment in your eyes. Changing one base can change a codon, which may change the protein. This is a **mutation** (see [Inheritance and variation](inheritance.md#mutations-and-variation)).
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/BIP0lYrdirI?rel=0" title="Rosalind Franklin: DNA's unsung hero (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Rosalind Franklin: DNA's unsung hero</strong> (TED-Ed; 4:10)</p>
 
 ## Key words
 

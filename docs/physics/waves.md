@@ -59,6 +59,10 @@ Waves are also sorted by which way the particles vibrate compared with the direc
 | Parts of the wave | Crests and troughs | Compressions and rarefactions |
 | Examples | Water waves, light and all EM waves, a rope | Sound, a slinky being pushed and pulled |
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0Anh9HthWgQ?rel=0" title="Transverse & Longitudinal Waves (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Transverse & Longitudinal Waves</strong> (FuseSchool; 2:57)</p>
+
 ## Describing waves
 
 <figure markdown="span">
@@ -147,6 +151,10 @@ The pattern: **higher frequency** EM waves carry **more energy**. That's why UV,
     **Wrong idea:** All radiation is dangerous.
 
     **Actually:** "Radiation" just means energy spreading out from a source. Radio waves and visible light are radiation, and they're harmless at normal levels. Only the high-energy end of the spectrum (UV, X-rays, gamma) can damage cells.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/508ZsmsIlno?rel=0" title="Electromagnetic Waves (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Electromagnetic Waves</strong> (FuseSchool; 3:02)</p>
 
 ## How waves changed society
 

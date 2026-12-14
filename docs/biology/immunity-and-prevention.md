@@ -38,12 +38,21 @@ If pathogens get past the barriers, the **immune system** responds. Its main wea
 3. **Lymphocytes make antibodies.** Other white blood cells, called **lymphocytes**, recognise the exact shape of molecules on the surface of a pathogen. These molecules are called **antigens**. The lymphocytes make **antibodies**, which are Y-shaped proteins that fit onto those antigens like a key fits a lock. Antibodies clump pathogens together and mark them for destruction.
 4. **Memory cells remember.** Some lymphocytes become **memory cells**. They stay in the blood for years, ready to make the right antibodies quickly if the same pathogen comes back.
 
+<figure markdown="span">
+  ![Left: Y-shaped antibodies with notches that fit the triangle-shaped antigens on a pathogen. A grey antibody with a square notch does not fit. Right: a phagocyte wraps around a clump of pathogens stuck together by antibodies and digests them](../images/biology/immunity-and-prevention/lock-and-key.svg)
+  <figcaption>Each antibody fits only one antigen shape. Antibodies clump pathogens together so phagocytes can engulf them.</figcaption>
+</figure>
+
 This is why you usually catch diseases like chickenpox only once. The second time, your memory cells destroy the pathogen before you feel sick. You are **immune**.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Antibodies and antibiotics are the same thing.
 
     **Actually:** **Antibodies** are proteins your own white blood cells make, and each one fits just one kind of pathogen. **Antibiotics** are medicines that kill bacteria. Antibiotics don't work on viruses.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/zQGOcOUBi6s?rel=0" title="The Immune System Explained I: Bacteria Infection (Kurzgesagt)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Immune System Explained I: Bacteria Infection</strong> (Kurzgesagt; 7:49)</p>
 
 ## How vaccines work
 
@@ -65,6 +74,14 @@ A **vaccine** contains a harmless version of a pathogen, or just a part of it. I
     **Wrong idea:** A vaccine gives you a mild case of the disease.
 
     **Actually:** Most vaccines can't cause the disease at all, because they contain only dead pathogens, parts of a pathogen, or instructions for one antigen. A sore arm or mild fever afterwards is your immune system responding, not the disease.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/rb7TVW77ZCs?rel=0" title="How do vaccines work? (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How do vaccines work?</strong> (TED-Ed; 4:36)</p>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cEn1PKyBUNc?rel=0" title="What is Herd Immunity? (Microbiology Society)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What is Herd Immunity?</strong> (Microbiology Society; 3:08)</p>
 
 ## Reducing the spread of infectious disease
 

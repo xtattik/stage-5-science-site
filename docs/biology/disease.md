@@ -52,6 +52,14 @@ Pathogens need to get from one host to the next. This is called **transmission**
 - **Vectors:** animals that carry pathogens from host to host, such as mosquitoes (malaria, dengue, Ross River virus) and ticks.
 - **Body fluids:** blood, for example from shared needles (hepatitis C, HIV).
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WsZS4RCWpcE?rel=0" title="What Are Pathogens? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Are Pathogens?</strong> (FuseSchool; 2:49)</p>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/vO51sFre6fg?rel=0" title="How are pathogens spread and controlled (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>How are pathogens spread and controlled</strong> (FuseSchool; 3:24)</p>
+
 ## Causes of non-infectious disease
 
 Non-infectious diseases usually have more than one cause. Things that make a disease more likely are called **risk factors**.

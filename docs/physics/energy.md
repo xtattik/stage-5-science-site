@@ -62,6 +62,10 @@ The wasted energy hasn't disappeared. It went into heating the kettle itself, th
 | Speaker | Electrical | Sound | Thermal |
 | Phone charger | Electrical | Electrical (chemical in battery) | Thermal |
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Um04eHOqGlM?rel=0" title="Conservation Of Energy (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Conservation Of Energy</strong> (FuseSchool; 3:33)</p>
+
 ## Sankey diagrams
 
 A **Sankey diagram** is an arrow diagram that shows where the energy goes. The **width** of each arrow shows how much energy it carries.
@@ -115,6 +119,10 @@ A motor uses 2500 J of electrical energy and does 2000 J of useful work lifting 
 | LED light globe | 30–50% |
 | Large electric motor | 85–95% |
 | Large transformer | 95–99% |
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/qTaaErZJJHI?rel=0" title="Energy Efficiency (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Energy Efficiency</strong> (FuseSchool; 3:21)</p>
 
 ## Improving energy efficiency
 

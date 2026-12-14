@@ -48,6 +48,10 @@ Sometimes it **looks** as if mass changes.
 
     **Actually:** Most of the atoms in the wood have joined with oxygen to make **gases** (carbon dioxide and water vapour) that escaped into the air. If you could trap and weigh all the products, the mass would equal the wood plus the oxygen used.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nmLcEQFlRh4?rel=0" title="Conservation of Mass (Royal Society of Chemistry)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Conservation of Mass</strong> (Royal Society of Chemistry; 8:36)</p>
+
 ## Writing equations
 
 ### Word equations
@@ -64,6 +68,10 @@ A **balanced (symbol) equation** uses formulas, and has the **same number of eac
     **Wrong idea:** To balance an equation, you can change the small numbers in a formula, for example change H₂O to H₂O₂.
 
     **Actually:** Changing a subscript changes the **substance** (H₂O₂ is hydrogen peroxide, not water). Only change the big numbers **in front**.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yA3TZJ2em6g?rel=0" title="Introduction to Balancing Chemical Equations (Tyler DeWitt)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Introduction to Balancing Chemical Equations</strong> (Tyler DeWitt; 12:23)</p>
 
 ### Worked example: balancing hydrogen + oxygen → water
 
@@ -104,6 +112,11 @@ A metal can only displace a metal that is **less reactive** than itself (lower i
 
 - Zinc + copper sulfate: zinc is **above** copper, so it **does** react. The blue solution fades and brown copper coats the zinc.
 - Copper + zinc sulfate: copper is **below** zinc, so there's **no reaction**.
+
+<figure markdown="span">
+  ![The reactivity series as a ladder from potassium at the top to gold at the bottom, with zinc and copper highlighted. Zinc displaces copper from copper sulfate; copper does not react with zinc sulfate](../images/chemistry/chemical-reactions/reactivity-series.svg)
+  <figcaption>A metal can only push out a metal that is lower on the ladder.</figcaption>
+</figure>
 
 ### Investigating the four types
 

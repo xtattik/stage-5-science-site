@@ -53,6 +53,10 @@ An unstable nucleus gives out **radiation** to become more stable. A radioactive
 
     **Actually:** Alpha can't get **into** your body from outside, but if an alpha source is **breathed in or swallowed**, it is the **most** damaging, because it ionises cells very strongly at close range.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5oUagoF_viQ?rel=0" title="Types Of Radiation (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Types Of Radiation</strong> (FuseSchool; 3:17)</p>
+
 ## Nuclear equations
 
 In a nuclear equation, the **mass numbers** (top) and the **atomic numbers** (bottom) must **add up to the same** on both sides.
@@ -116,6 +120,10 @@ Radioactive decay is **random**: you can't predict when one particular nucleus w
 
 Half-lives vary hugely: technetium-99m is about 6 hours, carbon-14 is about 5700 years, and uranium-238 is about 4.5 billion years.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/IDkNlU7zKYU?rel=0" title="Half life (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Half life</strong> (FuseSchool; 4:54)</p>
+
 ## Uses of radioisotopes
 
 | Area | Use | Why that isotope suits it |
@@ -140,9 +148,22 @@ Most of Australia's nuclear medicine is made in the **OPAL research reactor** at
 | Where | Nuclear power stations, nuclear weapons | **The Sun and other stars**; experimental reactors on Earth |
 | Waste | Radioactive waste that lasts thousands of years | Very little long-lasting waste |
 
+<figure markdown="span">
+  ![Fission: a neutron splits a uranium-235 nucleus into two smaller nuclei, energy and three neutrons, which split three more nuclei. Fusion: two hydrogen nuclei join to make helium, a neutron and energy](../images/chemistry/nuclear-reactions/fission-fusion.svg)
+  <figcaption>Fission splits big nuclei and can set off a chain reaction. Fusion joins small nuclei, as in the Sun.</figcaption>
+</figure>
+
 In both, a tiny amount of **mass is turned into a huge amount of energy**. One kilogram of uranium fuel can produce as much energy as burning thousands of tonnes of coal.
 
 Scientists have been working for decades to build fusion power stations. Fusion needs temperatures of millions of degrees, which makes it very hard to control.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/D91T-B-PVE0?rel=0" title="What Is Nuclear Fission? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Is Nuclear Fission?</strong> (FuseSchool; 2:59)</p>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/204l3wqs6OY?rel=0" title="Nuclear Fusion (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Nuclear Fusion</strong> (FuseSchool; 4:47)</p>
 
 ## Environmental impacts of nuclear power
 

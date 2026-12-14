@@ -220,6 +220,10 @@ The graph shows a student walking to the shops.
 
 In a motion experiment, you measure the distance at regular times, record them in a results table, then plot the points. Follow the graph checklist on the [Processing](../skills/processing.md#graph-checklist) page: a title, labelled axes with units, even scales and a line of best fit. If the points make a straight line, the speed was constant.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/lrHAnr9cYdQ?rel=0" title="Distance Time Graphs (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Distance Time Graphs</strong> (FuseSchool; 3:39)</p>
+
 ## Speed–time graphs
 
 A **speed–time graph** shows how the speed changes as time passes. It looks similar to a distance–time graph but means something different, so always **read the y-axis label first**.
@@ -244,12 +248,21 @@ A **speed–time graph** shows how the speed changes as time passes. It looks si
     - The **slope** of a speed–time graph is the **acceleration**. A steeper line means a bigger acceleration.
     - The **area under** a speed–time graph is the **distance travelled**. For a constant speed of 10 m/s for 6 s, the area is a rectangle: \(10 \times 6 = 60\ \text{m}\). For a straight line rising from 0 to 10 m/s over 6 s, the area is a triangle: \(\tfrac{1}{2} \times 6 \times 10 = 30\ \text{m}\).
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/AJF2n5RWXKE?rel=0" title="Velocity Time Graphs (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Velocity Time Graphs</strong> (FuseSchool; 3:25)</p>
+
 ## Motion in real life: stopping distance
 
 When a driver sees danger, the car doesn't stop straight away. The **stopping distance** has two parts:
 
 1. **Reaction distance:** the distance the car travels while the driver notices the danger and moves their foot to the brake. This is usually about 1 to 1.5 seconds, and the car is still going at full speed the whole time.
 2. **Braking distance:** the distance the car travels while the brakes slow it down to a stop.
+
+<figure markdown="span">
+  ![Stacked bars: at 40 km/h, 17 m reaction plus 9 m braking makes 26 m. At 60 km/h, 25 m plus 20 m makes 45 m. At 100 km/h, 42 m plus 55 m makes 97 m](../images/physics/motion/stopping-distance.svg)
+  <figcaption>Going faster makes both parts longer. Braking distance grows fastest: at 100 km/h it's about six times what it is at 40 km/h.</figcaption>
+</figure>
 
 **Worked example 6: reaction distance**
 

@@ -52,6 +52,10 @@ You see lightning, then hear the thunder 3 s later. How far away was the strike?
 - **Substitute:** \(d = 340 \times 3\)
 - **Solve:** **\(d = 1020\ \text{m}\)**, about 1 km away
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TgJKf3G6LuE?rel=0" title="Sound Waves In Action (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Sound Waves In Action</strong> (FuseSchool; 4:19)</p>
+
 ## Pitch and loudness
 
 ### Pitch depends on frequency
@@ -104,6 +108,10 @@ You can investigate this by swinging a buzzer around on a string, or by recordin
 
 The Doppler effect happens with all waves, including light. Police radar guns and weather radar use it to measure speeds. Astronomers use it to tell how fast stars and galaxies are moving towards or away from us (see [The Universe and stars](../earth-and-space/universe.md)).
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/h4OnBYrbCjY?rel=0" title="The Doppler Effect: what does motion do to waves? (Alt Shift X)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Doppler Effect: what does motion do to waves?</strong> (Alt Shift X; 3:02)</p>
+
 ## How we hear
 
 The ear turns sound waves into electrical signals for the brain.
@@ -120,6 +128,10 @@ The ear turns sound waves into electrical signals for the brain.
 5. **Auditory nerve:** the hair cells send **electrical signals** along the auditory nerve to the **brain**, which interprets them as sound.
 
 Loud noise can damage the hair cells in the cochlea, and they don't grow back. That's why hearing protection matters.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kpjnvZ_3CpQ?rel=0" title="The Ear (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Ear</strong> (FuseSchool; 4:10)</p>
 
 ## Sound in Aboriginal and Torres Strait Islander instruments
 

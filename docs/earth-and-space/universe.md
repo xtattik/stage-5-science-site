@@ -28,6 +28,10 @@ The **Big Bang theory** says the Universe started about **13.8 billion years ago
 | **Cosmic microwave background (CMB)** | A faint glow of microwave radiation comes from every direction in the sky. | It's the leftover heat from the hot early Universe, stretched to microwaves as the Universe expanded. |
 | **Amounts of hydrogen and helium** | The Universe is roughly 3/4 hydrogen and 1/4 helium (by mass). | This matches exactly what Big Bang calculations predict. |
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kPSX0ZWiEcM?rel=0" title="The Big Bang (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Big Bang</strong> (FuseSchool; 4:20)</p>
+
 ## How the first elements formed
 
 <figure markdown="span">
@@ -80,6 +84,10 @@ When starlight is split into a **spectrum** (a rainbow) using a prism or a devic
 By matching the line patterns to elements measured in a laboratory, astronomers can tell which elements a star contains. **Helium** was actually discovered in the Sun's spectrum in 1868, before it was found on Earth. Its name comes from *helios*, Greek for "Sun".
 
 **Redshift:** if the whole pattern of lines is shifted towards the **red** end, the star or galaxy is moving **away** from us. A shift towards blue means it's moving towards us. This works like the [Doppler effect](../physics/sound.md#the-doppler-effect) for sound.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/n_KyYFYNvpI?rel=0" title="Spectroscopy of Stars (Wonders of the Universe) (BBC)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Spectroscopy of Stars (Wonders of the Universe)</strong> (BBC; 4:17)</p>
 
 ### Using the whole EM spectrum
 

@@ -51,6 +51,11 @@ A student pushes a trolley to the right with a force of 80 N. Friction acts to t
 
 If the net force is **zero**, the forces are **balanced** and the motion doesn't change. If the net force is **not zero**, the forces are **unbalanced** and the object will speed up, slow down or change direction.
 
+<figure markdown="span">
+  ![A car with four force arrows: driving force 3000 N forwards, air resistance and friction 1000 N backwards, weight 12 000 N down and support force 12 000 N up. Net force is 2000 N forwards](../images/physics/forces-and-newtons-laws/car-forces.svg)
+  <figcaption>A free-body diagram. The up and down forces are balanced; the forwards and backwards forces are not, so the car speeds up.</figcaption>
+</figure>
+
 ## Newton's first law: things keep doing what they're doing
 
 > An object stays still, or keeps moving at a constant speed in a straight line, unless a net force acts on it.
@@ -67,6 +72,10 @@ This tendency to keep doing the same thing is called **inertia**. The more mass 
     **Wrong idea:** Moving objects need a force to keep them moving.
 
     **Actually:** They only seem to on Earth because friction and air resistance slow them down. With no net force, a moving object keeps moving at the same speed forever. A force is needed to **change** motion, not to keep it going.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2nUuvm5H12Q?rel=0" title="Newton's First Law (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Newton's First Law</strong> (FuseSchool; 5:34)</p>
 
 ## Newton's second law: F = ma
 
@@ -137,6 +146,10 @@ Only change one variable at a time, and repeat each trial (see [Planning](../ski
 
 A 60 kg student has a weight of \(60 \times 9.8 = 588\ \text{N}\) on Earth. On the Moon, where \(g\) is about \(1.6\ \text{m/s}^2\), their weight is only about 96 N, but their mass is still 60 kg.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0efXaBr_JcU?rel=0" title="Newton's Second Law (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Newton's Second Law</strong> (FuseSchool; 4:47)</p>
+
 ## Newton's third law: forces come in pairs
 
 > When object A pushes on object B, object B pushes back on object A with a force that is equal in size and opposite in direction.
@@ -158,6 +171,10 @@ You may have heard this as "every action has an equal and opposite reaction". Th
     **Wrong idea:** The action and reaction forces cancel out, so nothing can ever move.
 
     **Actually:** The two forces act on **different objects**, so they don't cancel. When you push off a wall on a skateboard, the wall's force acts on **you** and makes you move. Your force acts on the **wall**, which is fixed to the building.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eU3ULRgS8Vk?rel=0" title="Newton's Third Law (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Newton's Third Law</strong> (FuseSchool; 4:48)</p>
 
 ## Newton's laws in real life: car safety
 

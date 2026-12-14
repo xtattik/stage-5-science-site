@@ -90,6 +90,10 @@ When an atom loses or gains electrons, it now has a different number of electron
 
     **Actually:** Electrons are negative, so **losing** them leaves the atom **positive**. Gaining electrons makes it negative. It's like losing a debt: you end up better off.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/900dXBWgx3Y?rel=0" title="What Are Ions (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Are Ions</strong> (FuseSchool; 4:45)</p>
+
 ## Three types of bonding
 
 ### Ionic bonding: metal + non-metal
@@ -126,6 +130,10 @@ In a metal, the atoms lose their outer electrons, which are free to move through
   ![Rows of positive metal ions, each marked with a plus sign, surrounded by many small negative electrons spread out between them, labelled as a sea of moving electrons](../images/chemistry/atoms-and-bonding/metallic-bonding.svg)
   <figcaption>Metallic bonding: positive ions in a sea of moving electrons.</figcaption>
 </figure>
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5gEWOh630b8?rel=0" title="Chemical Bonding Explained: Ionic, Covalent and Metallic (Science Workshop)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Chemical Bonding Explained: Ionic, Covalent and Metallic</strong> (Science Workshop; 3:03)</p>
 
 ## Properties and uses
 

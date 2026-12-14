@@ -43,6 +43,10 @@ A base that **dissolves in water** is called an **alkali**. Sodium hydroxide is 
 
     **Actually:** Strong bases, like drain cleaner (pH 14), are just as dangerous as strong acids, and can cause severe burns.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ckbsHM2igT0?rel=0" title="What Is The pH Scale (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Is The pH Scale</strong> (FuseSchool; 3:11)</p>
+
 ## Measuring pH
 
 | Method | How it works | Pros and cons |
@@ -96,6 +100,10 @@ If you slowly add a base to an acid and measure the pH after each addition, the 
     - **acid + carbonate → salt + water + carbon dioxide**. Example: calcium carbonate + hydrochloric acid → calcium chloride + water + carbon dioxide. Test: CO₂ turns limewater milky.
 
     Acid rain dissolves limestone and marble statues by this second reaction.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-fyev2aWcLs?rel=0" title="Neutralisation of Alkalis (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Neutralisation of Alkalis</strong> (FuseSchool; 5:09)</p>
 
 ## Key words
 

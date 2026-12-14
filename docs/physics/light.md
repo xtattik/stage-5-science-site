@@ -98,6 +98,10 @@ Light travels at different speeds in different materials. It is fastest in a vac
 - **Lenses** in glasses, contact lenses, cameras, microscopes and telescopes bend light to focus it. A **convex** lens (thicker in the middle) brings rays together. A **concave** lens (thinner in the middle) spreads them apart.
 - **Optical fibres** carry internet and phone data as pulses of light. The light bounces along inside the glass fibre without escaping, even around bends. Doctors use bundles of them in **endoscopes** to see inside the body.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/BL2MtP7j-xk?rel=0" title="Wave Behaviour (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Wave Behaviour</strong> (FuseSchool; 4:15)</p>
+
 ## Scattering
 
 **Scattering** happens when light hits tiny particles, such as gas molecules, dust or water droplets, and is sent off in many different directions.
@@ -135,6 +139,10 @@ The eye is a living camera. It focuses light onto a light-sensitive layer and se
     **Wrong idea:** We see things because light comes out of our eyes.
 
     **Actually:** Light travels **into** our eyes. Light from a source, like the Sun or a lamp, reflects off objects and enters the eye. In a completely dark room, you can't see anything at all.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TY1giZgddAs?rel=0" title="The Visual System: How Your Eyes Work (National Eye Institute)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The Visual System: How Your Eyes Work</strong> (National Eye Institute; 2:21)</p>
 
 ## Key words
 

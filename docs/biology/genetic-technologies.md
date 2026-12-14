@@ -44,6 +44,10 @@ People with type 1 diabetes need to inject **insulin** (see [Coordination and ho
 3. The plasmid is put back into a bacterium.
 4. The bacteria multiply in huge tanks. Every bacterium follows the human gene's instruction and makes human insulin.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DIM38NlkWEo?rel=0" title="Genetic engineering (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Genetic engineering</strong> (FuseSchool; 4:59)</p>
+
 ## Uses of genetic technology
 
 | Area | Examples |
@@ -78,6 +82,10 @@ Her cells were unusual: they kept dividing in the lab, again and again, and neve
 
 The HeLa story raises questions that still matter today: Should people be asked before their cells or DNA are used? Who should benefit from discoveries made with them? How should privacy be protected for relatives?
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/22lGbAVWhro?rel=0" title="The immortal cells of Henrietta Lacks (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>The immortal cells of Henrietta Lacks</strong> (TED-Ed; 4:27)</p>
+
 ## Writing an evidence-based argument
 
 When you're asked to write an ethical argument about a genetic technology, use this structure.
@@ -96,6 +104,10 @@ When you're asked to write an ethical argument about a genetic technology, use t
 ??? extension "Extension: designer babies?"
 
     In 2018, a scientist in China announced that he had used CRISPR to edit the genes of twin babies before birth, to try to make them resistant to HIV. Scientists around the world condemned the experiment as unsafe and unethical, and he was sent to prison. Editing genes in embryos, eggs or sperm (called **germline editing**) means the changes are passed on to all future generations. Most countries, including Australia, don't allow it for having babies. Use the argument structure above to write about whether germline editing should ever be allowed, for example to prevent a serious genetic disease.
+
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6tw_JVz_IEc?rel=0" title="How CRISPR lets you edit DNA (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
+
+    <p class="video-caption">🎥 <strong>How CRISPR lets you edit DNA</strong> (TED-Ed; 5:29)</p>
 
 ## Key words
 

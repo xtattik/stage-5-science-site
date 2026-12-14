@@ -103,6 +103,10 @@ Write the formulas for: (a) sodium oxide, (b) calcium nitrate, (c) potassium sul
 ??? success "Answers"
     (a) Na⁺ and O²⁻: **Na₂O**. (b) Ca²⁺ and NO₃⁻: **Ca(NO₃)₂**. (c) K⁺ and SO₄²⁻: **K₂SO₄**.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/URc75hoKGLY?rel=0" title="Writing Ionic Formulas: Introduction (Tyler DeWitt)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Writing Ionic Formulas: Introduction</strong> (Tyler DeWitt; 11:44)</p>
+
 ## Naming covalent compounds
 
 Covalent compounds are made of **non-metals only**, so there are no ion charges to balance. Instead, the name uses **prefixes** to say how many atoms of each element there are.

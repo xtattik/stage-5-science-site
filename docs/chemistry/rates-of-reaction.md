@@ -35,6 +35,10 @@ Most collisions don't have enough energy, so the particles just bounce off. **An
   <figcaption>More particles in the same space, or more exposed surface, means more collisions per second.</figcaption>
 </figure>
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eSInI1xHvh4?rel=0" title="Collision Theory & Reactions Part 1 (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>Collision Theory & Reactions Part 1</strong> (FuseSchool; 2:29)</p>
+
 ## Four factors that change the rate
 
 | Factor | Change | Effect on rate | Why (collision theory) | Everyday example |
@@ -53,6 +57,10 @@ Most collisions don't have enough energy, so the particles just bounce off. **An
     **Wrong idea:** Cutting a solid into smaller pieces makes more of it.
 
     **Actually:** The **mass** is the same. Cutting it up exposes **more surface**, so more particles can be hit at once.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/m_9bpZep1QM?rel=0" title="What Are Catalysts? (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
+
+<p class="video-caption">🎥 <strong>What Are Catalysts?</strong> (FuseSchool; 3:34)</p>
 
 ## Reading a rate graph
 
