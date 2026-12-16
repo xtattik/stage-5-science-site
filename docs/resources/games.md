@@ -10,6 +10,18 @@ None of them need an account. Games marked **Challenge** go past what the Stage 
 !!! tip "Teachers"
     These games were sorted by their descriptions only. Try one before you set it for a class. SciChamp shows ads, and its grade levels are US grades (Grade 9–10 is about Year 9–10 here).
 
+## Interactives made for this site
+
+These were made for NSW Science classes. They are all free, with no ads and no accounts. You can find every one on **[Learning Simulations and Entertainment](https://sim-lab.xtattik.workers.dev/){target="_blank" rel="noopener"}**, and each one also has a "Try it" box on its topic page.
+
+- ⭐ **[Bond Builder](https://chem-bonding-practice.xtattik.workers.dev/){target="_blank" rel="noopener"}**: drag elements onto the bench and bond them in the right ratio (ionic) or by sharing electron pairs (covalent). Topics: [Atoms and bonding](../chemistry/atoms-and-bonding.md) and [Formulas and naming](../chemistry/formulas-and-naming.md).
+- ⭐ **[Atomic Odyssey](https://atomic-odyssey.xtattik.workers.dev/){target="_blank" rel="noopener"}**: revise atomic structure by travelling from Democritus to Mendeleev, with a mini lab at every stop. Topic: [Atoms and bonding](../chemistry/atoms-and-bonding.md).
+- ⭐ **[Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"}**: a 3D generator with challenge levels. Change the magnets, coil and speed to hit a target output. Topic: [Energy sources](../physics/energy-sources.md).
+- ⭐ **[Circuit Scramble](https://circuit-scramble.xtattik.workers.dev/){target="_blank" rel="noopener"}**: logic gate puzzles where you flip switches to get power to the end. **Challenge**. Topic: [Electrical circuits](../physics/electrical-circuits.md).
+- ⭐ **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}**: two players launch shots between planets and watch gravity curve them into orbits. **Challenge**. Topic: [Forces and Newton's laws](../physics/forces-and-newtons-laws.md).
+- ⭐ **[Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}**: build a bridge, send a train over it and see which parts are in tension or compression. Topic: [Forces and Newton's laws](../physics/forces-and-newtons-laws.md).
+- ⭐ **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**: watch an outbreak grow, then test masks, distancing and vaccination. Topics: [Disease](../biology/disease.md) and [Immunity and preventing disease](../biology/immunity-and-prevention.md).
+
 ## Chemistry
 
 ### [Atoms and bonding](../chemistry/atoms-and-bonding.md)

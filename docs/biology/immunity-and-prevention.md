@@ -109,6 +109,9 @@ When you **assess** a method, ask: How well does it work? How much does it cost?
   <figcaption>Washing with soap removes pathogens from your hands.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Washing_hands_with_soap_%281%29.jpg">Beat Ruest</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Try it: test the methods"
+    In the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**, try masks, distancing and vaccination one at a time and compare the outbreaks. Each vaccination drive immunises 10% of the town. How many drives does it take before the disease struggles to spread?
+
 ## Reducing the risk of non-infectious disease
 
 You can't change your genes or your age, but you can change many lifestyle risk factors.

@@ -159,6 +159,11 @@ A 60 kg student has a weight of \(60 \times 9.8 = 588\ \text{N}\) on Earth. On t
 
 <p class="video-caption">🎥 <strong>Newton's Second Law</strong> (FuseSchool; 4:47)</p>
 
+??? extension "Extension: gravity and curved paths"
+    Gravity pulls every object towards every other object, and the pull gets weaker the further apart they are. A moving object that is pulled sideways by gravity follows a **curved path**. If it is going just fast enough, it keeps falling around a planet without ever hitting it. That is an **orbit**.
+
+    Play **[Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"}** with a partner. Choose an angle and launch speed, then watch the planets' gravity bend, slingshot or orbit your shot.
+
 ## Newton's third law: forces come in pairs
 
 > When object A pushes on object B, object B pushes back on object A with a force that is equal in size and opposite in direction.
@@ -227,3 +232,5 @@ Car safety features are designed around Newton's laws.
 ## Explore more
 
 - 🖥️ PhET: [Forces and Motion: Basics](https://phet.colorado.edu/en/simulations/forces-and-motion-basics) (tug of war, net force, friction and acceleration)
+- 🖥️ Interactive: [Gravity Wars](https://gravity-wars.xtattik.workers.dev/gravity-wars.html){target="_blank" rel="noopener"} (extension). Launch shots between planets and watch gravity curve them.
+- 🖥️ Interactive: [Bridge Builder](https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html){target="_blank" rel="noopener"}. Build a bridge, run a train over it and see which parts are pulled (tension) or squashed (compression).
