@@ -95,6 +95,9 @@ No energy source is perfect. Each one has advantages and disadvantages.
 | Wind | Free fuel; no CO₂ while running; cheap to run | Only works when the wind blows; noise and visual impact; can harm birds |
 | Hydro | Reliable; can be switched on fast; can store energy (pumped hydro) | Needs dams, which flood valleys and change rivers; depends on rainfall |
 
+!!! tip "Go deeper: each power source in detail"
+    Want to know more about one source? The [Power sources in detail](power-sources/index.md) pages look at each one (coal, gas, oil and diesel, nuclear, solar, wind, hydro, geothermal, biomass, waste to energy, tidal and wave) using the same headings: **cost**, **how it makes electricity**, **advantages**, **limitations** and **evaluation**. They also compare the latest Australian costs side by side.
+
 When you **evaluate** energy sources, compare them using clear **criteria**, such as:
 
 - **efficiency**: how much of the energy becomes electricity

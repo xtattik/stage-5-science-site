@@ -100,6 +100,20 @@ nav:
       - "Energy and efficiency": physics/energy.md
       - "Electrical circuits": physics/electrical-circuits.md
       - "Energy sources and the future": physics/energy-sources.md
+      - "Power sources in detail":
+          - physics/power-sources/index.md
+          - "Coal": physics/power-sources/coal.md
+          - "Natural gas": physics/power-sources/natural-gas.md
+          - "Oil and diesel": physics/power-sources/oil-and-diesel.md
+          - "Nuclear": physics/power-sources/nuclear.md
+          - "Solar": physics/power-sources/solar.md
+          - "Wind": physics/power-sources/wind.md
+          - "Hydro": physics/power-sources/hydro.md
+          - "Geothermal and hydrothermal": physics/power-sources/geothermal.md
+          - "Biomass": physics/power-sources/biomass.md
+          - "Waste to energy": physics/power-sources/waste-to-energy.md
+          - "Tidal": physics/power-sources/tidal.md
+          - "Wave": physics/power-sources/wave.md
       - "Waves": physics/waves.md
       - "Sound": physics/sound.md
       - "Light": physics/light.md

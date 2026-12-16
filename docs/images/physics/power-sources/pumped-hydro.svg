@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How pumped hydro works</title>
+<desc id="d">An upper reservoir sits on a hill and a lower reservoir sits below. A tunnel joins them through a power station. In the daytime, spare solar electricity runs the pump to push water up. In the evening, water flows down through the turbine and generator to make electricity.</desc>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef6c00"/></marker></defs>
+<rect width="900" height="420" rx="16" fill="#fafafa"/>
+<text x="450" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700">Pumped hydro: a "water battery"</text>
+<path d="M20,380 L20,150 L300,110 L420,170 L620,300 L880,320 L880,380 Z" fill="#c8e6c9" stroke="#2d6a4f" stroke-width="2"/>
+<ellipse cx="170" cy="140" rx="95" ry="18" fill="#64b5f6" stroke="#1565c0" stroke-width="2"/>
+<text x="170" y="100" font-size="16" fill="#263238" text-anchor="middle" font-weight="700">Upper reservoir</text>
+<ellipse cx="760" cy="318" rx="100" ry="18" fill="#64b5f6" stroke="#1565c0" stroke-width="2"/>
+<text x="760" y="362" font-size="16" fill="#263238" text-anchor="middle" font-weight="700">Lower reservoir</text>
+<path d="M230,150 L480,300 L680,315" fill="none" stroke="#90a4ae" stroke-width="14" stroke-linecap="round"/>
+<rect x="430" y="270" width="110" height="60" rx="8" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="485" y="295" font-size="14" fill="#263238" text-anchor="middle" font-weight="700">Pump /</text>
+<text x="485" y="315" font-size="14" fill="#263238" text-anchor="middle" font-weight="700">turbine</text>
+<path d="M640,268 L520,250" fill="none" stroke="#ef6c00" stroke-width="4" stroke-dasharray="10 6"/><path d="M430,226 L285,138" fill="none" stroke="#ef6c00" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#ao)"/>
+<rect x="560" y="70" width="320" height="76" rx="10" fill="#fff3e0" stroke="#ef6c00" stroke-width="2"/>
+<text x="720" y="98" font-size="16" fill="#e65100" text-anchor="middle" font-weight="700">Daytime: store energy</text>
+<text x="720" y="122" font-size="14" fill="#263238" text-anchor="middle">Spare solar electricity pumps</text>
+<text x="720" y="140" font-size="14" fill="#263238" text-anchor="middle">water UP the hill</text>
+<path d="M245,180 L405,276" fill="none" stroke="#1565c0" stroke-width="4" marker-end="url(#ab)"/><path d="M545,322 L660,336" fill="none" stroke="#1565c0" stroke-width="4" marker-end="url(#ab)"/>
+<rect x="40" y="276" width="290" height="94" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="185" y="304" font-size="16" fill="#0d47a1" text-anchor="middle" font-weight="700">Evening: make electricity</text>
+<text x="185" y="328" font-size="14" fill="#263238" text-anchor="middle">Water flows DOWN through the</text>
+<text x="185" y="346" font-size="14" fill="#263238" text-anchor="middle">turbine, spinning the generator</text>
+<text x="450" y="404" font-size="14" fill="#455a64" text-anchor="middle">Gravitational potential energy → kinetic energy → electrical energy</text>
+</svg>

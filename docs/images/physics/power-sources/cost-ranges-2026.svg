@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 514" width="900" height="514" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Cost of electricity from new power stations in Australia, 2026</title>
+<desc id="d">Range bars in dollars per megawatt-hour. Solar 53 to 89, onshore wind 80 to 133, black coal 119 to 200, gas 133 to 195, offshore wind 160 to 209, large nuclear 191 to 312, small modular nuclear 412 to 684.</desc>
+<rect width="900" height="514" rx="16" fill="#fafafa"/>
+<text x="450.0" y="36" font-size="21" fill="#2d6a4f" text-anchor="middle" font-weight="700">Cost of electricity from a new power station (2026)</text>
+<line x1="230.0" y1="62" x2="230.0" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="230.0" y="456" font-size="14" fill="#455a64" text-anchor="middle">$0</text>
+<line x1="303.75" y1="62" x2="303.75" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="303.75" y="456" font-size="14" fill="#455a64" text-anchor="middle">$100</text>
+<line x1="377.5" y1="62" x2="377.5" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="377.5" y="456" font-size="14" fill="#455a64" text-anchor="middle">$200</text>
+<line x1="451.25" y1="62" x2="451.25" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="451.25" y="456" font-size="14" fill="#455a64" text-anchor="middle">$300</text>
+<line x1="525.0" y1="62" x2="525.0" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="525.0" y="456" font-size="14" fill="#455a64" text-anchor="middle">$400</text>
+<line x1="598.75" y1="62" x2="598.75" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="598.75" y="456" font-size="14" fill="#455a64" text-anchor="middle">$500</text>
+<line x1="672.5" y1="62" x2="672.5" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="672.5" y="456" font-size="14" fill="#455a64" text-anchor="middle">$600</text>
+<line x1="746.25" y1="62" x2="746.25" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="746.25" y="456" font-size="14" fill="#455a64" text-anchor="middle">$700</text>
+<line x1="820.0" y1="62" x2="820.0" y2="434" stroke="#cfd8dc" stroke-width="1"/>
+<text x="820.0" y="456" font-size="14" fill="#455a64" text-anchor="middle">$800</text>
+<text x="525.0" y="484" font-size="15" fill="#263238" text-anchor="middle">Dollars per megawatt-hour ($/MWh). Further left = cheaper.</text>
+<text x="218" y="100" font-size="16" fill="#263238" text-anchor="end" font-weight="600">Solar (large-scale)</text>
+<rect x="269.0875" y="80" width="26.55000000000001" height="28" rx="6" fill="#f9a825"/>
+<text x="303.6375" y="100" font-size="14" fill="#263238">$53–$89</text>
+<text x="218" y="152" font-size="16" fill="#263238" text-anchor="end" font-weight="600">Wind (onshore)</text>
+<rect x="289.0" y="132" width="39.08749999999998" height="28" rx="6" fill="#2d6a4f"/>
+<text x="336.0875" y="152" font-size="14" fill="#263238">$80–$133</text>
+<text x="218" y="204" font-size="16" fill="#263238" text-anchor="end" font-weight="600">Black coal</text>
+<rect x="317.7625" y="184" width="59.73750000000001" height="28" rx="6" fill="#5d4037"/>
+<text x="385.5" y="204" font-size="14" fill="#263238">$119–$200</text>
+<text x="218" y="256" font-size="16" fill="#263238" text-anchor="end" font-weight="600">Gas</text>
+<rect x="328.0875" y="236" width="45.72500000000002" height="28" rx="6" fill="#ef6c00"/>
+<text x="381.8125" y="256" font-size="14" fill="#263238">$133–$195</text>
+<text x="218" y="308" font-size="16" fill="#263238" text-anchor="end" font-weight="600">Wind (offshore)</text>
+<rect x="348.0" y="288" width="36.13749999999999" height="28" rx="6" fill="#40916c"/>
+<text x="392.1375" y="308" font-size="14" fill="#263238">$160–$209</text>
+<text x="218" y="360" font-size="16" fill="#263238" text-anchor="end" font-weight="600">Large nuclear</text>
+<rect x="370.8625" y="340" width="89.23750000000001" height="28" rx="6" fill="#6a1b9a"/>
+<text x="468.1" y="360" font-size="14" fill="#263238">$191–$312</text>
+<text x="218" y="412" font-size="16" fill="#263238" text-anchor="end" font-weight="600">Small nuclear (SMR)</text>
+<rect x="533.85" y="392" width="200.60000000000002" height="28" rx="6" fill="#8e24aa"/>
+<text x="742.45" y="412" font-size="14" fill="#263238">$412–$684</text>
+</svg>
