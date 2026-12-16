@@ -15,6 +15,9 @@
   MAT-09 diatomic molecules
   MAT-11 properties of ionic, covalent and metallic substances linked to uses -->
 
+!!! tip "Revise it: Atomic Odyssey"
+    Need a refresher on protons, neutrons and electrons? Play **[Atomic Odyssey](https://atomic-odyssey.xtattik.workers.dev/){target="_blank" rel="noopener"}** to see how scientists found each one, from Democritus to Mendeleev's periodic table, with a hands-on mini lab at every stop.
+
 ## Electron shells
 
 Electrons are arranged in **shells** (energy levels) around the nucleus. Each shell can hold a set number of electrons. For the first 20 elements:
@@ -144,6 +147,9 @@ Non-metal atoms **share** pairs of electrons. Each shared pair is one **covalent
 <div class="sim"><iframe src="https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_all.html" title="Build a Molecule (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🧪 <strong>Simulation: Build a Molecule</strong>. Try this: Join atoms to make water, carbon dioxide and methane. <a href="https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+
+!!! tip "Try it: Bond Builder"
+    Open **[Bond Builder](https://chem-bonding-practice.xtattik.workers.dev/){target="_blank" rel="noopener"}**. Drag elements onto the bench and join them in the right ratio to make ionic compounds, or share pairs of electrons to build covalent molecules.
 
 ### Metallic bonding: metal + metal
 

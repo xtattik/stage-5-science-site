@@ -69,6 +69,9 @@ What spins the turbine depends on the source:
 
 <p class="video-caption">🧪 <strong>Simulation: Generator</strong>. Try this: Turn on the water to spin the turbine. How does the speed of the magnet change the brightness of the bulb? <a href="https://phet.colorado.edu/sims/html/generator/latest/generator_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
+!!! tip "Try it: Generator Lab"
+    Open **[Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"}** to spin a 3D generator. Change the number of magnets, the turns in the coil, the coil size and the speed, and watch the output change on the live graph. Reach the target output to clear each level.
+
 ### Solar panels: no turbine
 
 **Solar panels** (photovoltaic or PV cells) are different. They have no moving parts. Sunlight hitting a special material (usually silicon) knocks electrons loose and pushes them around a circuit, turning **light energy directly into electrical energy**.
@@ -191,3 +194,4 @@ The cheapest and cleanest energy is the energy we don't need to use. Ways to mak
 
 - 🖥️ Interactive: [Australian electricity generation data](https://www.energy.gov.au/energy-data/australian-energy-statistics/electricity-generation) (the latest official figures, by state)
 - 🖥️ PhET: [Generator](https://phet.colorado.edu/en/simulations/generator) (spin a magnet near a coil and make a light glow)
+- 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"}. A 3D generator with challenge levels: change magnets, coil turns and speed to hit a target output.

@@ -106,6 +106,9 @@ An ionic compound has **no overall charge**, so the positive and negative charge
 2. **Balance:** you need **two** OH⁻ ions to balance one Ca²⁺.
 3. **Use brackets** when there's more than one polyatomic ion: **Ca(OH)₂**
 
+!!! tip "Try it: Bond Builder"
+    Practise balancing charges in **[Bond Builder](https://chem-bonding-practice.xtattik.workers.dev/){target="_blank" rel="noopener"}**: each order names a compound to make. Drag in the right number of each atom so the charges cancel, then bond them.
+
 ### Your turn
 
 Write the formulas for: (a) sodium oxide, (b) calcium nitrate, (c) potassium sulfate.
