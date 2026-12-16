@@ -123,11 +123,6 @@ Two lamps are connected in parallel. One branch has a current of 0.3 A and the o
 
 <p class="video-caption">🧪 <strong>Simulation: Circuit Construction Kit: DC</strong>. Try this: Build a series and a parallel circuit with two bulbs. Which bulbs are brighter? What happens when you remove one? <a href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
-??? extension "Extension: switches that make decisions"
-    Put **two switches in series** with a lamp, and the lamp only lights if switch A **and** switch B are closed. Put them **in parallel**, and it lights if A **or** B is closed. Computers are built from billions of tiny circuits like these, called **logic gates** (AND, OR and NOT).
-
-    Try **[Circuit Scramble](https://circuit-scramble.xtattik.workers.dev/){target="_blank" rel="noopener"}**: flip the switches and inputs to get power through the logic gates to the end. There are 135 puzzles, and they get much harder.
-
 ## Ohm's law
 
 For many components, such as a resistor or a length of wire at a steady temperature, the current is **directly proportional** to the voltage: double the voltage and the current doubles. The link is **Ohm's law**:
@@ -274,4 +269,3 @@ Over a fridge's 10-year life, that's $450. A more efficient appliance often cost
 - 🖥️ PhET: [Circuit Construction Kit: DC](https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc) (build series and parallel circuits and measure them)
 - 🖥️ PhET: [Ohm's Law](https://phet.colorado.edu/en/simulations/ohms-law) (see how V, I and R change together)
 - 🖥️ Interactive: [Energy Rating calculator](https://calculator.energyrating.gov.au/) (compare the running costs of real appliances)
-- 🖥️ Interactive: [Circuit Scramble](https://circuit-scramble.xtattik.workers.dev/){target="_blank" rel="noopener"} (extension). Logic gate puzzles: get power to the end.
