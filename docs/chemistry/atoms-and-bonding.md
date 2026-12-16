@@ -179,6 +179,13 @@ The type of bonding explains how a substance behaves.
 
     Not all covalent substances are small molecules. In **diamond**, every carbon atom is covalently bonded to four others in a giant 3D network. Breaking it means breaking millions of strong covalent bonds, so diamond has a very high melting point and is the hardest natural substance. **Graphite** is also pure carbon, but its atoms form flat layers that slide over each other (used in pencils), and it has free electrons, so it conducts electricity. Silicon dioxide (sand, quartz) is another giant covalent structure.
 
+??? extension "Extension: explore the periodic table"
+
+    These two interactive periodic tables go far beyond what Stage 5 needs, into senior Chemistry. Explore as far as you like.
+
+    - **[The Periodic Table in 3D](https://sael.net/periodic-table/){target="_blank" rel="noopener"}**: each element is a 3D column whose height shows a property you choose (ionisation energy, size, melting point, density and more), so the patterns across the table jump out. Click an element to see inside its atom.
+    - **[Zperiod](https://zperiod.app/){target="_blank" rel="noopener"}**: a detailed periodic table with an ions page and chemistry tools, including an equation balancer, a molar mass calculator, 3D molecule shapes and orbital models. Choose English when it opens, then close the iPhone app pop-up.
+
 ## Key words
 
 | Term | Meaning |

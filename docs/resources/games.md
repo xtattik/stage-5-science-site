@@ -19,6 +19,8 @@ None of them need an account. Games marked **Challenge** go past what the Stage 
 - 🎮 **[Matchmaker: ionic bonding](https://interactivechemistry.org/Matchmaker/)** (Interactive Chemistry): fit ion shapes together to make compounds, including polyatomic ions. Works on phones.
 - 🎮 **[Covalent bonding with Lewis dots](https://interactivechemistry.org/2-DMolecularModels/)** (Interactive Chemistry): join C, H, O, N and Cl atoms to build molecules. Works on phones.
 - 🎮 **[Atomic Radius Simulator](https://interactivechemistry.org/AtomicRadii/)** (Interactive Chemistry): add protons and see how the electrons are pulled closer. **Challenge**.
+- 🧪 **[The Periodic Table in 3D](https://sael.net/periodic-table/){target="_blank" rel="noopener"}**: columns rise by the property you pick (ionisation energy, size, melting point, density), and you can look inside each atom. **Challenge**.
+- 🧪 **[Zperiod](https://zperiod.app/){target="_blank" rel="noopener"}**: a detailed interactive periodic table with ions, an equation balancer, molar mass and 3D molecule shapes. **Challenge**.
 
 ### [Formulas and naming](../chemistry/formulas-and-naming.md)
 
