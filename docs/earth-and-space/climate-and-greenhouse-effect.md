@@ -51,6 +51,9 @@ Earth's atmosphere contains small amounts of **greenhouse gases**: water vapour,
 
 The natural greenhouse effect is **essential for life**.
 
+!!! tip "Try it: Climate Lab, part 1"
+    Open the **[Climate Lab](https://classroom-sims.xtattik.workers.dev/climate-lab/#how){target="_blank" rel="noopener"}**. Tick **Take away all greenhouse gases** and read Earth's temperature. Then put them back and slide the carbon dioxide from 280 ppm (the 1800s) to 424 ppm (now). What happens to the heat dots and the temperature? Turn on **Labels** if you need them.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SN5-DnOHQmE?rel=0" title="What Is the Greenhouse Effect? (NASA Space Place)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>What Is the Greenhouse Effect?</strong> (NASA Space Place; 2:30)</p>
@@ -124,6 +127,9 @@ More greenhouse gases trap **more** heat, so Earth's average temperature rises. 
 | **Nuclear power** | Very low emissions | Expensive and slow to build; radioactive waste (see [Radioactivity and nuclear reactions](../chemistry/nuclear-reactions.md)) |
 
 See also [Energy sources and the future](../physics/energy-sources.md).
+
+!!! tip "Try it: Climate Lab, part 2"
+    Open **[Plan the future](https://classroom-sims.xtattik.workers.dev/climate-lab/#future){target="_blank" rel="noopener"}** in the Climate Lab. Choose how much each part of the world cuts its emissions, then run the world to 2100. Can you keep warming below 2 °C? Below 1.5 °C? Turn on **Pros and cons** to weigh up each choice, and **Graph** to compare your plan with real data.
 
 ??? extension "Extension: why are some gases greenhouse gases?"
 

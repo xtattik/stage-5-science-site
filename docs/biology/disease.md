@@ -108,7 +108,7 @@ Scientists use **models** to predict how fast a disease will spread and to test 
 **Another model:** a dice game. Each "infected" person rolls a die each round. On a 1 or 2, they infect a new person. Count the infected people each round and graph the results. Then change the rules to model a vaccine (some people can't be infected) and compare the graphs.
 
 !!! tip "Try it: Disease Spread Simulator"
-    Open the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**. Pick a disease, such as measles or COVID-19, and watch the outbreak grow on the graph. Then change the infection risk and the number of hospital beds, and test masks, distancing and vaccination. Which one flattens the curve the most?
+    Open the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**. Pick a disease, such as measles or COVID-19, and watch the outbreak grow on the graph. Then change how easily it spreads (the catch chance), open **More settings** to change the hospital beds, and test masks, distancing and vaccination. Which one flattens the curve the most?
 
 <figure markdown="span">
   ![A graph of number of infected people against time. A tall, sharp curve shows fast spread with no protection. A lower, flatter curve shows slower spread with hand washing, distancing and vaccines. A dashed line shows the number of hospital beds available](../images/biology/disease/flatten-the-curve.svg)
