@@ -154,6 +154,9 @@ After a meal, glucose from your food enters your blood and your blood sugar rise
 
 In **type 1 diabetes**, the pancreas can't make insulin, so people inject insulin or use an insulin pump. In **type 2 diabetes**, the body doesn't respond properly to insulin. Type 2 is linked to diet, exercise and family history (see [Disease](disease.md)).
 
+!!! tip "Try it: Homeostasis Lab"
+    In the **[Homeostasis Lab](https://classroom-sims.xtattik.workers.dev/homeostasis-lab/){target="_blank" rel="noopener"}** you are the body's control centre. Start with the **Tutorial**, then try to get through the three days. Switch effectors like sweating, shivering, insulin and glucagon on when a condition moves out of the safe range, and **off again** when it's back to normal. Which is faster to respond: your nerves or your hormones? Turn on **Feedback loop** to see each stimulus, receptor, control centre, effector and response as it happens.
+
 ??? extension "Extension: positive feedback"
 
     In **positive feedback**, the response makes the change **bigger** instead of reversing it. It's much rarer in the body. One example is childbirth: contractions push the baby down, which causes the release of the hormone oxytocin, which causes stronger contractions, and so on, until the baby is born.
