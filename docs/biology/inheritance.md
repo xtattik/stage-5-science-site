@@ -124,6 +124,9 @@ A purple pea plant that is **Pp** is crossed with a white plant (**pp**). What p
 ??? success "Answer"
     The boxes are Pp, Pp, pp and pp. So 2 in 4, or **50%**, are expected to be white.
 
+!!! tip "Try it: Punnett square practice"
+    In **[Inheritance Lab](https://classroom-sims.xtattik.workers.dev/inheritance-lab/?mode=punnett&level=1){target="_blank" rel="noopener"}** you fill in Punnett squares for pea plants and guinea pigs, then predict the offspring. **Level 2** gives you the parents in words, like "a black guinea pig with one white parent", so you work out the genotypes first. **Level 3** works backwards: look at the offspring and work out which cross made them.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/i-0rSv6oxSY?rel=0" title="Monohybrids and the Punnett Square Guinea Pigs (Amoeba Sisters)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Monohybrids and the Punnett Square Guinea Pigs</strong> (Amoeba Sisters; 6:28)</p>
@@ -155,6 +158,9 @@ A Punnett square for Ff × Ff shows that each child of these parents has a **1 i
 
     **Actually:** The chance is **1 in 4 for every child**, no matter what happened before, just as a coin doesn't "remember" earlier flips.
 
+!!! tip "Try it: Pedigree detective"
+    In the **[Pedigree detective](https://classroom-sims.xtattik.workers.dev/inheritance-lab/?mode=pedigree&level=1){target="_blank" rel="noopener"}** you get a new family tree each time. Decide whether the trait is dominant or recessive, then click the family that proves it. Level 2 asks for genotypes (and when you **can't** be sure), and level 3 asks you to predict the chance that a future child has the trait.
+
 ??? extension "Extension: sex-linked traits"
 
     The 23rd pair of chromosomes are the **sex chromosomes**. Females have **XX** and males have **XY**. The Y chromosome is small and carries few genes, so alleles on the X chromosome have no partner in males. If a male inherits a recessive allele on his X chromosome, he will show the trait. This is why red-green colour blindness and haemophilia are much more common in males. In a pedigree, these traits often skip a generation and appear mostly in males, passed on through carrier mothers.
@@ -167,6 +173,7 @@ A Punnett square for Ff × Ff shows that each child of these parents has a **1 i
 
 These free online games let you test what you've learned about genes, alleles and Punnett squares by breeding animals and predicting their offspring.
 
+- ⭐ **[Inheritance Lab breeding challenges](https://classroom-sims.xtattik.workers.dev/inheritance-lab/?mode=breed&level=mystery){target="_blank" rel="noopener"}** (made for this site): use a test cross to find out if a black guinea pig is BB or Bb, find the hidden carriers to breed a white pup, and self-pollinate pea plants to find one that is pure-breeding.
 - **[Pigeonetics](https://learn.genetics.utah.edu/content/pigeons/pigeonetics/)** (Learn.Genetics, University of Utah): solve breeding puzzles to work out how pigeon traits such as feather colour and pattern are inherited. No account needed.
 - **[Geniventure](https://geniventure.concord.org/#/home)** (Concord Consortium): breed dragons in a story-based game about genes, alleles, dominant and recessive traits. Plays in the browser without an account.
 - **[Dragonbred](https://dragonbred.com/)**: a dragon-breeding game with real dominant and recessive inheritance and the odds shown for every egg.
