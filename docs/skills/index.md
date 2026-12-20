@@ -19,3 +19,4 @@ Working scientifically: how scientists ask questions, plan and run investigation
 
 - [Lab safety](lab-safety.md): handling hot equipment, Bunsen burners, spills and smelling chemicals safely.
 - [Using equipment](using-equipment.md): measuring volume, mass, length and temperature, power packs and meters, and heating equipment.
+    - Practise: **[Reading Scales Lab](https://classroom-sims.xtattik.workers.dev/reading-scales/){target="_blank" rel="noopener"}**, meter and scale reading practice from simple digital displays to multi-range meters.
