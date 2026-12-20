@@ -80,6 +80,9 @@ A DNA molecule looks like a **ladder that has been twisted** into a spiral. This
 1. Swap each base for its partner: A → T, T → A, G → C, C → G.
 2. A T G C C A becomes **T A C G G T**.
 
+!!! tip "Try it: DNA Face Builder"
+    In **[DNA Face Builder](https://classroom-sims.xtattik.workers.dev/dna-face/){target="_blank" rel="noopener"}** you build a face from DNA. Choose each feature, such as eye colour or earlobes, then add its three base pairs: only A–T and C–G will fit. Then unzip the DNA and copy it, and watch the cells divide and grow your face. When you're confident, try **Write the code** or **Match the DNA**. This is a huge simplification: real features are controlled by many genes, and real DNA is read in codons that build proteins.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/0_b80fHmuWw?rel=0" title="The twisting tale of DNA (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>The twisting tale of DNA</strong> (TED-Ed; 4:27)</p>

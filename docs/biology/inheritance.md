@@ -63,6 +63,9 @@ Mutations are the original source of all new versions of genes. Their effect can
 
 Only mutations in **sex cells** (sperm and eggs) are passed on to offspring. A mutation in a skin cell affects only that person.
 
+!!! tip "Try it: the mutation challenge"
+    In the **Mutation challenge** in **[DNA Face Builder](https://classroom-sims.xtattik.workers.dev/dna-face/?mode=mutate){target="_blank" rel="noopener"}**, a timer rushes you as you copy each gene, and mistakes are not rejected. "Repair enzymes" fix some of them, but the rest become mutations: some have no effect, some give a harmless change such as two different eye colours, and a few are harmful. Afterwards, read how often mutations really happen and how your body deals with them.
+
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/White_Kangaroo-Caversham_Wildlife_Park.jpg/960px-White_Kangaroo-Caversham_Wildlife_Park.jpg" alt="A pure white kangaroo" width="960" height="1280" loading="lazy">
   <figcaption>A white kangaroo. A mutation stops its body from making the normal brown pigment.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:White_Kangaroo-Caversham_Wildlife_Park.jpg">Wikimedia Commons contributor</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
