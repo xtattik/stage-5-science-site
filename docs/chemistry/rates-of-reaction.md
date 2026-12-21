@@ -44,6 +44,9 @@ Most collisions don't have enough energy, so the particles just bounce off. **An
 
 <p class="video-caption">🎥 <strong>Collision Theory & Reactions Part 1</strong> (FuseSchool; 2:29)</p>
 
+!!! tip "Try it: Rates Lab"
+    Open the **[Rates Lab](https://classroom-sims.xtattik.workers.dev/rates-lab/?mode=explore){target="_blank" rel="noopener"}** and watch acid particles hit a lump of zinc. Most hits just bounce off; only the hard ones make a bubble of hydrogen gas. Then change the temperature, the concentration of the acid, the size of the zinc pieces, or add a catalyst, and compare the lines on the graph. Turn on **Numbers** to count the collisions.
+
 ## Four factors that change the rate
 
 | Factor | Change | Effect on rate | Why (collision theory) | Everyday example |
@@ -80,6 +83,9 @@ In this experiment, marble chips (calcium carbonate) react with hydrochloric aci
 - **The line levels off** when one reactant runs out and the reaction stops.
 - **Both lines finish at the same height** because the same amounts of reactants were used. Changing the temperature changes how **fast** the gas is made, not how **much**.
 
+!!! tip "Try it: Predict and test"
+    In **[Rates Lab: Predict and test](https://classroom-sims.xtattik.workers.dev/rates-lab/?mode=predict){target="_blank" rel="noopener"}**, two reactions run side by side with only one thing changed. Choose what you think the graph will look like and why, then watch, explain it in your own words and check the explanation. Test 5 shows what happens when you use less of a reactant.
+
 ## Investigating rate: a sample fair test
 
 **Research question:** How does the temperature of hydrochloric acid affect how fast magnesium ribbon reacts?
@@ -109,6 +115,8 @@ Use the practical report scaffold on the [Presenting](../skills/presenting.md) p
 ??? extension "Extension: energy profile diagrams"
 
     Chemists draw an **energy profile** to show activation energy. The energy of the reactants is shown on the left and the products on the right, with a "hill" between them. The height of the hill from the reactants is the **activation energy**. A catalyst gives a **lower hill**, so more particles have enough energy to get over it. Note that the catalyst doesn't change the energy of the reactants or products, only the height of the hill.
+
+    **Try it:** switch on **Activation energy** in the **[Rates Lab](https://classroom-sims.xtattik.workers.dev/rates-lab/?mode=predict&q=6&show=labels,numbers,energy){target="_blank" rel="noopener"}**. Particles with enough energy glow, and the energy graph shows how heating and catalysts change how many collisions get over the hill (tests 6 and 7).
 
 ## Key words
 
