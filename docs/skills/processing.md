@@ -266,6 +266,9 @@ Think of it like building a Lego castle. If you use unreliable bricks that somet
 
 **Remember:** perfect reliability is rare, like always getting strikes in bowling. But like bowling a decent score consistently, small variations don't mean the game isn't fun or informative!
 
+!!! tip "Try it: is the difference real?"
+    In the **[Fair Test Lab](https://classroom-sims.xtattik.workers.dev/fair-test/?mode=investigate&exp=pendulum){target="_blank" rel="noopener"}**, find out whether the length of a pendulum and the mass of its bob change how long it takes to swing. Compare timing 1 swing with timing 10 swings, repeat your trials, and decide whether each difference is bigger than your measurement error. The **Graph** and **Maths** layers go further (Stage 6 Physics uses the pendulum to measure g).
+
 ### Compare your results with other sources
 
 Another good way to judge your results is to compare them with **other sources**. If other people's results agree with yours, it is more likely that your results are reliable.

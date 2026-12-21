@@ -6,6 +6,7 @@ Working scientifically: how scientists ask questions, plan and run investigation
 
 - [Proposing: questions and hypotheses](proposing.md): writing questions you can investigate, and turning them into testable hypotheses and predictions.
 - [Planning](planning.md): designing a fair test: variables, the control, writing a method, scientific diagrams and planning for safety.
+    - Practise: **[Fair Test Lab](https://classroom-sims.xtattik.workers.dev/fair-test/){target="_blank" rel="noopener"}**, sorting variables, fixing flawed plans and running your own two-variable test.
 - [Performing](performing.md): carrying out the experiment: getting ready, repeating trials, recording results and packing up.
 - [Processing](processing.md): making sense of results: averages, graphs, trends, and whether you can trust your results (accuracy, reliability and validity).
 - [Problem solving and evaluating claims](problem-solving.md): solving problems step by step, judging solutions with criteria, and checking claims and sources.
