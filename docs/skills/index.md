@@ -9,6 +9,7 @@ Working scientifically: how scientists ask questions, plan and run investigation
     - Practise: **[Fair Test Lab](https://classroom-sims.xtattik.workers.dev/fair-test/){target="_blank" rel="noopener"}**, sorting variables, fixing flawed plans and running your own two-variable test.
 - [Performing](performing.md): carrying out the experiment: getting ready, repeating trials, recording results and packing up.
 - [Processing](processing.md): making sense of results: averages, graphs, trends, and whether you can trust your results (accuracy, reliability and validity).
+    - Practise: **[Graphing Lab](https://classroom-sims.xtattik.workers.dev/graphing-lab/){target="_blank" rel="noopener"}**, choosing the right graph and building your own, checked against the graph checklist.
 - [Problem solving and evaluating claims](problem-solving.md): solving problems step by step, judging solutions with criteria, and checking claims and sources.
 - [Presenting](presenting.md): writing science reports, referencing your sources, and making posters and slideshows.
 

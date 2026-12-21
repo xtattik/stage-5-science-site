@@ -120,6 +120,9 @@ Some things to think about working out for your data:
 
 A good graph turns a table full of numbers into a picture. It lets you **see** patterns and trends in seconds that might take ages to spot in a table.
 
+!!! tip "Try it: Graphing Lab"
+    Test your graph choices in the **[Graphing Lab](https://classroom-sims.xtattik.workers.dev/graphing-lab/?mode=choose&level=2){target="_blank" rel="noopener"}**: sometimes more than one graph works. Then try the **[field reports](https://classroom-sims.xtattik.workers.dev/graphing-lab/?mode=report){target="_blank" rel="noopener"}** and the **[build a graph](https://classroom-sims.xtattik.workers.dev/graphing-lab/?mode=build&task=1){target="_blank" rel="noopener"}** challenges, where you choose the axes, scales and line of best fit yourself. Need a refresher? Start with **[why we use graphs](https://classroom-sims.xtattik.workers.dev/graphing-lab/?mode=why){target="_blank" rel="noopener"}**.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/u88QFAzdyxk?rel=0" title="How to Create a Line Graph (MooMooMath and Science)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>How to Create a Line Graph</strong> (MooMooMath and Science; 5:10)</p>
