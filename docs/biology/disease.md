@@ -82,6 +82,9 @@ Non-infectious diseases usually have more than one cause. Things that make a dis
 
 Some risk factors can be changed (like smoking and diet) and some can't (like genes and age).
 
+!!! tip "Try it: Circulation Lab"
+    Heart disease is one of the most common non-infectious diseases in Australia. Open the **[Circulation Lab](https://classroom-sims.xtattik.workers.dev/circulation-lab/?mode=explore){target="_blank" rel="noopener"}** and switch on a clogged artery, hardened arteries, a weak heart, high or low blood pressure or anaemia. Watch what changes, and read the risk factors for each. Then try **Mystery patients**: diagnose each patient from their story and test results.
+
 ## Epidemics, endemics and pandemics
 
 These words describe **how widely** an infectious disease is spreading.
