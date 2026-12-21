@@ -29,6 +29,9 @@ Most pathogens never get inside your body, because of these **barriers**:
 | **Blood clotting** | When skin is cut, blood clots quickly to seal the wound. |
 | **Coughing, sneezing, vomiting** | Reflexes that push pathogens out of the body. |
 
+!!! tip "Try it: the mucus escalator"
+    See the cilia at work in the **[Breathing Lab](https://classroom-sims.xtattik.workers.dev/breathing-lab/?mode=explore){target="_blank" rel="noopener"}**: choose the **Trachea lining** close-up, then switch on **Smoker** or **Cystic fibrosis** and watch what happens when the mucus can't be swept away.
+
 ## Layer 2: the immune response
 
 If pathogens get past the barriers, the **immune system** responds. Its main weapons are **white blood cells**.

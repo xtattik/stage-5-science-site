@@ -85,6 +85,9 @@ Some risk factors can be changed (like smoking and diet) and some can't (like ge
 !!! tip "Try it: Circulation Lab"
     Heart disease is one of the most common non-infectious diseases in Australia. Open the **[Circulation Lab](https://classroom-sims.xtattik.workers.dev/circulation-lab/?mode=explore){target="_blank" rel="noopener"}** and switch on a clogged artery, hardened arteries, a weak heart, high or low blood pressure or anaemia. Watch what changes, and read the risk factors for each. Then try **Mystery patients**: diagnose each patient from their story and test results.
 
+!!! tip "Try it: Breathing Lab"
+    Asthma and cystic fibrosis are non-infectious diseases of the respiratory system; pneumonia is an infectious one. Open the **[Breathing Lab](https://classroom-sims.xtattik.workers.dev/breathing-lab/?mode=explore){target="_blank" rel="noopener"}** and switch on asthma, emphysema, bronchitis, pneumonia, cystic fibrosis or smoking. Look inside with the close-ups and watch the peak flow and oxygen numbers change. Then diagnose the **Mystery patients**.
+
 ## Epidemics, endemics and pandemics
 
 These words describe **how widely** an infectious disease is spreading.
