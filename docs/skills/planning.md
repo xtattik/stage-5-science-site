@@ -66,6 +66,9 @@ Not every experiment can have a control. But if you can add one, it is a great i
 
     **Actually:** **Controlled variables** are the things you keep the same in every test. **The control** is one set-up where you don't change anything (for example, the pot with no fertiliser), so you have something to compare against.
 
+!!! tip "Try it: Fair Test Lab"
+    Check your variables in the **[Fair Test Lab](https://classroom-sims.xtattik.workers.dev/fair-test/?mode=sort&level=2){target="_blank" rel="noopener"}**: messy real experiments with uncontrolled variables and the control. Then try **[Level 3](https://classroom-sims.xtattik.workers.dev/fair-test/?mode=plan){target="_blank" rel="noopener"}**: spot the flaw in other students' plans and choose the fix. New to variables? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/fair-test/?mode=learn){target="_blank" rel="noopener"}**.
+
 ## Scientific diagrams
 
 A good diagram of your equipment set-up can save a lot of words in your method, and it's often much easier for someone else to follow. A scientific diagram should:
