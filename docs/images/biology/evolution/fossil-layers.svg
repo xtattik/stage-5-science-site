@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Reading fossils in rock layers</title>
+  <desc id="d">Four rock layers. The bottom layer, 400 million years, has fish. Next, 370 million years, has a fish with leg-like fins. Next, 360 million years, has an animal with four legs. The top layer, 300 million years, has reptiles. Deeper means older.</desc>
+  <rect width="1000" height="430" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Deeper layers are older</text>
+  <rect x="140" y="70" width="820" height="82" rx="0" fill="#ffe0b2" stroke="#6d4c41" stroke-width="2"/>
+  <text x="160" y="118" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">300 million years</text>
+  <text x="400" y="104" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">lizard-like reptile</text>
+  <text x="400" y="132" font-size="18" fill="#1A1A1A" text-anchor="start">lives on land, dry skin and strong legs</text>
+  <rect x="140" y="152" width="820" height="82" rx="0" fill="#d7ccc8" stroke="#6d4c41" stroke-width="2"/>
+  <text x="160" y="200" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">360 million years</text>
+  <text x="400" y="186" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">four-legged animal</text>
+  <text x="400" y="214" font-size="18" fill="#1A1A1A" text-anchor="start">legs with toes, but still a fish-like tail</text>
+  <rect x="140" y="234" width="820" height="82" rx="0" fill="#cfd8dc" stroke="#6d4c41" stroke-width="2"/>
+  <text x="160" y="282" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">375 million years</text>
+  <text x="400" y="268" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">fish with leg-like fins</text>
+  <text x="400" y="296" font-size="18" fill="#1A1A1A" text-anchor="start">scales and fins, but with wrist bones and a neck</text>
+  <rect x="140" y="316" width="820" height="82" rx="0" fill="#b0bec5" stroke="#6d4c41" stroke-width="2"/>
+  <text x="160" y="364" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">400 million years</text>
+  <text x="400" y="350" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">fish</text>
+  <text x="400" y="378" font-size="18" fill="#1A1A1A" text-anchor="start">scales and fins, no legs or neck</text>
+  <line x1="80" y1="90" x2="80" y2="370" stroke="#6d4c41" stroke-width="6" stroke-linecap="round"/>
+  <path d="M71.0 370.0 L80 385 L89.0 370.0 Z" fill="#6d4c41" stroke="#6d4c41" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="76" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">younger</text>
+  <text x="80" y="412" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">older</text>
+</svg>

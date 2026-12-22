@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Each pH step is ten times</title>
+  <desc id="d">Bars of steps from pH 7 to pH 3. pH 6 is 10 times more acidic than pure water, pH 5 is 100 times, pH 4 is 1000 times and pH 3 is 10 000 times.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="300" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Going down the pH scale: each step is 10 times more acidic</text>
+  <rect x="40" y="130" width="150" height="60" rx="10" fill="#43a047" stroke="#263238" stroke-width="2"/>
+  <text x="115" y="169.1" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">pH 7</text>
+  <text x="115" y="222" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">pure water</text>
+  <rect x="230" y="130" width="150" height="60" rx="10" fill="#c0ca33" stroke="#263238" stroke-width="2"/>
+  <text x="305" y="169.1" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">pH 6</text>
+  <text x="305" y="222" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">10 times</text>
+  <path d="M122 122 C 140 80, 275 80, 298 122" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+  <text x="210" y="82" font-size="20" font-weight="bold" fill="#a84a00" text-anchor="middle">× 10</text>
+  <rect x="420" y="130" width="150" height="60" rx="10" fill="#fdd835" stroke="#263238" stroke-width="2"/>
+  <text x="495" y="169.1" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">pH 5</text>
+  <text x="495" y="222" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">100 times</text>
+  <path d="M312 122 C 330 80, 465 80, 488 122" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+  <text x="400" y="82" font-size="20" font-weight="bold" fill="#a84a00" text-anchor="middle">× 10</text>
+  <rect x="610" y="130" width="150" height="60" rx="10" fill="#ffb300" stroke="#263238" stroke-width="2"/>
+  <text x="685" y="169.1" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">pH 4</text>
+  <text x="685" y="222" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1000 times</text>
+  <path d="M502 122 C 520 80, 655 80, 678 122" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+  <text x="590" y="82" font-size="20" font-weight="bold" fill="#a84a00" text-anchor="middle">× 10</text>
+  <rect x="800" y="130" width="150" height="60" rx="10" fill="#fb8c00" stroke="#263238" stroke-width="2"/>
+  <text x="875" y="169.1" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="middle">pH 3</text>
+  <text x="875" y="222" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">10 000 times</text>
+  <path d="M692 122 C 710 80, 845 80, 868 122" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)"/>
+  <text x="780" y="82" font-size="20" font-weight="bold" fill="#a84a00" text-anchor="middle">× 10</text>
+  <text x="500" y="268" font-size="19" fill="#1A1A1A" text-anchor="middle">more acidic than pure water</text>
+</svg>

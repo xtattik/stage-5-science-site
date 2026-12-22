@@ -7,6 +7,11 @@
     - The **atomic number** is the number of protons. It decides which element an atom is.
     - The **mass number** is the number of protons + neutrons.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Nuclear reactions and the Universe"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/nuclear-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   RXN-13 what makes a nucleus unstable
   RXN-14 alpha and beta decay as nuclear equations (hard)
@@ -26,12 +31,64 @@ We write an isotope like this: **mass number** at the top, **atomic number** at 
 | Carbon-12 | ¹²₆C | 6 | 6 | Yes |
 | Carbon-14 | ¹⁴₆C | 6 | 8 | **No** (radioactive) |
 
+**number of neutrons = mass number − atomic number**
+
+???+ example "Worked examples: protons and neutrons in an isotope"
+
+    === "1. Follow: uranium-235"
+
+        **Question:** How many protons and neutrons are in ²³⁵₉₂U?
+
+        1. **Bottom number = protons:** 92.
+        2. **Top number = protons + neutrons:** 235.
+        3. **Subtract to find neutrons:** 235 − 92 = **143**.
+
+        **Answer:** 92 protons and 143 neutrons
+
+    === "2. Less help: iodine-131"
+
+        **Question:** How many protons and neutrons are in ¹³¹₅₃I?
+
+        - 53 protons. 131 − 53 = 78 neutrons.
+
+    === "3. Your turn: two isotopes of cobalt"
+
+        **Question:** Compare ⁵⁹₂₇Co and ⁶⁰₂₇Co.
+
+        **Step 1.** How many protons does each have?
+
+        ??? success "Check step 1"
+            **27** each, so both are cobalt.
+
+        **Step 2.** How many neutrons does each have?
+
+        ??? success "Check step 2"
+            59 − 27 = **32** and 60 − 27 = **33**.
+
+        **Step 3.** What do we call atoms like these?
+
+        ??? success "Check step 3"
+            **Isotopes**: the same number of protons, but different numbers of neutrons.
+
 A nucleus is **unstable** if it has:
 
 - **too many neutrons** compared with protons (or too few), or
 - **too many particles** overall: all elements heavier than lead (atomic number 82) are unstable.
 
 An unstable nucleus gives out **radiation** to become more stable. A radioactive isotope is called a **radioisotope**.
+
+!!! tip "Picture it: a wobbly tower"
+    A tower of blocks can stand for years if it's balanced. Make it too tall, or put too many blocks on one side, and it wobbles. Sooner or later a piece falls off, and what's left is steadier.
+
+    An unstable nucleus is like the wobbly tower. The piece that flies off is **radiation**.
+
+**What holds it together?** Protons are all positive, so they push each other apart. A **strong nuclear force** pulls protons and neutrons together, but only over tiny distances. Neutrons help, because they add pull without adding push. Small nuclei are stable with about the same number of neutrons as protons. Bigger nuclei need extra neutrons.
+
+| The problem | How the nucleus fixes it |
+| --- | --- |
+| **Too big** (more than 82 protons) | **Alpha decay**: throws out 2 protons and 2 neutrons |
+| **Too many neutrons** | **Beta decay**: turns a neutron into a proton |
+| **Too much energy** | **Gamma**: gives out a burst of energy |
 
 <div class="sim"><iframe src="https://phet.colorado.edu/sims/html/build-a-nucleus/latest/build-a-nucleus_all.html" title="Build a Nucleus (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -70,6 +127,11 @@ An unstable nucleus gives out **radiation** to become more stable. A radioactive
 
 In a nuclear equation, the **mass numbers** (top) and the **atomic numbers** (bottom) must **add up to the same** on both sides.
 
+<figure markdown="span">
+  ![Alpha decay: uranium-238 loses 2 protons and 2 neutrons and becomes thorium-234. Beta decay: in carbon-14 a neutron becomes a proton and a fast electron shoots out, leaving nitrogen-14](../images/chemistry/nuclear-reactions/alpha-beta.svg)
+  <figcaption>What changes in the nucleus. (The uranium drawing is simplified: a real one has 238 particles.)</figcaption>
+</figure>
+
 ### Alpha decay
 
 The nucleus loses 2 protons and 2 neutrons, so:
@@ -77,13 +139,46 @@ The nucleus loses 2 protons and 2 neutrons, so:
 - the mass number goes **down by 4**
 - the atomic number goes **down by 2**, making a **new element**.
 
-**Worked example:** uranium-238 gives off an alpha particle.
+???+ example "Worked examples: alpha decay"
 
-1. Start: ²³⁸₉₂U
-2. Subtract the alpha particle: mass 238 − 4 = **234**, atomic number 92 − 2 = **90**.
-3. Atomic number 90 is thorium (check the periodic table).
-4. **²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He**
-5. **Check:** top: 238 = 234 + 4 ✓. Bottom: 92 = 90 + 2 ✓.
+    === "1. Follow: uranium-238"
+
+        **Question:** Uranium-238 gives off an alpha particle. Write the nuclear equation.
+
+        1. **Start with what you know:** ²³⁸₉₂U → ? + ⁴₂He
+        2. **Top numbers:** 238 − 4 = **234**.
+        3. **Bottom numbers:** 92 − 2 = **90**.
+        4. **Find element 90 on the periodic table:** thorium, Th.
+        5. **Check:** top 238 = 234 + 4 ✓. Bottom 92 = 90 + 2 ✓.
+
+        **Answer:** **²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He**
+
+    === "2. Less help: polonium-210"
+
+        **Question:** Polonium-210 (²¹⁰₈₄Po) gives off an alpha particle. Write the equation.
+
+        - Top: 210 − 4 = 206. Bottom: 84 − 2 = 82, which is lead.
+
+        **Answer:** ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He
+
+    === "3. Your turn: radium-226"
+
+        **Question:** Radium-226 (²²⁶₈₈Ra) undergoes alpha decay. Write the equation.
+
+        **Step 1.** What is the new mass number?
+
+        ??? success "Check step 1"
+            226 − 4 = **222**
+
+        **Step 2.** What is the new atomic number, and which element is it?
+
+        ??? success "Check step 2"
+            88 − 2 = **86**, which is radon (Rn).
+
+        **Step 3.** Write the full equation and check it.
+
+        ??? success "Check step 3"
+            **²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He**. Top: 226 = 222 + 4 ✓. Bottom: 88 = 86 + 2 ✓.
 
 ??? extension "Extension: Alpha Decay simulation"
 
@@ -98,21 +193,51 @@ A neutron turns into a proton and an electron. The electron shoots out as a beta
 - the mass number **stays the same**
 - the atomic number goes **up by 1**, making a **new element**.
 
-**Worked example:** carbon-14 gives off a beta particle.
+!!! note "Why does the atomic number go up?"
+    The electron **doesn't** come from the shells. It's made inside the nucleus when a **neutron** turns into a **proton and an electron**. The nucleus keeps the proton, so it has one more proton than before. The total number of particles in the nucleus hasn't changed, so the mass number stays the same.
 
-1. Start: ¹⁴₆C
-2. Mass number stays **14**. Atomic number 6 + 1 = **7**, which is nitrogen.
-3. **¹⁴₆C → ¹⁴₇N + ⁰₋₁e**
-4. **Check:** top: 14 = 14 + 0 ✓. Bottom: 6 = 7 + (−1) ✓.
+???+ example "Worked examples: beta decay"
+
+    === "1. Follow: carbon-14"
+
+        **Question:** Carbon-14 gives off a beta particle. Write the nuclear equation.
+
+        1. **Start with what you know:** ¹⁴₆C → ? + ⁰₋₁e
+        2. **Top numbers:** the electron has 0, so it stays **14**.
+        3. **Bottom numbers:** goes up by 1, so 6 + 1 = **7**.
+        4. **Find element 7:** nitrogen, N.
+        5. **Check:** top 14 = 14 + 0 ✓. Bottom 6 = 7 + (−1) ✓.
+
+        **Answer:** **¹⁴₆C → ¹⁴₇N + ⁰₋₁e**
+
+    === "2. Less help: strontium-90"
+
+        **Question:** Strontium-90 (⁹⁰₃₈Sr) gives off a beta particle. Write the equation.
+
+        - Top stays 90. Bottom: 38 + 1 = 39, which is yttrium.
+
+        **Answer:** ⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e
+
+    === "3. Your turn: iodine-131 to xenon"
+
+        **Question:** Iodine-131 (¹³¹₅₃I) undergoes beta decay. Write the equation.
+
+        **Step 1.** What is the new mass number?
+
+        ??? success "Check step 1"
+            It stays **131**.
+
+        **Step 2.** What is the new atomic number and element?
+
+        ??? success "Check step 2"
+            53 + 1 = **54**, which is xenon (Xe).
+
+        **Step 3.** Write the equation and check it.
+
+        ??? success "Check step 3"
+            **¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e**. Bottom: 53 = 54 + (−1) ✓.
 
 **Gamma** radiation is often given out at the same time. It has no mass and no charge, so it **doesn't change** the numbers.
-
-### Your turn
-
-Radium-226 (²²⁶₈₈Ra) undergoes alpha decay. Write the equation. (Atomic number 86 is radon, Rn.)
-
-??? success "Answer"
-    Mass: 226 − 4 = 222. Atomic number: 88 − 2 = 86 (radon). **²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He**
 
 ## Half-life
 
@@ -120,18 +245,70 @@ Radioactive decay is **random**: you can't predict when one particular nucleus w
 
 **Half-life** is the time it takes for **half** of the radioactive atoms in a sample to decay.
 
+!!! tip "Picture it: flipping coins"
+    Put 64 coins on a table. Flip them all and take away every one that lands on heads. About half are left. Flip again, and about half of **those** go.
+
+    You can't predict any single coin, but you can predict the crowd. Each round of flips is one **half-life**.
+
+<figure markdown="span">
+  ![Five boxes of atoms. 64 radioactive atoms at the start, then 32, 16, 8 and 4 after each half-life](../images/chemistry/nuclear-reactions/half-life-atoms.svg)
+  <figcaption>Red atoms are still radioactive. Grey atoms have decayed.</figcaption>
+</figure>
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** If half decays in one half-life, then all of it is gone after two.
+
+    **Actually:** Each half-life removes half of **what's left**. After two half-lives, a quarter remains, then an eighth, then a sixteenth.
+
 <figure markdown="span">
   ![A decay curve. The amount of radioactive atoms starts at 100 percent, falls to 50 percent after one half-life, 25 percent after two half-lives, 12.5 percent after three and 6.25 percent after four. The curve gets flatter but never reaches zero](../images/chemistry/nuclear-reactions/half-life.svg)
   <figcaption>After every half-life, half of the remaining radioactive atoms have decayed.</figcaption>
 </figure>
 
-### Worked example
+???+ example "Worked examples: half-life problems"
 
-**Question:** Iodine-131 has a half-life of 8 days. A hospital has 80 g. How much is left after 24 days?
+    === "1. Follow: how much is left?"
 
-1. **Number of half-lives:** 24 ÷ 8 = **3**.
-2. **Halve three times:** 80 g → 40 g → 20 g → **10 g**.
-3. **Answer:** 10 g of iodine-131 remains.
+        **Question:** Iodine-131 has a half-life of 8 days. A hospital has 80 g. How much is left after 24 days?
+
+        1. **How many half-lives have passed?** 24 ÷ 8 = **3**.
+        2. **Halve it 3 times:**
+
+            | Half-lives | 0 | 1 | 2 | 3 |
+            | --- | --- | --- | --- | --- |
+            | Days | 0 | 8 | 16 | 24 |
+            | Mass left (g) | 80 | 40 | 20 | **10** |
+
+        **Answer:** 10 g of iodine-131 is left.
+
+    === "2. Less help: how old is it?"
+
+        **Question:** A bone has 25% of its original carbon-14. The half-life is 5700 years. How old is it?
+
+        - 100% → 50% → 25% is **2** half-lives.
+        - 2 × 5700 = 11 400
+
+        **Answer:** about 11 400 years old
+
+    === "3. Your turn: find the half-life"
+
+        **Question:** A sample drops from 120 counts per second to 15 counts per second in 18 hours. What is its half-life?
+
+        **Step 1.** Halve 120 until you reach 15. How many steps is that?
+
+        ??? success "Check step 1"
+            120 → 60 → 30 → 15 is **3** half-lives.
+
+        **Step 2.** 3 half-lives took 18 hours. How long is one?
+
+        ??? success "Check step 2"
+            18 ÷ 3 = **6 hours**
+
+### Reading a half-life from a graph
+
+1. Find the starting amount on the vertical axis. Halve it.
+2. Go across to the curve, then straight down to the time axis. That time is **one half-life**.
+3. Check it: halve again and see if it takes the same time.
 
 Half-lives vary hugely: technetium-99m is about 6 hours, carbon-14 is about 5700 years, and uranium-238 is about 4.5 billion years.
 
@@ -150,6 +327,45 @@ Half-lives vary hugely: technetium-99m is about 6 hours, carbon-14 is about 5700
 | **Industry** | **Thickness gauges** measure paper or metal sheets as they're made. | Beta is partly absorbed, so the amount getting through depends on thickness. |
 | **Environment** | **Carbon dating:** living things take in carbon-14. After death, it decays, so measuring what's left tells us the age of bones, wood or charcoal up to about 50 000 years old. | Half-life of about 5700 years suits human timescales. |
 | **Environment** | **Tracing** water flow, leaks in pipes, and how pollutants move through soil and groundwater. | Small amounts can be detected easily. |
+
+### How to choose the right radioisotope
+
+Ask two questions.
+
+1. **Which radiation?** Does it need to get **out** of the body or the package (gamma), be partly blocked (beta), or stay close (alpha)?
+2. **Which half-life?** For the body, **short** is safer: long enough to do the scan, then gone. For a device that must work for years, such as a smoke detector, it should be **long**.
+
+???+ example "Worked examples: justifying a radioisotope"
+
+    === "1. Follow: a brain scan"
+
+        **Question:** Which is best for a brain scan? **P:** alpha, half-life 5 hours. **Q:** gamma, half-life 6 hours. **R:** gamma, half-life 30 years.
+
+        1. **Radiation:** the camera is outside the body, so the radiation must pass through the skull. Only **gamma** can. That rules out P.
+        2. **Half-life:** it should be gone soon after the scan. R would stay in the body for decades. That rules out R.
+
+        **Answer:** **Q**. Its gamma rays can be detected outside the body, and 6 hours is long enough for the scan but short enough to limit the dose.
+
+    === "2. Less help: checking paper thickness"
+
+        **Question:** Which is best for checking the thickness of paper in a factory: alpha, beta or gamma?
+
+        - Alpha is stopped completely by paper. Gamma goes straight through it.
+        - **Beta** is partly absorbed, so a small change in thickness changes the reading. It also needs a **long** half-life so the source doesn't have to be replaced often.
+
+    === "3. Your turn: a leaking pipe"
+
+        **Question:** Engineers want to find a leak in a water pipe buried 1 m underground. Choose a type of radiation and a half-life: seconds, days or thousands of years.
+
+        **Step 1.** Which radiation can get through the soil to a detector above?
+
+        ??? success "Check step 1"
+            **Gamma.** Alpha and beta would be absorbed.
+
+        **Step 2.** Which half-life suits it, and why?
+
+        ??? success "Check step 2"
+            **Days.** That's long enough to find the leak, but it soon decays, so the water and soil aren't radioactive for long.
 
 Most of Australia's nuclear medicine is made in the **OPAL research reactor** at Lucas Heights in Sydney, run by ANSTO (the Australian Nuclear Science and Technology Organisation).
 
@@ -192,6 +408,13 @@ Think about the whole process, from raw materials to waste.
 
 Australia currently has no nuclear power stations. Whether it should is debated, and is a good topic for an evidence-based argument.
 
+| For nuclear power in Australia | Against nuclear power in Australia |
+| --- | --- |
+| Very little carbon dioxide while running | Takes many years and a lot of money to build |
+| Works day and night, in any weather | Waste must be stored safely for thousands of years |
+| Australia has a lot of uranium | Solar and wind are already cheaper to build here |
+| Uses a small area of land | Accidents are rare but can be very serious |
+
 ??? extension "Extension: E = mc²"
 
     Albert Einstein's equation **E = mc²** explains where nuclear energy comes from. E is energy (joules), m is mass (kilograms) and c is the speed of light (3 × 10⁸ m/s). Because c² is so enormous (9 × 10¹⁶), even a tiny loss of mass releases a huge amount of energy. If you add up the masses of the products of fission or fusion, they are slightly **less** than the mass of the reactants. That "missing" mass has become energy.
@@ -200,6 +423,35 @@ Australia currently has no nuclear power stations. Whether it should is debated,
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg/960px-Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg" alt="A large cooling tower releasing white water vapour" width="960" height="640" loading="lazy">
   <figcaption>A nuclear power plant cooling tower in Switzerland. The cloud is water vapour, not smoke.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cooling_tower_of_the_G%C3%B6sgen_Nuclear_Power_Plant%2C_close_view%2C_D%C3%A4niken%2C_Solothurn.jpg">Christian David</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name one use of radiation in medicine and one use at home or in industry.
+
+    ??? success "Answer 1"
+        **Medicine:** scans using a tracer, or treating cancer. **Home or industry:** smoke detectors, sterilising equipment or checking thickness.
+
+2. **Developing.** Describe the difference between alpha and beta particles, and say what stops each one.
+
+    ??? success "Answer 2"
+        An **alpha** particle is 2 protons and 2 neutrons, and paper or skin stops it. A **beta** particle is a fast electron, and a few millimetres of aluminium stops it.
+
+3. **Competent.** A sample of 200 g has a half-life of 3 days. How much is left after 9 days?
+
+    ??? success "Answer 3"
+        9 ÷ 3 = 3 half-lives. 200 → 100 → 50 → **25 g**.
+
+4. **Proficient.** Complete the equation and name the type of decay: ²⁴¹₉₅Am → ²³⁷₉₃Np + ?
+
+    ??? success "Answer 4"
+        Top: 241 − 237 = 4. Bottom: 95 − 93 = 2. The missing particle is **⁴₂He**, so it's **alpha decay**.
+
+5. **Mastery.** "Australia should build nuclear power stations." Evaluate this statement in one paragraph. Use at least two points on each side.
+
+    ??? success "Answer 5"
+        A strong answer uses evidence on both sides, then makes a judgement. For example: nuclear power makes very little carbon dioxide while running and works in any weather. However, stations take many years to build, cost more than solar and wind, and make waste that stays dangerous for thousands of years. Overall, Australia might cut emissions faster with renewables and storage, although nuclear could still suit countries with less sun and wind. **Either judgement is fine if the evidence supports it.**
 
 ## Key words
 

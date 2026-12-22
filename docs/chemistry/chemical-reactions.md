@@ -7,6 +7,11 @@
     - You can read a **chemical formula** like H₂O (see [Chemical formulas and naming](formulas-and-naming.md)).
     - **Reactants** are the starting substances; **products** are the new substances made.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Chemical reactions and equations"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/chemical-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   RXN-01 law of conservation of mass
   RXN-02 demonstrating conservation of mass by experiment
@@ -19,6 +24,9 @@
 ## Atoms are rearranged, not lost
 
 In a reaction, the bonds between atoms break and new bonds form. The atoms swap partners, but **every atom you start with is still there at the end**.
+
+!!! tip "Picture it: building with toy bricks"
+    Build a car from 20 bricks. Pull it apart and build a house from the same bricks. It looks completely different, but it still has 20 bricks and weighs the same. A chemical reaction rebuilds **substances** in the same way: same atoms, new arrangement.
 
 <figure markdown="span">
   ![A particle model. On the left, two hydrogen molecules (each two white balls) and one oxygen molecule (two red balls). An arrow points right to two water molecules, each one red ball joined to two white balls. Both sides have 4 hydrogen atoms and 2 oxygen atoms](../images/chemistry/chemical-reactions/water-particle-model.svg)
@@ -41,7 +49,54 @@ Sometimes it **looks** as if mass changes.
 | Vinegar + bicarb soda | Carbon dioxide gas **escapes**, so the mass on the balance **goes down** | The gas is **trapped**, so the mass **stays the same** |
 | Burning steel wool | Oxygen from the air **joins** the iron, so the mass **goes up** | The oxygen was already inside, so the mass **stays the same** |
 
+<figure markdown="span">
+  ![Two experiments on a balance. With an open flask the reading falls from 152.0 grams to 150.6 grams because gas escapes. With a balloon over the flask the reading stays at 160.0 grams because the gas is trapped](../images/chemistry/chemical-reactions/open-closed.svg)
+  <figcaption>The reaction is the same both times. Only the open flask lets gas escape.</figcaption>
+</figure>
+
 **Demonstrating it:** put vinegar in a conical flask and bicarb soda in a balloon. Stretch the balloon over the neck, weigh the whole thing, then tip the bicarb in. The balloon inflates, but the reading on the balance doesn't change.
+
+???+ example "Worked examples: using conservation of mass"
+
+    === "1. Follow: burning magnesium"
+
+        **Question:** 2.4 g of magnesium burns completely and makes 4.0 g of magnesium oxide. What mass of oxygen joined it?
+
+        1. **Write the word equation:** magnesium + oxygen → magnesium oxide.
+        2. **Use the law:** mass of reactants = mass of products.
+        3. **Put in the numbers:** 2.4 g + oxygen = 4.0 g.
+        4. **Subtract:** oxygen = 4.0 − 2.4 = **1.6 g**.
+        5. **Does it make sense?** Yes. The solid got heavier because oxygen from the air joined it.
+
+        **Answer:** 1.6 g of oxygen
+
+    === "2. Less help: heating copper carbonate"
+
+        **Question:** 12.4 g of copper carbonate is heated. It leaves 8.0 g of copper oxide. What mass of carbon dioxide escaped?
+
+        - 12.4 = 8.0 + carbon dioxide
+        - Carbon dioxide = 12.4 − 8.0 = 4.4
+
+        **Answer:** 4.4 g
+
+    === "3. Your turn: hydrogen and oxygen"
+
+        **Question:** 4 g of hydrogen reacts completely with oxygen to make 36 g of water. What mass of oxygen reacted?
+
+        **Step 1.** Write the word equation.
+
+        ??? success "Check step 1"
+            hydrogen + oxygen → water
+
+        **Step 2.** Write the law with numbers in it.
+
+        ??? success "Check step 2"
+            4 g + oxygen = 36 g
+
+        **Step 3.** Solve it.
+
+        ??? success "Check step 3"
+            36 − 4 = **32 g of oxygen**
 
 !!! misconception "Common mix-up"
     **Wrong idea:** When wood burns, the mass disappears because only a little ash is left.
@@ -60,9 +115,23 @@ A **word equation** names the reactants and products. The arrow means "react to 
 
 **magnesium + oxygen → magnesium oxide**
 
+!!! note "How to write a word equation from a description"
+    **"When zinc is added to copper sulfate solution, copper and zinc sulfate form."**
+
+    1. Find what you **start** with: zinc, copper sulfate. They go on the left.
+    2. Find what is **made**: copper, zinc sulfate. They go on the right.
+    3. Join them: **zinc + copper sulfate → copper + zinc sulfate**
+
+    Leave out words like "heat" and "solution". They describe conditions, not substances.
+
 ### Balanced equations
 
 A **balanced (symbol) equation** uses formulas, and has the **same number of each type of atom on both sides**. You balance an equation by putting numbers (**coefficients**) **in front of** formulas.
+
+!!! tip "Picture it: making sandwiches"
+    1 packet of bread has 2 slices. 1 packet of cheese has 2 slices too. A sandwich needs 2 slices of bread and 1 of cheese. If you open one of each, you have cheese left over. To use everything, open **2** packets of bread and **1** packet of cheese, and make **2** sandwiches.
+
+    You changed **how many** packets you opened. You didn't change what a sandwich is. That's balancing.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** To balance an equation, you can change the small numbers in a formula, for example change H₂O to H₂O₂.
@@ -73,13 +142,64 @@ A **balanced (symbol) equation** uses formulas, and has the **same number of eac
 
 <p class="video-caption">🎥 <strong>Introduction to Balancing Chemical Equations</strong> (Tyler DeWitt; 12:23)</p>
 
-### Worked example: balancing hydrogen + oxygen → water
+???+ example "Worked examples: balancing equations"
 
-1. **Write the formulas:** H₂ + O₂ → H₂O
-2. **Count atoms on each side.** Left: 2 H, 2 O. Right: 2 H, **1** O. Oxygen isn't balanced.
-3. **Balance oxygen:** put a 2 in front of H₂O: H₂ + O₂ → **2**H₂O. Now right has 4 H, 2 O.
-4. **Balance hydrogen:** put a 2 in front of H₂: **2**H₂ + O₂ → 2H₂O. Left: 4 H, 2 O. Right: 4 H, 2 O. ✓
-5. **Add states:** **2H₂(g) + O₂(g) → 2H₂O(l)**
+    === "1. Follow: hydrogen + oxygen"
+
+        **Question:** Balance H₂ + O₂ → H₂O.
+
+        1. **Count the atoms on each side.**
+
+            | | Left | Right |
+            | --- | --- | --- |
+            | H | 2 | 2 |
+            | O | 2 | **1** |
+
+            Oxygen isn't balanced.
+
+        2. **Fix oxygen.** You need 2 O on the right, so put a **2** in front of H₂O: H₂ + O₂ → 2H₂O.
+        3. **Count again.** The 2 multiplies the whole formula, so the right now has 4 H and 2 O. Oxygen is fixed, but hydrogen isn't.
+        4. **Fix hydrogen.** You need 4 H on the left, so put a **2** in front of H₂.
+        5. **Final count:** left 4 H and 2 O, right 4 H and 2 O. ✓
+        6. **Add states.**
+
+        **Answer:** 2H₂(g) + O₂(g) → 2H₂O(l)
+
+    === "2. Less help: magnesium + oxygen"
+
+        **Question:** Balance Mg + O₂ → MgO.
+
+        - Left: 1 Mg, 2 O. Right: 1 Mg, 1 O.
+        - Fix oxygen: 2MgO. Now the right has 2 Mg.
+        - Fix magnesium: 2Mg.
+
+        **Answer:** 2Mg(s) + O₂(g) → 2MgO(s)
+
+    === "3. Your turn: aluminium + chlorine"
+
+        **Question:** Balance Al + Cl₂ → AlCl₃.
+
+        **Step 1.** Count the atoms on each side.
+
+        ??? success "Check step 1"
+            Left: 1 Al, 2 Cl. Right: 1 Al, 3 Cl. Chlorine isn't balanced.
+
+        **Step 2.** Chlorine comes in 2s on the left and 3s on the right. What number do 2 and 3 both go into?
+
+        ??? success "Check step 2"
+            **6**. So use **3**Cl₂ (6 Cl) on the left and **2**AlCl₃ (6 Cl) on the right.
+
+        **Step 3.** Now fix aluminium and write the equation.
+
+        ??? success "Check step 3"
+            There are 2 Al on the right, so put a 2 in front of Al: **2Al(s) + 3Cl₂(g) → 2AlCl₃(s)**
+
+        **Step 4.** Do a final count.
+
+        ??? success "Check step 4"
+            Left: 2 Al, 6 Cl. Right: 2 Al, 6 Cl. ✓
+
+The letters in brackets are **state symbols**:
 
 | State symbol | Meaning |
 | --- | --- |
@@ -88,18 +208,22 @@ A **balanced (symbol) equation** uses formulas, and has the **same number of eac
 | (g) | gas |
 | (aq) | aqueous: dissolved in water |
 
-### Your turn
-
-Balance: Mg + O₂ → MgO
-
-??? success "Answer"
-    Oxygen: 2 on the left, 1 on the right, so put 2 in front of MgO. Then magnesium: 1 on the left, 2 on the right, so put 2 in front of Mg. **2Mg(s) + O₂(g) → 2MgO(s)**
+!!! note "Stuck on balancing?"
+    - Balance one element at a time. Start with one that is **not** balanced.
+    - Leave elements that are on their own (such as O₂) until **last**.
+    - After every change, **count again**.
+    - If a polyatomic ion (such as SO₄) is on both sides, count it as **one group**.
 
 <div class="sim"><iframe src="https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_all.html" title="Balancing Chemical Equations (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🧪 <strong>Simulation: Balancing Chemical Equations</strong>. Try this: Balance each equation by changing the numbers in front of the formulas, then try the game. <a href="https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ## Types of reactions
+
+<figure markdown="span">
+  ![Four types of reaction drawn as shapes. Synthesis: a circle and a square join. Decomposition: a joined pair splits. Displacement: a triangle takes the place of the circle. Neutralisation: acid and base make salt and water](../images/chemistry/chemical-reactions/reaction-types.svg)
+  <figcaption>Look at the pattern, not the names of the chemicals.</figcaption>
+</figure>
 
 | Type | Pattern | Example |
 | --- | --- | --- |
@@ -131,6 +255,62 @@ A metal can only displace a metal that is **less reactive** than itself (lower i
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Substitution_reaction_between_silver_nitrate_and_copper.jpg/960px-Substitution_reaction_between_silver_nitrate_and_copper.jpg" alt="Shiny silver crystals growing in a blue-green solution" width="960" height="1028" loading="lazy">
   <figcaption>Copper displaces silver from silver nitrate solution. Silver crystals grow and the solution turns blue.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Substitution_reaction_between_silver_nitrate_and_copper.jpg">Юрий Д.К.</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+### Predicting the products
+
+If you know the type of reaction, you can predict what it makes.
+
+| If you see… | It is… | So the products are… |
+| --- | --- | --- |
+| A metal + oxygen | Synthesis | the metal **oxide** |
+| A metal carbonate being heated | Decomposition | the metal **oxide** + **carbon dioxide** |
+| A metal + a solution of a less reactive metal | Displacement | the metals **swap places** |
+| An acid + a base | Neutralisation | a **salt** + **water** |
+
+???+ example "Worked examples: predicting displacement products"
+
+    === "1. Follow: iron and copper sulfate"
+
+        **Question:** An iron nail is put in copper sulfate solution. Predict the products and write the equation.
+
+        1. **Find both metals in the reactivity series.** Iron is **above** copper.
+        2. **Will it react?** Yes. The more reactive metal pushes the other one out.
+        3. **Swap the metals:** iron + copper sulfate → iron(II) sulfate + copper.
+        4. **Write the formulas and states:** Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s).
+        5. **Check the balance:** 1 Fe, 1 Cu and 1 SO₄ on each side. ✓
+
+        **What you'd see:** brown copper on the nail, and the blue solution fades.
+
+    === "2. Less help: magnesium and zinc chloride"
+
+        **Question:** Does magnesium react with zinc chloride solution? If so, write the equation.
+
+        - Magnesium is above zinc, so yes.
+        - Magnesium takes zinc's place: Mg(s) + ZnCl₂(aq) → MgCl₂(aq) + Zn(s). It's already balanced.
+
+    === "3. Your turn: copper and silver nitrate"
+
+        **Question:** Copper wire is put in silver nitrate solution, AgNO₃. Predict the products and write a balanced equation. The copper forms Cu²⁺ ions.
+
+        **Step 1.** Will it react? Say why.
+
+        ??? success "Check step 1"
+            Yes. Copper is **above** silver in the reactivity series.
+
+        **Step 2.** What are the products?
+
+        ??? success "Check step 2"
+            **Copper nitrate** and **silver**.
+
+        **Step 3.** What is the formula of copper nitrate?
+
+        ??? success "Check step 3"
+            Cu²⁺ needs two NO₃⁻: **Cu(NO₃)₂**
+
+        **Step 4.** Write the balanced equation with states.
+
+        ??? success "Check step 4"
+            **Cu(s) + 2AgNO₃(aq) → Cu(NO₃)₂(aq) + 2Ag(s)**
 
 ### Investigating the four types
 
@@ -172,6 +352,35 @@ It is made by the **Haber process**, a synthesis reaction:
   <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Severnside_fertilizer_works_-_geograph.org.uk_-_189990.jpg" alt="An industrial chemical plant with tall towers and pipes" width="800" height="600" loading="lazy">
   <figcaption>A fertiliser factory that makes ammonia and ammonium nitrate.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Severnside_fertilizer_works_-_geograph.org.uk_-_189990.jpg">Sharon Loxton</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** In the reaction magnesium + oxygen → magnesium oxide, name the reactants and the product.
+
+    ??? success "Answer 1"
+        **Reactants:** magnesium and oxygen. **Product:** magnesium oxide.
+
+2. **Developing.** Describe the law of conservation of mass in your own words. If 10 g of A reacts completely with 6 g of B to make only C, what mass of C is made?
+
+    ??? success "Answer 2"
+        Atoms are rearranged but not made or destroyed, so the total mass stays the same. The mass of C is 10 + 6 = **16 g**.
+
+3. **Competent.** Balance this equation, and name the type of reaction: Na + Cl₂ → NaCl
+
+    ??? success "Answer 3"
+        **2Na(s) + Cl₂(g) → 2NaCl(s)**. It's a **synthesis** reaction, because two substances join to make one.
+
+4. **Proficient.** A student heats steel wool in an open dish. It gets heavier. They say, "Mass was created." Explain what really happened.
+
+    ??? success "Answer 4"
+        No mass was created. Iron in the steel wool **joined with oxygen** from the air to make iron oxide. The extra mass is the mass of that oxygen. In a sealed container, the total mass would not change.
+
+5. **Mastery.** Calcium carbonate is heated strongly in an open crucible. It breaks down into calcium oxide and a gas. Write a balanced equation with states, then predict how the mass in the crucible changes and justify your prediction.
+
+    ??? success "Answer 5"
+        **CaCO₃(s) → CaO(s) + CO₂(g).** The mass in the crucible **goes down**, because carbon dioxide gas escapes from an open crucible. The mass lost equals the mass of carbon dioxide made, so mass is still conserved overall.
 
 ## Key words
 

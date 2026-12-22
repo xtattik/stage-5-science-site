@@ -7,6 +7,11 @@
     - **Frequency** is the number of waves per second, in hertz (Hz). **Amplitude** is the size of the vibration.
     - Wave speed = frequency × wavelength (\(v = f\lambda\)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Sound and light"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sound-and-light.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   WAM-08 sound as compressions and rarefactions
   WAM-09 amplitude and frequency vs volume and pitch
@@ -34,11 +39,14 @@ Each layer of particles pushes on the next, so the compressions and rarefactions
   <figcaption>Tuning forks vibrate at one frequency. Smaller forks vibrate faster and give a higher pitch.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tuning_forks_-_Various_frequencies.jpg">K.Venkataramana</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Picture it: a crowded train"
+    Imagine a packed train. Someone at one end stumbles into the next person, who bumps the next, and so on. The *bump* goes all the way down the carriage, but each person moves only a step and then returns. The squashed-up spot is a **compression**. The gap behind it is a **rarefaction**.
+
 ### Sound needs a medium
 
 Because sound passes from particle to particle, it **can't travel through a vacuum**. In space, nobody can hear you scream. Astronauts talk by radio, which uses EM waves.
 
-Sound travels at different speeds through different materials. In general, it is **fastest in solids** and **slowest in gases**, because the particles in solids are closer together and more strongly linked.
+Sound travels at different speeds through different materials. In general, it is **fastest in solids** and **slowest in gases**, because the particles in solids are closer together and more strongly linked. They pass on each push more quickly.
 
 | Material | Approximate speed of sound |
 | --- | --- |
@@ -48,14 +56,45 @@ Sound travels at different speeds through different materials. In general, it is
 
 That's why you can hear a distant train coming earlier by putting your ear to the rail than by listening through the air. (Don't try this!)
 
-**Worked example 1: thunder and lightning**
+???+ example "Worked examples: sound, distance and echoes"
 
-You see lightning, then hear the thunder 3 s later. How far away was the strike? (Light arrives almost instantly. Sound travels at 340 m/s.)
+    === "1. Follow: thunder"
 
-- **Given:** \(v = 340\ \text{m/s}\), \(t = 3\ \text{s}\)
-- **Equation:** \(d = v \times t\)
-- **Substitute:** \(d = 340 \times 3\)
-- **Solve:** **\(d = 1020\ \text{m}\)**, about 1 km away
+        You see lightning, then hear the thunder 3 s later. How far away was the strike? (Sound travels at 340 m/s.)
+
+        **Step 1. Write what you know.** \(v = 340\ \text{m/s}\) and \(t = 3\ \text{s}\). The light arrives almost at once, so 3 s is the time that the sound took.
+
+        **Step 2. Choose the equation.** distance = speed × time
+
+        **Step 3. Put the numbers in.** \(d = 340 \times 3\)
+
+        **Step 4. Answer.** **\(d = 1020\ \text{m}\)**, about 1 km. So every 3 seconds means about 1 km.
+
+    === "2. Less help: an echo from a cliff"
+
+        You clap and hear the echo from a cliff 2 s later. How far away is the cliff?
+
+        - **The trap:** the sound goes *there and back*. The trip to the cliff takes only half the time, 1 s.
+        - **Work it out:** \(d = 340 \times 1\) = **340 m**
+
+    === "3. Your turn: measuring the depth of the sea"
+
+        A ship sends a sound pulse to the sea floor. The echo returns after 0.4 s. Sound travels at 1500 m/s in water. How deep is the water?
+
+        **Step 1.** How long did the sound take to go *down*?
+
+        ??? success "Check step 1"
+            Half of 0.4 s = 0.2 s
+
+        **Step 2.** Which equation do you use?
+
+        ??? success "Check step 2"
+            distance = speed × time
+
+        **Step 3.** Work it out.
+
+        ??? success "Check step 3"
+            \(d = 1500 \times 0.2\) = **300 m**
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TgJKf3G6LuE?rel=0" title="Sound Waves In Action (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -85,6 +124,11 @@ Loudness is measured in **decibels (dB)**. A whisper is about 30 dB, normal talk
 
 <p class="video-caption">🧪 <strong>Simulation: Sound Waves</strong>. Try this: Change the frequency and amplitude of the speaker and listen to how pitch and loudness change. <a href="https://phet.colorado.edu/sims/html/sound-waves/latest/sound-waves_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
+!!! tip "Picture it: a guitar string"
+    Pluck a string gently, then hard. It moves further each time, but the note stays the same. You changed the **amplitude**, so you changed the **loudness**.
+
+    Now press the string down to make it shorter. It vibrates more quickly and the note goes up. You changed the **frequency**, so you changed the **pitch**.
+
 ### Seeing sound on an oscilloscope
 
 A **microphone** connected to an **oscilloscope** (or a sound app on a phone) turns sound into a wave on a screen. Up and down on the screen shows the pressure changes, and across shows time.
@@ -93,6 +137,44 @@ A **microphone** connected to an **oscilloscope** (or a sound app on a phone) tu
   ![Four oscilloscope traces. A reference wave. A louder sound: same spacing, taller waves. A higher pitch: same height, waves closer together. A softer, lower sound: shorter waves spaced further apart](../images/physics/sound/oscilloscope-traces.svg)
   <figcaption>Taller waves mean louder. Closer-together waves mean higher pitch.</figcaption>
 </figure>
+
+???+ example "Worked examples: reading an oscilloscope"
+
+    === "1. Follow: compare two sounds"
+
+        Both screens show the same amount of time. Sound A shows 3 waves that are 1 square tall. Sound B shows 6 waves that are 2 squares tall. Compare them.
+
+        **Step 1. Look at the height.** B is taller, so B has a bigger amplitude. **B is louder.**
+
+        **Step 2. Count the waves.** B has twice as many in the same time, so it has twice the frequency. **B has a higher pitch.**
+
+        **Step 3. Say both.** Sound B is louder and higher than sound A.
+
+    === "2. Less help: find a frequency"
+
+        A screen shows 5 whole waves in 0.01 s. What is the frequency?
+
+        - frequency = number of waves ÷ time
+        - \(f = 5 \div 0.01\) = **500 Hz**
+
+    === "3. Your turn: a mystery sound"
+
+        A screen shows 4 whole waves in 0.02 s. The waves are very short in height. Find the frequency, then describe the sound.
+
+        **Step 1.** How do you find frequency?
+
+        ??? success "Check step 1"
+            Divide the number of waves by the time.
+
+        **Step 2.** Work it out.
+
+        ??? success "Check step 2"
+            \(f = 4 \div 0.02\) = **200 Hz**
+
+        **Step 3.** Is it loud or soft? Is it high or low?
+
+        ??? success "Check step 3"
+            A small height means it is **soft**. 200 Hz is near the bottom of the range we hear (20 to 20 000 Hz), so the pitch is fairly **low**.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** High-pitched sounds are louder.
@@ -115,6 +197,9 @@ Have you noticed how an ambulance siren sounds higher as it comes towards you, t
 
 - As the ambulance moves **towards** you, each new wave starts a little closer to you than the last. The waves get **squashed together**, so the wavelength is shorter and the frequency reaching you is **higher**. You hear a **higher pitch**.
 - As it moves **away**, the waves are **stretched out**, so the frequency reaching you is **lower** and you hear a **lower pitch**.
+
+!!! tip "Picture it: tennis balls from a skateboard"
+    A friend throws you one tennis ball every second. If they stand still, you catch one every second. If they roll *towards* you on a skateboard, each ball has a shorter trip than the last, so they arrive more often. If they roll *away*, each ball has further to go, so they arrive less often. Your friend never changed how often they throw.
 
 The siren itself doesn't change. Only the sound you hear does.
 
@@ -146,6 +231,16 @@ The ear turns sound waves into electrical signals for the brain.
 4. **Inner ear:** the vibrations enter the **cochlea**, a snail-shaped tube full of fluid. The fluid moves tiny **hair cells**. Different hair cells respond to different frequencies.
 5. **Auditory nerve:** the hair cells send **electrical signals** along the auditory nerve to the **brain**, which interprets them as sound.
 
+**What happens when a part doesn't work**
+
+| Problem | What it does | What can help |
+| --- | --- | --- |
+| Ear wax blocks the ear canal | Less sound reaches the eardrum | A doctor or nurse removes it |
+| A hole in the eardrum, or fluid behind it | The eardrum can't vibrate properly, so sounds are softer | It may heal, or need medicine or small tubes (grommets) |
+| Damaged hair cells in the cochlea | Fewer signals go to the brain, and high sounds often go first | A hearing aid makes sounds louder. A **cochlear implant** skips the hair cells and sends electrical signals straight to the auditory nerve. |
+
+The multi-channel cochlear implant was developed in Australia, by a team led by Professor Graeme Clark in Melbourne.
+
 Loud noise can damage the hair cells in the cochlea, and they don't grow back. That's why hearing protection matters.
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kpjnvZ_3CpQ?rel=0" title="The Ear (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
@@ -163,6 +258,14 @@ Aboriginal and Torres Strait Islander Peoples have made instruments for tens of 
 
 The science of these choices is the same as on this page: dense, stiff materials vibrate well, and the size of an air column or vibrating surface controls the frequency.
 
+### Test how materials change sound
+
+You can investigate the same ideas with classroom materials. Don't copy an instrument such as the yidaki or bullroarer without advice from the community it belongs to, because some have rules about who may use them.
+
+1. Cut cardboard or PVC tubes of the same width to 30, 60, 90 and 120 cm. Tap one end with a rubber thong and measure the frequency with a phone app.
+2. Tap pairs of sticks of the same size but different wood (pine, hardwood, balsa) from the same distance. Measure the loudness in decibels.
+
+You should find that longer tubes give lower notes, and that dense hardwood gives a louder, sharper click than soft balsa.
 
 ## Using sound in medicine: ultrasound
 
@@ -172,12 +275,46 @@ The science of these choices is the same as on this page: dense, stiff materials
 2. When the sound reaches a boundary between different tissues, such as between fluid and bone, some of it **reflects** back as an **echo**.
 3. The probe detects the echoes. A computer uses **how long** each echo took to return to work out **how deep** the boundary is, and builds up a picture.
 
+<figure markdown="span">
+  ![A probe on the skin sends pulses into the body. Echo 1 comes back from the top of an organ. Echo 2 comes back later from the bottom of the organ. A graph shows the two echoes at different times](../images/physics/sound/ultrasound-echo.svg)
+  <figcaption>The computer turns the time of each echo into a depth.</figcaption>
+</figure>
+
 Ultrasound is used to check on unborn babies, look at the heart (an echocardiogram), and find problems in organs like the liver and kidneys. Doppler ultrasound measures how fast blood is flowing. Because ultrasound is just sound, it is much safer than X-rays.
 
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg/960px-Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg" alt="A monitor showing a black-and-white ultrasound image of a baby's profile in the womb" width="960" height="598" loading="lazy">
   <figcaption>An ultrasound image of a 20-week-old fetus, made from echoes of high-frequency sound.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg">Goleisureintl</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Finish the sentence: Sound is made when something [ glows / vibrates ]. Name the part of the ear that vibrates first.
+
+    ??? success "Answer 1"
+        **Vibrates.** The **eardrum** vibrates first.
+
+2. **Developing.** A drummer hits a drum harder. What happens to the amplitude and the volume?
+
+    ??? success "Answer 2"
+        The amplitude gets **bigger**, so the sound is **louder**. The pitch stays about the same.
+
+3. **Competent.** Describe how sound gets from a speaker to your brain. Use these words: compression, eardrum, bones, cochlea, nerve.
+
+    ??? success "Answer 3"
+        The speaker vibrates and makes **compressions** and rarefactions in the air. These make the **eardrum** vibrate. Three tiny **bones** pass on the vibration to the **cochlea**. Hair cells there change it into electrical signals, which travel along the auditory **nerve** to the brain.
+
+4. **Proficient.** A race car's engine note drops as it passes you. Use the spacing of wavefronts to explain why.
+
+    ??? success "Answer 4"
+        As the car comes closer, each wavefront starts nearer to you than the last, so the wavefronts are squashed together. The wavelength is shorter and the frequency is higher. After it passes, each wavefront starts further away, so they are stretched out. The wavelength is longer, the frequency is lower and the pitch drops. The engine itself hasn't changed.
+
+5. **Mastery.** A person has lost most of the hair cells in both cochleas. Analyse why a cochlear implant can help them when a hearing aid can't.
+
+    ??? success "Answer 5"
+        A hearing aid only makes sound louder. It still needs working hair cells to change vibrations into electrical signals, and this person has very few. An implant picks up sound with a microphone and sends electrical signals straight to the auditory nerve, so it does the hair cells' job. It has limits: it needs surgery, a working auditory nerve and training, because it has far fewer channels than a healthy ear has hair cells, so sounds seem different.
 
 ## Key words
 
@@ -195,6 +332,7 @@ Ultrasound is used to check on unborn babies, look at the heart (an echocardiogr
 | Auditory nerve | The nerve that carries signals from the ear to the brain. |
 | Ultrasound | Sound with a frequency above 20 000 Hz, too high for humans to hear. |
 | Echo | A sound wave that has reflected off a surface. |
+| Cochlear implant | A device that sends electrical signals straight to the auditory nerve, for people whose hair cells are damaged. |
 
 ## Explore more
 

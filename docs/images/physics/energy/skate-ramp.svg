@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Energy on a skate ramp</title>
+  <desc id="d">A skater on a U-shaped ramp at three points. At the top, the bar is all potential energy, 2000 J. Halfway down it is 1000 J potential and 1000 J kinetic. At the bottom it is all kinetic, 2000 J. The total is always 2000 J.</desc>
+  <rect width="1000" height="430" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">The form changes. The total stays the same.</text>
+  <path d="M60 90 C 80 300, 200 330, 300 330 C 400 330, 520 300, 540 90" fill="none" stroke="#546e7a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="84.0" cy="78.0" r="17" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <text x="84" y="84" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <circle cx="131.0" cy="212.0" r="17" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <text x="131" y="218" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">B</text>
+  <circle cx="318.0" cy="296.0" r="17" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <text x="318" y="302" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <text x="300" y="372" font-size="18" fill="#1A1A1A" text-anchor="middle">Ramp with no friction</text>
+  <text x="300" y="398" font-size="18" fill="#1A1A1A" text-anchor="middle">(a closed system)</text>
+  <rect x="610" y="110" width="85" height="200" rx="0" fill="#90caf9" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="652" y="216" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2000 J</text>
+  <text x="652" y="100" font-size="17" font-weight="bold" fill="#2d6a4f" text-anchor="middle">2000 J</text>
+  <text x="652" y="337" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A: top</text>
+  <rect x="740" y="110" width="85" height="100" rx="0" fill="#90caf9" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="782" y="166" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1000 J</text>
+  <rect x="740" y="210" width="85" height="100" rx="0" fill="#ffcc80" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="782" y="266" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1000 J</text>
+  <text x="782" y="100" font-size="17" font-weight="bold" fill="#2d6a4f" text-anchor="middle">2000 J</text>
+  <text x="782" y="337" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">B: halfway</text>
+  <rect x="870" y="110" width="85" height="200" rx="0" fill="#ffcc80" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="912" y="216" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2000 J</text>
+  <text x="912" y="100" font-size="17" font-weight="bold" fill="#2d6a4f" text-anchor="middle">2000 J</text>
+  <text x="912" y="337" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C: bottom</text>
+  <rect x="615" y="362" width="18" height="18" rx="0" fill="#90caf9" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="640" y="377" font-size="17" fill="#1A1A1A" text-anchor="start">gravitational potential</text>
+  <rect x="615" y="392" width="18" height="18" rx="0" fill="#ffcc80" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="640" y="407" font-size="17" fill="#1A1A1A" text-anchor="start">kinetic</text>
+</svg>

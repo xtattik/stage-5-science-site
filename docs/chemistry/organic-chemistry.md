@@ -7,6 +7,11 @@
     - You can read and balance **chemical equations** (see [Chemical reactions and equations](chemical-reactions.md)).
     - Different liquids **boil** at different temperatures.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Hydrocarbons"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/hydrocarbons.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   MAT-12 organic vs inorganic compounds
   MAT-13 separating hydrocarbons from crude oil; uses
@@ -29,6 +34,12 @@
     **Wrong idea:** Every compound with carbon in it is organic.
 
     **Actually:** A few simple carbon compounds, such as carbon dioxide, carbon monoxide and carbonates (like CaCO₃), are counted as **inorganic**. Organic compounds have carbon bonded to hydrogen.
+
+!!! note "How to decide: organic or inorganic?"
+    Look at the formula and ask two questions.
+
+    1. **Is there carbon in it?** No: it's **inorganic** (H₂O, NaCl).
+    2. **Is there hydrogen as well as carbon?** Yes: it's nearly always **organic** (CH₄, C₂H₅OH). Carbon with no hydrogen, such as CO₂ or CaCO₃, is usually **inorganic**.
 
 ## Hydrocarbons and crude oil
 
@@ -59,6 +70,23 @@ Crude oil is separated into groups of hydrocarbons with similar boiling points, 
 
 <p class="video-caption">🎥 <strong>Fractional Distillation</strong> (FuseSchool; 4:05)</p>
 
+!!! tip "Picture it: a cooling staircase"
+    Imagine a tall building where the ground floor is an oven and each floor above is cooler. A crowd of vapours walks up the stairs. Each one stops at the first floor that's cold enough to turn it back into a liquid.
+
+    Heavy bitumen gives up near the bottom. Diesel gets off halfway. Petrol nearly reaches the top, and the gases walk straight out through the roof.
+
+### Each fraction has a job that suits it
+
+| Fraction | Chain length | Properties | So it's used for… |
+| --- | --- | --- | --- |
+| Refinery gas | 1 to 4 C | Gas, catches fire easily | Bottled gas (LPG) for barbecues |
+| Petrol | 5 to 10 C | Runny liquid, evaporates easily, lights with a spark | Cars |
+| Diesel | 14 to 20 C | Thicker, harder to light, lots of energy | Trucks, trains, farm machinery |
+| Fuel oil | 20 to 40 C | Thick, burns slowly | Ships and power stations |
+| Bitumen | 40+ C | Nearly solid, sticky, waterproof | Roads and roofing |
+
+As the chains get **longer**, the fraction gets **thicker**, **harder to light** and has a **higher boiling point**.
+
 ## Alkanes
 
 The **alkanes** are the simplest family of hydrocarbons. Every carbon atom is joined to others by **single bonds** only. Their general formula is:
@@ -80,6 +108,16 @@ The **alkanes** are the simplest family of hydrocarbons. Every carbon atom is jo
 
 **Pattern:** as the chain gets longer, the boiling point **rises**, because bigger molecules are attracted to each other more strongly.
 
+<figure markdown="span">
+  ![Short methane molecules have few attractions between them and boil at minus 162 degrees. Long octane chains lie side by side with many attractions and boil at 126 degrees](../images/chemistry/organic-chemistry/chain-length.svg)
+  <figcaption>Long chains have more places to attract each other, so it takes more heat to pull them apart.</figcaption>
+</figure>
+
+!!! tip "Picture it: pulling spaghetti apart"
+    A bowl of short pasta tips out easily because the pieces hardly touch each other. A bowl of long spaghetti comes out in one tangled clump. Long molecules hold on to each other in the same way.
+
+    Boiling only separates the **molecules**. It doesn't break the chains.
+
 ### IUPAC names
 
 An organic name tells you the structure.
@@ -88,6 +126,47 @@ An organic name tells you the structure.
 - The **ending** tells you the family. **-ane** means an alkane (single bonds only).
 
 So **propane** = 3 carbons (prop) + alkane (-ane) = C₃H₈.
+
+???+ example "Worked examples: names and formulas of alkanes"
+
+    === "1. Follow: name to formula, pentane"
+
+        **Question:** What is the molecular formula of pentane?
+
+        1. **Read the prefix:** *pent-* means **5** carbons.
+        2. **Read the ending:** *-ane* means it's an alkane, so use CₙH₂ₙ₊₂.
+        3. **Work out the hydrogens:** double the carbons, then add 2. 2 × 5 = 10, and 10 + 2 = **12**.
+        4. **Write the formula:** C₅H₁₂.
+
+        **Answer:** C₅H₁₂
+
+    === "2. Less help: formula to name, C₆H₁₄"
+
+        **Question:** Name C₆H₁₄.
+
+        - 6 carbons: *hex-*.
+        - Does it fit the alkane rule? 2 × 6 + 2 = 14. Yes, so it ends in *-ane*.
+
+        **Answer:** hexane
+
+    === "3. Your turn: octane"
+
+        **Question:** Write the molecular formula of octane, and say how many hydrogens each carbon has.
+
+        **Step 1.** How many carbons does *oct-* mean?
+
+        ??? success "Check step 1"
+            **8**, like an octopus.
+
+        **Step 2.** How many hydrogens?
+
+        ??? success "Check step 2"
+            2 × 8 + 2 = **18**, so octane is **C₈H₁₈**.
+
+        **Step 3.** How many hydrogens are on each end carbon and each middle carbon?
+
+        ??? success "Check step 3"
+            **3** on each end carbon and **2** on each middle carbon. Check: 2 × 3 + 6 × 2 = 18. ✓
 
 ### Drawing alkanes
 
@@ -104,12 +183,16 @@ A **structural formula** shows every atom and every bond. Each line is one coval
 2. Add hydrogens so every carbon has **4** bonds: end carbons get 3 H, middle carbons get 2 H.
 3. Check with the formula: for pentane (5 C), H = 2 × 5 + 2 = **12**.
 
-### Your turn
+<figure markdown="span">
+  ![Structural formulas of pentane, hexane, heptane and octane, with five, six, seven and eight carbons in a row. Each end carbon has three hydrogens and each middle carbon has two](../images/chemistry/organic-chemistry/alkanes-5-8.svg)
+  <figcaption>The alkanes from five to eight carbons.</figcaption>
+</figure>
+!!! misconception "Common mix-up"
+    **Wrong idea:** Bending the chain on paper makes a different alkane.
 
-Write the molecular formula of heptane, and say how many hydrogens are attached to each **middle** carbon.
-
-??? success "Answer"
-    Heptane has 7 carbons, so H = 2 × 7 + 2 = 16: **C₇H₁₆**. Each middle carbon has **2** hydrogens (and each end carbon has 3).
+    **Actually:** Real chains wriggle and bend all the time. If you can trace through all the carbons **without lifting your pen or going back**, it's still the same straight-chain molecule.
+??? success "Quick check: draw propane, then count"
+    Propane has 3 carbons. The two end carbons have 3 hydrogens each and the middle carbon has 2: 3 + 2 + 3 = 8 hydrogens, so C₃H₈. Every carbon has 4 bonds.
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Sfm3eHe57PU?rel=0" title="Alkanes & Alkenes (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -137,6 +220,56 @@ methane + oxygen → carbon dioxide + water
 
 **2CH₄(g) + 3O₂(g) → 2CO(g) + 4H₂O(g)**
 
+!!! note "Why does the amount of oxygen matter?"
+    Each carbon atom in the fuel wants **two** oxygen atoms, to make CO₂.
+
+    - **Plenty of oxygen:** every carbon gets two. You get CO₂.
+    - **Not quite enough:** some carbons only get one. You get CO, which is poisonous.
+    - **Very little:** some carbons get none. You get C, which is black soot.
+
+    Less oxygen joining means less energy released.
+
+???+ example "Worked examples: balancing complete combustion"
+
+    === "1. Follow: propane"
+
+        **Question:** Write a balanced equation for the complete combustion of propane, C₃H₈.
+
+        1. **Write the formulas.** Complete combustion always makes CO₂ and H₂O: C₃H₈ + O₂ → CO₂ + H₂O.
+        2. **Balance C first.** 3 carbons on the left, so **3**CO₂.
+        3. **Balance H next.** 8 hydrogens on the left. Each water has 2, so **4**H₂O.
+        4. **Balance O last.** On the right: 3 × 2 = 6 in CO₂, plus 4 in H₂O, makes 10. O₂ has 2 each, so **5**O₂.
+
+        **Answer:** C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(g)
+
+    === "2. Less help: pentane"
+
+        **Question:** Balance the complete combustion of pentane, C₅H₁₂.
+
+        - C: 5CO₂. H: 12 ÷ 2 = 6H₂O.
+        - O on the right: 10 + 6 = 16, so 8O₂.
+
+        **Answer:** C₅H₁₂(l) + 8O₂(g) → 5CO₂(g) + 6H₂O(g)
+
+    === "3. Your turn: heptane"
+
+        **Question:** Balance the complete combustion of heptane, C₇H₁₆.
+
+        **Step 1.** Balance the carbon.
+
+        ??? success "Check step 1"
+            7 carbons, so **7CO₂**.
+
+        **Step 2.** Balance the hydrogen.
+
+        ??? success "Check step 2"
+            16 ÷ 2 = 8, so **8H₂O**.
+
+        **Step 3.** Count the oxygen on the right, then finish the equation.
+
+        ??? success "Check step 3"
+            14 + 8 = 22, and 22 ÷ 2 = 11. **C₇H₁₆(l) + 11O₂(g) → 7CO₂(g) + 8H₂O(g)**
+
 A Bunsen burner shows this: with the air hole **open**, you get a hot blue flame (complete). With it **closed**, you get a cooler, sooty yellow "safety flame" (incomplete).
 
 !!! warning "Safety"
@@ -146,6 +279,14 @@ A Bunsen burner shows this: with the air hole **open**, you get a hot blue flame
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Gas_stove_blue_flames.jpg" alt="A ring of blue flames on a gas stove" width="800" height="703" loading="lazy">
   <figcaption>Natural gas (mostly methane) burning completely with plenty of oxygen gives a blue flame.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gas_stove_blue_flames.jpg">Marina Burity</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+!!! note "Staying safe from carbon monoxide"
+    Carbon monoxide is dangerous because it joins to your red blood cells and stops them carrying oxygen. You can't see or smell it. To prevent it:
+
+    - keep rooms with gas heaters **ventilated**, so there is plenty of oxygen
+    - have gas heaters **serviced**, because a blocked burner gets less air
+    - fit a **carbon monoxide alarm**
+    - treat a **yellow flame** on a gas stove or heater as a warning sign.
 
 ## How our use of hydrocarbons has changed
 
@@ -162,6 +303,37 @@ A Bunsen burner shows this: with the air hole **open**, you get a hot blue flame
     **Alkenes** are hydrocarbons with at least one **carbon–carbon double bond** (C=C). Their names end in **-ene**: ethene (C₂H₄), propene (C₃H₆). Their general formula is CₙH₂ₙ. The double bond makes them more reactive, and they are used to make plastics (see [Polymers and plastics](polymers.md)).
 
     From butane onwards, the same formula can be drawn as different structures, called **isomers**. C₄H₁₀ can be a straight chain (butane) or a branched chain (methylpropane). They have the same formula but slightly different properties.
+
+    ![Butane has four carbons in a row. Methylpropane has three carbons in a row with a fourth joined to the middle one. Both are C4H10](../images/chemistry/organic-chemistry/isomers.svg)
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Which two elements are in every hydrocarbon? Name one fuel made from crude oil.
+
+    ??? success "Answer 1"
+        **Hydrogen and carbon.** Fuels include petrol, diesel, kerosene and LPG.
+
+2. **Developing.** Describe how fractional distillation separates crude oil.
+
+    ??? success "Answer 2"
+        Crude oil is heated until most of it becomes a gas. The gas rises up a column that is hot at the bottom and cool at the top. Each fraction **condenses at the height where it is cooler than its boiling point**, so small molecules come off near the top and large ones near the bottom.
+
+3. **Competent.** Name the alkane with 4 carbons. Draw its structure and write its molecular formula.
+
+    ??? success "Answer 3"
+        **Butane, C₄H₁₀.** Draw 4 carbons in a row. The end carbons have 3 hydrogens each and the middle carbons have 2 each.
+
+4. **Proficient.** Explain why hexane is a liquid at room temperature but ethane is a gas.
+
+    ??? success "Answer 4"
+        Hexane has a longer chain (6 carbons), so there are **more attractions between its molecules**. It takes more heat to separate them, and its boiling point (69 °C) is above room temperature. Ethane's short chains attract weakly, so it boils at −89 °C.
+
+5. **Mastery.** Some people say LPG should replace petrol in cars. LPG is mostly propane. Use the balanced equations to compare the carbon dioxide made for each molecule of propane and octane, and evaluate whether this comparison is fair.
+
+    ??? success "Answer 5"
+        Propane makes **3 CO₂** for each molecule and octane makes **8 CO₂**. But this isn't a fair comparison, because one octane molecule also releases **much more energy**. A fair test compares the CO₂ made for the **same amount of energy** or the same distance driven. On that measure LPG still makes less CO₂, but only a little less. LPG is also a fossil fuel, so it reduces the problem but doesn't solve it.
 
 ## Key words
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How a recycling plant sorts your bin</title>
+  <desc id="d">A conveyor belt with four stops. Screens lift paper out because it is flat and light. A magnet lifts steel cans. An eddy current throws aluminium cans off. Infrared light and air jets sort plastic. Glass falls through.</desc>
+  <rect width="1000" height="420" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Each machine uses one property</text>
+  <rect x="30" y="235" width="940" height="20" rx="10" fill="#78909c" stroke="#37474f" stroke-width="2"/>
+  <line x1="60" y1="285" x2="285" y2="285" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M285.0 294.0 L300 285 L285.0 276.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="312" font-size="17" fill="#1A1A1A" text-anchor="middle">mixed recycling moves along</text>
+  <rect x="40" y="72" width="215" height="58" rx="10" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <text x="147.5" y="108" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Screens</text>
+  <line x1="147" y1="230" x2="147" y2="151" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M156.0 151.0 L147 136 L138.0 151.0 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="147" y="358" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">paper and card</text>
+  <text x="147" y="384" font-size="16" fill="#1A1A1A" text-anchor="middle">flat and light</text>
+  <rect x="100" y="208" width="24" height="24" rx="4" fill="#ffe0b2" stroke="#263238" stroke-width="1.5"/>
+  <rect x="132" y="212" width="24" height="24" rx="4" fill="#ffe0b2" stroke="#263238" stroke-width="1.5"/>
+  <rect x="164" y="208" width="24" height="24" rx="4" fill="#ffe0b2" stroke="#263238" stroke-width="1.5"/>
+  <rect x="277" y="72" width="215" height="58" rx="10" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <text x="384.5" y="108" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Magnet</text>
+  <line x1="384" y1="230" x2="384" y2="151" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M393.0 151.0 L384 136 L375.0 151.0 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="384" y="358" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">steel cans</text>
+  <text x="384" y="384" font-size="16" fill="#1A1A1A" text-anchor="middle">magnetic</text>
+  <rect x="337" y="208" width="24" height="24" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <rect x="369" y="212" width="24" height="24" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <rect x="401" y="208" width="24" height="24" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <rect x="514" y="72" width="215" height="58" rx="10" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <text x="621.5" y="108" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Eddy current</text>
+  <line x1="621" y1="230" x2="621" y2="151" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M630.0 151.0 L621 136 L612.0 151.0 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="621" y="358" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">aluminium cans</text>
+  <text x="621" y="384" font-size="16" fill="#1A1A1A" text-anchor="middle">conducts electricity</text>
+  <rect x="574" y="208" width="24" height="24" rx="4" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
+  <rect x="606" y="212" width="24" height="24" rx="4" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
+  <rect x="638" y="208" width="24" height="24" rx="4" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/>
+  <rect x="751" y="72" width="215" height="58" rx="10" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <text x="858.5" y="108" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Infrared and air</text>
+  <line x1="858" y1="230" x2="858" y2="151" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M867.0 151.0 L858 136 L849.0 151.0 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="858" y="358" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">types of plastic</text>
+  <text x="858" y="384" font-size="16" fill="#1A1A1A" text-anchor="middle">reflect light differently</text>
+  <rect x="811" y="208" width="24" height="24" rx="4" fill="#b2dfdb" stroke="#263238" stroke-width="1.5"/>
+  <rect x="843" y="212" width="24" height="24" rx="4" fill="#b2dfdb" stroke="#263238" stroke-width="1.5"/>
+  <rect x="875" y="208" width="24" height="24" rx="4" fill="#b2dfdb" stroke="#263238" stroke-width="1.5"/>
+  <text x="640" y="312" font-size="17" fill="#1A1A1A" text-anchor="middle">below: what is taken out, and the property it has</text>
+</svg>

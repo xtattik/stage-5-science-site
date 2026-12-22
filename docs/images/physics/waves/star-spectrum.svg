@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Reading a star’s spectrum</title>
+  <desc id="d">Four rainbow strips from violet to red. The star strip has dark lines. The hydrogen strip has lines at the same places as some of the star lines. The sodium strip has lines at the same place as another star line. The mercury strip has lines that do not match. So the star contains hydrogen and sodium, but no mercury was found.</desc>
+  <rect width="1000" height="420" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Which elements are in the star? Match the dark lines.</text>
+  <defs><linearGradient id="rb"><stop offset="0%" stop-color="#6a1b9a"/><stop offset="12%" stop-color="#3949ab"/><stop offset="28%" stop-color="#1e88e5"/><stop offset="42%" stop-color="#26a69a"/><stop offset="55%" stop-color="#7cb342"/><stop offset="68%" stop-color="#fdd835"/><stop offset="78%" stop-color="#fb8c00"/><stop offset="100%" stop-color="#c62828"/></linearGradient></defs>
+  <rect x="190" y="75" width="560" height="52" fill="url(#rb)" stroke="#263238"/>
+  <text x="175" y="108" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="end">Star</text>
+  <line x1="208.667" y1="75" x2="208.667" y2="127" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="253.467" y1="75" x2="253.467" y2="127" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="350.533" y1="75" x2="350.533" y2="127" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="667.867" y1="75" x2="667.867" y2="127" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="542.8" y1="75" x2="542.8" y2="127" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <text x="765" y="107" font-size="17" font-weight="bold" fill="#b71c1c" text-anchor="start"></text>
+  <rect x="190" y="167" width="560" height="52" fill="url(#rb)" stroke="#263238"/>
+  <text x="175" y="200" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="end">Hydrogen</text>
+  <line x1="208.667" y1="167" x2="208.667" y2="219" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="253.467" y1="167" x2="253.467" y2="219" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="350.533" y1="167" x2="350.533" y2="219" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="667.867" y1="167" x2="667.867" y2="219" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <text x="765" y="199" font-size="17" font-weight="bold" fill="#1b5e20" text-anchor="start">all 4 lines match: yes</text>
+  <rect x="190" y="245" width="560" height="52" fill="url(#rb)" stroke="#263238"/>
+  <text x="175" y="278" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="end">Sodium</text>
+  <line x1="542.8" y1="245" x2="542.8" y2="297" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <text x="765" y="277" font-size="17" font-weight="bold" fill="#1b5e20" text-anchor="start">line matches: yes</text>
+  <rect x="190" y="323" width="560" height="52" fill="url(#rb)" stroke="#263238"/>
+  <text x="175" y="356" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="end">Mercury</text>
+  <line x1="199.333" y1="323" x2="199.333" y2="375" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="257.2" y1="323" x2="257.2" y2="375" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="462.533" y1="323" x2="462.533" y2="375" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="522.267" y1="323" x2="522.267" y2="375" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <text x="765" y="355" font-size="17" font-weight="bold" fill="#b71c1c" text-anchor="start">546 is missing: no</text>
+  <text x="190" y="392" font-size="17" fill="#1A1A1A" text-anchor="middle">400 nm</text>
+  <text x="376.667" y="392" font-size="17" fill="#1A1A1A" text-anchor="middle">500 nm</text>
+  <text x="563.333" y="392" font-size="17" fill="#1A1A1A" text-anchor="middle">600 nm</text>
+  <text x="750" y="392" font-size="17" fill="#1A1A1A" text-anchor="middle">700 nm</text>
+</svg>

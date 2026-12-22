@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Blood sugar over a day</title>
+  <desc id="d">Graph of blood glucose against time from 6 am to 10 pm. Meals at 8 am, 1 pm and 6 pm. Without diabetes the level rises after each meal to about 7 and returns to 5 within about two hours. In a person with untreated diabetes the level starts at 9, rises to 15 or more after meals and falls slowly, never reaching the normal range of 4 to 8.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="440" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Blood sugar in two people who eat the same meals</text>
+  <line x1="110" y1="350" x2="110" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">6 am</text>
+  <line x1="215" y1="350" x2="215" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="215" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">8 am</text>
+  <line x1="320" y1="350" x2="320" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="320" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">10 am</text>
+  <line x1="425" y1="350" x2="425" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="425" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">12 pm</text>
+  <line x1="530" y1="350" x2="530" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="530" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">2 pm</text>
+  <line x1="635" y1="350" x2="635" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="635" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">4 pm</text>
+  <line x1="740" y1="350" x2="740" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="740" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">6 pm</text>
+  <line x1="845" y1="350" x2="845" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="845" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">8 pm</text>
+  <line x1="950" y1="350" x2="950" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="950" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">10 pm</text>
+  <line x1="110" y1="350" x2="950" y2="350" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="356" font-size="17" fill="#1A1A1A" text-anchor="end">0</text>
+  <line x1="110" y1="296" x2="950" y2="296" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="302" font-size="17" fill="#1A1A1A" text-anchor="end">4</text>
+  <line x1="110" y1="242" x2="950" y2="242" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="248" font-size="17" fill="#1A1A1A" text-anchor="end">8</text>
+  <line x1="110" y1="188" x2="950" y2="188" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="194" font-size="17" fill="#1A1A1A" text-anchor="end">12</text>
+  <line x1="110" y1="134" x2="950" y2="134" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="140" font-size="17" fill="#1A1A1A" text-anchor="end">16</text>
+  <line x1="110" y1="80" x2="950" y2="80" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="86" font-size="17" fill="#1A1A1A" text-anchor="end">20</text>
+  <line x1="110" y1="350" x2="964" y2="350" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="110" y1="350" x2="110" y2="66" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="530" y="402" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Time of day</text>
+  <text x="48" y="215.0" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 48 215.0)">Blood glucose (mmol/L)</text>
+  <rect x="110" y="242.0" width="840" height="54.0" fill="#a5d6a7" opacity=".45"/>
+  <text x="892.25" y="259.55" font-size="17" font-weight="bold" fill="#1b5e20" text-anchor="middle">normal range</text>
+  <path d="M110.0 282.5 C127.5 282.7 190.5 288.8 215.0 283.9 C239.5 278.9 239.5 253.7 257.0 252.8 C274.5 251.9 296.4 273.5 320.0 278.4 C343.6 283.4 372.5 281.6 398.8 282.5 C425.0 283.4 457.4 289.2 477.5 283.9 C497.6 278.5 502.0 251.2 519.5 250.1 C537.0 249.0 554.5 271.7 582.5 277.1 C610.5 282.5 661.2 281.4 687.5 282.5 C713.8 283.6 723.4 289.5 740.0 283.9 C756.6 278.2 768.0 249.9 787.2 248.8 C806.5 247.6 828.4 271.5 855.5 277.1 C882.6 282.7 934.2 281.6 950.0 282.5" fill="none" stroke="#2d6a4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110.0 228.5 C127.5 229.2 188.8 244.9 215.0 232.6 C241.2 220.2 241.2 160.6 267.5 154.2 C293.8 147.9 337.5 184.6 372.5 194.8 C407.5 204.9 451.2 225.1 477.5 215.0 C503.8 204.9 503.8 139.6 530.0 134.0 C556.2 128.4 600.0 170.0 635.0 181.2 C670.0 192.5 712.9 211.6 740.0 201.5 C767.1 191.4 771.5 127.2 797.8 120.5 C824.0 113.8 872.1 151.1 897.5 161.0 C922.9 170.9 941.2 176.8 950.0 179.9" fill="none" stroke="#c62828" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="215" y1="346" x2="215" y2="97.55" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <text x="215" y="93.5" font-size="17" fill="#1A1A1A" text-anchor="middle">meal</text>
+  <line x1="477.5" y1="346" x2="477.5" y2="97.55" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <text x="477.5" y="93.5" font-size="17" fill="#1A1A1A" text-anchor="middle">meal</text>
+  <line x1="740" y1="346" x2="740" y2="97.55" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <text x="740" y="93.5" font-size="17" fill="#1A1A1A" text-anchor="middle">meal</text>
+  <text x="404" y="152.9" font-size="18" font-weight="bold" fill="#c62828" text-anchor="middle">diabetes, not treated</text>
+  <text x="351.5" y="264.95" font-size="18" font-weight="bold" fill="#2d6a4f" text-anchor="middle">no diabetes</text>
+</svg>

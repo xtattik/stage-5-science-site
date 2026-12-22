@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">What can carry a current?</title>
+  <desc id="d">Three boxes. Solid salt: ions are fixed in place so no current. Melted or dissolved salt: ions are free to move, so it conducts. Metal: electrons are free to move, so it conducts even when solid.</desc>
+  <defs>
+    <marker id="arrow-weight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D55E00"/></marker>
+  </defs>
+  <rect width="1000" height="360" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">What can carry a current?</text>
+  <rect x="30" y="60" width="300" height="180" rx="10" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="80.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="80" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="130.0" cy="95.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="130" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <circle cx="180.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="180" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="230.0" cy="95.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="230" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <circle cx="280.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="280" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="80.0" cy="147.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="80" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <circle cx="130.0" cy="147.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="130" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="180.0" cy="147.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="180" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <circle cx="230.0" cy="147.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="230" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="280.0" cy="147.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="280" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <circle cx="80.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="80" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="130.0" cy="199.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="130" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <circle cx="180.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="180" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="230.0" cy="199.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="230" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <circle cx="280.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="280" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <text x="180" y="272" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Solid salt</text>
+  <text x="180" y="300" font-size="18" fill="#1A1A1A" text-anchor="middle">Ions locked in place</text>
+  <text x="180" y="330" font-size="20" font-weight="bold" fill="#c62828" text-anchor="middle">✗ Does not conduct</text>
+  <rect x="350" y="60" width="300" height="180" rx="10" fill="#e3f2fd" stroke="#263238" stroke-width="2"/>
+  <circle cx="400.0" cy="100.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="400" y="107" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <line x1="420" y1="100" x2="440" y2="100" stroke="#D55E00" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="480.0" cy="125.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="480" y="132" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <line x1="460" y1="125" x2="440" y2="125" stroke="#D55E00" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="580.0" cy="98.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="580" y="105" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <line x1="600" y1="98" x2="620" y2="98" stroke="#D55E00" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="430.0" cy="185.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="430" y="192" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <line x1="410" y1="185" x2="390" y2="185" stroke="#D55E00" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="530.0" cy="185.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="530" y="192" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <line x1="550" y1="185" x2="570" y2="185" stroke="#D55E00" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="605.0" cy="170.0" r="18" fill="#bbdefb" stroke="#263238" stroke-width="1.5"/>
+  <text x="605" y="177" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">−</text>
+  <line x1="585" y1="170" x2="565" y2="170" stroke="#D55E00" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <text x="500" y="272" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Melted or dissolved salt</text>
+  <text x="500" y="300" font-size="18" fill="#1A1A1A" text-anchor="middle">Ions free to move</text>
+  <text x="500" y="330" font-size="20" font-weight="bold" fill="#2d6a4f" text-anchor="middle">✓ Conducts</text>
+  <rect x="670" y="60" width="300" height="180" rx="10" fill="#fff8e1" stroke="#263238" stroke-width="2"/>
+  <circle cx="720.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="720" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="770.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="770" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="820.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="820" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="870.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="870" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="920.0" cy="95.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="920" y="102" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="720.0" cy="147.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="720" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="770.0" cy="147.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="770" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="820.0" cy="147.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="820" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="870.0" cy="147.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="870" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="920.0" cy="147.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="920" y="154" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="720.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="720" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="770.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="770" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="820.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="820" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="870.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="870" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="920.0" cy="199.0" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.5"/>
+  <text x="920" y="206" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="742.0" cy="121.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="749" y1="121" x2="764" y2="121" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="792.0" cy="121.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="799" y1="121" x2="814" y2="121" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="842.0" cy="121.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="849" y1="121" x2="864" y2="121" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="892.0" cy="121.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="899" y1="121" x2="914" y2="121" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="742.0" cy="173.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="749" y1="173" x2="764" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="792.0" cy="173.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="799" y1="173" x2="814" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="842.0" cy="173.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="849" y1="173" x2="864" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <circle cx="892.0" cy="173.0" r="5" fill="#263238" stroke="#263238" stroke-width="1.5"/>
+  <line x1="899" y1="173" x2="914" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <text x="820" y="272" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Solid metal</text>
+  <text x="820" y="300" font-size="18" fill="#1A1A1A" text-anchor="middle">Electrons free to move</text>
+  <text x="820" y="330" font-size="20" font-weight="bold" fill="#2d6a4f" text-anchor="middle">✓ Conducts</text>
+</svg>

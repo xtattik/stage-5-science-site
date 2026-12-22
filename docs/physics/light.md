@@ -7,6 +7,11 @@
     - **White light** is a mixture of all the colours of the rainbow: red, orange, yellow, green, blue, indigo and violet.
     - Light travels in **straight lines**, which we draw as **rays** with arrows.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Sound and light"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sound-and-light.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   WAM-14 how the eye responds to light
   WAM-15 absorption, reflection, refraction and scattering
@@ -29,6 +34,14 @@ Materials are also described by how much light gets through them:
 - **Translucent** materials let some light through but scatter it, so things look blurry (frosted glass, baking paper).
 - **Opaque** materials let no light through. They absorb or reflect it all (wood, metal, your hand). Opaque objects make **shadows**.
 
+!!! tip "Picture it: a tennis ball and a fence"
+    Throw a ball at different things.
+
+    - **A brick wall:** it bounces back (**reflection**).
+    - **Thick mud:** it stops, and the mud takes its energy (**absorption**).
+    - **Into a pool at an angle:** it keeps going, but slower and in a new direction (**refraction**).
+    - **A pile of rocks:** throw many balls and they fly off in every direction (**scattering**).
+
 ## Absorption and colour
 
 The colour of an object depends on which colours of light it **reflects** and which it **absorbs**.
@@ -36,6 +49,41 @@ The colour of an object depends on which colours of light it **reflects** and wh
 - A **red** apple absorbs all the colours in white light **except red**, which it reflects into your eyes.
 - A **white** object reflects all colours.
 - A **black** object absorbs all colours. That's why black things heat up fastest in the Sun: they absorb the most light energy.
+
+???+ example "Worked examples: what colour will it look?"
+
+    === "1. Follow: a green leaf in white light"
+
+        **Step 1. Which colours arrive?** White light has all the colours.
+
+        **Step 2. Which are absorbed?** A green leaf absorbs the other colours.
+
+        **Step 3. Which are reflected into your eye?** Green. **The leaf looks green.**
+
+    === "2. Less help: a green leaf in red light"
+
+        - **Arrives:** only red.
+        - **Absorbed:** red, because the leaf only reflects green.
+        - **Reflected:** nothing. **The leaf looks black.**
+
+    === "3. Your turn: a white shirt in blue light"
+
+        You wear a white shirt at a party with only blue lights. What colour does it look?
+
+        **Step 1.** Which colours arrive?
+
+        ??? success "Check step 1"
+            Only blue.
+
+        **Step 2.** Which colours does a white shirt absorb?
+
+        ??? success "Check step 2"
+            Almost none. White reflects every colour.
+
+        **Step 3.** So what do you see?
+
+        ??? success "Check step 3"
+            Blue is reflected into your eyes, so the shirt looks **blue**.
 
 **Everyday uses of absorption**
 
@@ -74,12 +122,64 @@ When light reflects off a smooth, shiny surface such as a mirror, it follows the
 
 A **smooth** surface like a mirror or calm water reflects all the rays the same way, so you see a clear image (**regular reflection**). A **rough** surface like paper reflects rays in many directions (**diffuse reflection**), so there's no image. In fact, you see most objects around you because of diffuse reflection.
 
+???+ example "Worked examples: angles at a mirror"
+
+    === "1. Follow: angle given from the normal"
+
+        A ray hits a mirror at 35° **from the normal**. What is the angle of reflection?
+
+        **Step 1. Check where the angle is measured from.** It is from the normal, so the angle of incidence is 35°.
+
+        **Step 2. Use the law.** Angle of reflection = angle of incidence.
+
+        **Step 3. Answer.** **35°**, on the other side of the normal.
+
+    === "2. Less help: angle given from the mirror"
+
+        A ray makes an angle of 20° **with the mirror**. What is the angle of reflection?
+
+        - **The trap:** the angle must be from the normal, which is at 90° to the mirror.
+        - **Angle of incidence:** 90 − 20 = 70°
+        - **Angle of reflection:** **70°**
+
+    === "3. Your turn: how far does the light turn?"
+
+        A ray makes an angle of 50° with a mirror. Find the angle between the incident ray and the reflected ray.
+
+        **Step 1.** Find the angle of incidence.
+
+        ??? success "Check step 1"
+            90 − 50 = 40°
+
+        **Step 2.** Find the angle of reflection.
+
+        ??? success "Check step 2"
+            40°, by the law of reflection.
+
+        **Step 3.** Add the two angles.
+
+        ??? success "Check step 3"
+            40 + 40 = **80°**
+
+**How to draw a ray diagram for a mirror**
+
+1. Draw the mirror with a ruler. Add short lines on the back.
+2. Draw the incident ray with a ruler. Add an arrow.
+3. Where it hits, draw the normal as a dashed line at 90° to the mirror.
+4. Measure the angle of incidence with a protractor, from the normal.
+5. Measure the same angle on the other side, and draw the reflected ray with an arrow.
+
 **Everyday uses of reflection**
 
 - Car rear-view and side mirrors, and the curved safety mirrors at shop corners and driveways.
 - Reflective strips on road signs, bikes and safety vests, which shine car headlight beams back to the driver.
 - Periscopes use two mirrors to see over things.
 - Solar farms use mirrors to concentrate sunlight.
+
+<figure markdown="span">
+  ![A periscope. Light from a flag reflects down from mirror 1 at the top, then across from mirror 2 at the bottom into an eye. Each reflection is 45 degrees in and 45 degrees out](../images/physics/light/periscope.svg)
+  <figcaption>A simple periscope. You can build one from a milk carton and two small plastic mirrors.</figcaption>
+</figure>
 
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Glencoe_Lochan_reflections_3_20211022.jpg/960px-Glencoe_Lochan_reflections_3_20211022.jpg" alt="A still lake reflecting a forest and mountain like a mirror" width="960" height="388" loading="lazy">
@@ -100,6 +200,46 @@ Light travels at different speeds in different materials. It is fastest in a vac
 - If light hits the boundary straight on (along the normal), it slows down but doesn't bend.
 
 *Think of it like this:* imagine a shopping trolley rolling at an angle off a smooth footpath onto grass. The wheel that hits the grass first slows down first, so the trolley swings around and changes direction.
+
+To remember which way it bends: **FAST** means **F**aster → **A**way, **S**lower → **T**owards (the normal).
+
+???+ example "Worked examples: which way does it bend?"
+
+    === "1. Follow: air into glass"
+
+        A ray goes from air into glass at an angle. Which way does it bend?
+
+        **Step 1. Is the new material slower or faster?** Light is slower in glass.
+
+        **Step 2. Use the rule.** Slower → towards.
+
+        **Step 3. Answer.** It bends **towards the normal**, so the angle in the glass is smaller than the angle in the air.
+
+    === "2. Less help: water into air"
+
+        Light from a coin at the bottom of a pool comes out into the air.
+
+        - **Slower or faster?** Faster in air.
+        - **Rule:** faster → away. It bends **away from the normal**.
+
+    === "3. Your turn: through a window"
+
+        A ray passes from air, through a flat pane of glass, and out into air again. It arrives at 40° to the normal. Describe its path.
+
+        **Step 1.** What happens as it enters the glass?
+
+        ??? success "Check step 1"
+            It slows down and bends **towards** the normal. The angle is less than 40°.
+
+        **Step 2.** What happens as it leaves the glass?
+
+        ??? success "Check step 2"
+            It speeds up and bends **away** from the normal.
+
+        **Step 3.** How does the ray that comes out compare with the ray that went in?
+
+        ??? success "Check step 3"
+            It is at 40° again. The two rays are **parallel**, but the second is shifted a little to one side. That is why things look almost normal through a window.
 
 **Effects of refraction you can see**
 
@@ -130,6 +270,9 @@ Light travels at different speeds in different materials. It is fastest in a vac
 **Scattering** happens when light hits tiny particles, such as gas molecules, dust or water droplets, and is sent off in many different directions.
 
 **Why is the sky blue?** Sunlight contains all colours. As it passes through the air, the tiny gas molecules scatter **blue** light much more than red light. This scattered blue light comes at us from every direction across the sky, so the whole sky looks blue.
+
+!!! tip "Picture it: small and large balls through trees"
+    Roll tennis balls and big exercise balls through a forest of thin poles. Tennis balls get knocked in all directions. The exercise balls mostly roll straight on. Blue light (short wavelength) is like the tennis balls: air scatters it all over the sky. Red light (long wavelength) mostly goes straight through.
 
 **Why are sunsets red?** At sunset, sunlight travels through much more air to reach you. By the time it arrives, most of the blue has been scattered away, leaving mainly red and orange.
 
@@ -163,6 +306,16 @@ The eye is a living camera. It focuses light onto a light-sensitive layer and se
 - **Short-sighted** people see near things clearly but far things are blurry. The eye focuses light in front of the retina. A **concave** lens spreads the light out a little so it focuses on the retina.
 - **Long-sighted** people see far things clearly but near things are blurry. A **convex** lens helps bend the light more.
 
+<figure markdown="span">
+  ![Four eyes. Short-sighted: light meets in front of the retina. A concave lens spreads the light so that it meets on the retina. Long-sighted: light would meet behind the retina. A convex lens brings the light together so that it meets on the retina](../images/physics/light/fixing-vision.svg)
+  <figcaption>The image is sharp only when the light meets on the retina.</figcaption>
+</figure>
+
+| Other vision problem | What is wrong | What can help |
+| --- | --- | --- |
+| Cataract | The lens goes cloudy and scatters the light, so everything looks foggy | Surgery to swap it for a clear plastic lens |
+| Colour blindness | Some cones are missing or work differently | Labels and patterns, not only colours, on maps and graphs |
+
 !!! misconception "Common mix-up"
     **Wrong idea:** We see things because light comes out of our eyes.
 
@@ -176,6 +329,35 @@ The eye is a living camera. It focuses light onto a light-sensitive layer and se
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TY1giZgddAs?rel=0" title="The Visual System: How Your Eyes Work (National Eye Institute)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>The Visual System: How Your Eyes Work</strong> (National Eye Institute; 2:21)</p>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** What happens to light when it hits a mirror? Name the part of the eye where the image forms.
+
+    ??? success "Answer 1"
+        It **reflects** (bounces off). The image forms on the **retina**.
+
+2. **Developing.** Match each one to absorption, reflection, refraction or scattering: (a) a straw looks bent in water (b) a black car seat gets hot (c) a torch beam shows up in fog.
+
+    ??? success "Answer 2"
+        (a) refraction (b) absorption (c) scattering
+
+3. **Competent.** Describe how the cornea, pupil, lens and retina work together to let you see a tree.
+
+    ??? success "Answer 3"
+        Light from the tree is bent by the **cornea**. It goes through the **pupil**, which controls how much light gets in. The **lens** adjusts the focus. The light meets on the **retina**, where rods and cones absorb it and send signals along the optic nerve to the brain.
+
+4. **Proficient.** Explain why the sky is blue at noon but the Sun looks red at sunset.
+
+    ??? success "Answer 4"
+        Air scatters blue light much more than red. At noon the scattered blue comes to you from every part of the sky. At sunset the light has a much longer path through the air, so most of the blue has been scattered away before it reaches you. Mostly red and orange are left.
+
+5. **Mastery.** From the bank, a fish looks closer to the surface than it is. A person wants to spear it. Apply your knowledge of light to explain where they should aim, and suggest how to test your answer safely.
+
+    ??? success "Answer 5"
+        Light from the fish bends **away** from the normal as it leaves the water. The brain assumes light travels in straight lines, so the fish seems higher than it is. They should aim **below** where it appears. To test it, put a coin in a tray of water, push a straight stick through a tube that is aimed at the coin's image, and record where it lands. It should pass above the coin. Repeat with different depths and angles.
 
 ## Key words
 

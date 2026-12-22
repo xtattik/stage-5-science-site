@@ -7,6 +7,11 @@
     - A **renewable** resource can be replaced naturally in a human lifetime; a **non-renewable** one can't.
     - **Fossil fuels** formed from the remains of ancient living things (see [Hydrocarbons and organic chemistry](../chemistry/organic-chemistry.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Earth's resources"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/earths-resources.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   MAT-01 Australia's extracted minerals and resources are finite
   MAT-02 products made from Australian minerals and resources
@@ -19,6 +24,11 @@ A **mineral** is a naturally occurring solid with a fixed chemical makeup, such 
 
 Minerals, metal ores and fossil fuels formed over **millions of years**, by processes like volcanic activity, sedimentation and heat and pressure deep underground. We are using them far faster than they can form, so they are **finite** (limited) and **non-renewable**. As the easiest deposits run out, mining has to go deeper or use lower-grade ore, which costs more and causes more damage.
 
+!!! tip "Picture it: a bank account"
+    Finite resources are like a bank account that nobody is paying into. You can take out a little or a lot, but the balance only goes down. How long it lasts depends on two things: **how much is there** and **how fast you spend it**.
+
+    A renewable resource is like an account with a weekly deposit. You can keep spending forever, if you never take out more than goes in.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Australia has so much iron ore and coal that it will never run out.
 
@@ -28,6 +38,52 @@ Minerals, metal ores and fossil fuels formed over **millions of years**, by proc
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kalgoorlie_Super_Pit%2C_October_2023_01.jpg/960px-Kalgoorlie_Super_Pit%2C_October_2023_01.jpg" alt="A huge open-cut gold mine with terraced walls" width="960" height="432" loading="lazy">
   <figcaption>The Super Pit gold mine at Kalgoorlie, WA, is about 3.5 km long.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kalgoorlie_Super_Pit%2C_October_2023_01.jpg">Chuq</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+### How long will it last?
+
+To estimate this, divide the amount left (the **reserves**) by the amount used each year.
+
+\[ \text{years left} = \dfrac{\text{reserves}}{\text{amount used each year}} \]
+
+???+ example "Worked examples: how long a resource lasts"
+
+    === "1. Follow: steady use"
+
+        A copper mine has reserves of 12 million tonnes. It digs up 400 000 tonnes each year. How long will it last?
+
+        **Step 1. Use the same units.** 12 million tonnes = 12 000 000 tonnes
+
+        **Step 2. Divide.** 12 000 000 ÷ 400 000
+
+        **Step 3. Answer.** **30 years**, if nothing changes.
+
+    === "2. Less help: what if demand grows?"
+
+        Demand doubles, so the same mine digs up 800 000 tonnes each year.
+
+        - 12 000 000 ÷ 800 000 = **15 years**
+        - Double the use, half the time.
+
+    === "3. Your turn: add recycling"
+
+        A country uses 50 000 tonnes of a metal each year and has reserves of 1 500 000 tonnes. It starts to recycle, so 40% of what it uses comes from old products. How long will its reserves last?
+
+        **Step 1.** How much of the metal must still be mined each year?
+
+        ??? success "Check step 1"
+            60% of 50 000 = 30 000 tonnes
+
+        **Step 2.** Divide.
+
+        ??? success "Check step 2"
+            1 500 000 ÷ 30 000 = **50 years**
+
+        **Step 3.** How long would it have lasted without recycling?
+
+        ??? success "Check step 3"
+            1 500 000 ÷ 50 000 = 30 years, so recycling adds **20 years**.
+
+These are only estimates. New deposits may be found, technology may make poorer ore worth mining, and demand may go up or down.
 
 ## Australian resources and the products made from them
 
@@ -44,6 +100,18 @@ Mining is one of Australia's biggest export industries.
 | **Natural gas** | North West Shelf (WA), Bass Strait | Cooking and heating, electricity, fertilisers |
 | **Mineral sands** and **rare earths** | WA, NSW, Qld | Paint (titanium dioxide), magnets for wind turbines and electric motors, phone screens |
 | **Uranium** | Olympic Dam (SA) | Nuclear fuel (exported) (see [Radioactivity and nuclear reactions](../chemistry/nuclear-reactions.md)) |
+
+### Why that mineral for that job?
+
+The **properties** of a material decide what it's good for.
+
+| Material | Property | So it is used for… |
+| --- | --- | --- |
+| Copper | Conducts electricity very well and bends without breaking | Wires |
+| Aluminium | Light, strong and doesn't rust | Aircraft, cans, window frames |
+| Steel (from iron) | Very strong and fairly cheap | Bridges and buildings |
+| Gold | Never corrodes and conducts well | Contacts in phones, jewellery |
+| Lithium | The lightest metal, and it gives up electrons easily | Rechargeable batteries |
 
 **A mobile phone** can contain more than 30 different elements, including copper, gold, lithium, aluminium, silicon and rare earths, many of which Australia mines.
 
@@ -69,6 +137,16 @@ Aboriginal and Torres Strait Islander Peoples have used Earth's minerals for ten
 - **Silcrete and quartzite** were flaked to make sharp cutting tools and spear points.
 - **Resin** from spinifex grass was heated to make a strong glue for fixing stone points to handles.
 
+Each choice shows detailed knowledge of properties:
+
+| Material | Property | Why it suits the job |
+| --- | --- | --- |
+| Greenstone | Hard and tough, so it doesn't shatter | An axe head must survive thousands of hits |
+| Silcrete | Breaks into flakes with very sharp edges | Knives and spear points must cut |
+| Sandstone | Rough and grainy | A grindstone must rub seeds into flour |
+| Ochre | Strong colour that doesn't fade or dissolve | Paintings last for thousands of years |
+| Spinifex resin | Soft when hot, hard when cool | It can be shaped around a handle, then sets |
+
 Access to these places was managed through Cultural law, including rules about who could collect materials and how much.
 
 ## Evaluating the impact of extracting a resource
@@ -92,6 +170,18 @@ Every stage of using a resource can affect the environment and people.
   <figcaption>Revegetation: planting native seedlings to repair damaged land.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_924_Revegetation_project.jpg">Nick Pitsas, CSIRO</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Picture it: scales"
+    To evaluate, imagine a set of scales. Put the benefits on one side and the costs on the other. Some items are heavier than others: "destroys a 46 000-year-old site" weighs more than "makes some noise". Your judgement says which way the scales tip, and *why*.
+
+**Compare two resources with the same criteria.** This is a simple way to see which has more impact.
+
+| Criterion | Coal for electricity | Lithium for batteries |
+| --- | --- | --- |
+| Can it be used again? | No, it is burned | Yes, it can be recycled |
+| Greenhouse gases when used | Very high | None in the battery itself |
+| Land affected | Large open-cut mines | Smaller mines, but the number is growing |
+| Water and waste | Dust, water use and coal ash | Water use and chemical waste from processing |
+
 ### Writing an evaluation report
 
 **Evaluate** means to make a judgement based on evidence, looking at both positives and negatives.
@@ -104,9 +194,52 @@ Every stage of using a resource can affect the environment and people.
 6. **Judgement:** do the benefits outweigh the costs? Give your reasons.
 7. **References:** list your sources (see [Presenting](../skills/presenting.md)).
 
+### Making finite resources last
+
+<figure markdown="span">
+  ![A loop: mine bauxite, refine and smelt it, make cans, use them. Used cans go to landfill, or to recycling, which uses only 5% of the energy and leads straight back to making cans](../images/earth-and-space/resources/metal-loop.svg)
+  <figcaption>The recycling path skips the mine and the smelter.</figcaption>
+</figure>
+
+| Way | How it helps | Example |
+| --- | --- | --- |
+| **Reduce** | Use less in the first place | Thinner cans use less aluminium |
+| **Reuse and repair** | One product does the job of two | Replace a phone's battery, not the whole phone |
+| **Recycle** | The metal goes around again | Old cans become new cans |
+| **Substitute** | Use a more common material | Optical fibre (made of glass, from sand) replaces copper in phone networks |
+
 ??? extension "Extension: recycling metals saves energy"
 
     Recycling aluminium uses only about **5%** of the energy needed to make new aluminium from bauxite, because it skips the mining, refining and the energy-hungry smelting step. Aluminium can be recycled again and again without losing quality. Recycling steel, copper and the metals in old phones and batteries (sometimes called **urban mining**) also cuts energy use, waste and the need for new mines (see [Sustainability, pollution and recycling](sustainability.md)).
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name two things that are mined in Australia and one product made from each.
+
+    ??? success "Answer 1"
+        For example: iron ore → steel for bridges. Bauxite → aluminium cans.
+
+2. **Developing.** Describe the difference between a renewable and a finite resource. Give an example of each.
+
+    ??? success "Answer 2"
+        A renewable resource is replaced by nature within a human lifetime, such as timber or sunlight. A finite resource takes millions of years to form, so it will run out, such as iron ore or coal.
+
+3. **Competent.** Copper is used for wires. Explain which properties make it suitable.
+
+    ??? success "Answer 3"
+        It conducts electricity very well, so little energy is lost as heat. It can be pulled into thin wires and bent without breaking. It also doesn't corrode easily.
+
+4. **Proficient.** A mineral has reserves of 90 000 tonnes, and 6000 tonnes are used each year. How long will it last? Suggest two ways to make it last longer, and justify the better one.
+
+    ??? success "Answer 4"
+        90 000 ÷ 6000 = **15 years**. Recycling old products and using a substitute both help. Recycling is often better, because it uses the metal that we already have, saves energy and needs no new mine. A substitute is better if the metal is hard to get back out of products.
+
+5. **Mastery.** A company wants to mine rare earths for wind turbines. The site has a wetland and is on the Country of a local Aboriginal community. Evaluate the proposal.
+
+    ??? success "Answer 5"
+        **Benefits:** jobs, income and materials for renewable energy, which lowers emissions. **Costs:** loss of habitat, risk of water pollution, and possible damage to Cultural sites. **Key steps:** ask the Traditional Owners first, listen and be ready to change or stop the plan, avoid the wetland, and set money aside for rehabilitation. **Judgement (example):** only go ahead if the community gives informed consent and the wetland can be protected. Another site or more recycling should be considered as well.
 
 ## Key words
 
@@ -115,6 +248,8 @@ Every stage of using a resource can affect the environment and people.
 | Mineral | A naturally occurring solid with a fixed chemical makeup. |
 | Ore | Rock containing enough of a valuable mineral to be worth mining. |
 | Finite | Limited; it will eventually run out. |
+| Reserves | The amount of a resource that is known and worth mining. |
+| Substitute | A different material that can do the same job. |
 | Non-renewable | Can't be replaced naturally within a human lifetime. |
 | Open-cut mine | A mine dug from the surface as a large pit. |
 | Tailings | Waste left over after the useful mineral is extracted from ore. |

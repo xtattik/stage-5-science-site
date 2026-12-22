@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A third variable can cause both</title>
+  <desc id="d">Left: ice cream sales and shark sightings both go up together. A third variable, hot weather, causes both. There is no direct link between them.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Two things go up together. Does one cause the other?</text>
+  <rect x="370" y="75" width="260" height="80" rx="10" fill="#ffe082" stroke="#f57f17" stroke-width="2"/>
+  <text x="500" y="108.7" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Hot weather</text>
+  <text x="500" y="136" font-size="21" fill="#1A1A1A" text-anchor="middle">the third variable</text>
+  <rect x="60" y="260" width="290" height="80" rx="10" fill="#f8bbd0" stroke="#880e4f" stroke-width="2"/>
+  <text x="205" y="293.7" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">More ice cream</text>
+  <text x="205" y="321" font-size="21" fill="#1A1A1A" text-anchor="middle">is sold</text>
+  <rect x="650" y="260" width="290" height="80" rx="10" fill="#b3e5fc" stroke="#01579b" stroke-width="2"/>
+  <text x="795" y="293.7" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">More people swim,</text>
+  <text x="795" y="321" font-size="21" fill="#1A1A1A" text-anchor="middle">more sharks are seen</text>
+  <line x1="410" y1="158" x2="248.151" y2="246.786" stroke="#2d6a4f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M243.8 238.9 L235 254 L252.5 254.7 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="590" y1="158" x2="751.849" y2="246.786" stroke="#2d6a4f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M747.5 254.7 L765 254 L756.2 238.9 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="235" y="200" font-size="19" font-weight="bold" fill="#2d6a4f" text-anchor="middle">causes</text>
+  <text x="765" y="200" font-size="19" font-weight="bold" fill="#2d6a4f" text-anchor="middle">causes</text>
+  <line x1="356" y1="300" x2="644" y2="300" stroke="#b71c1c" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <line x1="485" y1="285" x2="515" y2="315" stroke="#b71c1c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="515" y1="285" x2="485" y2="315" stroke="#b71c1c" stroke-width="5" stroke-linecap="round"/>
+  <text x="500" y="345" font-size="19" font-weight="bold" fill="#b71c1c" text-anchor="middle">correlation only</text>
+</svg>

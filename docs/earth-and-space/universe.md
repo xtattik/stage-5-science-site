@@ -7,6 +7,11 @@
     - Light is one part of the **electromagnetic (EM) spectrum** (see [Waves](../physics/waves.md)).
     - **Elements** are made of one type of atom, set by the number of protons.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Nuclear reactions and the Universe"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/nuclear-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   RXN-12 how the first elements formed after the Big Bang
   WAM-17 how the EM spectrum is used to learn about stars -->
@@ -20,6 +25,16 @@ The **Big Bang theory** says the Universe started about **13.8 billion years ago
 
     **Actually:** The Big Bang wasn't an explosion **in** space. **Space itself** started expanding everywhere at once, and is still expanding today, carrying galaxies further apart.
 
+<figure markdown="span">
+  ![Dots for galaxies on a piece of stretchy fabric. When the fabric is stretched, every dot moves further from every other dot, and a wave drawn on the fabric gets longer](../images/earth-and-space/universe/expansion.svg)
+  <figcaption>Earlier and later in the expanding Universe.</figcaption>
+</figure>
+
+!!! tip "Picture it: raisin bread rising"
+    Raisins in bread dough start close together. As the dough rises, every raisin moves away from every other raisin. The raisins aren't crawling through the dough: the **dough between them** is growing.
+
+    No raisin is at the "centre" of the movement. Each one sees all the others moving away. And the further apart two raisins start, the faster they separate, because there's more dough between them.
+
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/960px-Hubble_ultra_deep_field.jpg" alt="A black sky crowded with thousands of small galaxies of different shapes and colours" width="960" height="960" loading="lazy">
   <figcaption>The Hubble Ultra Deep Field. Almost every dot is a galaxy, some seen as they were over 13 billion years ago.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg">NASA and ESA</a>, Public domain, via Wikimedia Commons</span></figcaption>
@@ -32,6 +47,8 @@ The **Big Bang theory** says the Universe started about **13.8 billion years ago
 | **Redshift of galaxies** | Light from distant galaxies is stretched to longer, redder wavelengths. The further away a galaxy is, the more redshifted its light. | Galaxies are moving apart: the Universe is **expanding**. Run it backwards and everything started together. |
 | **Cosmic microwave background (CMB)** | A faint glow of microwave radiation comes from every direction in the sky. | It's the leftover heat from the hot early Universe, stretched to microwaves as the Universe expanded. |
 | **Amounts of hydrogen and helium** | The Universe is roughly 3/4 hydrogen and 1/4 helium (by mass). | This matches exactly what Big Bang calculations predict. |
+
+**Why three pieces of evidence are better than one:** scientists trust the Big Bang theory because three completely different kinds of evidence all point to the same answer. One of them, the CMB, was **predicted** years before it was found in 1965. A theory that makes correct predictions is much stronger than one that only explains what we already know.
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kPSX0ZWiEcM?rel=0" title="The Big Bang (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
@@ -48,6 +65,12 @@ The **Big Bang theory** says the Universe started about **13.8 billion years ago
 2. **The first few minutes:** protons and neutrons collided and **fused**. This made the **nuclei** of **hydrogen**, **helium** and a tiny amount of **lithium**. Then the Universe became too cool for fusion to continue. No heavier elements were made at this stage.
 3. **About 380 000 years:** the Universe cooled enough for **electrons** to join the nuclei, making the first neutral **atoms**. Light could now travel freely. This light is what we see today as the cosmic microwave background.
 4. **About 100 to 200 million years:** gravity pulled clouds of hydrogen and helium together to form the **first stars** and galaxies.
+
+!!! tip "Picture it: steam turning to frost"
+    Hot steam is too energetic to hold together. Cool it and it becomes water, then ice. The Universe also "settled" as it cooled: first particles, then nuclei, then whole atoms. Each step had to wait until it was cool enough to stick together.
+
+!!! note "Why did the Big Bang stop at lithium?"
+    Nuclei are positive, so they **repel** each other. They only fuse if they hit at enormous speed, which needs enormous temperatures. After a few minutes the Universe had cooled and spread out too much, so fusion stopped. Heavier elements had to wait for the hot, crushed centres of **stars**.
 
 ### Where did the other elements come from?
 
@@ -97,6 +120,16 @@ When starlight is split into a **spectrum** (a rainbow) using a prism or a devic
 
 By matching the line patterns to elements measured in a laboratory, astronomers can tell which elements a star contains. **Helium** was actually discovered in the Sun's spectrum in 1868, before it was found on Earth. Its name comes from *helios*, Greek for "Sun".
 
+!!! example "Reading a spectrum, step by step"
+    **Question:** A star's spectrum has dark lines at the same places as the lab patterns for hydrogen and sodium. It has no lines that match iron. What does it contain?
+
+    1. **Compare each lab pattern** with the star, one element at a time.
+    2. **Hydrogen:** every line has a match, so hydrogen is present.
+    3. **Sodium:** every line has a match, so sodium is present.
+    4. **Iron:** no match, so there's no sign of iron.
+
+    **All** of an element's lines must match. One matching line could be a coincidence.
+
 **Redshift:** if the whole pattern of lines is shifted towards the **red** end, the star or galaxy is moving **away** from us. A shift towards blue means it's moving towards us. This works like the [Doppler effect](../physics/sound.md#the-doppler-effect) for sound.
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/n_KyYFYNvpI?rel=0" title="Spectroscopy of Stars (Wonders of the Universe) (BBC)" loading="lazy" allowfullscreen></iframe></div>
@@ -128,6 +161,35 @@ Different objects give off different types of radiation, so astronomers use diff
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/MWA_32T_Tile.jpg/960px-MWA_32T_Tile.jpg" alt="A grid of small spider-like metal antennas on red desert ground" width="960" height="721" loading="lazy">
   <figcaption>One tile of the Murchison Widefield Array in WA, a radio telescope made of thousands of small antennas.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:MWA_32T_Tile.jpg">Natasha Hurley-Walker</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** What do we call the theory for how the Universe began, and about how long ago did it happen?
+
+    ??? success "Answer 1"
+        The **Big Bang theory**. About **13.8 billion years** ago.
+
+2. **Developing.** Outline which elements formed first after the Big Bang, and when.
+
+    ??? success "Answer 2"
+        **Hydrogen, helium** and a tiny amount of **lithium**. Their nuclei formed in the first few minutes. Whole atoms formed about 380 000 years later, when it was cool enough for electrons to join.
+
+3. **Competent.** Outline how a star's light tells us its temperature and what it's made of.
+
+    ??? success "Answer 3"
+        Its **colour** shows its temperature: blue stars are hottest and red stars are coolest. The **dark lines** in its spectrum match the patterns of particular elements, which shows what it's made of.
+
+4. **Proficient.** Explain why the gold in a ring can't have been made in the Big Bang.
+
+    ??? success "Answer 4"
+        Fusing nuclei into heavy elements needs huge temperatures and pressures for a long time. The Universe cooled too quickly after the Big Bang, so fusion stopped at lithium. Gold formed much later, in **supernovae and collisions between neutron stars**.
+
+5. **Mastery.** A friend says, "The Big Bang is only a theory, so it's just a guess." Use evidence to respond.
+
+    ??? success "Answer 5"
+        In science, a **theory** is an explanation supported by a lot of evidence, not a guess. Three separate kinds of evidence support this one: distant galaxies are **redshifted**, so space is expanding; the **cosmic microwave background** is the leftover glow, and it was predicted before it was found; and the **amounts of hydrogen and helium** match the calculations. Scientists still debate some details, but no other theory explains all three.
 
 ## Key words
 

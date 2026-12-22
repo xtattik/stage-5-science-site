@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Open and closed systems on a balance</title>
+  <desc id="d">Top row: an open flask of vinegar and bicarb soda. The balance reads 152.0 g before and 150.6 g after because gas escapes. Bottom row described on the right: a flask sealed with a balloon reads 160.0 g before and 160.0 g after because the gas is trapped.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="420" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Vinegar and bicarb soda: where does the gas go?</text>
+  <text x="240" y="78" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Open flask</text>
+  <path d="M117 195 V230 L82 290 H178 L143 230 V195" fill="#e3f2fd" stroke="#263238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="45" y="290" width="170" height="18" rx="4" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <rect x="60" y="308" width="140" height="44" rx="8" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <rect x="82" y="315" width="96" height="30" rx="4" fill="#1b4332" stroke="#1b4332" stroke-width="1"/>
+  <text x="130" y="338" font-size="21" font-weight="bold" fill="#b7f5c9" text-anchor="middle">152.0 g</text>
+  <path d="M337 195 V230 L302 290 H398 L363 230 V195" fill="#e3f2fd" stroke="#263238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="265" y="290" width="170" height="18" rx="4" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <rect x="280" y="308" width="140" height="44" rx="8" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <rect x="302" y="315" width="96" height="30" rx="4" fill="#1b4332" stroke="#1b4332" stroke-width="1"/>
+  <text x="350" y="338" font-size="21" font-weight="bold" fill="#b7f5c9" text-anchor="middle">150.6 g</text>
+  <line x1="222" y1="230" x2="262" y2="230" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="130" y="380" font-size="18" fill="#1A1A1A" text-anchor="middle">before</text>
+  <text x="350" y="380" font-size="18" fill="#1A1A1A" text-anchor="middle">after</text>
+  <text x="240" y="406" font-size="19" font-weight="bold" fill="#a84a00" text-anchor="middle">1.4 g of gas escaped</text>
+  <circle cx="338.0" cy="170.0" r="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+  <circle cx="360.0" cy="150.0" r="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+  <circle cx="346.0" cy="125.0" r="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+  <circle cx="368.0" cy="118.0" r="6" fill="#fff" stroke="#D55E00" stroke-width="2"/>
+  <text x="740" y="78" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Sealed with a balloon</text>
+  <path d="M617 195 V230 L582 290 H678 L643 230 V195" fill="#e3f2fd" stroke="#263238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="630" cy="180" rx="13.5" ry="15" fill="#ffcdd2" stroke="#c62828" stroke-width="2.5"/>
+  <rect x="545" y="290" width="170" height="18" rx="4" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <rect x="560" y="308" width="140" height="44" rx="8" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <rect x="582" y="315" width="96" height="30" rx="4" fill="#1b4332" stroke="#1b4332" stroke-width="1"/>
+  <text x="630" y="338" font-size="21" font-weight="bold" fill="#b7f5c9" text-anchor="middle">160.0 g</text>
+  <path d="M837 195 V230 L802 290 H898 L863 230 V195" fill="#e3f2fd" stroke="#263238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="850" cy="153" rx="37.800000000000004" ry="42" fill="#ffcdd2" stroke="#c62828" stroke-width="2.5"/>
+  <rect x="765" y="290" width="170" height="18" rx="4" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <rect x="780" y="308" width="140" height="44" rx="8" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <rect x="802" y="315" width="96" height="30" rx="4" fill="#1b4332" stroke="#1b4332" stroke-width="1"/>
+  <text x="850" y="338" font-size="21" font-weight="bold" fill="#b7f5c9" text-anchor="middle">160.0 g</text>
+  <line x1="722" y1="230" x2="762" y2="230" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="630" y="380" font-size="18" fill="#1A1A1A" text-anchor="middle">before</text>
+  <text x="850" y="380" font-size="18" fill="#1A1A1A" text-anchor="middle">after</text>
+  <text x="740" y="406" font-size="19" font-weight="bold" fill="#2d6a4f" text-anchor="middle">All the gas is trapped inside</text>
+  <line x1="500" y1="70" x2="500" y2="400" stroke="#b0bec5" stroke-width="2" stroke-linecap="round"/>
+</svg>

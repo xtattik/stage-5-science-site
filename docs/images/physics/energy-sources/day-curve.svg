@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Solar supply and electricity demand over a day</title>
+  <desc id="d">Graph of power against hour of the day. Demand has a small peak near 8 am and a large peak near 7 pm. Solar supply rises from 6 am, peaks at noon above demand, and falls to zero by 7 pm. Around midday there is extra energy to store. In the evening there is a gap to fill.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="440" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">A sunny day in one town: when do we have too much, or not enough?</text>
+  <line x1="110" y1="360" x2="110" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">12 am</text>
+  <line x1="212.5" y1="360" x2="212.5" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="212.5" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">3 am</text>
+  <line x1="315" y1="360" x2="315" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="315" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">6 am</text>
+  <line x1="417.5" y1="360" x2="417.5" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="417.5" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">9 am</text>
+  <line x1="520" y1="360" x2="520" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="520" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">12 pm</text>
+  <line x1="622.5" y1="360" x2="622.5" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="622.5" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">3 pm</text>
+  <line x1="725" y1="360" x2="725" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="725" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">6 pm</text>
+  <line x1="827.5" y1="360" x2="827.5" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="827.5" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">9 pm</text>
+  <line x1="930" y1="360" x2="930" y2="90" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="930" y="384" font-size="17" fill="#1A1A1A" text-anchor="middle">12 am</text>
+  <line x1="110" y1="360" x2="944" y2="360" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="110" y1="360" x2="110" y2="76" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="520" y="412" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Time of day</text>
+  <text x="88" y="225.0" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 88 225.0)">Power</text>
+  <path d="M315.0 360.0 C326.4 347.4 360.6 316.8 383.3 284.4 C406.1 252.0 428.9 193.5 451.7 165.6 C474.4 137.7 497.2 120.6 520.0 117.0 C542.8 113.4 565.6 123.8 588.3 144.0 C611.1 164.2 633.9 206.1 656.7 238.5 C679.4 270.9 707.9 318.1 725.0 338.4 C742.1 358.6 753.5 356.4 759.2 360.0" fill="none" stroke="#f9a825" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110.0 257.4 C127.1 259.6 178.3 274.0 212.5 270.9 C246.7 267.8 286.5 249.8 315.0 238.5 C343.5 227.2 360.6 205.7 383.3 203.4 C406.1 201.2 428.9 219.6 451.7 225.0 C474.4 230.4 491.5 235.8 520.0 235.8 C548.5 235.8 594.0 234.9 622.5 225.0 C651.0 215.1 668.1 192.2 690.8 176.4 C713.6 160.7 736.4 129.6 759.2 130.5 C781.9 131.4 799.0 162.5 827.5 181.8 C856.0 201.2 912.9 235.8 930.0 246.6" fill="none" stroke="#1565c0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="523.417" y="192.6" font-size="18" font-weight="bold" fill="#a84a00" text-anchor="middle">extra: store it</text>
+  <text x="820.667" y="284.4" font-size="18" font-weight="bold" fill="#a84a00" text-anchor="middle">gap: use the</text>
+  <text x="820.667" y="306" font-size="18" font-weight="bold" fill="#a84a00" text-anchor="middle">stored energy</text>
+  <text x="420.917" y="127.8" font-size="18" font-weight="bold" fill="#a86a00" text-anchor="middle">solar</text>
+  <text x="882.167" y="171" font-size="18" font-weight="bold" fill="#1565c0" text-anchor="middle">demand</text>
+</svg>

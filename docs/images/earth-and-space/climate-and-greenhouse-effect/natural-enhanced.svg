@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Natural and enhanced greenhouse effect</title>
+  <desc id="d">Two panels. Natural: a thin layer of greenhouse gases, 280 parts per million, sends some heat back and the average is about 14 degrees. Enhanced: more gas, 424 parts per million, sends more heat back, less escapes, and the average is about 15 degrees and rising.</desc>
+  <rect width="1000" height="440" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">More greenhouse gas sends more heat back</text>
+  <rect x="30" y="62" width="460" height="360" rx="10" fill="#e3f2fd" stroke="#90a4ae" stroke-width="2"/>
+  <rect x="30" y="375" width="460" height="47" rx="0" fill="#6d4c41" stroke="none" stroke-width="0"/>
+  <rect x="30" y="368" width="460" height="10" rx="0" fill="#66bb6a" stroke="none" stroke-width="0"/>
+  <text x="260" y="95" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Natural (before 1750)</text>
+  <rect x="31" y="180" width="458" height="70" rx="0" fill="#bbdefb" stroke="none" stroke-width="0"/>
+  <circle cx="56.0" cy="208.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="74.0" cy="208.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="65.0" cy="208.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="111.0" cy="210.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="129.0" cy="210.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="120.0" cy="210.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="166.0" cy="204.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="184.0" cy="204.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="175.0" cy="204.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="221.0" cy="224.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="239.0" cy="224.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="230.0" cy="224.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="276.0" cy="213.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="294.0" cy="213.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="285.0" cy="213.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="331.0" cy="216.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="349.0" cy="216.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="340.0" cy="216.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="386.0" cy="205.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="404.0" cy="205.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="395.0" cy="205.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="441.0" cy="203.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="459.0" cy="203.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="450.0" cy="203.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <line x1="140" y1="362" x2="140" y2="135" stroke="#ef6c00" stroke-width="9" stroke-linecap="round"/>
+  <path d="M149.0 135.0 L140 120 L131.0 135.0 Z" fill="#ef6c00" stroke="#ef6c00" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="165" y="140" font-size="17" fill="#1A1A1A" text-anchor="start">heat escapes to space</text>
+  <line x1="330" y1="256" x2="330" y2="347" stroke="#c62828" stroke-width="5" stroke-linecap="round"/>
+  <path d="M321.0 347.0 L330 362 L339.0 347.0 Z" fill="#c62828" stroke="#c62828" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="348" y="300" font-size="17" font-weight="bold" fill="#c62828" text-anchor="start">heat sent back</text>
+  <text x="260" y="405" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">CO₂: 280 ppm</text>
+  <rect x="510" y="62" width="460" height="360" rx="10" fill="#e3f2fd" stroke="#90a4ae" stroke-width="2"/>
+  <rect x="510" y="375" width="460" height="47" rx="0" fill="#6d4c41" stroke="none" stroke-width="0"/>
+  <rect x="510" y="368" width="460" height="10" rx="0" fill="#66bb6a" stroke="none" stroke-width="0"/>
+  <text x="740" y="95" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Enhanced (today)</text>
+  <rect x="511" y="180" width="458" height="70" rx="0" fill="#bbdefb" stroke="none" stroke-width="0"/>
+  <circle cx="524.0" cy="200.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="542.0" cy="200.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="533.0" cy="200.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="572.0" cy="201.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="590.0" cy="201.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="581.0" cy="201.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="619.0" cy="204.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="637.0" cy="204.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="628.0" cy="204.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="653.0" cy="203.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="671.0" cy="203.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="662.0" cy="203.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="711.0" cy="199.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="729.0" cy="199.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="720.0" cy="199.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="755.0" cy="196.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="773.0" cy="196.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="764.0" cy="196.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="793.0" cy="197.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="811.0" cy="197.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="802.0" cy="197.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="842.0" cy="203.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="860.0" cy="203.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="851.0" cy="203.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="886.0" cy="202.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="904.0" cy="202.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="895.0" cy="202.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="937.0" cy="197.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="955.0" cy="197.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="946.0" cy="197.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="524.0" cy="227.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="542.0" cy="227.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="533.0" cy="227.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="561.0" cy="227.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="579.0" cy="227.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="570.0" cy="227.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="613.0" cy="228.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="631.0" cy="228.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="622.0" cy="228.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="655.0" cy="230.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="673.0" cy="230.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="664.0" cy="230.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="701.0" cy="225.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="719.0" cy="225.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="710.0" cy="225.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="747.0" cy="231.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="765.0" cy="231.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="756.0" cy="231.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="793.0" cy="226.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="811.0" cy="226.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="802.0" cy="226.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="837.0" cy="224.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="855.0" cy="224.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="846.0" cy="224.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="886.0" cy="227.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="904.0" cy="227.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="895.0" cy="227.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <circle cx="931.0" cy="226.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="949.0" cy="226.0" r="5" fill="#e53935" stroke="none" stroke-width="0"/>
+  <circle cx="940.0" cy="226.0" r="6" fill="#263238" stroke="none" stroke-width="0"/>
+  <line x1="620" y1="362" x2="620" y2="135" stroke="#ef6c00" stroke-width="7" stroke-linecap="round"/>
+  <path d="M629.0 135.0 L620 120 L611.0 135.0 Z" fill="#ef6c00" stroke="#ef6c00" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="645" y="140" font-size="17" fill="#1A1A1A" text-anchor="start">heat escapes to space</text>
+  <line x1="810" y1="256" x2="810" y2="347" stroke="#c62828" stroke-width="10" stroke-linecap="round"/>
+  <path d="M801.0 347.0 L810 362 L819.0 347.0 Z" fill="#c62828" stroke="#c62828" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="828" y="300" font-size="17" font-weight="bold" fill="#c62828" text-anchor="start">heat sent back</text>
+  <text x="740" y="405" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">CO₂: 424 ppm</text>
+</svg>

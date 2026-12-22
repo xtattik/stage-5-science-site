@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" width="1000" height="350" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Why longer chains boil at higher temperatures</title>
+  <desc id="d">Left: short methane molecules are far apart with weak attractions, so they separate easily and boil at minus 162 degrees. Right: long octane chains lie side by side with many points of attraction, so they need more energy to separate and boil at 126 degrees.</desc>
+  <rect width="1000" height="350" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Why longer chains boil at higher temperatures</text>
+  <rect x="40" y="65" width="420" height="190" rx="12" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <rect x="540" y="65" width="420" height="190" rx="12" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="90.0" cy="110.0" r="14" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <circle cx="210.0" cy="95.0" r="14" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <circle cx="340.0" cy="120.0" r="14" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <circle cx="140.0" cy="200.0" r="14" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <circle cx="270.0" cy="185.0" r="14" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <circle cx="400.0" cy="215.0" r="14" fill="#90a4ae" stroke="#263238" stroke-width="2"/>
+  <line x1="210" y1="111" x2="270" y2="169" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <line x1="340" y1="136" x2="400" y2="199" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <line x1="90" y1="126" x2="140" y2="184" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <path d="M580 95 L604 105 L628 95 L652 105 L676 95 L700 105 L724 95 L748 105 L772 95 L796 105 L820 95 L844 105 L868 95 L892 105 L916 95" fill="none" stroke="#546e7a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="580" y1="103" x2="580" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="628" y1="103" x2="628" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="676" y1="103" x2="676" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="724" y1="103" x2="724" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="772" y1="103" x2="772" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="820" y1="103" x2="820" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="868" y1="103" x2="868" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="916" y1="103" x2="916" y2="131" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <path d="M580 137 L604 147 L628 137 L652 147 L676 137 L700 147 L724 137 L748 147 L772 137 L796 147 L820 137 L844 147 L868 137 L892 147 L916 137" fill="none" stroke="#546e7a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="580" y1="145" x2="580" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="628" y1="145" x2="628" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="676" y1="145" x2="676" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="724" y1="145" x2="724" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="772" y1="145" x2="772" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="820" y1="145" x2="820" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="868" y1="145" x2="868" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="916" y1="145" x2="916" y2="173" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <path d="M580 179 L604 189 L628 179 L652 189 L676 179 L700 189 L724 179 L748 189 L772 179 L796 189 L820 179 L844 189 L868 179 L892 189 L916 179" fill="none" stroke="#546e7a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="580" y1="187" x2="580" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="628" y1="187" x2="628" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="676" y1="187" x2="676" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="724" y1="187" x2="724" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="772" y1="187" x2="772" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="820" y1="187" x2="820" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="868" y1="187" x2="868" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <line x1="916" y1="187" x2="916" y2="215" stroke="#D55E00" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <path d="M580 221 L604 231 L628 221 L652 231 L676 221 L700 231 L724 221 L748 231 L772 221 L796 231 L820 221 L844 231 L868 221 L892 231 L916 221" fill="none" stroke="#546e7a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="250" y="285" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Short chains: few attractions</text>
+  <text x="250" y="313" font-size="19" fill="#1A1A1A" text-anchor="middle">Methane boils at −162 °C</text>
+  <text x="750" y="285" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Long chains: many attractions</text>
+  <text x="750" y="313" font-size="19" fill="#1A1A1A" text-anchor="middle">Octane boils at 126 °C</text>
+  <text x="500" y="340" font-size="17" fill="#a84a00" text-anchor="middle">Dotted lines show attractions between molecules.</text>
+</svg>

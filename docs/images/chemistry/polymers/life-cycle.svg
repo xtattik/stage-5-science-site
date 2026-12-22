@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The life cycle of a product</title>
+  <desc id="d">Four stages in a row with arrows: raw materials, manufacturing, use, and disposal. A return arrow from disposal to manufacturing is labelled recycle, and one from use to use is labelled reuse.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="300" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">The life cycle of a product</text>
+  <rect x="25" y="110" width="215" height="80" rx="10" fill="#fff3e0" stroke="#263238" stroke-width="2"/>
+  <text x="132.5" y="144.6" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. Raw materials</text>
+  <text x="132.5" y="168" font-size="18" fill="#1A1A1A" text-anchor="middle">oil, plants or ore</text>
+  <line x1="242" y1="150" x2="266" y2="150" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <rect x="270" y="110" width="215" height="80" rx="10" fill="#e3f2fd" stroke="#263238" stroke-width="2"/>
+  <text x="377.5" y="144.6" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. Manufacturing</text>
+  <text x="377.5" y="168" font-size="18" fill="#1A1A1A" text-anchor="middle">energy, water, wastes</text>
+  <line x1="487" y1="150" x2="511" y2="150" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <rect x="515" y="110" width="215" height="80" rx="10" fill="#e8f5e9" stroke="#263238" stroke-width="2"/>
+  <text x="622.5" y="144.6" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. Use</text>
+  <text x="622.5" y="168" font-size="18" fill="#1A1A1A" text-anchor="middle">how long does it last?</text>
+  <line x1="732" y1="150" x2="756" y2="150" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <rect x="760" y="110" width="215" height="80" rx="10" fill="#fce4ec" stroke="#263238" stroke-width="2"/>
+  <text x="867.5" y="144.6" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4. Disposal</text>
+  <text x="867.5" y="168" font-size="18" fill="#1A1A1A" text-anchor="middle">landfill, litter, compost</text>
+  <path d="M867 192 C 867 262, 377 262, 377 196" fill="none" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)" stroke-dasharray="8 5"/>
+  <text x="622" y="268" font-size="18" font-weight="bold" fill="#2d6a4f" text-anchor="middle">recycle: back into making new things</text>
+  <path d="M680 108 C 690 60, 570 60, 585 104" fill="none" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-ink)" stroke-dasharray="8 5"/>
+  <text x="632" y="66" font-size="18" font-weight="bold" fill="#2d6a4f" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">reuse</text>
+</svg>

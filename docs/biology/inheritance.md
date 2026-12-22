@@ -7,6 +7,11 @@
     - Humans have **46 chromosomes** in most cells, in **23 pairs**.
     - You can work out simple **probabilities** and **percentages** (for example, 1 in 4 = 25%).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: DNA and inheritance"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/dna-inheritance.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   GEV-05 genetic information in sexual and asexual reproduction
   GEV-06 many genes and environmental factors shape most traits
@@ -36,6 +41,12 @@ In humans, each sperm and each egg carries **23** chromosomes, one from each pai
 
     **Actually:** You get half your **genes** from each parent, but which version of each gene you get is down to chance, and some versions hide others. That's why brothers and sisters can look quite different.
 
+!!! tip "Picture it: photocopying and shuffling cards"
+    - **Asexual reproduction** is like photocopying a page. Every copy is the same.
+    - **Sexual reproduction** is like shuffling two packs of cards and dealing a new hand from both. Each hand is made of old cards, but the mix is new every time.
+
+    If the environment changes, a species with many different "hands" is more likely to have some that survive. If a disease can kill one clone, it can kill them all.
+
 ## Variation: genes and environment
 
 **Variation** means the differences between members of the same species.
@@ -43,6 +54,15 @@ In humans, each sperm and each egg carries **23** chromosomes, one from each pai
 - A few traits are controlled by **one gene**, such as blood group, or whether pea flowers are purple or white.
 - **Most traits are controlled by many genes** working together, such as height, skin colour and eye colour. These traits show a smooth range of values, not just a few types.
 - The **environment** also affects most traits. Height depends on genes, but also on diet and health. A plant's size depends on light, water and soil. Identical twins have the same genes, but can still differ in weight or fitness because of their lifestyle.
+
+??? example "Genes, environment or both?"
+    | Trait | Mostly genes | Mostly environment | Reason |
+    | --- | --- | --- | --- |
+    | Blood group | ✓ | | It is set by one gene and never changes |
+    | A scar | | ✓ | It comes from an injury |
+    | The language you speak | | ✓ | You learn it from the people around you |
+    | Height | ✓ | ✓ | Genes set a possible range, and diet and health decide where you end up in it |
+    | Hydrangea flower colour | ✓ | ✓ | The same plant has blue flowers in acidic soil and pink flowers in alkaline soil |
 
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Hydrangea_macrophylla_pink_and_blue.jpg/960px-Hydrangea_macrophylla_pink_and_blue.jpg" alt="Hydrangea bushes with both pink and blue flower heads" width="960" height="1004" loading="lazy">
@@ -52,6 +72,18 @@ In humans, each sperm and each egg carries **23** chromosomes, one from each pai
 ## Mutations and variation
 
 A **mutation** is a change in the DNA code. Mutations can happen by chance when DNA is copied, or be caused by **mutagens** such as UV light, X-rays, some chemicals and cigarette smoke.
+
+<figure markdown="span">
+  ![Top row: a normal gene A T G C C A makes a protein with the right shape, and the flower is purple. Bottom row: one base has changed, the protein has the wrong shape, and the flower is white](../images/biology/inheritance/mutation-to-trait.svg)
+  <figcaption>DNA is the code for a protein, and the protein makes the trait. Change the code, and you may change the trait.</figcaption>
+</figure>
+
+!!! tip "Picture it: a typing mistake"
+    Change one letter in a recipe.
+
+    - "Bake for 30 minutes" → "Bake for 30 **n**inutes". You still understand it: **no effect**.
+    - "Add **s**alt" → "Add **m**alt". The cake is different: it may be worse, or by luck it may be better.
+    - "Bake for **3**0 minutes" → "Bake for **8**0 minutes". The cake is ruined: **harmful**.
 
 Mutations are the original source of all new versions of genes. Their effect can be:
 
@@ -91,38 +123,71 @@ We use letters for alleles. A **capital letter** is the **dominant** allele, and
 | **Homozygous** | Two **same** alleles | PP (purple) or pp (white) |
 | **Heterozygous** | Two **different** alleles | Pp (purple, because P is dominant) |
 
+!!! tip "Picture it: a loud voice and a quiet voice"
+    A dominant allele is like a loud voice, and a recessive allele is like a quiet one. If both speak together, you hear only the loud one. You hear the quiet one only when *both* voices are quiet. The quiet voice is still there, and it can be passed on.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** Dominant means better or more common.
+    **Actually:** Dominant only means that one copy is enough to show. Having six fingers can be caused by a dominant allele, but it is rare. The recessive allele (five fingers) is far more common.
+
 **Gregor Mendel**, a monk who bred pea plants in the 1860s, was the first to show these patterns. When he crossed pure-breeding purple plants (PP) with pure-breeding white plants (pp), all the offspring were purple (Pp). When he crossed those offspring with each other, about **3 in every 4** were purple and **1 in 4** was white. The white trait had been "hidden", not lost.
 
 ## Punnett squares
 
 A **Punnett square** predicts the possible genotypes of offspring.
 
-### Worked example: crossing two heterozygous pea plants
+???+ example "Worked examples: Punnett squares"
 
-**Question:** Two purple pea plants, both **Pp**, are crossed. What fraction of the offspring will be white?
+    === "1. Follow: Pp × Pp"
 
-1. **Write each parent's alleles.** Parent 1 can pass on P or p. Parent 2 can pass on P or p.
-2. **Draw the grid.** Put one parent's alleles across the top and the other's down the side.
-3. **Fill each box** with one letter from the top and one from the side.
-4. **Read the results.**
+        Two purple pea plants, both **Pp**, are crossed. What fraction of the offspring will be white?
 
-<figure markdown="span">
-  ![A Punnett square. Parent 1, Pp, is across the top and parent 2, Pp, is down the side. The four boxes are PP, Pp, Pp and pp. Three boxes are shaded purple and one box, pp, is white](../images/biology/inheritance/punnett-square.svg)
-  <figcaption>Pp × Pp gives 1 PP : 2 Pp : 1 pp.</figcaption>
-</figure>
+        **Step 1. Write each parent's alleles.** Each parent can pass on P or p.
 
-- Genotypes: 1 PP, 2 Pp, 1 pp
-- Phenotypes: 3 purple, 1 white
-- **Answer:** 1 in 4, or **25%**, of the offspring are expected to be white.
+        **Step 2. Draw the grid.** Put one parent across the top and the other down the side.
+
+        **Step 3. Fill each box** with the letter from the top and the letter from the side. Write the capital letter first.
+
+        ![A Punnett square. Parent 1, Pp, is across the top and parent 2, Pp, is down the side. The four boxes are PP, Pp, Pp and pp. Three boxes are shaded purple and one box, pp, is white](../images/biology/inheritance/punnett-square.svg)
+
+        **Step 4. Count the genotypes.** 1 PP, 2 Pp, 1 pp
+
+        **Step 5. Turn them into phenotypes.** PP and Pp are purple, and pp is white. So 3 purple : 1 white.
+
+        **Step 6. Answer.** 1 in 4, or **25%**, are expected to be white.
+
+    === "2. Less help: Pp × pp"
+
+        A purple plant (Pp) is crossed with a white plant (pp). What percentage will be white?
+
+        | | P | p |
+        | --- | --- | --- |
+        | **p** | Pp | pp |
+        | **p** | Pp | pp |
+
+        - **Genotypes:** 2 Pp, 2 pp
+        - **Answer:** 2 in 4, or **50%**, are expected to be white
+
+    === "3. Your turn: guinea pigs"
+
+        In guinea pigs, black fur (B) is dominant and white fur (b) is recessive. A black guinea pig with the genotype BB is crossed with a white one. What will the babies look like?
+
+        **Step 1.** Write the genotype of the white parent.
+
+        ??? success "Check step 1"
+            **bb**, because white is recessive and needs two copies.
+
+        **Step 2.** Fill in the Punnett square for BB × bb.
+
+        ??? success "Check step 2"
+            All four boxes are **Bb**.
+
+        **Step 3.** What percentage are black? Do any carry the white allele?
+
+        ??? success "Check step 3"
+            **100%** are black, because each one has a B. All of them carry the hidden b allele.
 
 A Punnett square gives the **chance** for each offspring. A pea plant with 4 seeds won't always have exactly 1 white flower, just as flipping a coin 4 times doesn't always give 2 heads. With hundreds of offspring, the results get close to the prediction.
-
-### Your turn
-
-A purple pea plant that is **Pp** is crossed with a white plant (**pp**). What percentage of the offspring are expected to be white?
-
-??? success "Answer"
-    The boxes are Pp, Pp, pp and pp. So 2 in 4, or **50%**, are expected to be white.
 
 !!! tip "Try it: Punnett square practice"
     In **[Inheritance Lab](https://classroom-sims.xtattik.workers.dev/inheritance-lab/?mode=punnett&level=1){target="_blank" rel="noopener"}** you fill in Punnett squares for pea plants and guinea pigs, then predict the offspring. **Level 2** gives you the parents in words, like "a black guinea pig with one white parent", so you work out the genotypes first. **Level 3** works backwards: look at the offspring and work out which cross made them.
@@ -153,6 +218,57 @@ A **pedigree** is a family tree that shows who has a trait across several genera
 
 A Punnett square for Ff × Ff shows that each child of these parents has a **1 in 4 (25%)** chance of having cystic fibrosis.
 
+**Dominant or recessive? Look for one family that proves it.**
+
+| What you see | What it proves |
+| --- | --- |
+| Two parents **without** the trait have a child **with** it | The trait is **recessive**. It was hidden in both parents. |
+| Two parents **with** the trait have a child **without** it | The trait is **dominant**. Both parents carry the hidden, recessive allele. |
+
+<figure markdown="span">
+  ![A pedigree with three generations. I-1 is an affected male and I-2 an unaffected female. Their children are II-1, an affected female, II-2, an unaffected male, and II-3, an affected male. II-3 and II-4, an unaffected female, have III-1, an unaffected male, III-2, an affected female, and III-3, an unaffected female](../images/biology/inheritance/pedigree-dominant.svg)
+  <figcaption>A dominant trait often appears in every generation. We know that this one is dominant.</figcaption>
+</figure>
+
+???+ example "Worked examples: working out genotypes"
+
+    === "1. Follow: person I-1 above"
+
+        The trait is dominant (use D and d). What is the genotype of person I-1?
+
+        **Step 1. Start with what you can see.** He has the trait, so he has at least one D. He is DD or Dd.
+
+        **Step 2. Find an unaffected person.** Unaffected people must be dd. His son II-2 is unaffected, so he is dd.
+
+        **Step 3. Work back.** II-2 got one d from each parent. So I-1 must have a d.
+
+        **Step 4. Answer.** I-1 is **Dd**.
+
+    === "2. Less help: person II-4 above"
+
+        - She doesn't have the trait.
+        - The trait is dominant, so one D would show.
+        - She must be **dd**.
+
+    === "3. Your turn: person III-2 above"
+
+        What is the genotype of person III-2? If she has a child with an unaffected person, what is the chance that the child has the trait?
+
+        **Step 1.** Does she have a D? How do you know?
+
+        ??? success "Check step 1"
+            Yes. She has the trait, so she has at least one D.
+
+        **Step 2.** Which allele did she get from her mother, II-4?
+
+        ??? success "Check step 2"
+            Her mother is dd, so she got a **d**. She is **Dd**.
+
+        **Step 3.** Draw Dd × dd.
+
+        ??? success "Check step 3"
+            2 boxes are Dd and 2 are dd, so the chance is **50%**.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** If two carriers have three children without the disease, their fourth child is sure to have it.
 
@@ -180,6 +296,35 @@ These free online games let you test what you've learned about genes, alleles an
 
 !!! warning "Dragonbred needs an account"
     Dragonbred asks you to sign up with an email address and password. Check with your teacher before you create an account. It also has an in-game market for trading dragons.
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name one feature that you inherited, and one that you didn't.
+
+    ??? success "Answer 1"
+        Inherited: for example, blood group or natural hair colour. Not inherited: for example, a scar, a tattoo or the language you speak.
+
+2. **Developing.** In rabbits, brown fur (B) is dominant to white fur (b). What colour is a rabbit with the genotype Bb? Which word describes Bb: genotype or phenotype?
+
+    ??? success "Answer 2"
+        **Brown**, because one B is enough. Bb is the **genotype**. Brown is the phenotype.
+
+3. **Competent.** Two brown rabbits, both Bb, have babies. Draw a Punnett square. What percentage are expected to be white?
+
+    ??? success "Answer 3"
+        The boxes are BB, Bb, Bb and bb. One in four, or **25%**, are expected to be white.
+
+4. **Proficient.** A fungus attacks two banana farms. Farm A grows clones of one plant. Farm B grows plants from seed made by many parents. Predict what happens and explain.
+
+    ??? success "Answer 4"
+        On Farm A, the plants are genetically identical, so if one can be killed, they all can. On Farm B, sexual reproduction has given variation. Some plants may have alleles that make them resistant, so some are likely to survive and reproduce.
+
+5. **Mastery.** A brown rabbit is crossed with a white rabbit many times. They have 24 brown and 22 white babies. Work out the genotype of the brown parent. Then explain how sure you are, compared with a cross that gave only 3 babies, all brown.
+
+    ??? success "Answer 5"
+        The white parent is bb. White babies are bb, so each got a b from the brown parent. The brown parent is **Bb**. Bb × bb predicts 50% of each, and 24 : 22 is close to 1 : 1. This is certain, because even *one* white baby proves it. With only 3 brown babies, you couldn't tell: a BB parent always gives brown, but a Bb parent would also give 3 brown babies 1 time in 8 (½ × ½ × ½).
 
 ## Key words
 

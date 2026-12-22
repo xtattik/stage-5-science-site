@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How isolation makes a new species</title>
+  <desc id="d">Four panels. 1: one population of lizards on one land. 2: the sea rises and splits it. 3: natural selection acts differently, so lizards on the dry side become pale and those on the wet side become dark. 4: the sea falls, but the two groups can no longer breed together.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">One species becomes two</text>
+  <rect x="20" y="62" width="230" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="135" y="92" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. One population</text>
+  <text x="135" y="312" font-size="17" fill="#1A1A1A" text-anchor="middle">All can breed</text>
+  <text x="135" y="334.1" font-size="17" fill="#1A1A1A" text-anchor="middle">together</text>
+  <rect x="32" y="110" width="206" height="170" rx="8" fill="#dcedc8" stroke="none" stroke-width="0"/>
+  <ellipse cx="75" cy="140" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="92.0" cy="140.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M61 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="75" cy="190" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="92.0" cy="190.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M61 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="75" cy="240" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="92.0" cy="240.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M61 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="190" cy="140" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="207.0" cy="140.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M176 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="190" cy="190" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="207.0" cy="190.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M176 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="190" cy="240" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="207.0" cy="240.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M176 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="263" y="62" width="230" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="378" y="92" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. Split up</text>
+  <text x="378" y="312" font-size="17" fill="#1A1A1A" text-anchor="middle">The sea rises.</text>
+  <text x="378" y="334.1" font-size="17" fill="#1A1A1A" text-anchor="middle">No more mixing</text>
+  <rect x="275" y="110" width="206" height="170" rx="8" fill="#dcedc8" stroke="none" stroke-width="0"/>
+  <rect x="357" y="110" width="42" height="170" rx="0" fill="#64b5f6" stroke="none" stroke-width="0"/>
+  <ellipse cx="318" cy="140" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="335.0" cy="140.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M304 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="318" cy="190" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="335.0" cy="190.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M304 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="318" cy="240" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="335.0" cy="240.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M304 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="433" cy="140" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="450.0" cy="140.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M419 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="433" cy="190" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="450.0" cy="190.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M419 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="433" cy="240" rx="15" ry="7" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="450.0" cy="240.0" r="6" fill="#8d6e63" stroke="#263238" stroke-width="1.5"/>
+  <path d="M419 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="506" y="62" width="230" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="621" y="92" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. Different selection</text>
+  <text x="621" y="312" font-size="17" fill="#1A1A1A" text-anchor="middle">Dry side: pale survive</text>
+  <text x="621" y="334.1" font-size="17" fill="#1A1A1A" text-anchor="middle">Wet side: dark survive</text>
+  <rect x="518" y="110" width="206" height="170" rx="8" fill="#dcedc8" stroke="none" stroke-width="0"/>
+  <rect x="518" y="110" width="90" height="170" rx="8" fill="#ffe0b2" stroke="none" stroke-width="0"/>
+  <rect x="634" y="110" width="90" height="170" rx="8" fill="#a5d6a7" stroke="none" stroke-width="0"/>
+  <rect x="600" y="110" width="42" height="170" rx="0" fill="#64b5f6" stroke="none" stroke-width="0"/>
+  <ellipse cx="561" cy="140" rx="15" ry="7" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="578.0" cy="140.0" r="6" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <path d="M547 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="561" cy="190" rx="15" ry="7" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="578.0" cy="190.0" r="6" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <path d="M547 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="561" cy="240" rx="15" ry="7" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="578.0" cy="240.0" r="6" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <path d="M547 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="676" cy="140" rx="15" ry="7" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="693.0" cy="140.0" r="6" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <path d="M662 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="676" cy="190" rx="15" ry="7" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="693.0" cy="190.0" r="6" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <path d="M662 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="676" cy="240" rx="15" ry="7" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="693.0" cy="240.0" r="6" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <path d="M662 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="749" y="62" width="230" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="864" y="92" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4. Two species</text>
+  <text x="864" y="312" font-size="17" fill="#1A1A1A" text-anchor="middle">They meet again but</text>
+  <text x="864" y="334.1" font-size="17" fill="#1A1A1A" text-anchor="middle">can’t breed together</text>
+  <rect x="761" y="110" width="206" height="170" rx="8" fill="#dcedc8" stroke="none" stroke-width="0"/>
+  <ellipse cx="804" cy="140" rx="15" ry="7" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="821.0" cy="140.0" r="6" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <path d="M790 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="804" cy="190" rx="15" ry="7" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="821.0" cy="190.0" r="6" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <path d="M790 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="804" cy="240" rx="15" ry="7" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="821.0" cy="240.0" r="6" fill="#fff3c4" stroke="#263238" stroke-width="1.5"/>
+  <path d="M790 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="919" cy="140" rx="15" ry="7" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="936.0" cy="140.0" r="6" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <path d="M905 140 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="919" cy="190" rx="15" ry="7" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="936.0" cy="190.0" r="6" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <path d="M905 190 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="919" cy="240" rx="15" ry="7" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="936.0" cy="240.0" r="6" fill="#4e342e" stroke="#263238" stroke-width="1.5"/>
+  <path d="M905 240 q-14 -2 -20 8" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

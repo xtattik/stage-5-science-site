@@ -7,6 +7,11 @@
     - Plastics last a long time in the environment (see [Polymers and plastics](../chemistry/polymers.md)).
     - In an **ecosystem**, living things depend on each other and their environment (see the Stage 4 [Ecosystems](https://stage-4-science-help.xtattik.workers.dev/biology/ecosystems/) page).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Sustainability, pollution and recycling"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sustainability.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   ENV-01 principles and goals of sustainability
   ENV-02 proposing valid solutions to sustainability problems
@@ -29,6 +34,9 @@ A sustainable solution balances three things:
 | **Society** | Is it fair? Does it support people's health, wellbeing and culture? |
 | **Economy** | Is it affordable? Does it provide jobs and income over the long term? |
 
+!!! tip "Picture it: a three-legged stool"
+    Environment, society and economy are like the legs of a stool. Take one away and it falls over. A plan that saves a forest but leaves a town with no jobs won't last. Neither will a plan that makes money but poisons the river.
+
 **Principles of sustainability:**
 
 - Use **renewable** resources no faster than they can be replaced.
@@ -50,6 +58,51 @@ A **valid** solution actually solves the problem, is backed by evidence and can 
 5. **Consider drawbacks** and who might be affected.
 6. **Explain how you'd measure** whether it works.
 
+???+ example "Worked examples: proposing a solution"
+
+    === "1. Follow: plastic bottles at school"
+
+        A school throws away 300 plastic water bottles a week.
+
+        **Step 1. Problem, with evidence.** 300 bottles a week, counted over one term.
+
+        **Step 2. Cause.** The canteen sells bottled water, and the old bubblers are warm and slow.
+
+        **Step 3. Solution that targets the cause.** Install two chilled refill stations, and stop selling bottled water.
+
+        **Step 4. Check the three pillars.** *Environment:* about 12 000 fewer bottles in a 40-week year. *Society:* free water for everyone. *Economy:* costs about $6000, and the canteen loses some income.
+
+        **Step 5. Drawback.** Students who forget their bottle. Sell a cheap reusable one.
+
+        **Step 6. Measure.** Count the bottles in the bins again after one term.
+
+    === "2. Less help: food waste at the canteen"
+
+        - **Problem:** 25 kg of food scraps go to landfill each day, where they make methane.
+        - **Cause:** no separate bin, and serves are too large.
+        - **Solution:** a compost bin, and a small-serve option.
+        - **Pillars:** less methane and free compost; students run it; low cost.
+        - **Measure:** weigh the scraps each week.
+
+    === "3. Your turn: lights left on"
+
+        Lights and air conditioners are often left on in empty classrooms. Propose a solution.
+
+        **Step 1.** How would you show that this is a real problem?
+
+        ??? success "Check step 1"
+            Check 20 rooms each lunchtime for a week and record how many are empty with the lights on.
+
+        **Step 2.** What is the cause, and what solution targets it?
+
+        ??? success "Check step 2"
+            People forget. A movement sensor turns things off without anyone remembering. A cheaper way is a roster and a sign by the switch.
+
+        **Step 3.** Check it against the three pillars, and say how you would measure success.
+
+        ??? success "Check step 3"
+            Environment: less electricity and lower emissions. Society: easy for everyone. Economy: sensors cost money, but the bills fall. Measure: compare the electricity bill, or repeat the room check.
+
 ## Pollution
 
 **Pollution** is anything added to the environment that harms living things or the environment.
@@ -62,6 +115,12 @@ A **valid** solution actually solves the problem, is backed by evidence and can 
 | **Plastic** | Litter, packaging, fishing gear, synthetic fibres | Animals tangled or swallowing plastic; microplastics in food chains |
 | **Noise and light** | Traffic, cities, industry | Disturbs sleep; confuses animals like nesting sea turtles and migrating birds |
 
+**Follow the pollutant.** To explain an effect on an ecosystem, trace where the pollutant goes.
+
+> *Plastic bag → breaks into microplastics → eaten by tiny animals → small fish eat many of them → big fish eat many small fish → people eat the fish*
+
+Some pollutants, such as mercury, can't be broken down by the body. So the amount gets larger at each step of the food chain, and top predators are affected the most. This is called **biomagnification**.
+
 ## Aboriginal and Torres Strait Islander sustainable practices
 
 Aboriginal and Torres Strait Islander Peoples have cared for Country and Sea Country sustainably for more than 65 000 years. Their knowledge is based on close observation over thousands of generations, and is managed through **Cultural law**.
@@ -72,6 +131,18 @@ Aboriginal and Torres Strait Islander Peoples have cared for Country and Sea Cou
 - **Cultural burning:** small, cool, patchy fires at the right time of year reduce fuel loads, encourage new plant growth and create a mosaic of habitats. Fire agencies are increasingly working with Traditional Owners to bring back cultural burning.
 - **Aquaculture and fish traps:** the **Budj Bim** landscape in Victoria, on Gunditjmara Country, includes channels and ponds built at least 6600 years ago to trap and farm eels. It is World Heritage listed. The **Brewarrina fish traps** (Baiame's Ngunnhu) on the Barwon River, in NSW, are a system of stone walls used to catch fish while letting others pass.
 - **Sea Country management:** Torres Strait Islander communities manage the hunting of turtle and dugong through community-based plans.
+
+**How do these practices keep a species going?** Look at the science behind each rule.
+
+| Practice | Why it works |
+| --- | --- |
+| Don't harvest in the breeding season | Adults have time to raise young, so the population is replaced |
+| Leave some behind | Enough are left to breed or regrow |
+| Move between places | Each area has time to recover |
+| Totems | Some people never hunt that species, so there is less pressure on it |
+| Small, cool fires | Some areas are always unburnt, so animals have shelter and food |
+
+**Two ways of knowing, side by side.** Aboriginal and Torres Strait Islander ranger programs on land and sea use both Traditional Knowledge and tools such as satellite maps and drones. For example, rangers in northern Australia light small fires early in the dry season. This prevents huge, hot fires later in the year, so it protects wildlife *and* releases less greenhouse gas.
 
 **Cultural protocols:** this knowledge belongs to the communities that hold it. When learning about or using it, follow **Cultural protocols**: seek permission from Traditional Owners or Elders, acknowledge where knowledge comes from, don't share knowledge that is restricted, and make sure communities benefit and keep control of their knowledge.
 
@@ -101,6 +172,9 @@ The **waste hierarchy** puts the options in order, from best to worst:
 
     **Actually:** Recycling still uses energy, water and transport. **Reducing** and **reusing** come first in the waste hierarchy because they stop waste being made at all.
 
+!!! tip "Picture it: an overflowing bath"
+    Your bath is overflowing. Do you grab a mop or turn off the tap? Recycling is the mop. It helps, but it deals with the mess afterwards. **Reducing** is turning off the tap.
+
 ## How recycling works
 
 In most councils, recyclables from the yellow-lid bin go to a **materials recovery facility** (MRF), where they're sorted using the materials' **properties**.
@@ -113,7 +187,23 @@ In most councils, recyclables from the yellow-lid bin go to a **materials recove
 | **Optical sorters** | Infrared sensors identify each type of plastic, and air jets blow it into the right bin | How the plastic reflects infrared light |
 | Hand sorting | Workers remove contamination such as soft plastics, nappies and food | — |
 
+<figure markdown="span">
+  ![A recycling line. Screens take out paper, which is flat and light. A magnet takes out steel cans. An eddy current takes out aluminium cans, which conduct electricity. Infrared light and air jets sort plastics](../images/earth-and-space/sustainability/sorting-line.svg)
+  <figcaption>Mixed recycling is separated one material at a time.</figcaption>
+</figure>
+
 The sorted materials are then baled and sent to be made into new products: glass is crushed and melted, paper is pulped, metals are melted, and plastics are shredded into flakes or pellets.
+
+**Compare two recycling processes**
+
+| | Aluminium cans | Plastic (PET) bottles |
+| --- | --- | --- |
+| Process | Shred, melt at about 660 °C, roll into new sheet | Sort by type and colour, wash, shred, melt into pellets |
+| Energy saved, compared with new | About 95% | Often more than half |
+| Quality after recycling | The same, again and again | Gets a little weaker each time, so it is often mixed with new plastic |
+| Main problem | Cans that end up in landfill | Food, wrong plastics and labels spoil the batch |
+
+Aluminium recycling is more sustainable, because it saves more energy and can go on without end.
 
 **Contamination** (wrong items in the bin, or food left in containers) can ruin whole loads. Soft plastics, batteries and gas bottles must never go in the kerbside recycling bin. Batteries can start fires.
 
@@ -164,6 +254,21 @@ On the Great Barrier Reef, nutrient runoff from farms in Queensland is linked to
 
 **Solutions** include applying fertiliser more precisely (the right amount at the right time), planting vegetation along riverbanks to trap runoff, restoring wetlands that filter water, and keeping more water flowing in rivers.
 
+### Looking at the evidence
+
+A class tested a creek at three places on the same day. (This is practice data.)
+
+| Place | Nitrate (mg/L) | Oxygen (mg/L) | Kinds of water insects |
+| --- | --- | --- | --- |
+| Upstream of the farms | 0.4 | 9.1 | 14 |
+| Beside the farms | 6.8 | 5.2 | 6 |
+| 5 km downstream | 3.1 | 6.9 | 9 |
+
+- **Pattern:** where nitrate is high, oxygen and the number of insect types are low.
+- **Link:** nitrate feeds algae. When they die, bacteria use up the oxygen, so fewer animals survive.
+- **Recovery:** the creek is partly better 5 km downstream, because water from other streams dilutes the nitrate.
+- **How sure are we?** It supports the idea that fertiliser is the cause. It isn't proof, because it is one day only and there could be another source, such as a leaking sewer.
+
 ??? extension "Extension: the circular economy"
 
     Most of our economy is **linear**: take resources, make products, use them, then throw them away. A **circular economy** designs waste out from the start. Products are made to last, to be repaired and to be taken apart so their materials can be recovered and used again. For example, some companies take back old phones, carpets or clothes and make them into new products. The aim is to keep materials in use for as long as possible, which reduces mining, energy use and pollution.
@@ -177,6 +282,35 @@ On the Great Barrier Reef, nutrient runoff from farms in Queensland is linked to
 
 <p class="video-caption">🎥 <strong>What Is Eutrophication</strong> (FuseSchool; 1:55)</p>
 
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Which bin does each one go in: a banana skin, a clean drink can, a used nappy?
+
+    ??? success "Answer 1"
+        Banana skin: compost (green bin in many councils). Drink can: recycling (yellow lid), or return it for 10 cents. Nappy: landfill (red lid).
+
+2. **Developing.** Describe how aluminium cans are recycled.
+
+    ??? success "Answer 2"
+        An eddy current separates them from other materials. They are shredded, melted and rolled into new sheet, which is made into new cans.
+
+3. **Competent.** Discuss how using fertiliser on farms can lead to fish dying in a river.
+
+    ??? success "Answer 3"
+        Rain washes fertiliser into the river. The extra nutrients make algae grow quickly. They block the light, so plants below die. Bacteria decompose the dead material and use up the oxygen. Fish can't get enough oxygen and die.
+
+4. **Proficient.** A café can switch from throw-away cups to compostable cups, or ask customers to bring their own. Justify which is more sustainable.
+
+    ??? success "Answer 4"
+        **Bringing your own.** It is higher in the waste hierarchy (reuse), so no new cup is made each time. Compostable cups still use materials, energy and transport for one use, and many only break down in special facilities, not in landfill. A good plan uses both: a discount for your own cup, and compostable cups for people who forget.
+
+5. **Mastery.** A council wants to burn waste that can't be recycled to make electricity. Evaluate this idea.
+
+    ??? success "Answer 5"
+        **For:** less landfill and less methane, and it makes electricity all day. **Against:** burning plastic releases CO₂, the filters must work well to protect air quality, and it is expensive. It could also discourage recycling, because the plant needs a steady supply of waste. It is only fourth in the waste hierarchy. **Judgement (example):** acceptable only for waste that is left after reducing and recycling, with strict pollution limits and agreement from the people who live nearby.
+
 ## Key words
 
 | Term | Meaning |
@@ -184,6 +318,7 @@ On the Great Barrier Reef, nutrient runoff from farms in Queensland is linked to
 | Sustainability | Meeting today's needs without stopping future generations meeting theirs. |
 | Biodiversity | The variety of living things in an area. |
 | Pollution | Anything added to the environment that harms it or living things. |
+| Biomagnification | When a pollutant becomes more concentrated at each step of a food chain. |
 | Cultural protocols | Respectful ways of working with Aboriginal and Torres Strait Islander communities and knowledge. |
 | Cultural burning | Using small, cool, planned fires to care for Country. |
 | Waste hierarchy | The order of options for waste, from avoid and reduce (best) to disposal (worst). |

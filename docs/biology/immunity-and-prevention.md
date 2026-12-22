@@ -7,6 +7,11 @@
     - **Infectious** diseases can be caught; **non-infectious** diseases can't.
     - **Blood** carries cells and chemicals around the body.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Immunity and preventing disease"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/immunity.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   DIS-11 how the body keeps pathogens out and responds to those that get in
   DIS-12 how a vaccine makes the body produce antibodies
@@ -15,6 +20,14 @@
   DIS-15 Aboriginal and Torres Strait Islander Peoples' use of plants to prevent or control disease
   DIS-16 analysing immunisation data
   DIS-17 Australian technology addressing disease, disorders or trauma -->
+
+!!! tip "Picture it: a castle"
+    Your body defends itself like a castle.
+
+    - **The walls and moat** (skin, mucus, stomach acid) keep almost everyone out.
+    - **The guards** (phagocytes) attack any stranger who climbs over the wall.
+    - **The expert archers** (lymphocytes) take a few days to get ready, but their arrows (antibodies) are made for one enemy only.
+    - **The wanted posters** (memory cells) stay on the wall. If that enemy returns, the archers are ready at once.
 
 ## Layer 1: keeping pathogens out
 
@@ -46,6 +59,45 @@ If pathogens get past the barriers, the **immune system** responds. Its main wea
   <figcaption>Each antibody fits only one antigen shape. Antibodies clump pathogens together so phagocytes can engulf them.</figcaption>
 </figure>
 
+???+ example "Worked examples: what happens inside?"
+
+    === "1. Follow: a cut finger"
+
+        You cut your finger and bacteria get in. What happens?
+
+        **Step 1. The barrier is broken.** Blood clots to seal the cut, but some bacteria are already inside.
+
+        **Step 2. Inflammation.** The finger goes red, warm and swollen, as more blood brings white blood cells.
+
+        **Step 3. Phagocytes.** They surround the bacteria and digest them.
+
+        **Step 4. Done.** If the phagocytes win, you never need antibodies. The swelling goes down in a day or two.
+
+    === "2. Less help: chickenpox for the first time"
+
+        - **Days 1 to 10:** the virus multiplies and you feel sick, because the right lymphocytes are still being copied.
+        - **Then:** lymphocytes make antibodies that fit. The virus is cleared and you get better.
+        - **After:** memory cells stay behind.
+
+    === "3. Your turn: chickenpox the second time"
+
+        Ten years later, the same virus gets into your body. Explain why you don't get sick.
+
+        **Step 1.** Which cells recognise the virus?
+
+        ??? success "Check step 1"
+            **Memory cells**, left from the first infection.
+
+        **Step 2.** How is the response different this time?
+
+        ??? success "Check step 2"
+            Antibodies are made **faster** and in **larger amounts**.
+
+        **Step 3.** So what happens to the virus?
+
+        ??? success "Check step 3"
+            It is destroyed before there is enough of it to make you feel sick. You are **immune**.
+
 This is why you usually catch diseases like chickenpox only once. The second time, your memory cells destroy the pathogen before you feel sick. You are **immune**.
 
 !!! misconception "Common mix-up"
@@ -71,7 +123,17 @@ A **vaccine** contains a harmless version of a pathogen, or just a part of it. I
   <figcaption>Memory cells make the second response faster and bigger. This is why some vaccines need a booster.</figcaption>
 </figure>
 
+!!! tip "Picture it: a fire drill"
+    A vaccine is a fire drill. Nothing is really burning, but everyone learns where to go. If a real fire starts, nobody has to stop and work it out. A booster is another drill, so that people don't forget.
+
 **Herd immunity:** when most people in a community are vaccinated, a pathogen can't find enough people to infect, so it struggles to spread. This also protects people who can't be vaccinated, such as newborn babies and people with weak immune systems.
+
+<figure markdown="span">
+  ![Three groups of 36 people. With no one vaccinated almost everyone is sick. With half vaccinated, the disease still spreads through the group. With nearly all vaccinated, one person is sick and the two unvaccinated people stay healthy](../images/biology/immunity-and-prevention/herd-immunity.svg)
+  <figcaption>In the third group, the unvaccinated people are protected by the people around them.</figcaption>
+</figure>
+
+**How many people must be immune?** It depends on how easily the disease spreads. Measles spreads very easily, so about 95% of people need to be immune. A disease that spreads less easily needs a lower percentage.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A vaccine gives you a mild case of the disease.
@@ -115,6 +177,43 @@ When you **assess** a method, ask: How well does it work? How much does it cost?
 !!! tip "Try it: test the methods"
     In the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**, try masks, distancing and vaccination one at a time and compare the outbreaks. Each vaccination drive immunises 10% of the town. How many drives does it take before the disease struggles to spread?
 
+???+ example "Worked examples: choosing the best method"
+
+    === "1. Follow: cholera"
+
+        Cholera spreads in dirty water. Which method is best: masks, clean water or insect nets?
+
+        **Step 1. How does it spread?** In water.
+
+        **Step 2. Which method breaks that link?** Clean water. Masks stop droplets and nets stop insects, so they wouldn't help.
+
+        **Step 3. Justify.** **Clean water**, because it stops the bacteria from reaching people at all.
+
+    === "2. Less help: malaria"
+
+        - **How does it spread?** By mosquitoes that bite at night.
+        - **Which method fits?** Nets over beds, repellent and draining still water.
+        - **Limits:** nets tear, and people are bitten in the evening too, so use more than one method.
+
+    === "3. Your turn: a very contagious flu"
+
+        A new flu spreads through the air. There is no vaccine yet. A town of 5000 people asks you what to do.
+
+        **Step 1.** How does it spread?
+
+        ??? success "Check step 1"
+            In droplets and tiny particles from breathing, coughs and sneezes.
+
+        **Step 2.** Which methods break that link today?
+
+        ??? success "Check step 2"
+            Staying home when sick, masks, open windows, distancing and hand washing.
+
+        **Step 3.** Assess your choice. What could go wrong?
+
+        ??? success "Check step 3"
+            People may not be able to afford time off work, and some are infectious before they feel sick. So paid sick leave and masks together would work better than one method. A vaccine would be the best long-term answer.
+
 ## Reducing the risk of non-infectious disease
 
 You can't change your genes or your age, but you can change many lifestyle risk factors.
@@ -125,6 +224,14 @@ You can't change your genes or your age, but you can change many lifestyle risk 
 - **Be SunSmart.** Slip, slop, slap, seek and slide reduces the risk of skin cancer.
 - **Have check-ups and screening.** Many diseases, such as some cancers and type 2 diabetes, are easier to treat if found early.
 
+**Assessing a prevention program.** Compare how well it works, what it costs and who it reaches.
+
+| Program | What it targets | A strength | A limit |
+| --- | --- | --- | --- |
+| Plain packaging and high tax on tobacco | Smoking | Reaches everyone, and fewer young people start | Costs people with an addiction more |
+| Free bowel cancer test kits by post | Finding cancer early | Simple, and done at home | Many people never send the kit back |
+| Shade and hats at school | UV exposure | Protects every child each day | Doesn't cover weekends |
+
 ## Aboriginal and Torres Strait Islander Peoples' use of plants
 
 Aboriginal and Torres Strait Islander Peoples have used plants to prevent and treat illness for tens of thousands of years. This knowledge was built through careful observation over many generations and is passed on by Elders. Some examples:
@@ -132,6 +239,15 @@ Aboriginal and Torres Strait Islander Peoples have used plants to prevent and tr
 - **Tea tree** (*Melaleuca alternifolia*). The Bundjalung people of northern NSW crushed tea tree leaves to treat cuts, wounds and skin infections. Scientists later found that tea tree oil contains chemicals that kill bacteria and fungi.
 - **Eucalyptus leaves** were used in many communities, for example crushed or heated to make steam for breathing problems and colds.
 - **Emu bush** (*Eremophila* species) leaves were used to treat sores and infections. Australian scientists working with Aboriginal communities have found antibacterial chemicals in some *Eremophila* species.
+
+**How scientists test a plant extract**
+
+1. With permission from the community, collect the plant and make an extract.
+2. Put small paper discs soaked in the extract on a plate of bacteria. Add a disc of water (the control) and a disc of known antibiotic.
+3. After a day, measure the clear ring around each disc. A bigger ring means that it stopped more bacteria.
+4. If it works, find out which chemical does the job and check that it is safe.
+
+The knowledge of *which plant*, *which part* and *how to prepare it* comes from the community. Without it, scientists would not know where to start.
 
 This knowledge belongs to the communities that hold it. Scientists who study traditional medicines should work in partnership with communities, get permission, give credit, and share any benefits.
 
@@ -172,6 +288,35 @@ Australian scientists have developed technology that is used around the world.
   <figcaption>A cochlear implant on a model ear in a museum. The bionic ear was developed in Australia.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cochlear_implant_2.jpg">Tiia Monto</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name one way that your skin protects you, and one healthy habit that lowers your risk of disease.
+
+    ??? success "Answer 1"
+        Skin is a barrier that keeps pathogens out. Habits include washing hands, exercise, not smoking and using sunscreen.
+
+2. **Developing.** Put these in order: antibodies are made, the vaccine is injected, memory cells remain, lymphocytes recognise the antigens.
+
+    ??? success "Answer 2"
+        The vaccine is injected → lymphocytes recognise the antigens → antibodies are made → memory cells remain.
+
+3. **Competent.** Use the immunisation table on this page. Describe how measles cases changed from 2018 to 2021, and link this to the immunisation rate.
+
+    ??? success "Answer 3"
+        Cases rose from 15 in 2018 to 41 in 2019, then fell to 9 and to 2. The immunisation rate fell to its lowest (88%) in 2019, when cases were highest, then rose to 94%. **When fewer children were immunised, there were more cases.**
+
+4. **Proficient.** A newborn baby is too young for the whooping cough vaccine. Explain two ways that vaccinating other people protects the baby.
+
+    ??? success "Answer 4"
+        If the people around the baby are vaccinated, they are less likely to catch it and pass it on. With high rates in the whole community, the bacteria struggle to spread at all (herd immunity). Also, if the mother is vaccinated during pregnancy, some of her antibodies pass to the baby.
+
+5. **Mastery.** A city wants to make a vaccine compulsory for all children at school. Evaluate this idea. Include benefits, costs and one ethical issue.
+
+    ??? success "Answer 5"
+        **Benefits:** higher coverage, fewer cases, and protection for people who can't be vaccinated. **Costs:** money, staff and time to follow up families. **Ethical issue:** it limits parents' freedom to choose, but their choice also affects other people's safety. Some children can't be vaccinated for medical reasons, and must not be punished. **Judgement (example):** worthwhile for serious, easily spread diseases, with medical exemptions, free clinics and clear information to build trust.
+
 ## Key words
 
 | Term | Meaning |
@@ -186,4 +331,6 @@ Australian scientists have developed technology that is used around the world.
 | Immune | Protected from a disease because your body can fight it off quickly. |
 | Vaccine | A harmless form or part of a pathogen that trains the immune system. |
 | Herd immunity | Protection for a whole community when most people are immune. |
+| Inflammation | Redness, heat and swelling as more blood brings white blood cells to an infection. |
+| Booster | An extra dose of a vaccine that raises antibody levels again. |
 | Quarantine | Keeping people who may be infected away from others. |

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How DNA copies itself</title>
+  <desc id="d">Three steps. 1: a DNA ladder with strands A T G C C A and T A C G G T. 2: the ladder unzips and new bases pair with each old strand. 3: two identical ladders, each with one old strand and one new strand.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Unzip, match, and you have two copies</text>
+  <rect x="81" y="90" width="9" height="244" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="90" y="95" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="108" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="90" y="135" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="108" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="90" y="175" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="108" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="90" y="215" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="108" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="90" y="255" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="108" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="90" y="295" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="108" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="166" y="90" width="9" height="244" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="130" y="95" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="148" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="130" y="135" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="148" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="130" y="175" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="148" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="130" y="215" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="148" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="130" y="255" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="148" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="130" y="295" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="148" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <text x="128" y="372" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. One DNA molecule</text>
+  <rect x="321" y="90" width="9" height="244" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="330" y="95" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="348" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="330" y="135" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="348" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="330" y="175" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="348" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="330" y="215" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="348" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="330" y="255" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="348" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="330" y="295" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="348" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="412" y="90" width="9" height="244" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="376" y="95" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="394" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="376" y="135" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="394" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="376" y="175" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="394" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="471" y="90" width="9" height="244" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="480" y="95" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="498" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="480" y="135" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="498" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="480" y="175" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="498" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="562" y="90" width="9" height="244" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="526" y="95" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="544" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="526" y="135" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="544" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="526" y="175" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="544" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="526" y="215" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="544" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="526" y="255" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="544" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="526" y="295" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="544" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <text x="450" y="372" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. Unzip and match new bases</text>
+  <rect x="691" y="90" width="9" height="244" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="700" y="95" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="718" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="700" y="135" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="718" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="700" y="175" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="718" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="700" y="215" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="718" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="700" y="255" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="718" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="700" y="295" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="718" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="776" y="90" width="9" height="244" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="740" y="95" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="758" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="740" y="135" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="758" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="740" y="175" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="758" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="740" y="215" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="758" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="740" y="255" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="758" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="740" y="295" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="758" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="851" y="90" width="9" height="244" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="860" y="95" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="878" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="860" y="135" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="878" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="860" y="175" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="878" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="860" y="215" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="878" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="860" y="255" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="878" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="860" y="295" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="878" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="936" y="90" width="9" height="244" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="900" y="95" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="918" y="118" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="900" y="135" width="36" height="32" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="918" y="158" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="900" y="175" width="36" height="32" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="918" y="198" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="900" y="215" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="918" y="238" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="900" y="255" width="36" height="32" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="918" y="278" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="900" y="295" width="36" height="32" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="918" y="318" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <text x="818" y="372" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. Two identical copies</text>
+  <line x1="205" y1="210" x2="275" y2="210" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M275.0 219.0 L290 210 L275.0 201.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="590" y1="210" x2="650" y2="210" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M650.0 219.0 L665 210 L650.0 201.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="330" y="58" width="16" height="16" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <text x="354" y="72" font-size="17" fill="#1A1A1A" text-anchor="start">old strand</text>
+  <rect x="480" y="58" width="16" height="16" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <text x="504" y="72" font-size="17" fill="#1A1A1A" text-anchor="start">new strand</text>
+</svg>

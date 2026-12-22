@@ -7,6 +7,14 @@
     - You can calculate a **mean** and draw **graphs** (see [Processing](processing.md)).
     - You can judge **secondary sources** (see [Problem solving](problem-solving.md#judging-secondary-sources)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbooks: Big data and Evaluating claims"
+    Make your own notes as you read. Each printable workbook has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+
+    - [Big data (PDF)](../files/workbooks/big-data.pdf)
+    - [Evaluating claims (PDF)](../files/workbooks/evaluating-claims.pdf)
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   DA2-02 hypothesis testing and peer review
   DA2-03 criteria to judge whether online content is valid and reliable
@@ -29,6 +37,11 @@ Scientific knowledge isn't just one person's opinion. It's checked in several wa
 2. **Peer review.** Before research is published in a scientific journal, other experts in the same field (**peers**) check it. They look for mistakes in the method, analysis and conclusions, and can reject it or ask for changes.
 3. **Replication.** Other scientists repeat the investigation. If they get the same results, the finding is more **reliable**.
 4. **Revision.** If new evidence doesn't fit, ideas are changed or replaced. Scientific knowledge is strong because it can change.
+
+!!! tip "Picture it: marking your friend's essay"
+    Before you hand in an essay, a friend reads it and finds mistakes that you missed. Peer review is the same, but the readers are experts, they often don't tell you who they are, and their job is to look for problems. It isn't perfect, but it catches a lot of mistakes.
+
+**One study is only a start.** Any single study can be wrong by chance. When ten different teams in different countries get the same result, it is very unlikely to be luck.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** If scientists change their minds, it means science can't be trusted.
@@ -65,6 +78,60 @@ A **claim** is a statement that something is true. A **testable claim** makes a 
 | "This crystal gives you positive energy." | **No**: "positive energy" isn't defined or measurable. |
 | "This is the best phone ever made." | **No**: it's an opinion. |
 
+### Can science answer this question?
+
+An **investigable** question can be answered by collecting data. Some important questions can't be answered in this way.
+
+| Question | Investigable? | Why? |
+| --- | --- | --- |
+| Does music affect how many words you can remember? | Yes | You can change the music and count the words |
+| Is it wrong to test make-up on animals? | No | It is about values. Data can help, but it can't decide |
+| Which song is the best? | No | It is an opinion |
+| Is there life on a planet 1000 light years away? | Not yet | It can be tested in theory, but we don't have the technology |
+
+Also check your **resources**: time, equipment, money, safety and permission. "Does a high-sugar diet shorten human lives?" is investigable, but not by you in two weeks.
+
+???+ example "Worked examples: making a claim testable"
+
+    === "1. Follow: an energy drink"
+
+        An ad says, "PowerUp gives you wings!" Turn it into a claim that you can test.
+
+        **Step 1. Find the vague part.** "Gives you wings" can't be measured.
+
+        **Step 2. Ask what they want you to believe.** That it makes you faster or more awake.
+
+        **Step 3. Choose something to measure.** Time to run 100 m.
+
+        **Step 4. Write it.** *People who drink one can of PowerUp run 100 m faster than people who drink a similar drink with no caffeine.*
+
+    === "2. Less help: a shampoo"
+
+        "Makes your hair 3 times stronger!"
+
+        - **Vague part:** stronger than what?
+        - **Measure:** the weight that one hair can hold before it breaks.
+        - **Testable claim:** *Hair washed with this shampoo holds more weight than hair washed with water.*
+
+    === "3. Your turn: a phone sticker"
+
+        An online shop sells a sticker for your phone that "protects you from harmful energy". Make a testable claim, then plan a test.
+
+        **Step 1.** What is vague here?
+
+        ??? success "Check step 1"
+            "Harmful energy" and "protects".
+
+        **Step 2.** What could you measure?
+
+        ??? success "Check step 2"
+            The strength of the phone signal (radio waves), with and without the sticker.
+
+        **Step 3.** Write the claim and a fair test.
+
+        ??? success "Check step 3"
+            *The sticker lowers the strength of the radio waves from a phone.* Measure the signal at the same place and distance with the same phone, with the sticker, without it, and with an ordinary sticker. Repeat 10 times. (If it did block the signal, your phone would stop working well.)
+
 ### Claim, evidence and reasoning
 
 A **scientific argument** links a claim to evidence using reasoning. Use **CER**:
@@ -91,6 +158,10 @@ Finish with a **limitation**: *"Only one roll of each brand was tested, so the r
 | Uses words carefully, with clear meanings | Uses scientific-sounding words loosely ("quantum", "energy", "detox", "toxins") |
 
 **Examples of pseudoscience:** astrology (horoscopes), magnetic or "energy" bracelets for health, homeopathy, detox foot pads, and claims that a product "boosts your immune system" with no evidence.
+
+**Why do people believe it?** It isn't because they are silly. Pseudoscience is persuasive because it gives simple answers and hope, uses words that sound scientific, and tells stories that are easy to remember. We also tend to notice the times it "worked" and forget the times it didn't. This is called **confirmation bias**.
+
+**Why does it matter?** It can cost people a lot of money. It can also be dangerous if someone uses it *instead of* medical treatment.
 
 ### Spotting pseudoscience in the media
 
@@ -138,6 +209,8 @@ Data can be presented in ways that mislead, sometimes by accident and sometimes 
 
 <p class="video-caption">🎥 <strong>How to spot a misleading graph</strong> (TED-Ed; 4:10)</p>
 
+**How to fix a misleading graph:** start the axis at zero (or mark clearly that it doesn't), show all of the data, label the axes with units, and give the number of people or things that were measured. Then ask if the difference still looks important.
+
 ## Big data
 
 **Big data** means very large datasets, often millions of values, that are too big to analyse by hand.
@@ -171,14 +244,48 @@ Data can be presented in ways that mislead, sometimes by accident and sometimes 
 | **Mode** | The most common value | The value that appears most often |
 | **Range** | How spread out the data is | Highest value − lowest value |
 
-**Worked example:** reaction times (in ms) of 7 students: 250, 310, 280, 250, 900, 270, 260
+???+ example "Worked examples: describing a dataset"
 
-1. **Mean:** (250 + 310 + 280 + 250 + 900 + 270 + 260) ÷ 7 = 2520 ÷ 7 = **360 ms**
-2. **Median:** in order: 250, 250, 260, **270**, 280, 310, 900 → **270 ms**
-3. **Mode:** **250 ms** (appears twice)
-4. **Range:** 900 − 250 = **650 ms**
+    === "1. Follow: with an outlier"
 
-The 900 ms result is an **outlier** (someone wasn't paying attention?). It pulls the mean up a lot, but hardly changes the median. When there's an outlier, the median often describes the data better.
+        Reaction times (in ms) of 7 students: 250, 310, 280, 250, 900, 270, 260
+
+        **Step 1. Mean.** Add them: 2520. Divide by 7: **360 ms**
+
+        **Step 2. Median.** Put them in order: 250, 250, 260, **270**, 280, 310, 900. The middle one is **270 ms**.
+
+        **Step 3. Mode.** The most common is **250 ms**.
+
+        **Step 4. Range.** 900 − 250 = **650 ms**
+
+        **Step 5. Which describes the group best?** Six of the seven students were faster than 360 ms, so the mean isn't typical. The 900 ms result is an **outlier** that pulls the mean up. It hardly changes the median, so the **median** is better here.
+
+    === "2. Less help: an even number of values"
+
+        Hours of screen time for 6 students: 2, 5, 3, 4, 3, 7
+
+        - **Mean:** 24 ÷ 6 = **4 h**
+        - **Median:** in order: 2, 3, **3, 4**, 5, 7. There are two middle values, so go halfway: **3.5 h**
+        - **Mode:** **3 h**. **Range:** 7 − 2 = **5 h**
+
+    === "3. Your turn: house prices"
+
+        Five houses in a street sold for (in thousands of dollars) 800, 820, 850, 830 and 3700. Which statistic best describes a typical house in the street?
+
+        **Step 1.** Find the mean.
+
+        ??? success "Check step 1"
+            7000 ÷ 5 = **1400** ($1.4 million)
+
+        **Step 2.** Find the median.
+
+        ??? success "Check step 2"
+            In order: 800, 820, **830**, 850, 3700. The median is **830** ($830 000).
+
+        **Step 3.** Choose one, and justify it.
+
+        ??? success "Check step 3"
+            The **median**. Four of the five houses cost well under $1.4 million, because one very expensive house pulls the mean up. This is why news reports use the median house price.
 
 ### Univariate and bivariate analysis
 
@@ -190,11 +297,32 @@ The 900 ms result is an **outlier** (someone wasn't paying attention?). It pulls
   <figcaption>Scatter graphs show whether two variables are related.</figcaption>
 </figure>
 
+<figure markdown="span">
+  ![A scatter graph of hours of sleep and reaction time for 14 students. The points go down from left to right and are close to a straight trend line](../images/skills/data-science/scatter-line.svg)
+  <figcaption>Describe both the direction and the strength.</figcaption>
+</figure>
+
+| Describe… | Look at… | Words to use |
+| --- | --- | --- |
+| **Direction** | Does the trend line go up or down? | Positive, negative or none |
+| **Strength** | How close are the points to the line? | Strong, moderate or weak |
+
 ### Correlation is not causation
 
 A **correlation** means two variables change together. **Causation** means one actually **causes** the other.
 
 Example: towns with more fire trucks have more house fires. Do fire trucks cause fires? No. **Bigger towns** have both more fire trucks and more houses that could catch fire. Town size is a **third variable** causing both.
+
+<figure markdown="span">
+  ![Hot weather causes more ice cream to be sold and also causes more people to swim, so more sharks are seen. Ice cream and sharks are only correlated](../images/skills/data-science/third-variable.svg)
+  <figcaption>Ice cream doesn't attract sharks. Hot weather is behind both.</figcaption>
+</figure>
+
+**Three questions to ask when you see a correlation**
+
+1. Could it be the **other way around**? (Do people exercise because they are healthy, or are they healthy because they exercise?)
+2. Could a **third variable** cause both?
+3. Could it be **chance**? (This is likely if the sample is small.)
 
 To show causation, scientists need:
 
@@ -216,6 +344,17 @@ You can practise with real datasets, such as Bureau of Meteorology climate data 
 4. **Bivariate:** graph temperature against year and describe the trend.
 5. **Conclude:** answer the question, and mention limitations (missing years, station moved).
 
+**In a spreadsheet**, these formulas do the work for a column of data in cells B2 to B500:
+
+| To find | Type |
+| --- | --- |
+| Mean | `=AVERAGE(B2:B500)` |
+| Median | `=MEDIAN(B2:B500)` |
+| Range | `=MAX(B2:B500)-MIN(B2:B500)` |
+| How many values | `=COUNT(B2:B500)` |
+
+Use **Sort** to find the highest and lowest values quickly, and **Filter** to show only some rows, such as one town. To see a relationship, select two columns, insert a **scatter chart** and add a **trend line**.
+
 ## In context: using data to make a decision
 
 **Issue:** should our school start 30 minutes later?
@@ -229,9 +368,48 @@ You can practise with real datasets, such as Bureau of Meteorology climate data 
 | **Decide** | Combine the evidence with criteria such as bus timetables, sport and family needs (see [Problem solving](problem-solving.md#developing-criteria-and-assessing-solutions)). |
 | **Assess the decision** | How confident are you? What extra data would help? |
 
+### Using data fairly
+
+Large datasets are often about *people*, so there are ethical questions to ask.
+
+- **Consent:** did people agree, and did they understand what they agreed to?
+- **Privacy:** could someone be identified, even with the names removed?
+- **Bias:** who is missing? A survey on a phone app leaves out people with no smartphone.
+- **Use:** is it being used for the reason that it was collected? Who benefits, and who could be harmed?
+- **Data about communities:** Aboriginal and Torres Strait Islander Peoples have the right to decide how data about their communities is collected, stored and used. This is called **data sovereignty**.
+
 ??? extension "Extension: sample size and confidence"
 
     Imagine flipping a coin 4 times and getting 3 heads (75%). You wouldn't conclude the coin is unfair, because 4 flips is too few. With 1000 flips, 750 heads would be very strong evidence that something is up. Scientists use statistics to calculate how likely it is that a result happened just by **chance**. The bigger the sample, the more confident they can be that a pattern is real. This is why medical trials test thousands of people.
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Find the claim in this ad: "I love SuperSleep tea! You'll fall asleep twice as fast." Is every claim in an ad true?
+
+    ??? success "Answer 1"
+        The claim is that **you'll fall asleep twice as fast**. ("I love it" is an opinion.) No: a claim needs evidence.
+
+2. **Developing.** Find the mean, median and range of: 4, 9, 5, 6, 6.
+
+    ??? success "Answer 2"
+        Mean: 30 ÷ 5 = **6**. Median: in order 4, 5, 6, 6, 9 → **6**. Range: 9 − 4 = **5**.
+
+3. **Competent.** A company says that its magnetic bracelet "balances your energy". Explain, with two reasons, why this is pseudoscience.
+
+    ??? success "Answer 3"
+        "Balances your energy" is vague, so it can't be measured or tested. The evidence is usually stories from customers, not a controlled test. (Other reasons: no peer review, and the company profits from it.)
+
+4. **Proficient.** A study of 5000 students finds that those with more books at home get better marks. A politician says, "Give every home 100 books and marks will rise." Explain the problem with this reasoning.
+
+    ??? success "Answer 4"
+        It treats correlation as causation. A **third variable** could cause both. For example, parents with more time, money or education may buy more books *and* help more with school work. Extra books alone might not change marks. To test it, give books to half of a large group of families, chosen at random, and compare the marks later.
+
+5. **Mastery.** A phone app collects data from 2 million users and finds that the average person walks 9000 steps a day. A council uses this to decide that nobody needs more footpaths. Evaluate the decision.
+
+    ??? success "Answer 5"
+        The dataset is large, but it is **biased**: people who use a step app are likely to be more active than average, and older people and people with a disability may be missing. An average also hides the people who walk very little. It doesn't say *where* people walk, or why. The data doesn't support the decision. Better data: a random survey of local people of all ages, counts on local streets, and asking people what stops them from walking.
 
 ## Key words
 
@@ -255,3 +433,5 @@ You can practise with real datasets, such as Bureau of Meteorology climate data 
 | Bivariate | Analysing two variables together to look for a relationship. |
 | Correlation | When two variables change together. |
 | Causation | When one variable actually causes a change in another. |
+| Third variable | A hidden variable that causes two others to change together. |
+| Confirmation bias | Noticing the evidence that fits what you already believe, and ignoring the rest. |
