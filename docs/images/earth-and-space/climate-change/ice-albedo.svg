@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Ice-albedo feedback</title>
+  <desc id="d">A loop of four boxes: Earth warms, ice melts, darker sea is uncovered, more sunlight is absorbed, and back to Earth warms.</desc>
+  <rect width="1000" height="380" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">A loop that makes warming faster</text>
+  <rect x="60" y="80" width="330" height="80" rx="10" fill="#ffccbc" stroke="#455a64" stroke-width="2"/>
+  <text x="225" y="127.35" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. Earth warms</text>
+  <rect x="610" y="80" width="330" height="80" rx="10" fill="#e3f2fd" stroke="#455a64" stroke-width="2"/>
+  <text x="775" y="127.35" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. White ice melts</text>
+  <rect x="610" y="260" width="330" height="80" rx="10" fill="#90caf9" stroke="#455a64" stroke-width="2"/>
+  <text x="775" y="307.35" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. Dark sea is uncovered</text>
+  <rect x="60" y="260" width="330" height="80" rx="10" fill="#ffe082" stroke="#455a64" stroke-width="2"/>
+  <text x="225" y="307.35" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4. More sunlight is absorbed</text>
+  <line x1="394" y1="120" x2="589" y2="120" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M589.0 129.0 L604 120 L589.0 111.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="775" y1="164" x2="775" y2="239" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M766.0 239.0 L775 254 L784.0 239.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="606" y1="300" x2="411" y2="300" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M411.0 291.0 L396 300 L411.0 309.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="225" y1="256" x2="225" y2="181" stroke="#c62828" stroke-width="6" stroke-linecap="round"/>
+  <path d="M234.0 181.0 L225 166 L216.0 181.0 Z" fill="#c62828" stroke="#c62828" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="500" y="195" font-size="19" font-weight="bold" fill="#c62828" text-anchor="middle">Each time around,</text>
+  <text x="500" y="219.7" font-size="19" font-weight="bold" fill="#c62828" text-anchor="middle">more warming is added.</text>
+</svg>

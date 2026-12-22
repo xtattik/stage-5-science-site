@@ -46,4 +46,14 @@ Print a workbook, or download it and write on it on your device. Each one has:
 
 | Workbook | Goes with |
 | --- | --- |
+| [Earth's resources (PDF)](../files/workbooks/earths-resources.pdf) | [Earth's resources](../earth-and-space/resources.md) |
+| [Climate and climate change (PDF)](../files/workbooks/climate.pdf) | [Climate and the greenhouse effect](../earth-and-space/climate-and-greenhouse-effect.md), [Climate change and its impacts](../earth-and-space/climate-change.md) |
+| [Sustainability, pollution and recycling (PDF)](../files/workbooks/sustainability.pdf) | [Sustainability, pollution and recycling](../earth-and-space/sustainability.md) |
 | [Nuclear reactions and the Universe (PDF)](../files/workbooks/nuclear-reactions.pdf) | [Radioactivity and nuclear reactions](../chemistry/nuclear-reactions.md), [The Universe and stars](../earth-and-space/universe.md) |
+
+## Skills
+
+| Workbook | Goes with |
+| --- | --- |
+| [Big data (PDF)](../files/workbooks/big-data.pdf) | [Data science: claims, pseudoscience and big data](../skills/data-science.md) |
+| [Evaluating claims (PDF)](../files/workbooks/evaluating-claims.pdf) | [Data science: claims, pseudoscience and big data](../skills/data-science.md) |

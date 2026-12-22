@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Single years go up and down, but look at the trend</title>
+  <desc id="d">Dots for the average temperature of one town each year from 1960 to 2024. They jump up and down between about 16.2 and 18.6 degrees. A straight trend line rises from 16.7 to 18.2 degrees. One cold year, 2011, is marked, below the line.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="430" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">One town’s average temperature each year (practice data)</text>
+  <line x1="110" y1="350" x2="110" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="110" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">1960</text>
+  <line x1="237.273" y1="350" x2="237.273" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="237.273" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">1970</text>
+  <line x1="364.545" y1="350" x2="364.545" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="364.545" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">1980</text>
+  <line x1="491.818" y1="350" x2="491.818" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="491.818" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">1990</text>
+  <line x1="619.091" y1="350" x2="619.091" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="619.091" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">2000</text>
+  <line x1="746.364" y1="350" x2="746.364" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="746.364" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">2010</text>
+  <line x1="873.636" y1="350" x2="873.636" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="873.636" y="374" font-size="17" fill="#1A1A1A" text-anchor="middle">2020</text>
+  <line x1="110" y1="350" x2="950" y2="350" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="356" font-size="17" fill="#1A1A1A" text-anchor="end">16</text>
+  <line x1="110" y1="261.667" x2="950" y2="261.667" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="267.667" font-size="17" fill="#1A1A1A" text-anchor="end">17</text>
+  <line x1="110" y1="173.333" x2="950" y2="173.333" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="179.333" font-size="17" fill="#1A1A1A" text-anchor="end">18</text>
+  <line x1="110" y1="85" x2="950" y2="85" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="91" font-size="17" fill="#1A1A1A" text-anchor="end">19</text>
+  <line x1="110" y1="350" x2="964" y2="350" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="110" y1="350" x2="110" y2="71" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="530" y="402" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Year</text>
+  <text x="48" y="217.5" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 48 217.5)">Temperature (°C)</text>
+  <path d="M110.0 318.8 L122.7 281.2 L135.5 289.9 L148.2 292.1 L160.9 259.4 L173.6 276.4 L186.4 281.6 L199.1 235.5 L211.8 282.1 L224.5 296.3 L237.3 296.6 L250.0 276.5 L262.7 249.4 L275.5 243.2 L288.2 235.0 L300.9 217.8 L313.6 218.5 L326.4 238.8 L339.1 222.1 L351.8 234.2 L364.5 258.0 L377.3 226.2 L390.0 240.4 L402.7 244.0 L415.5 194.8 L428.2 218.9 L440.9 243.6 L453.6 232.8 L466.4 179.0 L479.1 232.3 L491.8 209.1 L504.5 209.5 L517.3 209.8 L530.0 206.1 L542.7 226.9 L555.5 224.5 L568.2 215.9 L580.9 218.1 L593.6 191.0 L606.4 173.1 L619.1 223.3 L631.8 190.4 L644.5 221.1 L657.3 212.8 L670.0 201.0 L682.7 191.5 L695.5 201.2 L708.2 245.7 L720.9 157.8 L733.6 191.4 L746.4 197.1 L759.1 257.2 L771.8 192.2 L784.5 208.0 L797.3 164.7 L810.0 164.1 L822.7 188.8 L835.5 151.0 L848.2 158.9 L860.9 189.2 L873.6 125.1 L886.4 154.9 L899.1 183.0 L911.8 146.8 L924.5 151.8" fill="none" stroke="#90a4ae" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="110.0" cy="318.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="122.7" cy="281.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="135.5" cy="289.9" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="148.2" cy="292.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="160.9" cy="259.4" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="173.6" cy="276.4" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="186.4" cy="281.6" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="199.1" cy="235.5" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="211.8" cy="282.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="224.5" cy="296.3" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="237.3" cy="296.6" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="250.0" cy="276.5" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="262.7" cy="249.4" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="275.5" cy="243.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="288.2" cy="235.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="300.9" cy="217.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="313.6" cy="218.5" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="326.4" cy="238.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="339.1" cy="222.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="351.8" cy="234.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="364.5" cy="258.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="377.3" cy="226.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="390.0" cy="240.4" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="402.7" cy="244.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="415.5" cy="194.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="428.2" cy="218.9" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="440.9" cy="243.6" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="453.6" cy="232.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="466.4" cy="179.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="479.1" cy="232.3" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="491.8" cy="209.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="504.5" cy="209.5" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="517.3" cy="209.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="530.0" cy="206.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="542.7" cy="226.9" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="555.5" cy="224.5" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="568.2" cy="215.9" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="580.9" cy="218.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="593.6" cy="191.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="606.4" cy="173.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="619.1" cy="223.3" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="631.8" cy="190.4" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="644.5" cy="221.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="657.3" cy="212.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="670.0" cy="201.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="682.7" cy="191.5" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="695.5" cy="201.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="708.2" cy="245.7" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="720.9" cy="157.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="733.6" cy="191.4" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="746.4" cy="197.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="759.1" cy="257.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="771.8" cy="192.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="784.5" cy="208.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="797.3" cy="164.7" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="810.0" cy="164.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="822.7" cy="188.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="835.5" cy="151.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="848.2" cy="158.9" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="860.9" cy="189.2" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="873.6" cy="125.1" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="886.4" cy="154.9" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="899.1" cy="183.0" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="911.8" cy="146.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="924.5" cy="151.8" r="4.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <path d="M110.0 288.2 L924.5 155.7" fill="none" stroke="#c62828" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="759.1" cy="257.2" r="8" fill="#ffb300" stroke="#ffb300" stroke-width="1.5"/>
+  <text x="759.091" y="301.417" font-size="18" font-weight="bold" fill="#a84a00" text-anchor="middle">one cool year is weather</text>
+  <text x="390" y="142.417" font-size="18" font-weight="bold" fill="#c62828" text-anchor="middle">the long-term trend is climate</text>
+</svg>

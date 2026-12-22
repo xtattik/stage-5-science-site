@@ -7,6 +7,11 @@
     - The **enhanced greenhouse effect** is causing Earth to warm.
     - Water moves around Earth in the **water cycle** (see the Stage 4 [Water cycle](https://stage-4-science-help.xtattik.workers.dev/earth-and-space/water-cycle/) page).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Climate and climate change"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/climate.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   ENV-09 characteristics of climate change
   ENV-10 investigate and report on the consequences of climate change
@@ -29,10 +34,18 @@ The climate has changed naturally in the past, for example during ice ages, but 
 | **Changing rainfall** | Some regions get wetter and others drier. Southern Australia has had less cool-season rain since the 1970s. |
 | **More intense extreme events** | Heavier downpours, longer droughts and more dangerous fire weather. |
 
+!!! tip "Picture it: a small change with a big effect"
+    1.5 °C sounds tiny. But think of your body: 37 °C is normal, and 38.5 °C is a fever that puts you in bed. In the last ice age, Earth was only about 5 or 6 °C colder than now, and ice sheets kilometres thick covered much of North America and Europe. For a whole planet, a small average change is a big change.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Melting sea ice is the main cause of sea level rise.
 
     **Actually:** Sea ice is already floating, so when it melts it barely changes sea level (like ice melting in a glass of water). Sea level rises mainly because warmer water **expands**, and because ice **on land** (glaciers and ice sheets) melts and flows into the sea.
+
+<figure markdown="span">
+  ![Three pairs of beakers. When floating ice melts, the level does not change. When ice on a rock melts, the level rises. When water is warmed, it expands and the level rises](../images/earth-and-space/climate-change/sea-level.svg)
+  <figcaption>Try the first two yourself with two glasses, some ice and a rock. Mark the water level before and after.</figcaption>
+</figure>
 
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/2019_Black_Summer_Bushfires_from_Blue_Mountains%2C_New_South_Wales_05.jpg/960px-2019_Black_Summer_Bushfires_from_Blue_Mountains%2C_New_South_Wales_05.jpg" alt="Thick smoke haze over forested mountains" width="960" height="640" loading="lazy">
@@ -53,6 +66,9 @@ A warmer climate speeds up the water cycle.
   <figcaption>The River Murray during a drought in the early 1900s, so low that horses and carts worked in the riverbed. Climate change is expected to make droughts like this more common.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Damming_the_River_Murray_during_drought%2C_Waikerie_-_Horses_and_cart_in_the_water%28GN09242%29.jpg">State Library of South Australia</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Picture it: a bigger sponge"
+    Warm air is like a bigger sponge. It soaks up more water from the land, so dry places get drier. When the sponge is finally squeezed, more water comes out at once, so storms bring heavier rain. That's how climate change can cause more droughts *and* more floods.
+
 ## Effects on ecosystems
 
 | Ecosystem | Impact | Example |
@@ -71,6 +87,48 @@ A warmer climate speeds up the water cycle.
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ELBrybrYrGo?rel=0" title="What is coral bleaching? (Great Barrier Reef Foundation)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>What is coral bleaching?</strong> (Great Barrier Reef Foundation; 4:04)</p>
+
+???+ example "Worked examples: a chain of cause and effect"
+
+    === "1. Follow: coral bleaching"
+
+        Explain how burning coal can harm fish on the Great Barrier Reef.
+
+        **Step 1. Start with the human activity.** Burning coal releases CO₂.
+
+        **Step 2. Link to climate.** More CO₂ traps more heat, so the ocean warms.
+
+        **Step 3. Link to the living thing.** In warm water, corals push out the algae that feed them. They turn white and may die.
+
+        **Step 4. Link to the ecosystem.** Fish lose their shelter and food, so there are fewer fish.
+
+        **Tip:** use *so*, *because* and *this leads to* to join the steps.
+
+    === "2. Less help: mountain pygmy-possum"
+
+        - Warming → less snow falls and it melts earlier.
+        - Snow is like a blanket for hibernating possums, so with less of it they get too cold.
+        - They wake up early, before there are enough insects to eat.
+        - **Result:** fewer possums survive the winter.
+
+    === "3. Your turn: a river red gum forest"
+
+        River red gums need floods every few years. Explain how climate change could affect the birds that nest in them.
+
+        **Step 1.** How does warming change the water cycle in southern Australia?
+
+        ??? success "Check step 1"
+            More evaporation and less cool-season rain, so less water flows in the rivers.
+
+        **Step 2.** How does this affect the trees?
+
+        ??? success "Check step 2"
+            Floods reach the forest less often. Trees are stressed, make fewer seeds and may die.
+
+        **Step 3.** How does this affect the birds?
+
+        ??? success "Check step 3"
+            They lose nesting hollows and food, so their numbers fall or they move away.
 
 ## Investigating a consequence: report structure
 
@@ -102,11 +160,27 @@ Weather stations and ocean buoys measure conditions in one place. **Satellites**
 | **Vegetation, land use and fires** | Visible and infrared images | Monitoring drought, deforestation and bushfires |
 | **Clouds and rainfall** | Weather satellites, such as the Japanese Himawari satellites used by the Bureau of Meteorology | Weather forecasts and climate records |
 
+### Reading satellite data
+
+This table shows the area of Arctic sea ice each September, when it is smallest. The values are rounded from satellite records kept by the US National Snow and Ice Data Center.
+
+| Year | 1980 | 1990 | 2000 | 2010 | 2020 |
+| --- | --- | --- | --- | --- | --- |
+| Area (million km²) | 7.7 | 6.1 | 6.3 | 4.9 | 4.0 |
+
+- **Trend:** it fell from 7.7 to 4.0 million km², which is a loss of about **48%**.
+- **Variation:** 2000 was slightly higher than 1990. One year doesn't change the trend.
+- **Link:** less ice means that more dark ocean is uncovered, which absorbs more sunlight.
+
+**Why use satellites?** They cover the whole planet, measure in the same way each time, and reach places where nobody lives. **Limits:** the records start only in about 1979, clouds block some sensors, and each instrument must be checked against measurements on the ground.
+
 The data is used to test **climate models**, which help predict future change, plan for floods and fires, and check whether actions to cut emissions are working.
 
 ??? extension "Extension: feedback loops"
 
     Some effects of warming cause **more** warming. These are **positive feedback loops**:
+
+    ![A loop: Earth warms, white ice melts, dark sea is uncovered, more sunlight is absorbed, and Earth warms again](../images/earth-and-space/climate-change/ice-albedo.svg)
 
     - **Ice–albedo feedback:** white ice reflects sunlight. When it melts, the darker ocean or land underneath absorbs more sunlight, warming further and melting more ice.
     - **Permafrost feedback:** frozen ground in the Arctic contains huge amounts of old plant material. As it thaws, microbes break it down and release CO₂ and methane, adding to the greenhouse effect.
@@ -117,6 +191,48 @@ The data is used to test **climate models**, which help predict future change, p
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Australia_and_New_Zealand_topic_image_Satellite_image.jpg/960px-Australia_and_New_Zealand_topic_image_Satellite_image.jpg" alt="A satellite image of Australia and New Zealand from space" width="960" height="640" loading="lazy">
   <figcaption>Australia and New Zealand seen by satellite.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Australia_and_New_Zealand_topic_image_Satellite_image.jpg">NASA Goddard Space Flight Center</a>, Public domain, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Responding to climate change
+
+There are two kinds of response, and we need both.
+
+| | Mitigation | Adaptation |
+| --- | --- | --- |
+| What it means | Tackling the **cause**: cutting emissions | Living with the **effects**: getting ready for change |
+| Examples | Solar and wind power, electric buses, protecting forests | Sea walls, heat-proof houses, crops that need less water, better warnings |
+
+*To remember them:* if your sink is overflowing, **mitigation** is turning off the tap. **Adaptation** is getting a mop.
+
+In the Torres Strait, communities are raising sea walls, protecting water supplies and sharing local knowledge of tides, winds and seasons. They produce very little of the world's greenhouse gas, but are among the first to be affected. This is an issue of **fairness**.
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name one effect of climate change that you could notice in Australia.
+
+    ??? success "Answer 1"
+        For example: more very hot days, longer fire seasons, heavier downpours or coral bleaching.
+
+2. **Developing.** Describe two reasons why sea level is rising.
+
+    ??? success "Answer 2"
+        Water expands as it warms. Ice on land, such as glaciers, melts and flows into the sea.
+
+3. **Competent.** Explain how climate change can lead to both more severe droughts and heavier floods.
+
+    ??? success "Answer 3"
+        Warmer temperatures cause more evaporation, so soil dries out faster and droughts are more severe. Warmer air also holds more water vapour, so when it does rain, more water falls at once, which causes floods.
+
+4. **Proficient.** Use the Arctic sea ice table. Calculate how much ice was lost each decade on average from 1980 to 2020. A friend says that ice grew from 1990 to 2000, so there is no problem. Respond with data.
+
+    ??? success "Answer 4"
+        (7.7 − 4.0) ÷ 4 = **about 0.9 million km² each decade**. The rise from 6.1 to 6.3 is small and lasted for one step only. Over 40 years, almost half was lost. A conclusion about climate must use the long-term trend, not two points.
+
+5. **Mastery.** A coastal town can build a sea wall for $20 million or slowly move 80 homes for $35 million. Evaluate the two options.
+
+    ??? success "Answer 5"
+        **Sea wall:** cheaper, quick, and people keep their homes. But it may wash away the beach, needs repairs and may be too low in 50 years. **Moving:** costs more and is hard for people who love where they live, but it solves the problem for good and lets the beach move naturally. **Judgement:** it depends on how fast the sea is rising and what the community wants. For example, build a low wall now for time, stop new building near the shore, and plan the move with residents.
 
 ## Key words
 
@@ -132,3 +248,5 @@ The data is used to test **climate models**, which help predict future change, p
 | Satellite | A spacecraft that orbits Earth and collects data. |
 | Climate model | A computer program that uses physics to simulate and predict climate. |
 | Adaptation | Changing how we live to cope with the effects of climate change. |
+| Mitigation | Reducing the cause of climate change, by cutting greenhouse gas emissions. |
+| Feedback loop | When an effect of a change makes the change bigger (positive) or smaller (negative). |

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The life of aluminium</title>
+  <desc id="d">A loop. Mine bauxite, refine and smelt it, make cans, use them. Used cans can go to landfill, where the metal is lost, or to recycling, which skips mining and smelting and uses only 5 percent of the energy.</desc>
+  <rect width="1000" height="440" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Recycling skips the steps that use the most energy</text>
+  <rect x="30" y="95" width="190" height="90" rx="10" fill="#d7ccc8" stroke="#5d4037" stroke-width="2"/>
+  <text x="125" y="134" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. Mine</text>
+  <text x="125" y="160" font-size="20" fill="#1A1A1A" text-anchor="middle">bauxite ore</text>
+  <rect x="285" y="95" width="200" height="90" rx="10" fill="#ffab91" stroke="#bf360c" stroke-width="2"/>
+  <text x="385" y="134" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. Refine and smelt</text>
+  <text x="385" y="160" font-size="20" fill="#1A1A1A" text-anchor="middle">most of the energy</text>
+  <rect x="550" y="95" width="180" height="90" rx="10" fill="#e1f5fe" stroke="#0277bd" stroke-width="2"/>
+  <text x="640" y="134" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. Make</text>
+  <text x="640" y="160" font-size="20" fill="#1A1A1A" text-anchor="middle">cans</text>
+  <rect x="795" y="95" width="175" height="90" rx="10" fill="#fff9c4" stroke="#f9a825" stroke-width="2"/>
+  <text x="882.5" y="134" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4. Use</text>
+  <text x="882.5" y="160" font-size="20" fill="#1A1A1A" text-anchor="middle">a drink</text>
+  <line x1="222" y1="140" x2="266" y2="140" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M266.0 149.0 L281 140 L266.0 131.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="487" y1="140" x2="531" y2="140" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M531.0 149.0 L546 140 L531.0 131.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="732" y1="140" x2="776" y2="140" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M776.0 149.0 L791 140 L776.0 131.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="550" y="290" width="180" height="90" rx="10" fill="#c8e6c9" stroke="#2d6a4f" stroke-width="2"/>
+  <text x="640" y="329" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">5. Recycle</text>
+  <text x="640" y="355" font-size="20" fill="#1A1A1A" text-anchor="middle">5% of the energy</text>
+  <rect x="795" y="290" width="175" height="90" rx="10" fill="#cfd8dc" stroke="#455a64" stroke-width="2"/>
+  <text x="882.5" y="329" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Landfill</text>
+  <text x="882.5" y="355" font-size="20" fill="#1A1A1A" text-anchor="middle">metal is lost</text>
+  <line x1="850" y1="187" x2="745.699" y2="289.487" stroke="#2d6a4f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M739.4 283.1 L735 300 L752.0 295.9 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="905" y1="187" x2="905" y2="271" stroke="#b71c1c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M896.0 271.0 L905 286 L914.0 271.0 Z" fill="#b71c1c" stroke="#b71c1c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="640" y1="287" x2="640" y2="204" stroke="#2d6a4f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M649.0 204.0 L640 189 L631.0 204.0 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="280" y="320" font-size="19" font-weight="bold" fill="#2d6a4f" text-anchor="middle">A can made from old cans</text>
+  <text x="280" y="344.7" font-size="19" font-weight="bold" fill="#2d6a4f" text-anchor="middle">saves about 95% of the energy</text>
+</svg>

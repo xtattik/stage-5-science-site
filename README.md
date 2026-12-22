@@ -2,7 +2,7 @@
 
 A MkDocs Material textbook site for NSW Stage 5 (Years 9-10) science, organised by branch: Skills, Biology, Chemistry, Physics, Earth and Space, plus Resources. Content follows the NESA Science 7-10 Syllabus (2023), Stage 5. Equations are LaTeX rendered by MathJax (with `mhchem` for `\ce{...}`).
 
-The structure (theme, styles, page template, AI study prompt builder, image tool and Cloudflare deploy config) was copied from the Stage 4 site, `xtattik/stage-4-science-site`. Each branch currently holds an index page and a `placeholder-topic.md` page until real content arrives.
+The structure (theme, styles, page template, AI study prompt builder, image tool and Cloudflare deploy config) was copied from the Stage 4 site, `xtattik/stage-4-science-site`.
 
 ## Setup
 
@@ -55,6 +55,7 @@ After that, every push to `main` rebuilds and redeploys. To check a build locall
 | `docs/stylesheets/`, `docs/javascripts/` | Site CSS, MathJax config and the AI study prompt builder |
 | `docs/images/<branch>/<page>/` | Page images |
 | `docs/files/` | Downloads (practical report scaffolds, NESA periodic table) |
+| `workbooks/` | Source and builder for the printable workbooks (see `workbooks/README.md`) |
 | `specs/`, `plans/` | Design spec and implementation plans |
 | `tools/`, `tests/` | Image optimiser and tests |
 | `mkdocs.yml` | Site configuration and nav |
@@ -64,7 +65,18 @@ After that, every push to `main` rebuilds and redeploys. To check a build locall
 1. Copy `docs/_template/page-template.md` to `docs/<branch>/<slug>.md` and write the page.
 2. Add it to `nav` in `mkdocs.yml` and to the branch's `index.md`.
 3. Add a matching focus area (same `code` as the page path) to `docs/javascripts/prompt-builder.js`. The tests check that every topic page has one.
-4. Once a branch has a real page, delete its `placeholder-topic.md` and the placeholder entries for it.
+4. Write or extend its workbook in `workbooks/content/`, then build it.
+
+## Printable workbooks
+
+There is one workbook for each topic rubric. After you change a workbook, a page's key words or a rubric, rebuild:
+
+```powershell
+venv\Scripts\python.exe workbooks/build.py                 # every workbook
+venv\Scripts\python.exe workbooks/build.py atoms-bonding   # just one
+```
+
+It needs Chrome or Edge. Commit the PDFs in `docs/files/workbooks/`, because Cloudflare doesn't build them. The format is in `workbooks/README.md`.
 
 ## Keeping images a sensible size
 

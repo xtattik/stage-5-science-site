@@ -160,7 +160,8 @@ def band(kicker, title, note=''):
             + (f'<p>{note}</p>' if note else '') + '</div>')
 
 
-def notes_part(page, body, answers):
+def notes_part(page, body, answers, only=''):
+    """`only`: the key words to include, separated by commas, when a page serves two workbooks."""
     title = page_title(page)
     blanks = []
     out = ['<section>', band('Notes', title,
@@ -170,6 +171,8 @@ def notes_part(page, body, answers):
     if blanks:
         answers.append((f'Notes: {title}', '<ol class="blanks">' + ''.join(f'<li>{md_line(b)}</li>' for b in blanks) + '</ol>'))
     words = key_words(page)
+    if only:
+        words = [w for w in words if w in [o.strip() for o in only.split(',')]]
     if words:
         out.append('<h2 class="plain">Key words</h2><p class="hint">Write what each word means in your own words. '
                    'Then check it against the Key words table at the bottom of the site page.</p>'
@@ -188,9 +191,9 @@ def investigation_part(title, body, answers):
     text, _, answer = body.partition('\nA: ')
     out = f'<section>{band("Investigation", title)}<div class="inv">{body_html(text, blanks)}</div></section>'
     if blanks:
-        answers.append((f'Investigation: {title}', '<ol class="blanks">' + ''.join(f'<li>{md_line(b)}</li>' for b in blanks) + '</ol>'))
+        answers.append((f'Investigation: {title} (numbered gaps)', '<ol class="blanks">' + ''.join(f'<li>{md_line(b)}</li>' for b in blanks) + '</ol>'))
     if answer:
-        answers.append((f'Investigation: {title}', md(answer)))
+        answers.append((f'Investigation: {title} (analysis)', md(answer)))
     return out
 
 
@@ -243,7 +246,7 @@ def render(wb):
         kind, _, rest = heading.partition(':')
         rest = rest.strip()
         if kind == 'Notes':
-            sections.append(notes_part(rest, body, answers))
+            sections.append(notes_part(rest, body, answers, wb.get('words', '')))
             contents.append(f'Notes: {page_title(rest)}')
         elif kind == 'Investigation':
             sections.append(investigation_part(rest, body, answers))
@@ -351,13 +354,23 @@ def build(path):
 
 def link_pages(wb):
     """The 'Workbook' box under 'Before you start' on each site page the workbook covers."""
+    books = [read_workbook(p) for p in sorted(CONTENT.glob('*.md'))]
     for page in wb['pages']:
         path = DOCS / page
         text = path.read_text(encoding='utf-8')
         up = '../' * page.count('/')
-        block = (f'{START}\n!!! abstract "Workbook: {wb["title"]}"\n'
-                 f'    Make your own notes as you read. The [printable workbook (PDF)]({up}files/workbooks/{wb["name"]}.pdf) has note scaffolds, '
-                 f'practice questions at every level of the [rubric]({up}resources/rubrics.md), a self-check and answers.\n{END}')
+        # A page can have more than one workbook, when it covers more than one rubric topic.
+        mine = [b for b in books if page in b['pages']]
+        rubric = f'practice questions at every level of the [rubric]({up}resources/rubrics.md), a self-check and answers.'
+        if len(mine) == 1:
+            title = f'Workbook: {mine[0]["title"]}'
+            body = (f'    Make your own notes as you read. The [printable workbook (PDF)]({up}files/workbooks/{mine[0]["name"]}.pdf) '
+                    f'has note scaffolds, {rubric}')
+        else:
+            title = 'Workbooks: ' + ' and '.join(b['title'] for b in mine)
+            body = (f'    Make your own notes as you read. Each printable workbook has note scaffolds, {rubric}\n\n'
+                    + '\n'.join(f'    - [{b["title"]} (PDF)]({up}files/workbooks/{b["name"]}.pdf)' for b in mine))
+        block = f'{START}\n!!! abstract "{title}"\n{body}\n{END}'
         if START in text:
             text = re.sub(re.escape(START) + '.*?' + re.escape(END), lambda _: block, text, count=1, flags=re.S)
         else:
