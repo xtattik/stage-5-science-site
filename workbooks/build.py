@@ -312,6 +312,8 @@ tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { he
 img { display: block; max-width: 100%; max-height: 82mm; margin: 2mm auto; break-inside: avoid; }
 .three { display: grid; gap: 1mm; margin-bottom: 2mm; } .three > div { display: grid; grid-template-columns: 7mm 1fr; }
 .qa { display: flex; gap: 2mm; margin-bottom: 4mm; break-inside: avoid; } .qnum { font-weight: bold; min-width: 8mm; } .qbody { flex: 1; min-width: 0; }
+.qbody ul { list-style: none; padding-left: 3mm; } .qbody li { margin-bottom: 1mm; }
+p:has(.gap), li:has(.gap) { line-height: 1.85; }
 .level { padding: 1.8mm 4mm; border-radius: 1.5mm; margin: 6mm 0 3mm; }
 .l1, .l1 th { background: #fdf3d7; } .l2, .l2 th { background: #fbe3cf; } .l3, .l3 th { background: #dcefe4; } .l4, .l4 th { background: #d8e8f6; } .l5, .l5 th { background: #e8dff3; }
 .check { break-inside: avoid; margin: 0 0 2.5mm; font-size: 9.5pt; line-height: 1.3; } .check th span { font-weight: normal; }
@@ -375,13 +377,14 @@ def write_list():
            '- **a self-check**, so you can see where you are now and what to do next',
            '- **answers** at the back.', '']
     for branch in BRANCHES:
-        mine = [b for b in books if b['pages'][0].startswith(branch + '/')]
+        here = [(b, next((p for p in b['pages'] if p.startswith(branch + '/')), None)) for b in books]
+        mine = [(b, p) for b, p in here if p]
         if not mine:
             continue
         order = re.findall(r'\]\(([a-z0-9-]+\.md)\)', (DOCS / branch / 'index.md').read_text(encoding='utf-8'))
-        mine.sort(key=lambda b: order.index(b['pages'][0].split('/')[1]))
+        mine.sort(key=lambda m: order.index(m[1].split('/')[1]))
         out += [f'## {branch.replace("-", " ").capitalize()}', '', '| Workbook | Goes with |', '| --- | --- |']
-        for b in mine:
+        for b, _ in mine:
             pages = ', '.join(f'[{page_title(p)}](../{p})' for p in b['pages'])
             out.append(f'| [{b["title"]} (PDF)](../files/workbooks/{b["name"]}.pdf) | {pages} |')
         out.append('')

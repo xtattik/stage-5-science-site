@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Alpha and beta decay</title>
+  <desc id="d">Alpha decay: uranium-238 with 92 protons gives out 2 protons and 2 neutrons and becomes thorium-234 with 90 protons. Beta decay: in carbon-14 with 6 protons and 8 neutrons, one neutron becomes a proton and a fast electron shoots out, leaving nitrogen-14 with 7 protons and 7 neutrons.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+    <marker id="arrow-weight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D55E00"/></marker>
+  </defs>
+  <rect width="1000" height="480" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Alpha and beta decay</text>
+  <text x="40" y="85" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="start">Alpha decay</text>
+  <circle cx="300.0" cy="150.0" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="293.4" cy="156.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="301.1" cy="137.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="309.4" cy="162.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="282.4" cy="146.9" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="316.9" cy="139.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="294.3" cy="171.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="289.1" cy="129.0" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="323.8" cy="158.7" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="275.2" cy="160.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="312.0" cy="124.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="308.9" cy="178.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="273.1" cy="134.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="331.6" cy="143.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="280.7" cy="177.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="295.5" cy="115.6" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="327.4" cy="173.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="263.1" cy="151.5" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="326.9" cy="123.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="298.2" cy="189.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="274.3" cy="119.2" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="340.7" cy="155.5" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="265.5" cy="174.0" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="309.4" cy="108.1" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="321.8" cy="188.1" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="257.3" cy="136.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="341.5" cy="130.8" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="282.0" cy="192.9" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="283.9" cy="105.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="342.7" cy="172.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="252.5" cy="162.5" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="327.0" cy="108.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="308.6" cy="200.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="259.3" cy="118.5" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="352.1" cy="145.7" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="264.0" cy="188.9" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="300.3" cy="96.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="336.6" cy="190.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="245.0" cy="144.9" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="344.6" cy="116.2" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="289.9" cy="205.8" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="269.4" cy="101.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="356.0" cy="165.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="247.7" cy="176.8" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="320.7" cy="94.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="322.7" cy="205.7" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="245.1" cy="124.0" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="358.7" cy="131.9" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="268.6" cy="203.6" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="286.8" cy="88.7" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="351.7" cy="186.7" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="236.5" cy="157.9" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="341.9" cy="100.8" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="302.4" cy="215.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="253.8" cy="103.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="366.4" cy="153.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="300" y="245" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">²³⁸₉₂U uranium</text>
+  <line x1="390" y1="150" x2="470" y2="150" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <circle cx="580.0" cy="150.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="573.4" cy="156.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="581.1" cy="137.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="589.4" cy="162.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="562.4" cy="146.9" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="596.9" cy="139.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="574.3" cy="171.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="569.1" cy="129.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="603.8" cy="158.7" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="555.2" cy="160.3" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="592.0" cy="124.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="588.9" cy="178.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="553.1" cy="134.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="611.6" cy="143.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="560.7" cy="177.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="575.5" cy="115.6" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="607.4" cy="173.1" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="543.1" cy="151.5" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="606.9" cy="123.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="578.2" cy="189.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="554.3" cy="119.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="620.7" cy="155.5" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="545.5" cy="174.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="589.4" cy="108.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="601.8" cy="188.1" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="537.3" cy="136.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="621.5" cy="130.8" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="562.0" cy="192.9" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="563.9" cy="105.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="622.7" cy="172.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="532.5" cy="162.5" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="607.0" cy="108.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="588.6" cy="200.0" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="539.3" cy="118.5" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="632.1" cy="145.7" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="544.0" cy="188.9" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="580.3" cy="96.2" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="616.6" cy="190.4" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="525.0" cy="144.9" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="624.6" cy="116.2" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="569.9" cy="205.8" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="549.4" cy="101.4" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="636.0" cy="165.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="527.7" cy="176.8" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="600.7" cy="94.3" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="602.7" cy="205.7" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="525.1" cy="124.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="638.7" cy="131.9" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="548.6" cy="203.6" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="566.8" cy="88.7" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="631.7" cy="186.7" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="516.5" cy="157.9" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="580" y="245" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">²³⁴₉₀Th thorium</text>
+  <text x="690" y="158" font-size="28" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="781.0" cy="141.0" r="11" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="799.0" cy="141.0" r="11" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="781.0" cy="159.0" r="11" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="799.0" cy="159.0" r="11" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <line x1="818" y1="150" x2="870" y2="150" stroke="#D55E00" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <text x="800" y="245" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">⁴₂He alpha particle</text>
+  <text x="40" y="115" font-size="17" fill="#1A1A1A" text-anchor="start">loses 2p and 2n</text>
+  <line x1="40" y1="268" x2="960" y2="268" stroke="#cfd8dc" stroke-width="2" stroke-linecap="round"/>
+  <text x="40" y="310" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="start">Beta decay</text>
+  <text x="40" y="338" font-size="17" fill="#1A1A1A" text-anchor="start">a neutron turns into</text>
+  <text x="40" y="360" font-size="17" fill="#1A1A1A" text-anchor="start">a proton</text>
+  <circle cx="300.0" cy="350.0" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="288.4" cy="360.6" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="301.9" cy="327.9" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="316.5" cy="371.6" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="269.1" cy="344.5" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="329.6" cy="331.2" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="290.0" cy="387.1" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="280.9" cy="313.2" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="341.7" cy="365.2" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="256.5" cy="367.9" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="321.0" cy="305.1" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="315.6" cy="399.6" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="253.0" cy="322.8" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="355.2" cy="337.9" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <text x="300" y="432" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">¹⁴₆C carbon (6p, 8n)</text>
+  <line x1="390" y1="350" x2="470" y2="350" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <circle cx="580.0" cy="350.0" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="568.4" cy="360.6" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="581.9" cy="327.9" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="596.5" cy="371.6" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="549.1" cy="344.5" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="609.6" cy="331.2" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="570.0" cy="387.1" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="560.9" cy="313.2" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="621.7" cy="365.2" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="536.5" cy="367.9" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="601.0" cy="305.1" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="595.6" cy="399.6" r="14" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="533.0" cy="322.8" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="635.2" cy="337.9" r="14" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <text x="580" y="432" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">¹⁴₇N nitrogen (7p, 7n)</text>
+  <text x="690" y="358" font-size="28" font-weight="bold" fill="#1A1A1A" text-anchor="middle">+</text>
+  <circle cx="790.0" cy="350.0" r="6" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="802" y1="350" x2="870" y2="350" stroke="#D55E00" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-weight)"/>
+  <text x="810" y="432" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">⁰₋₁e fast electron</text>
+  <circle cx="330.0" cy="460.0" r="8" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="345" y="466" font-size="17" fill="#1A1A1A" text-anchor="start">proton</text>
+  <circle cx="450.0" cy="460.0" r="8" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/>
+  <text x="465" y="466" font-size="17" fill="#1A1A1A" text-anchor="start">neutron</text>
+  <circle cx="580.0" cy="460.0" r="5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="592" y="466" font-size="17" fill="#1A1A1A" text-anchor="start">electron</text>
+</svg>

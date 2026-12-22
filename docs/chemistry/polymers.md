@@ -7,6 +7,11 @@
     - **Properties** of a material decide what it can be used for.
     - In a **food chain**, energy and substances pass from one organism to the next.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Polymers and plastics"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/polymers.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   MAT-18 raw materials for polymers
   MAT-19 properties of a range of polymers
@@ -25,6 +30,9 @@
 </figure>
 
 When the monomers join, the **double bond opens up** and links to the next monomer. This is called **addition polymerisation**. The name of the polymer is "poly" + the monomer's name: ethene → **poly**ethene (also called polyethylene or polythene).
+
+!!! tip "Picture it: people joining hands"
+    Imagine a crowd of people, each holding their **own two hands together**. That's a monomer with a double bond. Now everyone lets go and grabs the hands of the people on either side. The crowd becomes one long chain. Nobody was added or removed, but now it's a single, very long thing.
 
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Plastic_pellets.jpg/960px-Plastic_pellets.jpg" alt="An open sack full of small blue plastic pellets" width="960" height="720" loading="lazy">
@@ -66,6 +74,25 @@ Plastics are marked with a **plastics identification code**, a number inside a t
 - **Thermoplastics** soften when heated and can be **remoulded** and recycled. Their chains are not cross-linked. (Most of the codes above.)
 - **Thermosetting plastics** set hard when first made and **can't be remelted**, because their chains are strongly **cross-linked**. Examples: Bakelite saucepan handles, melamine plates, epoxy glue.
 
+<figure markdown="span">
+  ![A thermoplastic has separate chains that slide when hot, so it melts. A thermosetting plastic has cross-links between chains that lock them in place, so it cannot melt](../images/chemistry/polymers/thermo.svg)
+  <figcaption>The links between the chains make all the difference.</figcaption>
+</figure>
+
+### Why polymers behave the way they do
+
+| Property | Reason |
+| --- | --- |
+| **Light** | Made of light atoms, mostly carbon and hydrogen |
+| **Flexible** | Long chains can bend and slide past each other |
+| **Strong when stretched** | Long chains tangle and line up, and hold on to each other |
+| **Doesn't conduct electricity** | Covalent bonds, so no free electrons or ions |
+| **Waterproof, doesn't rust or rot** | Strong carbon chains don't react with water or most chemicals |
+
+To choose a plastic for a job, use the same chain as before: **structure → property → use**.
+
+> LDPE has branched chains that can't pack closely (structure), so it's soft and stretchy (property). This makes it suitable for cling wrap (use).
+
 **Investigating properties:** you could test samples of different plastics for flexibility (bend them), strength (hang masses until they break), hardness (scratch test), heat resistance (in hot water) and whether they float (density).
 
 ## Surveying plastics in your area
@@ -78,6 +105,57 @@ A **plastics survey** collects real data about the polymers in your environment.
 4. Count or weigh each type, and record it in a table.
 5. Present the results in a bar or column graph and identify the most common items.
 6. Suggest ways to reduce the most common types.
+
+**Example results** from one school survey:
+
+| Type | Number of items | Percentage |
+| --- | --- | --- |
+| Wrappers (PP) | 54 | 45% |
+| Bottles (PET) | 24 | 20% |
+| Bags (LDPE) | 18 | 15% |
+| Straws and cutlery | 12 | 10% |
+| Other | 12 | 10% |
+| **Total** | **120** | **100%** |
+
+???+ example "Worked examples: working with survey and test data"
+
+    === "1. Follow: percentage of a total"
+
+        **Question:** A survey finds 54 wrappers out of 120 plastic items. What percentage are wrappers?
+
+        1. **Write the rule:** percentage = part ÷ total × 100.
+        2. **Put in the numbers:** 54 ÷ 120 × 100.
+        3. **Calculate:** 0.45 × 100 = 45.
+
+        **Answer:** 45% of the items are wrappers. The tuckshop is a likely source, so that's a good place to start reducing plastic.
+
+    === "2. Less help: percentage of mass lost"
+
+        **Question:** A paper bag has a mass of 8.0 g before it is buried and 3.0 g after 6 weeks. What percentage of its mass did it lose?
+
+        - Mass lost: 8.0 − 3.0 = 5.0 g
+        - 5.0 ÷ 8.0 × 100 = 62.5
+
+        **Answer:** 62.5%
+
+    === "3. Your turn: a "compostable" bag"
+
+        **Question:** A "compostable" bag drops from 5.0 g to 4.2 g in 6 weeks. Calculate the percentage lost and compare it with the paper bag.
+
+        **Step 1.** How much mass did it lose?
+
+        ??? success "Check step 1"
+            5.0 − 4.2 = **0.8 g**
+
+        **Step 2.** What percentage is that?
+
+        ??? success "Check step 2"
+            0.8 ÷ 5.0 × 100 = **16%** (always divide by the **starting** mass)
+
+        **Step 3.** Compare it with the paper bag.
+
+        ??? success "Check step 3"
+            Paper lost 62.5%, nearly four times as much. The "compostable" bag probably needs the hotter conditions of an industrial compost facility.
 
 ## Biodegradability
 
@@ -112,6 +190,16 @@ Weigh each dry sample, bury it in moist soil in labelled containers, then dig it
   <figcaption>Microplastics can build up along a food chain.</figcaption>
 </figure>
 
+**A simple model with numbers:** suppose each tiny animal holds 2 pieces of plastic.
+
+| Organism | What it eats | Pieces it collects |
+| --- | --- | --- |
+| Plankton | — | 2 |
+| Small fish | 50 plankton | 50 × 2 = **100** |
+| Larger fish | 20 small fish | 20 × 100 = **2000** |
+
+The pieces add up because each animal eats many of the animals below it. Real animals pass some plastic out in their waste, so real numbers are lower, but the pattern shows why top predators are at most risk.
+
 **Case study: flesh-footed shearwaters on Lord Howe Island.** These seabirds feed at sea and bring food back to their chicks. Australian scientists have found that many shearwater chicks have pieces of plastic in their stomachs, fed to them by parents who mistake floating plastic for food. Chicks with more plastic tend to be in poorer condition.
 
 **Case study: seafood.** Studies around the world have found microplastics in mussels, oysters and fish sold for food. Scientists are still researching the effects on human health.
@@ -129,6 +217,16 @@ Weigh each dry sample, bury it in moist soil in labelled containers, then dig it
 
 Replacing plastic isn't simple. Every alternative has impacts too, so scientists compare materials across their whole **life cycle**: raw materials, manufacturing, use and disposal.
 
+<figure markdown="span">
+  ![Four stages of a product: raw materials, manufacturing, use and disposal, with loops for reuse and recycling](../images/chemistry/polymers/life-cycle.svg)
+  <figcaption>Every stage uses energy and makes waste. Reuse and recycling keep materials in the loop.</figcaption>
+</figure>
+
+!!! note "Example: is a cotton bag better than a plastic bag?"
+    Growing cotton uses a lot of water and land. Studies suggest a cotton bag must be used **dozens to thousands of times**, depending on which impact you count, before it beats a thin plastic bag. But a plastic bag that becomes litter can harm wildlife for many years.
+
+    **So the fair question isn't "Which bag is best?" It's "How many times will I use it, and where will it end up?"**
+
 | Alternative | Benefits | Drawbacks |
 | --- | --- | --- |
 | **Bioplastics** (e.g. PLA from corn) | Renewable raw material; some are compostable | Need farmland, water and fertiliser; most only compost in industrial facilities; can contaminate plastic recycling |
@@ -141,6 +239,35 @@ The best option is often to **reduce** and **reuse** first, then **recycle**.
 ??? extension "Extension: why are plastics so hard to break down?"
 
     Microorganisms break down natural polymers using **enzymes**, which fit specific bonds (like a lock and key). Natural polymers like cellulose and starch have been around for hundreds of millions of years, so microorganisms have evolved enzymes to digest them. Most synthetic plastics have only existed since the mid 1900s, and their long carbon–carbon backbones don't match any common enzymes. Scientists have recently found some bacteria and enzymes that can slowly digest PET, and are trying to improve them to help recycle plastic.
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** What is a polymer? Name two everyday items made from plastic polymers.
+
+    ??? success "Answer 1"
+        A polymer is a very long molecule made of many small repeating units (monomers). Examples: bottles, bags, wrappers, pipes.
+
+2. **Developing.** Describe what "biodegradable" means, and name one biodegradable packaging material.
+
+    ??? success "Answer 2"
+        It can be **broken down by microorganisms** such as bacteria and fungi into natural substances. Examples: paper and cardboard.
+
+3. **Competent.** Explain why a seabird can have more microplastic in its body than the small fish it eats.
+
+    ??? success "Answer 3"
+        Plastic isn't easily broken down or removed, so it builds up in each animal. A seabird eats **many** fish and takes in the plastic from all of them. This is **bioaccumulation** along a food chain.
+
+4. **Proficient.** A saucepan handle must stay hard when it's hot. Should it be made from a thermoplastic or a thermosetting plastic? Justify your choice.
+
+    ??? success "Answer 4"
+        A **thermosetting plastic**. Its chains are joined by cross-links, so they can't slide past each other and it doesn't soften when heated. A thermoplastic could melt or bend.
+
+5. **Mastery.** A cafe wants to swap plastic cups for PLA cups made from corn. Evaluate this plan, using the whole life cycle.
+
+    ??? success "Answer 5"
+        **For:** corn is renewable, so less crude oil is used, and PLA can be composted. **Against:** corn needs land, water and fertiliser. PLA usually breaks down only in hot industrial compost, so in landfill or the ocean it lasts a long time, and it can spoil plastic recycling. **Judgement:** it's only better if the cafe collects the cups and sends them to an industrial composter. Reusable cups would probably cut waste more.
 
 ## Key words
 

@@ -7,6 +7,11 @@
     - **Ions** are charged particles (see [Atoms and bonding](atoms-and-bonding.md)).
     - **Dilute** means a small amount of a substance dissolved in a lot of water.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Chemical reactions and equations"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/chemical-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   RXN-08 pH as a measure of acidity; common substances compared with pure water
   RXN-09 indicators or pH meters to track pH change during neutralisation -->
@@ -22,6 +27,20 @@
 | Lab examples | Hydrochloric acid (HCl), sulfuric acid (H₂SO₄) | Sodium hydroxide (NaOH), calcium hydroxide (Ca(OH)₂) |
 
 A base that **dissolves in water** is called an **alkali**. Sodium hydroxide is an alkali.
+
+!!! tip "Picture it: acids give, bases take"
+    Think of H⁺ ions as hot potatoes. An **acid** has plenty and wants to hand them out. A **base** is ready to catch them. When an acid meets a base, the base catches the hot potatoes and nobody gets burned: the mixture is **neutral**.
+
+### Strong is not the same as concentrated
+
+People often mix up these words.
+
+| Word | What it tells you |
+| --- | --- |
+| **Strong** or **weak** | What kind of acid it is: how easily it releases its H⁺ ions |
+| **Concentrated** or **dilute** | How much acid is dissolved in the water |
+
+Hydrochloric acid is a **strong** acid. If you add a lot of water, it's still a strong acid, but now it's **dilute**. Vinegar has a **weak** acid in it, so it's safe to put on chips.
 
 !!! warning "Safety"
     Never taste or touch lab chemicals to test them. Strong acids **and** strong bases can burn skin and damage eyes. Wear safety glasses and see [Lab safety](../skills/lab-safety.md).
@@ -42,6 +61,51 @@ A base that **dissolves in water** is called an **alkali**. Sodium hydroxide is 
 - The **lower** the pH, the **stronger** the acid.
 - The **higher** the pH, the **stronger** the base.
 - Each step of 1 on the scale is a **10 times** change. Lemon juice (pH 2) is about 10 times more acidic than vinegar (pH 3), and 100 000 times more acidic than pure water (pH 7).
+
+<figure markdown="span">
+  ![Boxes from pH 7 to pH 3 with arrows marked times 10 between them. pH 6 is 10 times more acidic than pure water, pH 5 is 100 times, pH 4 is 1000 times and pH 3 is 10 000 times](../images/chemistry/acids-and-bases/ph-steps.svg)
+  <figcaption>Every step down the scale multiplies the acidity by 10.</figcaption>
+</figure>
+
+???+ example "Worked examples: comparing pH values"
+
+    === "1. Follow: rain and pure water"
+
+        **Question:** Rain has a pH of about 6 and acid rain has a pH of about 4. How many times more acidic is the acid rain?
+
+        1. **Count the steps:** from pH 6 to pH 4 is 6 − 4 = **2 steps**.
+        2. **Each step is × 10:** 10 × 10 = **100**.
+        3. **Which way?** The lower number is more acidic. That's the acid rain.
+
+        **Answer:** Acid rain is about **100 times** more acidic than normal rain.
+
+    === "2. Less help: soap and sea water"
+
+        **Question:** Soap has a pH of 10 and sea water has a pH of 8. Which is more basic, and by how many times?
+
+        - The higher number is more basic: soap.
+        - 10 − 8 = 2 steps, so 10 × 10 = 100.
+
+        **Answer:** Soap is about **100 times** more basic.
+
+    === "3. Your turn: stomach acid and coffee"
+
+        **Question:** Stomach acid has a pH of 2 and black coffee has a pH of 5. Compare how acidic they are.
+
+        **Step 1.** Which one is more acidic, and how do you know?
+
+        ??? success "Check step 1"
+            **Stomach acid.** It has the lower pH.
+
+        **Step 2.** How many steps apart are they?
+
+        ??? success "Check step 2"
+            5 − 2 = **3 steps**
+
+        **Step 3.** How many times more acidic is it?
+
+        ??? success "Check step 3"
+            10 × 10 × 10 = **1000 times**
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Only acids are dangerous. Bases are safe because they're used in soap.
@@ -82,11 +146,57 @@ When an acid and a base react, they cancel each other out. This is called **neut
 
 The H⁺ from the acid and the OH⁻ from the base join to make water. The other ions make a **salt**. "Salt" means any ionic compound made this way, not just table salt.
 
+<figure markdown="span">
+  ![Hydrochloric acid contains H plus and Cl minus ions. Sodium hydroxide contains OH minus and Na plus ions. When they mix, H plus and OH minus join to make water, and the Na plus and Cl minus ions are left as a salt](../images/chemistry/acids-and-bases/neutralisation-ions.svg)
+  <figcaption>H⁺ and OH⁻ make water. The two ions left over are the salt.</figcaption>
+</figure>
+
 | Acid | Salt it makes |
 | --- | --- |
 | Hydro**chlor**ic acid | metal **chloride** |
 | **Sulf**uric acid | metal **sulfate** |
 | **Nitr**ic acid | metal **nitrate** |
+
+???+ example "Worked examples: naming the salt"
+
+    === "1. Follow: sulfuric acid + potassium hydroxide"
+
+        **Question:** What are the products when sulfuric acid reacts with potassium hydroxide?
+
+        1. **It's an acid + a base,** so the products are a salt and water.
+        2. **First word of the salt:** the metal in the base, which is **potassium**.
+        3. **Second word of the salt:** comes from the acid. Sulfuric acid makes a **sulfate**.
+
+        **Answer:** potassium sulfate + water
+
+        **H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l)**
+
+    === "2. Less help: nitric acid + sodium hydroxide"
+
+        **Question:** What are the products when nitric acid reacts with sodium hydroxide?
+
+        - Metal: sodium. Nitric acid makes a nitrate.
+
+        **Answer:** sodium nitrate + water. HNO₃(aq) + NaOH(aq) → NaNO₃(aq) + H₂O(l)
+
+    === "3. Your turn: hydrochloric acid + calcium hydroxide"
+
+        **Question:** Write a word equation and a balanced equation for hydrochloric acid reacting with calcium hydroxide.
+
+        **Step 1.** Name the salt, then write the word equation.
+
+        ??? success "Check step 1"
+            The salt is calcium chloride. hydrochloric acid + calcium hydroxide → **calcium chloride + water**
+
+        **Step 2.** Write the formulas.
+
+        ??? success "Check step 2"
+            HCl + Ca(OH)₂ → CaCl₂ + H₂O
+
+        **Step 3.** Balance it.
+
+        ??? success "Check step 3"
+            There are 2 Cl on the right, so use 2HCl. That gives 4 H and 2 O on the left, so use 2H₂O: **2HCl(aq) + Ca(OH)₂(aq) → CaCl₂(aq) + 2H₂O(l)**
 
 ### Tracking pH during neutralisation
 
@@ -99,10 +209,17 @@ If you slowly add a base to an acid and measure the pH after each addition, the 
 
 **Investigation:** put 20 mL of dilute hydrochloric acid in a beaker with a few drops of universal indicator (or a pH probe). Add dilute sodium hydroxide 1 mL at a time from a measuring cylinder or burette, swirling each time. Record the pH and colour after each addition, then graph pH (vertical axis) against volume added (horizontal axis).
 
+**Reading the graph:**
+
+- **Flat start:** there's still plenty of acid left, so adding a little base barely changes the pH.
+- **Steep jump:** the acid is almost used up. Now one more drop makes a big difference.
+- **Flat end:** there's no acid left. You're only adding more base.
+- **To find the neutral point,** go across from pH 7 to the line, then straight down to the volume. On this graph it's **20 mL**.
+
 ### Neutralisation in everyday life
 
 - **Antacid tablets** contain bases that neutralise extra stomach acid to relieve indigestion.
-- **Bee stings** are acidic; bicarb soda paste can help.
+- **Spills** of acid in the lab are covered with bicarb soda, a weak base, before they're cleaned up.
 - **Farmers** add lime (calcium hydroxide) or crushed limestone to acidic soils so crops grow better.
 - **Toothpaste** is slightly basic, to neutralise acids made by bacteria that cause tooth decay.
 
@@ -123,6 +240,35 @@ If you slowly add a base to an acid and measure the pH after each addition, the 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-fyev2aWcLs?rel=0" title="Neutralisation of Alkalis (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Neutralisation of Alkalis</strong> (FuseSchool; 5:09)</p>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** A liquid turns litmus paper red. Is it an acid or a base? Is its pH above or below 7?
+
+    ??? success "Answer 1"
+        It is an **acid**, and its pH is **below 7**.
+
+2. **Developing.** Put these in order from most acidic to most basic: pure water, lemon juice, drain cleaner, bicarb soda.
+
+    ??? success "Answer 2"
+        **Lemon juice** (about 2), **pure water** (7), **bicarb soda** (about 9), **drain cleaner** (about 14).
+
+3. **Competent.** Write a word equation for hydrochloric acid reacting with potassium hydroxide. Describe how you could use an indicator to follow the reaction.
+
+    ??? success "Answer 3"
+        **hydrochloric acid + potassium hydroxide → potassium chloride + water.** Add a few drops of universal indicator to the acid. It starts red. As you add the base, the colour changes through orange and yellow to **green** when the mixture is neutral. Too much base turns it blue or purple.
+
+4. **Proficient.** Explain why the pH hardly changes when you first add a base to an acid, but jumps suddenly near the neutral point.
+
+    ??? success "Answer 4"
+        At the start there are lots of H⁺ ions, so the first drops of base remove only a small part of them. Near the neutral point there are very few H⁺ ions left. A single drop can use them all up and leave extra OH⁻ ions, so the pH jumps.
+
+5. **Mastery.** A farmer's soil has a pH of 4.5, but their crop grows best at pH 6.5. Propose a solution, explain the chemistry, and give one thing to be careful about.
+
+    ??? success "Answer 5"
+        Spread **crushed limestone or lime**, which are bases. They neutralise some of the acid in the soil, so the pH rises. Two pH steps means the soil needs to become about 100 times less acidic, so it may take several treatments. **Be careful** not to add too much, which would make the soil basic. Test the pH regularly.
 
 ## Key words
 
