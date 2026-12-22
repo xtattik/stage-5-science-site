@@ -270,7 +270,7 @@ def render(wb):
 <li><b>Do the self-check</b> to see which level you are at and what to do next.</li>
 </ol>
 <h2 class="plain">What is inside</h2><ul class="contents">{"".join(f"<li>{html.escape(c)}</li>" for c in contents)}</ul>
-<p class="site">Website: <b>{SITE}</b></p></section>'''
+<p class="site">Website: <b>{SITE}</b></p><p class="hint">Some of the data in this workbook is made up for practice, so don't use it as evidence in a report.</p></section>'''
     back = '<section class="answers">' + band('Back of the book', 'Answers',
         'Your words can be different from these. Check that the main ideas match.') + ''.join(
         f'<h2 class="plain">{html.escape(t)}</h2>{b}' for t, b in answers) + '</section>'
