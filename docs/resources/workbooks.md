@@ -20,6 +20,14 @@ Print a workbook, or download it and write on it on your device. Each one has:
 | [Polymers and plastics (PDF)](../files/workbooks/polymers.pdf) | [Polymers and plastics](../chemistry/polymers.md) |
 | [Nuclear reactions and the Universe (PDF)](../files/workbooks/nuclear-reactions.pdf) | [Radioactivity and nuclear reactions](../chemistry/nuclear-reactions.md), [The Universe and stars](../earth-and-space/universe.md) |
 
+## Physics
+
+| Workbook | Goes with |
+| --- | --- |
+| [Energy conservation and efficiency (PDF)](../files/workbooks/energy-efficiency.pdf) | [Energy and efficiency](../physics/energy.md) |
+| [Electrical circuits (PDF)](../files/workbooks/electrical-circuits.pdf) | [Electrical circuits](../physics/electrical-circuits.md) |
+| [Energy sources and the future (PDF)](../files/workbooks/energy-sources.pdf) | [Energy sources and the future](../physics/energy-sources.md) |
+
 ## Earth and space
 
 | Workbook | Goes with |

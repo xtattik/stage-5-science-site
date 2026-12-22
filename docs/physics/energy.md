@@ -7,6 +7,11 @@
     - Energy comes in different forms, such as **kinetic** (movement), **gravitational potential** (height), **chemical**, **electrical**, **thermal** (heat), **light** and **sound**. Revise these on the Stage 4 [Energy](https://stage-4-science-help.xtattik.workers.dev/physics/energy/) page if you need to.
     - You can calculate a **percentage**: divide the part by the whole and multiply by 100.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Energy conservation and efficiency"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/energy-efficiency.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   EGY-01 law of conservation of energy, with calculations, in a closed system
   EGY-02 efficiency of energy transfers
@@ -39,15 +44,53 @@ So for any device:
 
 \[ \text{total energy in} = \text{useful energy out} + \text{wasted energy out} \]
 
-**Worked example 1: where did the energy go?**
+<figure markdown="span">
+  ![A skater on a frictionless ramp. At the top there is 2000 joules of potential energy. Halfway down there is 1000 joules of potential and 1000 joules of kinetic energy. At the bottom there is 2000 joules of kinetic energy. The total is always 2000 joules](../images/physics/energy/skate-ramp.svg)
+  <figcaption>With no friction, the energy only changes form.</figcaption>
+</figure>
 
-A kettle uses 200 000 J of electrical energy. 170 000 J heats the water. How much energy is wasted?
+On a **real** ramp there is friction, so some energy becomes heat and sound at every moment. The skater gets a little less high each time. The total is still 2000 J, but you have to count the heat and sound too.
 
-- Total in = useful out + wasted out
-- \(200\,000 = 170\,000 + \text{wasted}\)
-- Wasted \(= 200\,000 - 170\,000\) = **30 000 J**
+???+ example "Worked examples: conservation of energy"
 
-The wasted energy hasn't disappeared. It went into heating the kettle itself, the air around it, and a bit of sound.
+    === "1. Follow: a kettle"
+
+        **Question:** A kettle uses 200 000 J of electrical energy. 170 000 J heats the water. How much energy is wasted?
+
+        1. **Write the law:** total energy in = useful energy out + wasted energy out.
+        2. **Put in what you know:** 200 000 = 170 000 + wasted.
+        3. **Subtract to find the missing part:** wasted = 200 000 − 170 000 = **30 000 J**.
+        4. **Say where it went:** it heated the kettle and the air, and a little became sound. It hasn't disappeared.
+
+        **Answer:** 30 000 J is wasted.
+
+    === "2. Less help: a roller coaster"
+
+        **Question:** A roller coaster car has 80 000 J of potential energy at the top of a hill. At the bottom it has 68 000 J of kinetic energy. How much energy became heat and sound?
+
+        - 80 000 = 68 000 + heat and sound
+        - 80 000 − 68 000 = 12 000
+
+        **Answer:** 12 000 J
+
+    === "3. Your turn: a bouncing ball"
+
+        **Question:** A ball has 5.0 J of potential energy before it is dropped. After it bounces, it rises to a height where it has 3.2 J. Explain what happened to the rest, using a calculation.
+
+        **Step 1.** Write the law for this situation.
+
+        ??? success "Check step 1"
+            energy before = energy after the bounce + energy that became other forms
+
+        **Step 2.** Calculate the missing energy.
+
+        ??? success "Check step 2"
+            5.0 − 3.2 = **1.8 J**
+
+        **Step 3.** Where did it go?
+
+        ??? success "Check step 3"
+            It became **heat and sound** when the ball squashed against the ground. The total is still 5.0 J.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Energy gets "used up".
@@ -61,6 +104,11 @@ The wasted energy hasn't disappeared. It went into heating the kettle itself, th
 ### Wasted energy
 
 **Useful energy** is the energy in the form we wanted. **Wasted energy** is energy that ends up in forms we didn't want. Most wasted energy ends up as **thermal energy** (heat), often caused by **friction** or by electrical **resistance** in wires. Some ends up as **sound**.
+
+!!! tip "Picture it: a drop of ink in a pool"
+    Put a drop of ink in a swimming pool. The ink is still all there, but it's spread so thinly that you could never collect it and write with it again.
+
+    Wasted heat is like that. A hot engine warms the air around it by a tiny amount. The energy still exists, but it's too spread out to be useful.
 
 | Device | Energy in | Useful energy out | Wasted energy out |
 | --- | --- | --- | --- |
@@ -93,30 +141,106 @@ A **Sankey diagram** is an arrow diagram that shows where the energy goes. The *
   <figcaption>Sankey diagrams for two light globes, each with 100 J of electrical energy going in.</figcaption>
 </figure>
 
+### Drawing one to scale
+
+1. **Choose a scale** so that the numbers fit on grid paper, such as 1 square = 10 J.
+2. **Divide each amount** by the scale. For 100 J in, 60 J useful and 40 J wasted: 10 squares, 6 squares and 4 squares.
+3. **Draw the input arrow** 10 squares wide on the left.
+4. **Split it:** send 6 squares straight on (useful) and bend 4 squares down (wasted).
+5. **Label** each arrow with its form and its energy.
+6. **Check:** 6 + 4 = 10. ✓
+
+<figure markdown="span">
+  ![A Sankey diagram on grid paper for an electric drill. 100 joules in is 10 squares wide, 60 joules of useful kinetic energy is 6 squares wide, and 40 joules of wasted heat and sound is 4 squares wide](../images/physics/energy/sankey-scale.svg)
+  <figcaption>Only the width matters, not the length.</figcaption>
+</figure>
+
 ## Efficiency
 
 **Efficiency** tells you what fraction of the energy going in comes out as **useful** energy. It is usually given as a percentage:
 
 \[ \text{efficiency} = \dfrac{\text{useful energy out}}{\text{total energy in}} \times 100\% \]
 
-**Worked example 2: an old light globe**
+???+ example "Worked examples: calculating efficiency"
 
-An incandescent light globe uses 100 J of electrical energy and gives out 10 J of light. What is its efficiency?
+    === "1. Follow: an old light globe"
 
-- **Given:** useful energy out = 10 J, total energy in = 100 J
-- **Unknown:** efficiency
-- **Equation:** efficiency \(= \dfrac{\text{useful out}}{\text{total in}} \times 100\%\)
-- **Substitute:** efficiency \(= \dfrac{10}{100} \times 100\%\)
-- **Solve:** **efficiency = 10%**
+        **Question:** An incandescent globe uses 100 J of electrical energy and gives out 10 J of light. What is its efficiency?
 
-So 90% of the energy is wasted as heat. That's why old globes got too hot to touch.
+        1. **Useful energy out:** the globe's job is to make light, so 10 J.
+        2. **Total energy in:** 100 J.
+        3. **Write the formula:** \(\text{efficiency} = \dfrac{\text{useful out}}{\text{total in}} \times 100\%\)
+        4. **Substitute:** \(\dfrac{10}{100} \times 100\%\)
+        5. **Solve:** **10%**
+        6. **Does it make sense?** It's less than 100%. ✓ The other 90% became heat, which is why old globes got too hot to touch.
 
-**Worked example 3: an electric motor**
+    === "2. Less help: an electric motor"
 
-A motor uses 2500 J of electrical energy and does 2000 J of useful work lifting a load. What is its efficiency, and how much energy is wasted?
+        **Question:** A motor uses 2500 J of electrical energy and gives 2000 J of useful kinetic energy. Find its efficiency and the wasted energy.
 
-- Efficiency \(= \dfrac{2000}{2500} \times 100\%\) = **80%**
-- Wasted energy \(= 2500 - 2000\) = **500 J** (mostly heat and sound)
+        - \(\dfrac{2000}{2500} \times 100\% = 80\%\)
+        - Wasted = 2500 − 2000 = 500 J (heat and sound)
+
+    === "3. Your turn: a phone charger"
+
+        **Question:** A charger takes in 50 000 J from the wall. 7500 J is wasted as heat. What is its efficiency?
+
+        **Step 1.** This time you're given the **wasted** energy. Find the useful energy first.
+
+        ??? success "Check step 1"
+            50 000 − 7500 = **42 500 J**
+
+        **Step 2.** Write the formula with the numbers in it.
+
+        ??? success "Check step 2"
+            \(\dfrac{42\,500}{50\,000} \times 100\%\)
+
+        **Step 3.** Calculate it and check that it makes sense.
+
+        ??? success "Check step 3"
+            **85%**. It's less than 100%, so it's possible.
+
+???+ example "Worked examples: working backwards from efficiency"
+
+    === "1. Follow: finding useful energy"
+
+        **Question:** An LED globe is 40% efficient. It takes in 600 J. How much light energy does it give out?
+
+        1. **What does 40% mean?** 40 J of every 100 J becomes useful.
+        2. **Turn the percentage into a decimal:** 40 ÷ 100 = 0.40.
+        3. **Multiply by the energy in:** 0.40 × 600 = **240 J**.
+        4. **Check:** 240 is a bit less than half of 600, and 40% is a bit less than half. ✓
+
+    === "2. Less help: finding the energy in"
+
+        **Question:** A pump is 75% efficient. It gives 3000 J of useful energy. How much energy does it take in?
+
+        - useful = 0.75 × energy in, so energy in = 3000 ÷ 0.75
+        - Energy in = **4000 J**. It must be **more** than the useful energy. ✓
+
+    === "3. Your turn: a petrol car"
+
+        **Question:** A car engine is 25% efficient. The car needs 150 000 J of kinetic energy to reach 60 km/h. How much chemical energy must come from the petrol?
+
+        **Step 1.** Write 25% as a decimal.
+
+        ??? success "Check step 1"
+            **0.25**
+
+        **Step 2.** Do you multiply or divide? Think about whether the answer should be bigger or smaller than 150 000 J.
+
+        ??? success "Check step 2"
+            **Divide.** The energy in must be bigger than the useful energy out.
+
+        **Step 3.** Calculate the answer.
+
+        ??? success "Check step 3"
+            150 000 ÷ 0.25 = **600 000 J**
+
+        **Step 4.** How much is wasted?
+
+        ??? success "Check step 4"
+            600 000 − 150 000 = **450 000 J**, mostly as heat.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A really good machine could be more than 100% efficient.
@@ -149,6 +273,20 @@ Ways to improve efficiency usually target the **wasted** energy:
 - **Choose more efficient devices:** LED globes instead of incandescent globes, and appliances with more stars on their energy rating label (see [Electrical circuits](electrical-circuits.md#energy-ratings)).
 - **Use the wasted energy:** some power stations pipe their waste heat to nearby buildings to warm them. Regenerative braking in electric cars turns the car's kinetic energy back into electrical energy instead of heat.
 
+### Is it worth paying more?
+
+An efficient device often costs more to buy but less to run. To compare, add up the **total cost** over its life.
+
+| | Old-style globe | LED globe |
+| --- | --- | --- |
+| Price | $2 | $6 |
+| Power for the same light | 60 W | 9 W |
+| Electricity used in 1000 hours | 60 kWh | 9 kWh |
+| Cost of electricity at 30c per kWh | $18.00 | $2.70 |
+| **Total for 1000 hours** | **$20.00** | **$8.70** |
+
+The LED costs three times as much in the shop, but less than half as much overall.
+
 ??? extension "Extension: calculating kinetic and potential energy"
 
     Two forms of energy have their own formulas:
@@ -157,6 +295,37 @@ Ways to improve efficiency usually target the **wasted** energy:
     - **Kinetic energy:** \(E_k = \tfrac{1}{2}mv^2\) (half × mass in kg × speed in m/s, squared)
 
     With conservation of energy, you can use them together. A 2 kg ball dropped from 5 m has \(E_p = 2 \times 9.8 \times 5 = 98\ \text{J}\) at the top. Ignoring air resistance, all of that turns into kinetic energy by the bottom, so \(98 = \tfrac{1}{2} \times 2 \times v^2\), which gives \(v^2 = 98\) and \(v \approx 9.9\ \text{m/s}\).
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name the useful energy and the wasted energy when a hair dryer is running.
+
+    ??? success "Answer 1"
+        **Useful:** thermal energy and kinetic energy of the air (hot moving air). **Wasted:** sound.
+
+2. **Developing.** A fan takes in 500 J and gives out 350 J of useful kinetic energy. How much energy is wasted, and what form is it in?
+
+    ??? success "Answer 2"
+        500 − 350 = **150 J**, as heat and sound.
+
+3. **Competent.** Two toasters each take in 60 000 J. Toaster A gives 33 000 J to the bread and toaster B gives 39 000 J. Calculate each efficiency and compare them.
+
+    ??? success "Answer 3"
+        A: 33 000 ÷ 60 000 × 100 = **55%**. B: 39 000 ÷ 60 000 × 100 = **65%**. **B** is more efficient, so it wastes less energy as heat to the air.
+
+4. **Proficient.** A lift motor is 80% efficient. It must give a load 24 000 J of potential energy. How much electrical energy does it need?
+
+    ??? success "Answer 4"
+        24 000 ÷ 0.80 = **30 000 J**. The other 6000 J becomes heat and sound.
+
+5. **Mastery.** An advertisement says, "Our heater is 200% efficient because it makes twice the heat of other heaters!" Evaluate the claim using the law of conservation of energy.
+
+    ??? success "Answer 5"
+        The claim is **false as it's written**. An ordinary electric heater can't give out more energy than it takes in, because energy can't be created. It might make twice the heat of others, but only by taking in twice the electrical energy.
+
+        A **heat pump** (reverse-cycle air conditioner) can bring more heat into a room than the electrical energy it uses, but it isn't creating energy. It **moves** extra heat in from the outside air, and that counts as energy in too.
 
 ## Key words
 

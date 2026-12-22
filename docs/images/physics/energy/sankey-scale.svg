@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Drawing a Sankey diagram to scale</title>
+  <desc id="d">A Sankey diagram on grid paper for an electric drill. The scale is 1 square for 10 J. The input arrow is 10 squares wide for 100 J. The useful kinetic arrow is 6 squares wide for 60 J, going straight on. The wasted heat and sound arrow is 4 squares wide for 40 J, bending down.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">An electric drill: 1 square = 10 J</text>
+  <line x1="40" y1="60" x2="40" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="56.4" y1="60" x2="56.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="72.8" y1="60" x2="72.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="89.2" y1="60" x2="89.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="105.6" y1="60" x2="105.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="122" y1="60" x2="122" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="138.4" y1="60" x2="138.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="154.8" y1="60" x2="154.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="171.2" y1="60" x2="171.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="187.6" y1="60" x2="187.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="204" y1="60" x2="204" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="220.4" y1="60" x2="220.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="236.8" y1="60" x2="236.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="253.2" y1="60" x2="253.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="269.6" y1="60" x2="269.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="286" y1="60" x2="286" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="302.4" y1="60" x2="302.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="318.8" y1="60" x2="318.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="335.2" y1="60" x2="335.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="351.6" y1="60" x2="351.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="368" y1="60" x2="368" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="384.4" y1="60" x2="384.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="400.8" y1="60" x2="400.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="417.2" y1="60" x2="417.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="433.6" y1="60" x2="433.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="450" y1="60" x2="450" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="466.4" y1="60" x2="466.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="482.8" y1="60" x2="482.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="499.2" y1="60" x2="499.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="515.6" y1="60" x2="515.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="532" y1="60" x2="532" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="548.4" y1="60" x2="548.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="564.8" y1="60" x2="564.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="581.2" y1="60" x2="581.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="597.6" y1="60" x2="597.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="614" y1="60" x2="614" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="630.4" y1="60" x2="630.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="646.8" y1="60" x2="646.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="663.2" y1="60" x2="663.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="679.6" y1="60" x2="679.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="696" y1="60" x2="696" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="712.4" y1="60" x2="712.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="728.8" y1="60" x2="728.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="745.2" y1="60" x2="745.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="761.6" y1="60" x2="761.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="778" y1="60" x2="778" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="794.4" y1="60" x2="794.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="810.8" y1="60" x2="810.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="827.2" y1="60" x2="827.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="843.6" y1="60" x2="843.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="860" y1="60" x2="860" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="876.4" y1="60" x2="876.4" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="892.8" y1="60" x2="892.8" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="909.2" y1="60" x2="909.2" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="925.6" y1="60" x2="925.6" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="942" y1="60" x2="942" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="60" x2="942" y2="60" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="78" x2="942" y2="78" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="96" x2="942" y2="96" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="114" x2="942" y2="114" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="132" x2="942" y2="132" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="150" x2="942" y2="150" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="168" x2="942" y2="168" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="186" x2="942" y2="186" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="204" x2="942" y2="204" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="222" x2="942" y2="222" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="240" x2="942" y2="240" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="258" x2="942" y2="258" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="276" x2="942" y2="276" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="294" x2="942" y2="294" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="312" x2="942" y2="312" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="330" x2="942" y2="330" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="348" x2="942" y2="348" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="366" x2="942" y2="366" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="384" x2="942" y2="384" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <path d="M80 78 H640 v-16 L700 132 L640 202 v-16 H420 V258 H80 Z" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M420 186 C 520 186, 540 204, 540 294 h16 l-50 36 l-54 -36 h16 C 468 272, 450 258, 420 258 Z" fill="#ffab91" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="230" y="166" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">100 J electrical</text>
+  <text x="230" y="192" font-size="18" fill="#1A1A1A" text-anchor="middle">10 squares</text>
+  <text x="520" y="132" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">60 J kinetic</text>
+  <text x="520" y="156" font-size="18" fill="#1A1A1A" text-anchor="middle">6 squares</text>
+  <text x="715" y="138" font-size="20" font-weight="bold" fill="#2d6a4f" text-anchor="start">useful</text>
+  <text x="575" y="276" font-size="19" font-weight="bold" fill="#a84a00" text-anchor="start">40 J heat and sound</text>
+  <text x="575" y="300.7" font-size="19" font-weight="bold" fill="#a84a00" text-anchor="start">4 squares, wasted</text>
+</svg>
