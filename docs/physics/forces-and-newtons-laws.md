@@ -8,6 +8,11 @@
     - **Mass** is how much matter is in an object, in kilograms (kg). **Weight** is the force of gravity on that mass.
     - **Acceleration** is how quickly velocity changes, in m/s² (see [Motion](motion.md#acceleration)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Motion and Newton's laws"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/motion-and-forces.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   WAM-21 relationship between force, mass and acceleration
   WAM-22 applications of Newton's laws
@@ -41,13 +46,45 @@ For forces in a straight line (one dimension):
   <figcaption>Forces in the same direction add. Forces in opposite directions subtract.</figcaption>
 </figure>
 
-**Worked example 1: finding the net force**
+???+ example "Worked examples: net force"
 
-A student pushes a trolley to the right with a force of 80 N. Friction acts to the left with a force of 30 N. What is the net force?
+    === "1. Follow: opposite directions"
 
-- Right is positive: \(+80\ \text{N}\). Left is negative: \(-30\ \text{N}\).
-- Net force \(= 80 + (-30) = 50\ \text{N}\)
-- The answer is positive, so the net force is **50 N to the right**.
+        A student pushes a trolley to the right with 80 N. Friction acts to the left with 30 N. What is the net force?
+
+        **Step 1. Draw it.** Draw a box with a long arrow to the right and a shorter arrow to the left.
+
+        **Step 2. Choose a positive direction.** Right is positive: +80 N. Left is negative: −30 N.
+
+        **Step 3. Add.** 80 + (−30) = 50 N
+
+        **Step 4. Give the direction.** The answer is positive, so the net force is **50 N to the right**.
+
+    === "2. Less help: three forces"
+
+        Two people push a car right with 200 N and 250 N. Friction is 300 N to the left.
+
+        - **Add with signs:** 200 + 250 − 300 = 150
+        - **Net force:** **150 N to the right**
+
+    === "3. Your turn: a lift"
+
+        A cable pulls a lift up with 9000 N. The weight of the lift is 9500 N. Find the net force.
+
+        **Step 1.** Choose a positive direction and write each force with its sign.
+
+        ??? success "Check step 1"
+            Up is positive: +9000 N and −9500 N.
+
+        **Step 2.** Add them.
+
+        ??? success "Check step 2"
+            9000 − 9500 = −500 N
+
+        **Step 3.** What does the minus sign mean?
+
+        ??? success "Check step 3"
+            The net force is **500 N down**. The lift could be starting to move down, or slowing down on its way up.
 
 If the net force is **zero**, the forces are **balanced** and the motion doesn't change. If the net force is **not zero**, the forces are **unbalanced** and the object will speed up, slow down or change direction.
 
@@ -65,6 +102,9 @@ If the net force is **zero**, the forces are **balanced** and the motion doesn't
 > An object stays still, or keeps moving at a constant speed in a straight line, unless a net force acts on it.
 
 This tendency to keep doing the same thing is called **inertia**. The more mass an object has, the more inertia it has, and the harder it is to start, stop or turn.
+
+!!! tip "Picture it: a drink in the car"
+    Put a full cup on the dashboard of a parked car. When the car takes off, the cup seems to slide *backwards*. It doesn't. The cup tries to stay where it is, and the car moves forwards underneath it. When the car brakes, the cup keeps going forwards. Inertia works on you in the same way.
 
 **Examples of the first law**
 
@@ -88,6 +128,10 @@ This tendency to keep doing the same thing is called **inertia**. The more mass 
 - A **bigger force** gives a **bigger acceleration**. Kick a ball harder and it speeds up more.
 - A **bigger mass** gives a **smaller acceleration** for the same force. Pushing an empty trolley is easier than pushing a full one.
 
+!!! tip "Picture it: shopping trolleys"
+    - **Same trolley, bigger push:** it speeds up more. Double the force gives double the acceleration.
+    - **Same push, fuller trolley:** it speeds up less. Double the mass gives *half* the acceleration, because the same push has to be shared by twice as much stuff.
+
 The formula is:
 
 \[ \text{force} = \text{mass} \times \text{acceleration} \qquad F = ma \]
@@ -100,33 +144,47 @@ So 1 newton is the force that gives a 1 kg mass an acceleration of 1 m/s².
 
 You can rearrange it with a formula triangle, just like the speed formula: \(a = \dfrac{F}{m}\) and \(m = \dfrac{F}{a}\).
 
-**Worked example 2: finding the force**
+???+ example "Worked examples: F = ma"
 
-What net force is needed to accelerate a 1200 kg car at 2 m/s²?
+    === "1. Follow: finding the force"
 
-- **Given:** \(m = 1200\ \text{kg}\), \(a = 2\ \text{m/s}^2\)
-- **Unknown:** \(F\)
-- **Equation:** \(F = ma\)
-- **Substitute:** \(F = 1200 \times 2\)
-- **Solve:** **\(F = 2400\ \text{N}\)**
+        What net force accelerates a 1200 kg car at 2 m/s²?
 
-**Worked example 3: finding the acceleration**
+        **Given.** \(m = 1200\ \text{kg}\), \(a = 2\ \text{m/s}^2\)
 
-A 50 kg skateboarder is pushed with a net force of 100 N. What is their acceleration?
+        **Unknown.** \(F\)
 
-- **Given:** \(F = 100\ \text{N}\), \(m = 50\ \text{kg}\)
-- **Unknown:** \(a\)
-- **Equation:** \(a = \dfrac{F}{m}\)
-- **Substitute:** \(a = \dfrac{100}{50}\)
-- **Solve:** **\(a = 2\ \text{m/s}^2\)**
+        **Equation.** \(F = ma\)
 
-**Worked example 4: net force first**
+        **Substitute.** \(F = 1200 \times 2\)
 
-A 2 kg box is pulled right with a force of 14 N. Friction pulls left with 4 N. What is its acceleration?
+        **Solve.** **\(F = 2400\ \text{N}\)**
 
-- First find the net force: \(14 - 4 = 10\ \text{N}\) to the right.
-- Then use \(a = \dfrac{F}{m} = \dfrac{10}{2}\)
-- **\(a = 5\ \text{m/s}^2\)** to the right.
+    === "2. Less help: finding the acceleration"
+
+        A 50 kg skateboarder is pushed with a net force of 100 N. What is their acceleration?
+
+        - **Equation:** \(a = \dfrac{F}{m}\)
+        - **Solve:** \(a = 100 \div 50\) = **2 m/s²**
+
+    === "3. Your turn: net force first"
+
+        A 2 kg box is pulled right with 14 N. Friction pulls left with 4 N. What is its acceleration?
+
+        **Step 1.** \(F\) must be the net force. Find it first.
+
+        ??? success "Check step 1"
+            14 − 4 = 10 N to the right
+
+        **Step 2.** Which form of the equation do you need?
+
+        ??? success "Check step 2"
+            \(a = \dfrac{F}{m}\)
+
+        **Step 3.** Substitute and solve.
+
+        ??? success "Check step 3"
+            \(a = 10 \div 2\) = **5 m/s² to the right**
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Use the biggest force in \(F = ma\).
@@ -140,6 +198,19 @@ A common experiment uses a trolley on a flat track, pulled by a string over a pu
 - To test **force**: keep the trolley's mass the same and change the hanging mass (the pulling force). More force gives more acceleration.
 - To test **mass**: keep the pulling force the same and add masses to the trolley. More mass gives less acceleration.
 
+<figure markdown="span">
+  ![A trolley on a track is pulled by a hanging mass on a string. A graph of force and acceleration is a straight line up from zero. A graph of mass and acceleration curves down](../images/physics/forces-and-newtons-laws/trolley.svg)
+  <figcaption>The set-up, and the two graphs you should get.</figcaption>
+</figure>
+
+**Reading the results.** This class kept the trolley at 1.0 kg and changed the force.
+
+| Net force (N) | 1.0 | 2.0 | 3.0 | 4.0 |
+| --- | --- | --- | --- | --- |
+| Acceleration (m/s²) | 0.9 | 2.1 | 2.9 | 4.0 |
+
+When the force doubles from 1.0 to 2.0 N, the acceleration about doubles, from 0.9 to 2.1 m/s². The points lie close to a straight line through zero. So acceleration is **directly proportional** to net force. If you divide force by acceleration each time, you get about 1.0, which is the mass in kilograms. That matches \(F = ma\).
+
 Only change one variable at a time, and repeat each trial (see [Planning](../skills/planning.md)).
 
 ### Weight is a force too
@@ -149,6 +220,28 @@ Only change one variable at a time, and repeat each trial (see [Planning](../ski
 \[ W = mg \]
 
 A 60 kg student has a weight of \(60 \times 9.8 = 588\ \text{N}\) on Earth. On the Moon, where \(g\) is about \(1.6\ \text{m/s}^2\), their weight is only about 96 N, but their mass is still 60 kg.
+
+??? info "Why does a heavy ball fall at the same rate as a light one?"
+    Gravity pulls harder on the heavy ball. But the heavy ball is also harder to speed up, because it has more mass. The two effects match exactly.
+
+    - 1 kg ball: weight 9.8 N, so \(a = 9.8 \div 1 = 9.8\ \text{m/s}^2\)
+    - 5 kg ball: weight 49 N, so \(a = 49 \div 5 = 9.8\ \text{m/s}^2\)
+
+    A feather falls slowly only because air resistance is large compared with its tiny weight. On the Moon, with no air, a hammer and a feather land together. Astronaut David Scott showed this in 1971.
+
+### Falling with air resistance
+
+A skydiver's weight stays the same, but air resistance grows as they go faster. So the net force keeps changing.
+
+<figure markdown="span">
+  ![Four stages of a skydive with force arrows, and a speed-time graph. 1: only weight, speeding up quickly. 2: some air resistance, speeding up less. 3: equal arrows, steady speed. 4: parachute open, air resistance bigger than weight, slowing down to a new steady speed](../images/physics/forces-and-newtons-laws/skydiver.svg)
+  <figcaption>Compare the two arrows in each stage. The longer one wins.</figcaption>
+</figure>
+
+1. **Just jumped:** almost no air resistance, so the net force is large and down. The skydiver speeds up quickly.
+2. **Falling faster:** air resistance has grown, so the net force is smaller. They still speed up, but less each second.
+3. **Terminal velocity:** air resistance equals weight. The net force is zero, so the speed is steady (first law).
+4. **Parachute opens:** air resistance is suddenly much bigger than weight. The net force is up, so they slow down, until the forces are equal again at a lower speed.
 
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Cernan_Jump_Salutes_Flag_-_GPN-2000-001273.jpg/960px-Cernan_Jump_Salutes_Flag_-_GPN-2000-001273.jpg" alt="An astronaut in a white spacesuit standing beside a flag on the grey surface of the Moon" width="960" height="960" loading="lazy">
@@ -181,6 +274,11 @@ You may have heard this as "every action has an equal and opposite reaction". Th
 - **Rockets:** the engine pushes hot gas downwards, and the gas pushes the rocket upwards. This works even in space, because the rocket pushes on its own exhaust, not on the air.
 - **Swimming:** your hands push water backwards, and the water pushes you forwards.
 
+!!! tip "Picture it: two people on skateboards"
+    Two friends on skateboards face each other, palms together. Only one of them pushes, but *both* roll backwards. You can't push someone without being pushed back. If one friend is much heavier, both feel the same size force, but the heavier one rolls away more slowly, because \(a = F \div m\).
+
+**To name the other half of a pair,** swap the two objects and turn the arrow around. *The foot pushes the ground backwards* becomes *the ground pushes the foot forwards*.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** The action and reaction forces cancel out, so nothing can ever move.
 
@@ -195,6 +293,16 @@ You may have heard this as "every action has an equal and opposite reaction". Th
 
 <p class="video-caption">🎥 <strong>Newton's Third Law</strong> (FuseSchool; 4:48)</p>
 
+## Which law is it?
+
+| Ask yourself… | If yes, use… |
+| --- | --- |
+| Is something staying still, or keeping the same speed and direction? | First law |
+| Is something speeding up, slowing down or turning? Do I need a number? | Second law |
+| Are two objects pushing or pulling on each other? | Third law |
+
+Many situations use more than one. A rocket is pushed up by its gas (third law), and the size of its acceleration depends on the net force and its mass (second law).
+
 ## Newton's laws in real life: car safety
 
 Car safety features are designed around Newton's laws.
@@ -202,6 +310,44 @@ Car safety features are designed around Newton's laws.
 - **Seatbelts** (first law): in a crash the car stops, but your body keeps moving. The seatbelt supplies the force that stops you, instead of the dashboard or windscreen.
 - **Crumple zones and airbags** (second law): they make the stop take longer. If the change in velocity happens over a longer time, the deceleration is smaller, so by \(F = ma\) the force on the people inside is smaller.
 - **Headrests** (first law): in a rear-end crash, the car is pushed forward suddenly. Your head would stay behind and snap backwards without the headrest pushing it forward with the rest of you.
+
+???+ example "Worked examples: why airbags work"
+
+    === "1. Follow: without an airbag"
+
+        In a crash, a 5 kg head moving at 15 m/s hits the dashboard and stops in 0.01 s. What force acts on it?
+
+        **Step 1. Find the acceleration.** \(a = \dfrac{0 - 15}{0.01}\) = −1500 m/s²
+
+        **Step 2. Use \(F = ma\).** \(F = 5 \times 1500\)
+
+        **Step 3. Answer.** **7500 N**. That is like the weight of a small car, on your head.
+
+    === "2. Less help: with an airbag"
+
+        The airbag makes the stop last 0.10 s, which is 10 times longer.
+
+        - **Acceleration:** 15 ÷ 0.10 = 150 m/s²
+        - **Force:** 5 × 150 = **750 N**, which is 10 times smaller
+
+    === "3. Your turn: a bike helmet"
+
+        A 5 kg head hits the ground at 6 m/s. The foam in a helmet crushes, so the stop takes 0.012 s, not 0.002 s. Compare the forces.
+
+        **Step 1.** Find the acceleration and force without the helmet.
+
+        ??? success "Check step 1"
+            6 ÷ 0.002 = 3000 m/s². \(F = 5 \times 3000\) = **15 000 N**
+
+        **Step 2.** Find them with the helmet.
+
+        ??? success "Check step 2"
+            6 ÷ 0.012 = 500 m/s². \(F = 5 \times 500\) = **2500 N**
+
+        **Step 3.** Compare the two.
+
+        ??? success "Check step 3"
+            The stop takes 6 times longer, so the force is **6 times smaller**.
 
 ??? extension "Extension: momentum"
 
@@ -211,6 +357,35 @@ Car safety features are designed around Newton's laws.
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Crash-test-with-airbag-and-safty-belt.jpg/960px-Crash-test-with-airbag-and-safty-belt.jpg" alt="Crash test dummies inside a car after a crash test, with airbags inflated" width="960" height="652" loading="lazy">
   <figcaption>A 40 km/h crash test by Transport for NSW. Seatbelts and airbags slow the dummies down more gently.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg">Transport for NSW</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** A book is pushed across a desk to the right. Draw a box for the book, with an arrow for the push and an arrow for friction.
+
+    ??? success "Answer 1"
+        The push arrow points **right**. The friction arrow points **left**, against the motion.
+
+2. **Developing.** Two teams pull a rope. Team A pulls left with 700 N and Team B pulls right with 640 N. Find the net force.
+
+    ??? success "Answer 2"
+        700 − 640 = **60 N to the left**. Team A wins.
+
+3. **Competent.** Explain how a rocket can speed up in space, where there is no air to push on. Name the law you use.
+
+    ??? success "Answer 3"
+        **Third law.** The engine pushes hot gas backwards, and the gas pushes the rocket forwards with an equal and opposite force. The rocket pushes on its own gas, so it doesn't need air.
+
+4. **Proficient.** A 1500 kg car has a driving force of 4000 N and a total friction of 1000 N. Find its acceleration. Then explain what happens to the acceleration if the car carries 500 kg more.
+
+    ??? success "Answer 4"
+        Net force = 4000 − 1000 = 3000 N. \(a = 3000 \div 1500\) = **2 m/s²**. With 2000 kg, \(a = 3000 \div 2000\) = **1.5 m/s²**. The same force has more mass to move, so the acceleration is smaller.
+
+5. **Mastery.** An elastic bungee cord is safer than a rope of the same length. Use Newton's laws and a calculation to justify this. (A 60 kg jumper is falling at 20 m/s. A rope stops them in 0.1 s and a bungee cord in 2 s.)
+
+    ??? success "Answer 5"
+        Rope: \(a = 20 \div 0.1\) = 200 m/s², so net force = 60 × 200 = **12 000 N**. Bungee: \(a = 20 \div 2\) = 10 m/s², so net force = 60 × 10 = **600 N**. The bungee stretches, so the stop takes 20 times longer and the net force is 20 times smaller. (In both cases the cord must also hold up the jumper's weight of about 590 N, so the total pull is a little larger.)
 
 ## Key words
 
@@ -227,6 +402,7 @@ Car safety features are designed around Newton's laws.
 | Newton's second law | The net force equals mass times acceleration (\(F = ma\)). |
 | Newton's third law | When A pushes on B, B pushes on A with an equal and opposite force. |
 | Weight | The force of gravity on a mass (\(W = mg\)), measured in newtons. |
+| Terminal velocity | The steady speed of a falling object when air resistance is equal to its weight. |
 | Action–reaction pair | The two equal and opposite forces in Newton's third law. They act on different objects. |
 
 ## Explore more

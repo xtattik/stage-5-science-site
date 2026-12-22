@@ -63,7 +63,9 @@ def key_words(page):
     text = (DOCS / page).read_text(encoding='utf-8')
     m = re.search(r'^## Key words\n+((?:\|.*\n?)+)', text, re.M)
     rows = m.group(1).strip().split('\n')[2:] if m else []
-    return [r.strip('|').split('|')[0].strip() for r in rows]
+    # Symbols on the site are LaTeX, such as \\(\\lambda\\). The workbook prints them as plain text.
+    return [re.sub(r'\\\((.+?)\\\)', lambda s: s.group(1).replace(r'\lambda', 'λ'), r.strip('|').split('|')[0].strip())
+            for r in rows]
 
 
 def rubric_levels(title):

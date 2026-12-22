@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Forces on a skydiver</title>
+  <desc id="d">Four stages. 1: just after jumping, weight is much bigger than air resistance, so the skydiver speeds up quickly. 2: air resistance grows, so the skydiver still speeds up but less. 3: the forces are equal, so speed is constant at about 55 m/s. 4: just after the parachute opens, air resistance is much bigger than weight, so the skydiver slows down. A speed-time graph below shows the same four stages.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="600" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">A skydiver: match the arrows to the graph</text>
+  <text x="125" y="72" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. Just jumped</text>
+  <ellipse cx="125" cy="215" rx="34" ry="11" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <circle cx="163.0" cy="215.0" r="10" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <line x1="115" y1="226" x2="115" y2="286" stroke="#c62828" stroke-width="6" stroke-linecap="round"/>
+  <path d="M106 284 h18 L115 298 Z" fill="#c62828" stroke="#c62828" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="125" y="323" font-size="18" fill="#1A1A1A" text-anchor="middle">speeds up quickly</text>
+  <text x="375" y="72" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. Falling faster</text>
+  <ellipse cx="375" cy="215" rx="34" ry="11" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <circle cx="413.0" cy="215.0" r="10" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <line x1="365" y1="226" x2="365" y2="286" stroke="#c62828" stroke-width="6" stroke-linecap="round"/>
+  <path d="M356 284 h18 L365 298 Z" fill="#c62828" stroke="#c62828" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="387" y1="204" x2="387" y2="171" stroke="#1565c0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M378 173 h18 L387 159 Z" fill="#1565c0" stroke="#1565c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="375" y="323" font-size="18" fill="#1A1A1A" text-anchor="middle">speeds up, but less</text>
+  <text x="625" y="72" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. Terminal velocity</text>
+  <ellipse cx="625" cy="215" rx="34" ry="11" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <circle cx="663.0" cy="215.0" r="10" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <line x1="615" y1="226" x2="615" y2="286" stroke="#c62828" stroke-width="6" stroke-linecap="round"/>
+  <path d="M606 284 h18 L615 298 Z" fill="#c62828" stroke="#c62828" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="637" y1="204" x2="637" y2="144" stroke="#1565c0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M628 146 h18 L637 132 Z" fill="#1565c0" stroke="#1565c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="625" y="323" font-size="18" fill="#1A1A1A" text-anchor="middle">steady speed</text>
+  <text x="875" y="72" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4. Parachute opens</text>
+  <path d="M800 187 Q797 127 875 127 Q953 127 950 187 Z" fill="#e1bee7" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="802" y1="187" x2="875" y2="211" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="948" y1="187" x2="875" y2="211" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="875" cy="215" rx="34" ry="11" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <circle cx="913.0" cy="215.0" r="10" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <line x1="865" y1="226" x2="865" y2="286" stroke="#c62828" stroke-width="6" stroke-linecap="round"/>
+  <path d="M856 284 h18 L865 298 Z" fill="#c62828" stroke="#c62828" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="887" y1="204" x2="887" y2="98" stroke="#1565c0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M878 100 h18 L887 86 Z" fill="#1565c0" stroke="#1565c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="875" y="323" font-size="18" fill="#1A1A1A" text-anchor="middle">slows down</text>
+  <text x="230" y="350" font-size="18" font-weight="bold" fill="#c62828" text-anchor="middle">red = weight (always the same)</text>
+  <text x="700" y="350" font-size="18" font-weight="bold" fill="#1565c0" text-anchor="middle">blue = air resistance (grows with speed)</text>
+  <line x1="110" y1="540" x2="930" y2="540" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="546" font-size="17" fill="#1A1A1A" text-anchor="end">0</text>
+  <line x1="110" y1="413.077" x2="930" y2="413.077" stroke="#e0e0e0" stroke-width="1" stroke-linecap="round"/>
+  <text x="100" y="419.077" font-size="17" fill="#1A1A1A" text-anchor="end">55</text>
+  <line x1="110" y1="540" x2="944" y2="540" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="110" y1="540" x2="110" y2="376" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="520" y="570" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Time</text>
+  <text x="48" y="465.0" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 48 465.0)">Speed (m/s)</text>
+  <path d="M110.0 540.0 C116.8 530.8 137.3 499.2 151.0 484.6 C164.7 470.0 176.1 461.5 192.0 452.3 C207.9 443.1 223.9 435.2 246.7 429.2 C269.4 423.3 301.3 419.2 328.7 416.5 C356.0 413.8 369.7 413.7 410.7 413.1 C451.7 412.5 547.3 413.1 574.7 413.1" fill="none" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M574.7 413.1 C578.1 425.8 586.1 471.2 595.2 489.2 C604.3 507.3 614.5 515.4 629.3 521.5 C644.1 527.7 638.4 525.4 684.0 526.2 C729.6 526.9 866.2 526.2 902.7 526.2" fill="none" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="159.2" y="512.308" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1</text>
+  <text x="233" y="456.923" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2</text>
+  <text x="479" y="438.462" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3</text>
+  <text x="629.333" y="484.615" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4</text>
+  <text x="793.333" y="507.692" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">new, slower terminal velocity</text>
+</svg>

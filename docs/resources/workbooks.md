@@ -27,6 +27,9 @@ Print a workbook, or download it and write on it on your device. Each one has:
 | [Energy conservation and efficiency (PDF)](../files/workbooks/energy-efficiency.pdf) | [Energy and efficiency](../physics/energy.md) |
 | [Electrical circuits (PDF)](../files/workbooks/electrical-circuits.pdf) | [Electrical circuits](../physics/electrical-circuits.md) |
 | [Energy sources and the future (PDF)](../files/workbooks/energy-sources.pdf) | [Energy sources and the future](../physics/energy-sources.md) |
+| [Waves and the electromagnetic spectrum (PDF)](../files/workbooks/waves.pdf) | [Waves](../physics/waves.md) |
+| [Sound and light (PDF)](../files/workbooks/sound-and-light.pdf) | [Sound](../physics/sound.md), [Light](../physics/light.md) |
+| [Motion and Newton's laws (PDF)](../files/workbooks/motion-and-forces.pdf) | [Motion](../physics/motion.md), [Forces and Newton's laws](../physics/forces-and-newtons-laws.md) |
 
 ## Earth and space
 

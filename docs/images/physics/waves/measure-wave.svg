@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Measuring a wave from a graph</title>
+  <desc id="d">A wave on grid paper. The vertical axis is height in centimetres from -4 to 4 and the horizontal axis is distance in centimetres from 0 to 40. The crests are at 5, 21 and 37 cm and reach 3 cm. Amplitude is 3 cm and wavelength is 16 cm.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="430" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Amplitude from the middle. Wavelength from crest to crest.</text>
+  <line x1="110" y1="81" x2="110" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="130.5" y1="81" x2="130.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="151" y1="81" x2="151" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="171.5" y1="81" x2="171.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="192" y1="81" x2="192" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="212.5" y1="81" x2="212.5" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="233" y1="81" x2="233" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="253.5" y1="81" x2="253.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="274" y1="81" x2="274" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="294.5" y1="81" x2="294.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="315" y1="81" x2="315" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="335.5" y1="81" x2="335.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="356" y1="81" x2="356" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="376.5" y1="81" x2="376.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="397" y1="81" x2="397" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="417.5" y1="81" x2="417.5" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="438" y1="81" x2="438" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="458.5" y1="81" x2="458.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="479" y1="81" x2="479" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="499.5" y1="81" x2="499.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="520" y1="81" x2="520" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="540.5" y1="81" x2="540.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="561" y1="81" x2="561" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="581.5" y1="81" x2="581.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="602" y1="81" x2="602" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="622.5" y1="81" x2="622.5" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="643" y1="81" x2="643" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="663.5" y1="81" x2="663.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="684" y1="81" x2="684" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="704.5" y1="81" x2="704.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="725" y1="81" x2="725" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="745.5" y1="81" x2="745.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="766" y1="81" x2="766" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="786.5" y1="81" x2="786.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="807" y1="81" x2="807" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="827.5" y1="81" x2="827.5" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="848" y1="81" x2="848" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="868.5" y1="81" x2="868.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="889" y1="81" x2="889" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="909.5" y1="81" x2="909.5" y2="369" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+  <line x1="930" y1="81" x2="930" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="110" y1="81" x2="930" y2="81" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <text x="96" y="87" font-size="17" fill="#1A1A1A" text-anchor="end">4</text>
+  <line x1="110" y1="117" x2="930" y2="117" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="110" y1="153" x2="930" y2="153" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <text x="96" y="159" font-size="17" fill="#1A1A1A" text-anchor="end">2</text>
+  <line x1="110" y1="189" x2="930" y2="189" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="110" y1="225" x2="930" y2="225" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <text x="96" y="231" font-size="17" fill="#1A1A1A" text-anchor="end">0</text>
+  <line x1="110" y1="261" x2="930" y2="261" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="110" y1="297" x2="930" y2="297" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <text x="96" y="303" font-size="17" fill="#1A1A1A" text-anchor="end">−2</text>
+  <line x1="110" y1="333" x2="930" y2="333" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <line x1="110" y1="369" x2="930" y2="369" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+  <text x="96" y="375" font-size="17" fill="#1A1A1A" text-anchor="end">−4</text>
+  <text x="110" y="391" font-size="17" fill="#1A1A1A" text-anchor="middle">0</text>
+  <text x="315" y="391" font-size="17" fill="#1A1A1A" text-anchor="middle">10</text>
+  <text x="520" y="391" font-size="17" fill="#1A1A1A" text-anchor="middle">20</text>
+  <text x="725" y="391" font-size="17" fill="#1A1A1A" text-anchor="middle">30</text>
+  <text x="930" y="391" font-size="17" fill="#1A1A1A" text-anchor="middle">40</text>
+  <line x1="110" y1="225" x2="930" y2="225" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+  <line x1="110" y1="81" x2="110" y2="369" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M110 266.3 L114 258.6 L118 250.6 L122 242.5 L126 234.3 L130 226.0 L134 217.8 L138 209.5 L142 201.4 L146 193.4 L150 185.6 L154 178.0 L158 170.7 L162 163.7 L166 157.1 L170 150.9 L174 145.1 L178 139.7 L182 134.9 L186 130.6 L190 126.9 L194 123.7 L198 121.1 L202 119.2 L206 117.8 L210 117.1 L214 117.0 L218 117.6 L222 118.8 L226 120.6 L230 123.0 L234 126.0 L238 129.6 L242 133.8 L246 138.5 L250 143.7 L254 149.4 L258 155.5 L262 162.0 L266 168.9 L270 176.2 L274 183.7 L278 191.4 L282 199.4 L286 207.5 L290 215.7 L294 224.0 L298 232.2 L302 240.5 L306 248.6 L310 256.6 L314 264.4 L318 272.0 L322 279.3 L326 286.3 L330 292.9 L334 299.1 L338 304.9 L342 310.3 L346 315.1 L350 319.4 L354 323.1 L358 326.3 L362 328.9 L366 330.8 L370 332.2 L374 332.9 L378 333.0 L382 332.4 L386 331.2 L390 329.4 L394 327.0 L398 324.0 L402 320.4 L406 316.2 L410 311.5 L414 306.3 L418 300.6 L422 294.5 L426 288.0 L430 281.1 L434 273.8 L438 266.3 L442 258.6 L446 250.6 L450 242.5 L454 234.3 L458 226.0 L462 217.8 L466 209.5 L470 201.4 L474 193.4 L478 185.6 L482 178.0 L486 170.7 L490 163.7 L494 157.1 L498 150.9 L502 145.1 L506 139.7 L510 134.9 L514 130.6 L518 126.9 L522 123.7 L526 121.1 L530 119.2 L534 117.8 L538 117.1 L542 117.0 L546 117.6 L550 118.8 L554 120.6 L558 123.0 L562 126.0 L566 129.6 L570 133.8 L574 138.5 L578 143.7 L582 149.4 L586 155.5 L590 162.0 L594 168.9 L598 176.2 L602 183.7 L606 191.4 L610 199.4 L614 207.5 L618 215.7 L622 224.0 L626 232.2 L630 240.5 L634 248.6 L638 256.6 L642 264.4 L646 272.0 L650 279.3 L654 286.3 L658 292.9 L662 299.1 L666 304.9 L670 310.3 L674 315.1 L678 319.4 L682 323.1 L686 326.3 L690 328.9 L694 330.8 L698 332.2 L702 332.9 L706 333.0 L710 332.4 L714 331.2 L718 329.4 L722 327.0 L726 324.0 L730 320.4 L734 316.2 L738 311.5 L742 306.3 L746 300.6 L750 294.5 L754 288.0 L758 281.1 L762 273.8 L766 266.3 L770 258.6 L774 250.6 L778 242.5 L782 234.3 L786 226.0 L790 217.8 L794 209.5 L798 201.4 L802 193.4 L806 185.6 L810 178.0 L814 170.7 L818 163.7 L822 157.1 L826 150.9 L830 145.1 L834 139.7 L838 134.9 L842 130.6 L846 126.9 L850 123.7 L854 121.1 L858 119.2 L862 117.8 L866 117.1 L870 117.0 L874 117.6 L878 118.8 L882 120.6 L886 123.0 L890 126.0 L894 129.6 L898 133.8 L902 138.5 L906 143.7 L910 149.4 L914 155.5 L918 162.0 L922 168.9 L926 176.2 L930 183.7" fill="none" stroke="#1565c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="212.5" y1="221" x2="212.5" y2="120" stroke="#c62828" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)" marker-start="url(#arrow-ink)"/>
+  <text x="222.5" y="175" font-size="18" font-weight="bold" fill="#c62828" text-anchor="start" paint-order="stroke" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">amplitude 3 cm</text>
+  <line x1="540.5" y1="103" x2="868.5" y2="103" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)" marker-start="url(#arrow-ink)"/>
+  <text x="704.5" y="131" font-size="18" font-weight="bold" fill="#2d6a4f" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">wavelength 16 cm</text>
+  <text x="520" y="416" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Distance along the wave (cm)</text>
+  <text x="48" y="225" font-size="17" font-weight="bold" text-anchor="middle" transform="rotate(-90 48 225)">Height (cm)</text>
+</svg>

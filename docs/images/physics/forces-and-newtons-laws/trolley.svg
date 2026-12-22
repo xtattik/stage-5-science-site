@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Testing force and mass with a trolley</title>
+  <desc id="d">A trolley on a track is pulled by a string over a pulley with a hanging mass. A phone films it. Two results graphs. Force against acceleration is a straight line up through the origin. Mass against acceleration is a curve that goes down.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Change one thing at a time</text>
+  <rect x="40" y="215" width="330" height="14" rx="0" fill="#bcaaa4" stroke="#5d4037" stroke-width="2"/>
+  <rect x="120" y="170" width="110" height="32" rx="5" fill="#90caf9" stroke="#263238" stroke-width="2"/>
+  <circle cx="142.0" cy="207.0" r="9" fill="#546e7a" stroke="#1A1A1A" stroke-width="1.5"/>
+  <circle cx="208.0" cy="207.0" r="9" fill="#546e7a" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="175" y="192" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">trolley</text>
+  <line x1="230" y1="190" x2="378" y2="190" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="385.0" cy="205.0" r="15" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <line x1="400" y1="205" x2="400" y2="285" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="380" y="285" width="40" height="40" rx="0" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+  <text x="400" y="350" font-size="17" fill="#1A1A1A" text-anchor="middle">hanging mass</text>
+  <text x="400" y="372.1" font-size="17" fill="#1A1A1A" text-anchor="middle">(the pulling force)</text>
+  <text x="385" y="172" font-size="17" fill="#1A1A1A" text-anchor="middle">pulley</text>
+  <text x="150" y="250" font-size="17" fill="#1A1A1A" text-anchor="middle">flat track</text>
+  <rect x="60" y="95" width="150" height="42" rx="10" fill="#fff" stroke="#607d8b" stroke-width="2"/>
+  <text x="135" y="121.95" font-size="17" fill="#1A1A1A" text-anchor="middle">phone films it</text>
+  <line x1="520" y1="300" x2="704" y2="300" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="520" y1="300" x2="520" y2="96" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="605" y="330" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Net force</text>
+  <text x="498" y="205.0" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 498 205.0)">Acceleration</text>
+  <path d="M520.0 300.0 L673.0 129.0" fill="none" stroke="#1565c0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="605" y="358" font-size="17" fill="#1A1A1A" text-anchor="middle">same mass: more force,</text>
+  <text x="605" y="380.1" font-size="17" fill="#1A1A1A" text-anchor="middle">more acceleration</text>
+  <line x1="780" y1="300" x2="964" y2="300" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <line x1="780" y1="300" x2="780" y2="96" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <text x="865" y="330" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Mass</text>
+  <text x="758" y="205.0" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle" transform="rotate(-90 758 205.0)">Acceleration</text>
+  <path d="M797.9 119.0 C798.6 124.8 800.3 142.3 802.1 153.8 C803.9 165.4 806.4 178.3 808.9 188.2 C811.4 198.2 813.7 205.6 817.4 213.6 C821.1 221.7 825.9 230.2 831.0 236.7 C836.1 243.1 840.9 247.7 848.0 252.5 C855.1 257.3 865.0 262.1 873.5 265.5 C882.0 268.8 889.1 270.6 899.0 272.9 C908.9 275.1 927.3 277.9 933.0 278.9" fill="none" stroke="#c62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="865" y="358" font-size="17" fill="#1A1A1A" text-anchor="middle">same force: more mass,</text>
+  <text x="865" y="380.1" font-size="17" fill="#1A1A1A" text-anchor="middle">less acceleration</text>
+</svg>

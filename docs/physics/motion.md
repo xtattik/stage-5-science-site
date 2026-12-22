@@ -8,6 +8,11 @@
     - You can draw a line graph with the **independent variable** on the x-axis (see [Processing](../skills/processing.md#graphing)).
     - You can substitute numbers into a formula and work it out on a calculator.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Motion and Newton's laws"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/motion-and-forces.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   WAM-18 distance, time, speed, displacement, velocity
   WAM-19 motion diagrams
@@ -63,16 +68,6 @@ Every worked example on this page follows the same five steps:
 | **S**ubstitute | Put your numbers into the formula. |
 | **S**olve | Work it out, and include the **unit** in your answer. |
 
-**Worked example 1: finding speed**
-
-A student runs 100 m in 16 s. What is their average speed?
-
-- **Given:** \(d = 100\ \text{m}\), \(t = 16\ \text{s}\)
-- **Unknown:** \(v\)
-- **Equation:** \(v = \dfrac{d}{t}\)
-- **Substitute:** \(v = \dfrac{100}{16}\)
-- **Solve:** **\(v = 6.25\ \text{m/s}\)**
-
 ### Rearranging the speed formula
 
 You can rearrange \(v = \dfrac{d}{t}\) to find the distance or the time:
@@ -85,15 +80,50 @@ You can rearrange \(v = \dfrac{d}{t}\) to find the distance or the time:
   <figcaption>The formula triangle. Cover the quantity you want, and the triangle shows you how to find it.</figcaption>
 </figure>
 
-**Worked example 2: finding distance**
+???+ example "Worked examples: speed, distance and time"
 
-A bus travels at 15 m/s for 40 s. How far does it go?
+    === "1. Follow: finding speed"
 
-- **Given:** \(v = 15\ \text{m/s}\), \(t = 40\ \text{s}\)
-- **Unknown:** \(d\)
-- **Equation:** \(d = v \times t\)
-- **Substitute:** \(d = 15 \times 40\)
-- **Solve:** **\(d = 600\ \text{m}\)**
+        A student runs 100 m in 16 s. What is their average speed?
+
+        **Given.** The question gives a distance and a time: \(d = 100\ \text{m}\), \(t = 16\ \text{s}\).
+
+        **Unknown.** It asks for speed, \(v\).
+
+        **Equation.** Cover \(v\) in the triangle: \(v = \dfrac{d}{t}\)
+
+        **Substitute.** \(v = \dfrac{100}{16}\)
+
+        **Solve.** **\(v = 6.25\ \text{m/s}\)**
+
+        **Does it make sense?** A walk is about 1.5 m/s and the fastest sprinters reach about 12 m/s. So 6.25 m/s is a sensible running speed.
+
+    === "2. Less help: finding distance"
+
+        A bus travels at 15 m/s for 40 s. How far does it go?
+
+        - **Given:** \(v = 15\ \text{m/s}\), \(t = 40\ \text{s}\). **Unknown:** \(d\)
+        - **Equation:** \(d = v \times t\)
+        - **Solve:** \(d = 15 \times 40\) = **600 m**
+
+    === "3. Your turn: finding time"
+
+        A drone flies at 8 m/s. How long does it take to cross a 200 m oval?
+
+        **Step 1.** What is given, and what is unknown?
+
+        ??? success "Check step 1"
+            Given: \(v = 8\ \text{m/s}\), \(d = 200\ \text{m}\). Unknown: \(t\).
+
+        **Step 2.** Which equation do you need?
+
+        ??? success "Check step 2"
+            Cover \(t\) in the triangle: \(t = \dfrac{d}{v}\)
+
+        **Step 3.** Substitute and solve.
+
+        ??? success "Check step 3"
+            \(t = 200 \div 8\) = **25 s**
 
 ### Converting km/h and m/s
 
@@ -117,6 +147,49 @@ Direction matters in lots of real situations. A pilot needs to know whether a 50
 
     **Actually:** Velocity includes a direction and speed does not. A car going around a roundabout at a steady 30 km/h has a constant **speed**, but its **velocity** keeps changing, because its direction keeps changing.
 
+!!! tip "Picture it: a sat nav"
+    The number on a speedometer is a **speed**: 60 km/h. A sat nav needs more: 60 km/h *towards Newcastle*. That is a **velocity**. Turn the car around at the same speed, and the speedometer reads the same, but now you are going the wrong way. The velocity has changed.
+
+???+ example "Worked examples: speed or velocity?"
+
+    === "1. Follow: there and back"
+
+        Ava swims one length of a 50 m pool and back in 80 s. Find her average speed and average velocity.
+
+        **Step 1. Distance.** She swims 50 + 50 = 100 m.
+
+        **Step 2. Average speed.** 100 ÷ 80 = **1.25 m/s**
+
+        **Step 3. Displacement.** She ends where she started, so it is 0 m.
+
+        **Step 4. Average velocity.** 0 ÷ 80 = **0 m/s**
+
+    === "2. Less help: part of the way back"
+
+        A dog runs 60 m east, then 20 m back west. It takes 10 s.
+
+        - **Distance:** 60 + 20 = 80 m, so average speed = 80 ÷ 10 = **8 m/s**
+        - **Displacement:** 60 − 20 = 40 m east, so average velocity = 40 ÷ 10 = **4 m/s east**
+
+    === "3. Your turn: a delivery rider"
+
+        A rider goes 300 m north, then 500 m south. It takes 100 s. Find the average speed and the average velocity.
+
+        **Step 1.** Find the distance and the displacement.
+
+        ??? success "Check step 1"
+            Distance: 300 + 500 = 800 m. Displacement: 500 − 300 = 200 m **south**.
+
+        **Step 2.** Find the average speed.
+
+        ??? success "Check step 2"
+            800 ÷ 100 = **8 m/s**
+
+        **Step 3.** Find the average velocity.
+
+        ??? success "Check step 3"
+            200 ÷ 100 = **2 m/s south**
+
 ## Acceleration
 
 **Acceleration** is how quickly velocity changes. An object accelerates when it:
@@ -136,27 +209,48 @@ To calculate acceleration in a straight line:
 
 *Think of it like this:* an acceleration of \(3\ \text{m/s}^2\) means the velocity goes up by 3 m/s **every second**. After 1 s it is 3 m/s faster, after 2 s it is 6 m/s faster, and so on.
 
-**Worked example 3: speeding up**
+???+ example "Worked examples: acceleration"
 
-A car starts from rest and reaches 24 m/s in 8 s. What is its acceleration?
+    === "1. Follow: speeding up"
 
-- **Given:** \(u = 0\ \text{m/s}\) ("from rest" means starting still), \(v = 24\ \text{m/s}\), \(t = 8\ \text{s}\)
-- **Unknown:** \(a\)
-- **Equation:** \(a = \dfrac{v - u}{t}\)
-- **Substitute:** \(a = \dfrac{24 - 0}{8}\)
-- **Solve:** **\(a = 3\ \text{m/s}^2\)**
+        A car starts from rest and reaches 24 m/s in 8 s. What is its acceleration?
 
-**Worked example 4: slowing down**
+        **Given.** "From rest" means that it starts still: \(u = 0\ \text{m/s}\), \(v = 24\ \text{m/s}\), \(t = 8\ \text{s}\).
 
-A cyclist slows from 10 m/s to 4 m/s in 3 s. What is their acceleration?
+        **Unknown.** \(a\)
 
-- **Given:** \(u = 10\ \text{m/s}\), \(v = 4\ \text{m/s}\), \(t = 3\ \text{s}\)
-- **Unknown:** \(a\)
-- **Equation:** \(a = \dfrac{v - u}{t}\)
-- **Substitute:** \(a = \dfrac{4 - 10}{3} = \dfrac{-6}{3}\)
-- **Solve:** **\(a = -2\ \text{m/s}^2\)**
+        **Equation.** \(a = \dfrac{v - u}{t}\)
 
-The minus sign tells you the cyclist is **slowing down**.
+        **Substitute.** \(a = \dfrac{24 - 0}{8}\)
+
+        **Solve.** **\(a = 3\ \text{m/s}^2\)**. The car gets 3 m/s faster every second.
+
+    === "2. Less help: slowing down"
+
+        A cyclist slows from 10 m/s to 4 m/s in 3 s. What is their acceleration?
+
+        - **Given:** \(u = 10\), \(v = 4\), \(t = 3\)
+        - **Substitute:** \(a = \dfrac{4 - 10}{3} = \dfrac{-6}{3}\)
+        - **Solve:** **\(a = -2\ \text{m/s}^2\)**. The minus sign means that the cyclist is **slowing down**.
+
+    === "3. Your turn: a braking train"
+
+        A train slows from 25 m/s to a stop in 50 s. Find its acceleration.
+
+        **Step 1.** Which number is \(u\) and which is \(v\)?
+
+        ??? success "Check step 1"
+            \(u\) is at the start: 25 m/s. \(v\) is at the end: 0 m/s, because it stops.
+
+        **Step 2.** Substitute. Take care with the order.
+
+        ??? success "Check step 2"
+            \(a = \dfrac{0 - 25}{50}\)
+
+        **Step 3.** Solve, with the unit.
+
+        ??? success "Check step 3"
+            **\(a = -0.5\ \text{m/s}^2\)**. It loses 0.5 m/s every second.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A fast object must have a big acceleration.
@@ -182,6 +276,9 @@ A **motion diagram** shows where an object is at equal time intervals, like a se
 
 In the lab, you can make motion diagrams with a ticker timer (which punches a dot on a paper tape 50 times a second), with a strobe light and a camera, or by stepping through a slow-motion video frame by frame.
 
+!!! tip "Picture it: footprints on the beach"
+    Walk along wet sand and take one step each second. When you stroll, your footprints are close together and evenly spaced. If you speed up to a run, the gaps grow. If you slow down, they shrink. A motion diagram is a line of footprints.
+
 ## Distance–time graphs
 
 A **distance–time graph** shows how far an object has gone as time passes. Time always goes on the **x-axis** (horizontal) and distance on the **y-axis** (vertical).
@@ -202,7 +299,12 @@ The **slope** (or **gradient**) of a straight distance–time graph is the speed
 
 \[ \text{speed} = \dfrac{\text{rise}}{\text{run}} = \dfrac{\text{change in distance}}{\text{change in time}} \]
 
-**Worked example 5: reading a graph**
+<figure markdown="span">
+  ![A straight line on a distance-time graph with a triangle under it. The run is 5 s and the rise is 25 m, so the speed is 25 ÷ 5 = 5 m/s](../images/physics/motion/gradient.svg)
+  <figcaption>Make the triangle big. It makes your answer more accurate.</figcaption>
+</figure>
+
+**Reading a whole journey**
 
 <figure markdown="span">
   ![A distance-time graph of a walk. The line rises steadily from 0 m at 0 s to 300 m at 200 s, is flat from 200 s to 300 s, then rises steadily to 600 m at 500 s](../images/physics/motion/walk-graph.svg)
@@ -215,6 +317,45 @@ The graph shows a student walking to the shops.
 - **From 200 to 300 s:** the line is flat, so the student has **stopped** (maybe waiting at a crossing).
 - **From 300 to 500 s:** the distance goes up from 300 m to 600 m in 200 s. Speed \(= \dfrac{300}{200} = 1.5\ \text{m/s}\) again.
 - **For the whole trip:** average speed \(= \dfrac{600}{500} = 1.2\ \text{m/s}\). This is lower than 1.5 m/s because the stop is included.
+
+???+ example "Worked examples: gradient of a graph"
+
+    === "1. Follow: from the start"
+
+        A line goes from (0 s, 0 m) to (4 s, 12 m). Find the speed.
+
+        **Step 1. Rise.** Distance goes from 0 to 12, so the rise is 12 m.
+
+        **Step 2. Run.** Time goes from 0 to 4, so the run is 4 s.
+
+        **Step 3. Divide.** speed = 12 ÷ 4 = **3 m/s**
+
+    === "2. Less help: not from zero"
+
+        A line goes from (10 s, 50 m) to (30 s, 170 m). Find the speed.
+
+        - **The trap:** don't just divide 170 by 30. Use the *changes*.
+        - **Rise:** 170 − 50 = 120 m. **Run:** 30 − 10 = 20 s
+        - **Speed:** 120 ÷ 20 = **6 m/s**
+
+    === "3. Your turn: two parts of a trip"
+
+        A graph goes from (0 s, 0 m) to (20 s, 80 m), then to (50 s, 140 m). In which part is the object faster?
+
+        **Step 1.** Find the speed in the first part.
+
+        ??? success "Check step 1"
+            80 ÷ 20 = 4 m/s
+
+        **Step 2.** Find the speed in the second part.
+
+        ??? success "Check step 2"
+            Rise 140 − 80 = 60 m. Run 50 − 20 = 30 s. Speed = 2 m/s
+
+        **Step 3.** Compare. How would you see this on the graph without calculating?
+
+        ??? success "Check step 3"
+            The first part is faster (**4 m/s**, compared with 2 m/s). Its line is **steeper**.
 
 ### Drawing your own distance–time graph
 
@@ -237,6 +378,11 @@ A **speed–time graph** shows how the speed changes as time passes. It looks si
 - A **rising line** means the object is **speeding up** (accelerating).
 - A **falling line** means it is **slowing down** (decelerating).
 - A flat line **on the x-axis** (speed = 0) means the object is stopped.
+
+<figure markdown="span">
+  ![A bike ride shown on a distance-time graph and a speed-time graph. A is a steep rising line and a flat line at 6 m/s. B is a flat line at 60 m and a line at 0 m/s. C is a gentle rising line and a flat line at 3 m/s](../images/physics/motion/graph-pair.svg)
+  <figcaption>The same ride. On the left, look at how steep each line is. On the right, look at how high it is.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** A flat line on any motion graph means the object has stopped.
@@ -264,15 +410,43 @@ When a driver sees danger, the car doesn't stop straight away. The **stopping di
   <figcaption>Going faster makes both parts longer. Braking distance grows fastest: at 100 km/h it's about six times what it is at 40 km/h.</figcaption>
 </figure>
 
-**Worked example 6: reaction distance**
+???+ example "Worked examples: stopping distance"
 
-A car is travelling at 60 km/h. The driver's reaction time is 1.5 s. How far does the car travel before the brakes even start working?
+    === "1. Follow: reaction distance"
 
-- **Given:** \(v = 60\ \text{km/h} \div 3.6 = 16.7\ \text{m/s}\), \(t = 1.5\ \text{s}\)
-- **Unknown:** \(d\)
-- **Equation:** \(d = v \times t\)
-- **Substitute:** \(d = 16.7 \times 1.5\)
-- **Solve:** **\(d = 25\ \text{m}\)** (about five car lengths)
+        A car travels at 60 km/h. The driver takes 1.5 s to react. How far does the car go before the brakes start to work?
+
+        **Step 1. Change to m/s.** 60 ÷ 3.6 = 16.7 m/s
+
+        **Step 2. Use distance = speed × time.** The car is still at full speed. \(d = 16.7 \times 1.5\)
+
+        **Step 3. Answer.** **25 m**, about five car lengths.
+
+    === "2. Less help: using a phone"
+
+        The same driver looks at a phone, so they take 3.0 s to react. The braking distance is 20 m. Find the stopping distance.
+
+        - **Reaction distance:** 16.7 × 3.0 = 50 m
+        - **Stopping distance:** 50 + 20 = **70 m**, compared with 45 m without the phone
+
+    === "3. Your turn: a school zone"
+
+        A car travels at 40 km/h. The reaction time is 1.5 s and the braking distance is 9 m. A child steps out 30 m ahead. Does the car stop in time?
+
+        **Step 1.** Change the speed to m/s.
+
+        ??? success "Check step 1"
+            40 ÷ 3.6 = 11.1 m/s
+
+        **Step 2.** Find the reaction distance.
+
+        ??? success "Check step 2"
+            11.1 × 1.5 = 16.7 m, about 17 m
+
+        **Step 3.** Add the braking distance and decide.
+
+        ??? success "Check step 3"
+            17 + 9 = **26 m**. This is less than 30 m, so the car stops in time. At 60 km/h it would need 45 m.
 
 Anything that slows reactions, such as a phone, tiredness, alcohol or drugs, makes the reaction distance longer. A higher speed makes **both** parts longer. That's the science behind school-zone speed limits.
 
@@ -280,6 +454,35 @@ Anything that slows reactions, such as a phone, tiredness, alcohol or drugs, mak
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/40_kmh_School_Zone_sign_on_a_dead_end_street.jpg/960px-40_kmh_School_Zone_sign_on_a_dead_end_street.jpg" alt="A 40 km/h school zone sign beside a suburban street" width="960" height="720" loading="lazy">
   <figcaption>A school zone in Wagga Wagga, NSW. Lower speed means a much shorter stopping distance.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:40_kmh_School_Zone_sign_on_a_dead_end_street.jpg">Bidgee</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Speed is [ distance ÷ time / time ÷ distance ]. Look at the walk to the shops graph above. How far has the student gone after 200 s?
+
+    ??? success "Answer 1"
+        **Distance ÷ time.** After 200 s, the student has gone **300 m**.
+
+2. **Developing.** A cyclist rides 90 m in 15 s. Calculate the average speed, with the unit.
+
+    ??? success "Answer 2"
+        \(v = 90 \div 15\) = **6 m/s**
+
+3. **Competent.** Draw a distance–time graph for this trip: walk 40 m in 20 s, stop for 10 s, then run 60 m in 15 s. Explain how your graph shows when you moved fastest.
+
+    ??? success "Answer 3"
+        Join these points with straight lines: (0 s, 0 m), (20 s, 40 m), (30 s, 40 m) and (45 s, 100 m). The last part is fastest, because it is the **steepest** (60 ÷ 15 = 4 m/s, compared with 2 m/s for the walk).
+
+4. **Proficient.** A motorbike speeds up at 4 m/s² for 5 s. It started at 36 km/h. Find its final speed in m/s and in km/h.
+
+    ??? success "Answer 4"
+        36 km/h ÷ 3.6 = 10 m/s. The speed goes up by 4 × 5 = 20 m/s. Final speed = 10 + 20 = **30 m/s**, which is 30 × 3.6 = **108 km/h**.
+
+5. **Mastery.** A car travels 60 km at 60 km/h, then 60 km at 100 km/h. A student says that the average speed is 80 km/h. Evaluate this claim.
+
+    ??? success "Answer 5"
+        The claim is **wrong**. Average speed is total distance ÷ total time. The first part takes 60 ÷ 60 = 1.0 h and the second takes 60 ÷ 100 = 0.6 h. So the average is 120 ÷ 1.6 = **75 km/h**. It is less than 80, because the car spends more *time* at the slower speed.
 
 ## Key words
 
@@ -298,6 +501,7 @@ Anything that slows reactions, such as a phone, tiredness, alcohol or drugs, mak
 | Motion diagram | A diagram showing an object's position at equal time intervals. |
 | Distance–time graph | A graph of distance (y-axis) against time (x-axis). Its slope is the speed. |
 | Gradient (slope) | How steep a line on a graph is: rise divided by run. |
+| Rise and run | On a graph, the rise is the change up the y-axis. The run is the change along the x-axis. |
 | Speed–time graph | A graph of speed (y-axis) against time (x-axis). |
 | Stopping distance | Reaction distance plus braking distance. |
 
