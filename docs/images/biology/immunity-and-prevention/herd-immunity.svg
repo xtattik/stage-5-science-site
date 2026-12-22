@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How herd immunity works</title>
+  <desc id="d">Three towns of 36 people. In the first nobody is vaccinated and the disease spreads to most people. In the second half are vaccinated and it still spreads to many. In the third nearly all are vaccinated: the disease reaches one person, and two unvaccinated people are protected.</desc>
+  <rect width="1000" height="430" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">The more people who are immune, the harder it is to spread</text>
+  <text x="185" y="82" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">No one vaccinated</text>
+  <circle cx="70.0" cy="120.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="116.0" cy="120.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="162.0" cy="120.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="208.0" cy="120.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="254.0" cy="120.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="300.0" cy="120.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="70.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="116.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="162.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="208.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="254.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="300.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="70.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="116.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="162.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="208.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="254.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="300.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="70.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="116.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="162.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="208.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="254.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="300.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="70.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="116.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="162.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="208.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="254.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="300.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="70.0" cy="330.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="116.0" cy="330.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="162.0" cy="330.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="208.0" cy="330.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="254.0" cy="330.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="300.0" cy="330.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <text x="505" y="82" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Half vaccinated</text>
+  <circle cx="390.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="436.0" cy="120.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="482.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="528.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="574.0" cy="120.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="620.0" cy="120.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="390.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="436.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="482.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="528.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="574.0" cy="162.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="620.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="390.0" cy="204.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="436.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="482.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="528.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="574.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="620.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="390.0" cy="246.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="436.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="482.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="528.0" cy="246.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="574.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="620.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="390.0" cy="288.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="436.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="482.0" cy="288.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="528.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="574.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="620.0" cy="288.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="390.0" cy="330.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="436.0" cy="330.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="482.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="528.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="574.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="620.0" cy="330.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <text x="825" y="82" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Nearly all vaccinated</text>
+  <circle cx="710.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="756.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="802.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="848.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="894.0" cy="120.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="940.0" cy="120.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="710.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="756.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="802.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="848.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="894.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="940.0" cy="162.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="710.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="756.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="802.0" cy="204.0" r="15" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <circle cx="848.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="894.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="940.0" cy="204.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="710.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="756.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="802.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="848.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="894.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="940.0" cy="246.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="710.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="756.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="802.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="848.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="894.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="940.0" cy="288.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="710.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="756.0" cy="330.0" r="15" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <circle cx="802.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="848.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="894.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="940.0" cy="330.0" r="15" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <circle cx="150.0" cy="392.0" r="12" fill="#e53935" stroke="#263238" stroke-width="2"/>
+  <text x="172" y="398" font-size="18" fill="#1A1A1A" text-anchor="start">sick</text>
+  <circle cx="330.0" cy="392.0" r="12" fill="#81c784" stroke="#263238" stroke-width="2"/>
+  <text x="352" y="398" font-size="18" fill="#1A1A1A" text-anchor="start">vaccinated</text>
+  <circle cx="570.0" cy="392.0" r="12" fill="#fff" stroke="#263238" stroke-width="2"/>
+  <text x="592" y="398" font-size="18" fill="#1A1A1A" text-anchor="start">not vaccinated, still healthy</text>
+</svg>

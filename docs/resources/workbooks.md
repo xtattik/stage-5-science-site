@@ -9,6 +9,17 @@ Print a workbook, or download it and write on it on your device. Each one has:
 - **a self-check**, so you can see where you are now and what to do next
 - **answers** at the back.
 
+## Biology
+
+| Workbook | Goes with |
+| --- | --- |
+| [Coordination and homeostasis (PDF)](../files/workbooks/homeostasis.pdf) | [Coordination and homeostasis](../biology/coordination-and-homeostasis.md) |
+| [Disease and how it spreads (PDF)](../files/workbooks/disease.pdf) | [Disease](../biology/disease.md) |
+| [Immunity and preventing disease (PDF)](../files/workbooks/immunity.pdf) | [Immunity and preventing disease](../biology/immunity-and-prevention.md) |
+| [DNA and inheritance (PDF)](../files/workbooks/dna-inheritance.pdf) | [DNA and genes](../biology/dna-and-genes.md), [Inheritance and variation](../biology/inheritance.md) |
+| [Genetic technologies (PDF)](../files/workbooks/genetic-technologies.pdf) | [Genetic technologies](../biology/genetic-technologies.md) |
+| [Evolution and natural selection (PDF)](../files/workbooks/evolution.pdf) | [Evolution and natural selection](../biology/evolution.md) |
+
 ## Chemistry
 
 | Workbook | Goes with |

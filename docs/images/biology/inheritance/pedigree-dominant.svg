@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A three-generation pedigree for a dominant trait</title>
+  <desc id="d">Generation I: 1 is a shaded male, 2 is an unshaded female. Their children in generation II: 1 shaded female, 2 unshaded male, 3 shaded male. II-3 has children with II-4, an unshaded female. Generation III: 1 unshaded male, 2 shaded female, 3 unshaded female.</desc>
+  <rect width="1000" height="470" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Is this trait dominant or recessive?</text>
+  <line x1="330" y1="105" x2="530" y2="105" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="430" y1="105" x2="430" y2="180" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="250" y1="180" x2="610" y2="180" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="250" y1="180" x2="250" y2="240" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="430" y1="180" x2="430" y2="240" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="610" y1="180" x2="610" y2="240" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="610" y1="240" x2="810" y2="240" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="710" y1="240" x2="710" y2="320" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="560" y1="320" x2="860" y2="320" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="560" y1="320" x2="560" y2="375" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="710" y1="320" x2="710" y2="375" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <line x1="860" y1="320" x2="860" y2="375" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+  <rect x="306" y="81" width="48" height="48" rx="0" fill="#5e35b1" stroke="#263238" stroke-width="3"/>
+  <text x="364" y="139" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">1</text>
+  <circle cx="530.0" cy="105.0" r="25" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <text x="564" y="139" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">2</text>
+  <circle cx="250.0" cy="240.0" r="25" fill="#5e35b1" stroke="#263238" stroke-width="3"/>
+  <text x="284" y="274" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">1</text>
+  <rect x="406" y="216" width="48" height="48" rx="0" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <text x="464" y="274" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">2</text>
+  <rect x="586" y="216" width="48" height="48" rx="0" fill="#5e35b1" stroke="#263238" stroke-width="3"/>
+  <text x="644" y="274" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">3</text>
+  <circle cx="810.0" cy="240.0" r="25" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <text x="844" y="274" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">4</text>
+  <rect x="536" y="356" width="48" height="48" rx="0" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <text x="594" y="414" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">1</text>
+  <circle cx="710.0" cy="380.0" r="25" fill="#5e35b1" stroke="#263238" stroke-width="3"/>
+  <text x="744" y="414" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">2</text>
+  <circle cx="860.0" cy="380.0" r="25" fill="#fff" stroke="#263238" stroke-width="3"/>
+  <text x="894" y="414" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="start">3</text>
+  <text x="90" y="112" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="middle">I</text>
+  <text x="90" y="247" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="middle">II</text>
+  <text x="90" y="387" font-size="24" font-weight="bold" fill="#1A1A1A" text-anchor="middle">III</text>
+  <text x="500" y="452" font-size="18" fill="#1A1A1A" text-anchor="middle">shaded = has the trait,  square = male,  circle = female</text>
+</svg>

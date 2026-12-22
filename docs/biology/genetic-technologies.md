@@ -7,6 +7,11 @@
     - Offspring **inherit** genes from their parents (see [Inheritance and variation](inheritance.md)).
     - A good argument uses **evidence** to back up a claim (see [Problem solving](../skills/problem-solving.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Genetic technologies"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/genetic-technologies.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   GEV-10 current and emerging genetic technologies
   GEV-11 uses in conservation, agriculture, industry and medicine
@@ -30,6 +35,23 @@
 
     **Actually:** Selective breeding only mixes genes **already in the species**, and takes many generations. Genetic modification moves a gene **directly** into an organism, often from a different species, in one step.
 
+!!! tip "Picture it: editing a book"
+    Think of DNA as a book.
+
+    - **Selective breeding:** keep the books that you like best and combine their chapters, again and again.
+    - **Genetic modification:** paste in a page from another book.
+    - **CRISPR:** use *find and replace* to fix one word.
+    - **Genetic testing and DNA profiling:** only *read* the book. Nothing is changed.
+
+### How CRISPR works
+
+<figure markdown="span">
+  ![Four steps. A guide finds the matching DNA code. The Cas9 enzyme cuts it. Scientists supply a corrected piece. The cell joins it in, so the gene is changed](../images/biology/genetic-technologies/crispr.svg)
+  <figcaption>CRISPR was adapted from a system that bacteria use to cut up the DNA of viruses.</figcaption>
+</figure>
+
+**In use:** in 2023, the UK and the USA approved a CRISPR treatment for sickle cell disease, an inherited disease that affects red blood cells. Doctors take out some of the patient's bone marrow cells, edit them in the lab and return them. **The risks:** a cut in the wrong place could damage another gene, and the treatment is very expensive.
+
 ## How genetic modification works: making insulin
 
 People with type 1 diabetes need to inject **insulin** (see [Coordination and homeostasis](coordination-and-homeostasis.md)). Insulin used to be taken from the pancreases of pigs and cattle. Today, almost all insulin is made by genetically modified bacteria.
@@ -47,6 +69,16 @@ People with type 1 diabetes need to inject **insulin** (see [Coordination and ho
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DIM38NlkWEo?rel=0" title="Genetic engineering (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Genetic engineering</strong> (FuseSchool; 4:59)</p>
+
+### How a gene gets into a crop
+
+GM cotton makes its own protection against caterpillars.
+
+1. Scientists find a gene in a soil bacterium (*Bacillus thuringiensis*, or Bt) for a protein that kills caterpillars.
+2. The gene is cut out and put into a carrier. This is often another bacterium that naturally puts DNA into plants.
+3. The carrier takes the gene into cotton cells in a dish.
+4. Each cell that takes up the gene is grown into a whole plant. Now every cell in the plant has the gene.
+5. The plants are tested for years for safety, and to see how well they grow, before farmers can use them.
 
 ## Uses of genetic technology
 
@@ -72,6 +104,45 @@ People with type 1 diabetes need to inject **insulin** (see [Coordination and ho
 | People can make informed choices about having children. | **Privacy:** who can see your genetic data? Could insurers or employers use it? |
 | Doctors can choose medicines that suit a person's genes. | Results also reveal information about **relatives** who didn't agree to be tested. |
 | Tests are becoming cheaper. | **Cost:** not everyone can afford tests that aren't covered by Medicare, which raises questions of **fairness**. |
+
+???+ example "Worked examples: looking from more than one side"
+
+    === "1. Follow: a test for heart disease"
+
+        Mia, 30, has a genetic test. It shows that she has a high risk of a heart disease that runs in families. Look at this from three sides.
+
+        **Step 1. Mia.** She can have check-ups and treatment early. But she may feel worried every day.
+
+        **Step 2. Her brother.** He may have the same allele. He might want to know, or he might not. Her result tells him something that he didn't ask for.
+
+        **Step 3. An insurer.** It wants to know the risk, so that it can set prices. But charging Mia more for genes that she can't change seems unfair.
+
+        **Step 4. Name the issues.** Benefit (treatment), privacy (family), fairness (insurance).
+
+    === "2. Less help: GM drought-resistant wheat"
+
+        - **Farmer:** a better harvest in dry years, but the seed costs more and must be bought each year.
+        - **Shopper:** possibly cheaper bread, but some people want to choose food that isn't GM, so labels matter.
+        - **Environment:** less land is needed, but the gene could spread to wild relatives.
+
+    === "3. Your turn: a police DNA database"
+
+        Police want to keep the DNA profile of every person in the state, to solve crimes faster. Look at this from different sides.
+
+        **Step 1.** Who would benefit, and how?
+
+        ??? success "Check step 1"
+            Victims and their families, because crimes could be solved faster. Innocent people could also be cleared.
+
+        **Step 2.** Who might be harmed, and how?
+
+        ??? success "Check step 2"
+            Everyone loses some privacy. Data could be stolen or used for another purpose, and people who did nothing wrong didn't agree to it.
+
+        **Step 3.** Which ethical ideas are involved? Suggest a rule that balances them.
+
+        ??? success "Check step 3"
+            Consent, privacy and benefit to society. For example, keep only the profiles of people who have been convicted, and delete the others.
 
 These are **social** (effects on people and families), **economic** (costs and who pays) and **ethical** (what is right or fair) issues. There often isn't one correct answer, so we need to weigh up the evidence.
 
@@ -111,6 +182,25 @@ When you're asked to write an ethical argument about a genetic technology, use t
 
     **Actually:** A strong ethical argument is based on **facts** and **reasons**. Your opinion is the claim; the evidence and reasoning are what make other people take it seriously.
 
+### Ethical frameworks: four ways to decide what is right
+
+| Framework | The question it asks | Applied to HeLa cells |
+| --- | --- | --- |
+| **Results** | Which choice does the most good and the least harm? | Millions of lives were saved, so using the cells did great good. |
+| **Rights and duties** | Does it respect each person's rights? | Her cells were taken without consent, so her rights were not respected. |
+| **Fairness** | Are the benefits and costs shared fairly? | Companies made money, but her family got nothing for decades. |
+| **Care** | How does it affect relationships and trust? | Her family was hurt, and some communities still trust hospitals less. |
+
+Two people can use the same facts and different frameworks, and reach different answers. In a strong argument, you say which framework you are using and why it matters most here.
+
+**A model paragraph** (the labels show the parts):
+
+> *(Claim)* HeLa cells should still be used, but only with the family's agreement. *(Evidence)* They helped to develop the polio vaccine and are used in thousands of studies. *(Reasoning)* If we look at results, stopping now would harm patients who need new treatments. *(Counter-argument)* However, if we look at rights, the cells were taken without consent. *(Rebuttal)* We can't undo that, but giving the family a say, as has happened since 2013, respects their rights and lets useful research go on.
+
+### Can you trust the source?
+
+Before you use a source about a genetic technology, ask: **Who** wrote it, and do they sell something? **What evidence** do they give? **When** was it written? Do **other sources** agree? A company's advertisement and a protest group's website may both leave out facts. A university, CSIRO or the government regulator (the Office of the Gene Technology Regulator) usually shows its evidence.
+
 ??? extension "Extension: designer babies?"
 
     In 2018, a scientist in China announced that he had used CRISPR to edit the genes of twin babies before birth, to try to make them resistant to HIV. Scientists around the world condemned the experiment as unsafe and unethical, and he was sent to prison. Editing genes in embryos, eggs or sperm (called **germline editing**) means the changes are passed on to all future generations. Most countries, including Australia, don't allow it for having babies. Use the argument structure above to write about whether germline editing should ever be allowed, for example to prevent a serious genetic disease.
@@ -118,6 +208,35 @@ When you're asked to write an ethical argument about a genetic technology, use t
     <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6tw_JVz_IEc?rel=0" title="How CRISPR lets you edit DNA (TED-Ed)" loading="lazy" allowfullscreen></iframe></div>
 
     <p class="video-caption">🎥 <strong>How CRISPR lets you edit DNA</strong> (TED-Ed; 5:29)</p>
+
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name one genetic technology and say one way that it helps people.
+
+    ??? success "Answer 1"
+        For example: genetic modification, which lets bacteria make insulin for people with diabetes.
+
+2. **Developing.** Describe one benefit and one concern about genetic testing.
+
+    ??? success "Answer 2"
+        **Benefit:** a disease can be found and treated early. **Concern:** privacy, such as who can see the results.
+
+3. **Competent.** Compare selective breeding and genetic modification. Give one thing that is the same and two that are different.
+
+    ??? success "Answer 3"
+        **Same:** both give an organism a trait that people want. **Different:** selective breeding takes many generations, but genetic modification takes one step. Selective breeding uses only genes already in the species (or a close relative), but genetic modification can use a gene from any species.
+
+4. **Proficient.** Two uses of GM crops are cotton that needs less insecticide and flowers in a new colour. Justify which is more beneficial.
+
+    ??? success "Answer 4"
+        **GM cotton.** Less insecticide means lower costs, safer work for farmers and less harm to other insects and rivers. A new flower colour brings enjoyment and some income, but doesn't solve a health or environmental problem. Both have similar risks, such as genes spreading to wild plants, so the larger benefit makes cotton easier to justify.
+
+5. **Mastery.** A museum collects skin cells from an endangered frog and wants to use cloning to increase its numbers. Evaluate this plan.
+
+    ??? success "Answer 5"
+        **Benefit:** it could save a species that breeds slowly. **Risks:** clones are genetically identical, so one disease could kill them all. Cloning often fails, it is expensive, and the money might protect more species if it were spent on habitat. If the cause of the decline (such as a fungus) is still there, the clones may die too. **Judgement (example):** use cloning only as a back-up, with cells from many different frogs, together with habitat protection and breeding programs.
 
 ## Key words
 
@@ -135,3 +254,4 @@ When you're asked to write an ethical argument about a genetic technology, use t
 | Environmental DNA (eDNA) | DNA left by living things in water or soil. |
 | Consent | Agreeing to something after being told what it involves. |
 | Ethics | Ideas about what is right, wrong and fair. |
+| Ethical framework | A set of questions that helps you to decide what is right, such as looking at results, rights or fairness. |

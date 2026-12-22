@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A feedback loop, step by step</title>
+  <desc id="d">A loop of six boxes. Stimulus: a change from normal, such as too little water in the blood. Receptor detects it: cells in the brain. Control centre: the hypothalamus. Message: the hormone ADH. Effector: the kidneys. Response: less urine and more water kept in the blood. An arrow returns to the start: water is back to normal, so the response switches off.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">The same six steps work for every feedback loop. Example: water balance</text>
+  <rect x="40" y="70" width="260" height="100" rx="10" fill="#ffe0b2" stroke="#455a64" stroke-width="2"/>
+  <text x="170" y="101.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Stimulus</text>
+  <text x="170" y="126.65" font-size="19" fill="#1A1A1A" text-anchor="middle">too little water</text>
+  <text x="170" y="151.35" font-size="19" fill="#1A1A1A" text-anchor="middle">in the blood</text>
+  <rect x="370" y="70" width="260" height="100" rx="10" fill="#e1f5fe" stroke="#455a64" stroke-width="2"/>
+  <text x="500" y="101.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Receptor</text>
+  <text x="500" y="126.65" font-size="19" fill="#1A1A1A" text-anchor="middle">cells in the brain</text>
+  <text x="500" y="151.35" font-size="19" fill="#1A1A1A" text-anchor="middle">detect the change</text>
+  <rect x="700" y="70" width="260" height="100" rx="10" fill="#ede7f6" stroke="#455a64" stroke-width="2"/>
+  <text x="830" y="101.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Control centre</text>
+  <text x="830" y="126.65" font-size="19" fill="#1A1A1A" text-anchor="middle">the hypothalamus</text>
+  <text x="830" y="151.35" font-size="19" fill="#1A1A1A" text-anchor="middle">sends a message</text>
+  <rect x="700" y="260" width="260" height="100" rx="10" fill="#fce4ec" stroke="#455a64" stroke-width="2"/>
+  <text x="830" y="291.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Message</text>
+  <text x="830" y="316.65" font-size="19" fill="#1A1A1A" text-anchor="middle">the hormone ADH</text>
+  <text x="830" y="341.35" font-size="19" fill="#1A1A1A" text-anchor="middle">travels in the blood</text>
+  <rect x="370" y="260" width="260" height="100" rx="10" fill="#fff9c4" stroke="#455a64" stroke-width="2"/>
+  <text x="500" y="291.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Effector</text>
+  <text x="500" y="316.65" font-size="19" fill="#1A1A1A" text-anchor="middle">the kidneys keep</text>
+  <text x="500" y="341.35" font-size="19" fill="#1A1A1A" text-anchor="middle">more water</text>
+  <rect x="40" y="260" width="260" height="100" rx="10" fill="#e8f5e9" stroke="#455a64" stroke-width="2"/>
+  <text x="170" y="291.95" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Response</text>
+  <text x="170" y="316.65" font-size="19" fill="#1A1A1A" text-anchor="middle">less urine, more</text>
+  <text x="170" y="341.35" font-size="19" fill="#1A1A1A" text-anchor="middle">water in the blood</text>
+  <line x1="302" y1="120" x2="351" y2="120" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M351.0 129.0 L366 120 L351.0 111.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="632" y1="120" x2="681" y2="120" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M681.0 129.0 L696 120 L681.0 111.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="830" y1="172" x2="830" y2="241" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M821.0 241.0 L830 256 L839.0 241.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="698" y1="310" x2="649" y2="310" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M649.0 301.0 L634 310 L649.0 319.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="368" y1="310" x2="319" y2="310" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M319.0 301.0 L304 310 L319.0 319.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="130" y1="258" x2="130" y2="189" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M139.0 189.0 L130 174 L121.0 189.0 Z" fill="#2d6a4f" stroke="#2d6a4f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="210" font-size="18" font-weight="bold" fill="#2d6a4f" text-anchor="start">back to normal, so</text>
+  <text x="150" y="233.4" font-size="18" font-weight="bold" fill="#2d6a4f" text-anchor="start">the loop switches off</text>
+</svg>

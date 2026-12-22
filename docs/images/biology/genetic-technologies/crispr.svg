@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How CRISPR edits a gene</title>
+  <desc id="d">Four steps. 1: a guide molecule finds the matching place in the DNA. 2: the Cas9 enzyme cuts both strands there. 3: scientists supply a new piece of DNA. 4: the cell repairs the cut using the new piece.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">CRISPR: find, cut, replace</text>
+  <rect x="22" y="62" width="227" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="135" y="95" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. Find</text>
+  <text x="135" y="300" font-size="18" fill="#1A1A1A" text-anchor="middle">A guide finds the</text>
+  <text x="135" y="323.4" font-size="18" fill="#1A1A1A" text-anchor="middle">matching DNA code</text>
+  <ellipse cx="135" cy="200" rx="66" ry="66" fill="#e1bee7" stroke="#6a1b9a" stroke-width="2"/>
+  <rect x="48" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="46" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="46" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="70" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="68" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="68" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="92" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="90" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="90" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="114" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="112" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="112" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="136" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="134" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="134" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="158" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="156" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="156" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="180" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="178" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="178" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="202" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="200" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="200" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="112" y="150" width="48" height="12" rx="0" fill="#43a047" stroke="none" stroke-width="0"/>
+  <text x="135" y="145" font-size="16" font-weight="bold" fill="#1b5e20" text-anchor="middle">guide</text>
+  <rect x="265" y="62" width="227" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="378" y="95" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. Cut</text>
+  <text x="378" y="300" font-size="18" fill="#1A1A1A" text-anchor="middle">Cas9 cuts the DNA</text>
+  <text x="378" y="323.4" font-size="18" fill="#1A1A1A" text-anchor="middle">at that spot</text>
+  <rect x="291" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="289" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="289" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="313" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="311" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="311" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="335" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="333" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="333" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="401" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="399" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="399" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="423" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="421" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="421" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="445" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="443" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="443" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <text x="378" y="216" font-size="36" fill="#1A1A1A" text-anchor="middle">✂</text>
+  <rect x="508" y="62" width="227" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="621" y="95" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. Supply</text>
+  <text x="621" y="300" font-size="18" fill="#1A1A1A" text-anchor="middle">Scientists add a</text>
+  <text x="621" y="323.4" font-size="18" fill="#1A1A1A" text-anchor="middle">corrected piece</text>
+  <rect x="534" y="190" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="532" y="183" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="532" y="245" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="556" y="190" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="554" y="183" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="554" y="245" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="578" y="190" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="576" y="183" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="576" y="245" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="644" y="190" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="642" y="183" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="642" y="245" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="666" y="190" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="664" y="183" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="664" y="245" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="688" y="190" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="686" y="183" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="686" y="245" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="600" y="120" width="18" height="56" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="598" y="113" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="598" y="175" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="622" y="120" width="18" height="56" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="620" y="113" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="620" y="175" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="751" y="62" width="227" height="300" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="2"/>
+  <text x="864" y="95" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4. Repair</text>
+  <text x="864" y="300" font-size="18" fill="#1A1A1A" text-anchor="middle">The cell joins it in.</text>
+  <text x="864" y="323.4" font-size="18" fill="#1A1A1A" text-anchor="middle">The gene is changed.</text>
+  <rect x="777" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="775" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="775" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="799" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="797" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="797" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="821" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="819" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="819" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="843" y="175" width="18" height="56" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="841" y="168" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="841" y="230" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="865" y="175" width="18" height="56" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="863" y="168" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="863" y="230" width="24" height="8" rx="0" fill="#fb8c00" stroke="none" stroke-width="0"/>
+  <rect x="887" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="885" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="885" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="909" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="907" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="907" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="931" y="175" width="18" height="56" rx="0" fill="#90a4ae" stroke="none" stroke-width="0"/>
+  <rect x="929" y="168" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+  <rect x="929" y="230" width="24" height="8" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+</svg>

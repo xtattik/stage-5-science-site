@@ -68,5 +68,5 @@
   <text x="870" y="256" font-size="22" font-weight="bold" fill="#2d6a4f" text-anchor="middle">C</text>
   <path d="M690.0 375.0 L690.0 165.0" fill="none" stroke="#90a4ae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
   <path d="M780.0 375.0 L780.0 270.0" fill="none" stroke="#90a4ae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
-  <text x="500" y="455" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A: fast and steady     B: stopped     C: slow and steady</text>
+  <text x="500" y="455" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A: fast and steady,  B: stopped,  C: slow and steady</text>
 </svg>

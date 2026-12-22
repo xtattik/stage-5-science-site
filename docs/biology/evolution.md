@@ -7,6 +7,11 @@
     - **Mutations** create new versions of genes (see [Mutations and variation](inheritance.md#mutations-and-variation)).
     - A **species** is a group of organisms that can breed together and have fertile offspring.
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Evolution and natural selection"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/evolution.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   GEV-13 natural selection and isolation lead to change within and between species
   GEV-14 evidence that life's complexity and diversity changed over geological time
@@ -32,11 +37,61 @@ Natural selection always follows the same steps. Learn them in order: **V-O-C-S-
 
 <p class="video-caption">🧪 <strong>Simulation: Natural Selection</strong>. Try this: Add a mutation (brown fur) and a selection agent (wolves). Watch the population change over generations. <a href="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
+???+ example "Worked examples: explaining natural selection with VOCSI"
+
+    === "1. Follow: stick insects"
+
+        Birds eat stick insects that they can see. Explain how a population of stick insects became well camouflaged.
+
+        **Variation.** Some stick insects looked more like twigs than others, partly because of their genes.
+
+        **Over-production.** They laid far more eggs than could survive.
+
+        **Competition.** They competed for food and had to avoid being eaten by birds.
+
+        **Survival.** Birds missed the ones that looked most like twigs, so these survived and reproduced more.
+
+        **Inheritance.** They passed on their genes. Over many generations, looking like a twig became common.
+
+    === "2. Less help: fast cheetahs"
+
+        - **V:** some cheetahs ran faster than others.
+        - **O and C:** many cubs were born, and they competed for prey.
+        - **S:** faster cheetahs caught more food, so more of them survived to have cubs.
+        - **I:** cubs inherited the genes for speed. Over many generations, most cheetahs were fast.
+
+    === "3. Your turn: head lice"
+
+        A chemical used to kill most head lice. Now it often doesn't work. Explain why.
+
+        **Step 1.** **Variation:** what difference was there before the chemical was used?
+
+        ??? success "Check step 1"
+            By chance, a few lice had a mutation that let them survive the chemical.
+
+        **Step 2.** **Competition and survival:** what happened when people used the chemical?
+
+        ??? success "Check step 2"
+            Most lice died. The few resistant lice survived and reproduced, with little competition.
+
+        **Step 3.** **Inheritance:** what happened over many generations?
+
+        ??? success "Check step 3"
+            They passed on the resistance genes, so now most of the lice are resistant. The chemical didn't *make* them resistant.
+
+!!! tip "Picture it: a sieve"
+    Natural selection is like a sieve. Shake mixed gravel through it, and only stones of the right size are left. The sieve doesn't change any stone. It only decides which ones stay. The environment is the sieve, and if the environment changes, different individuals get through.
+
 ### Australian examples
 
 - **Rabbits and myxomatosis.** In 1950, the myxoma virus was released in Australia to control rabbits. At first it killed more than 99% of infected rabbits. A few rabbits had genes that helped them survive. They bred, and within a few decades many rabbits were resistant.
 - **Cane toads.** Cane toads were brought to Queensland in 1935 and have spread across northern Australia. Toads at the front of the invasion have **longer legs** than toads in older populations, because fast-moving toads reach new areas first and breed with each other.
 - **Antibiotic resistance.** When antibiotics are used, any bacteria with a mutation that lets them survive are left to multiply. This is why "superbugs" are a growing problem, and why antibiotics should only be used when a doctor prescribes them.
+
+<figure markdown="span">
+  ![Before treatment, 2 of 24 bacteria are resistant. After an antibiotic, only those 2 survive. Days later, all the bacteria are resistant](../images/biology/evolution/antibiotic-resistance.svg)
+  <figcaption>The resistant bacteria were there before the antibiotic was used.</figcaption>
+</figure>
 
 !!! misconception "Common mix-up"
     **Wrong idea:** Animals change because they **need** to, or **try** to. For example, giraffes stretched their necks to reach high leaves, so their babies were born with longer necks.
@@ -65,6 +120,14 @@ New species form when one population is split into groups that **can't breed wit
 2. The groups now live in **different environments** and can't swap genes.
 3. Natural selection favours different features in each place, and different mutations happen in each group.
 4. After a very long time, the groups are so different that they **can't breed together** even if they meet. They are now **separate species**.
+
+<figure markdown="span">
+  ![Lizards in one population are split by the sea. On the dry side pale lizards survive, and on the wet side dark lizards survive. When the sea falls, the two groups can no longer breed together](../images/biology/evolution/isolation.svg)
+  <figcaption>Isolation stops the mixing. Different selection does the rest.</figcaption>
+</figure>
+
+!!! tip "Picture it: one language becomes many"
+    Latin was once spoken across much of Europe. When people were cut off from each other, small changes added up in each place. Hundreds of years later, people in Italy, Spain and France could no longer understand each other. One language had become several. Species split in a similar way, but it usually takes much longer.
 
 **An Australian example:** about 12 000 years ago, rising sea levels flooded Bass Strait and cut Tasmania off from the mainland. Animals on either side have evolved separately since then. Some Tasmanian populations, such as the Tasmanian wedge-tailed eagle, are now different enough to be counted as a separate **subspecies**: a step along the way to becoming a new species. Islands like the Galápagos have many species found nowhere else for the same reason.
 
@@ -96,6 +159,18 @@ New species form when one population is split into groups that **can't breed wit
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/960px-Berlin_Archaeopteryx.jpg" alt="A fossil in limestone showing a skeleton with wings, feathers and a long bony tail" width="960" height="1147" loading="lazy">
   <figcaption>The Berlin Archaeopteryx fossil: feathers like a bird, but teeth, claws and a bony tail like a dinosaur.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg">Emily Willoughby</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
+
+!!! tip "Picture it: a detective's case"
+    No detective saw the crime, but fingerprints, camera footage and a witness all point to the same person. In the same way, nobody watched dinosaurs become birds. But fossils, bones and DNA were studied by different people with different methods, and they all point to the same family tree. That is what makes the case strong.
+
+<figure markdown="span">
+  ![Four rock layers. From the bottom: fish at 400 million years, fish with leg-like fins at 375 million years, a four-legged animal at 360 million years, and a lizard-like reptile at 300 million years](../images/biology/evolution/fossil-layers.svg)
+  <figcaption>A simplified fossil sequence, from water to land.</figcaption>
+</figure>
+
+**Reading a fossil sequence:** start at the bottom and look for what changes and what stays the same. Here, fins become leg-like, then become legs with toes. The fish with leg-like fins (such as *Tiktaalik*) is a **transitional fossil**: it has some features of the older group and some of the newer one. In 2004, scientists found it by looking in rocks of exactly the age that the theory predicted.
+
+**How strong is each type of evidence?** Fossils show real organisms and their age, but there are gaps, because most living things never become fossils. DNA is very detailed and can be measured, but it doesn't last for more than about 2 million years. Together they cover each other's weak points.
 
 ### Life over geological time
 
@@ -129,6 +204,17 @@ Aboriginal Peoples have lived in Australia for more than 65 000 years, so they l
 
 These artworks are **evidence**, recorded by people who saw the animals, that fits with what fossils tell us. They belong to the communities whose Country they are on, and their meanings may be culturally sensitive. When studying them, use sources that the Traditional Owners have approved.
 
+### Why did the megafauna die out?
+
+Scientists still argue about this. The two main ideas are:
+
+| Idea | Evidence for it | Problem with it |
+| --- | --- | --- |
+| **People** hunted them or changed the land with fire | Many species disappeared within several thousand years of people spreading across Australia | Very few megafauna bones show signs of hunting |
+| **Climate change** dried out their habitat | Lakes and forests shrank as the climate became drier | They had survived earlier dry periods |
+
+Many scientists now think that both played a part, and that the cause was different in different regions. Aboriginal and Torres Strait Islander Knowledges, including art and stories passed down for thousands of years, add evidence about what lived where, and how Country changed.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/xxa6wB-6jvc?rel=0" title="Extinction of Australia's Megafauna (Behind the News (ABC))" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Extinction of Australia's Megafauna</strong> (Behind the News (ABC); 4:29)</p>
@@ -158,6 +244,35 @@ This shows how science works: ideas are tested against evidence, the wrong parts
   <figcaption>Charles Darwin, photographed around 1868.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_Julia_Margaret_Cameron%2C_c._1868.jpg">Julia Margaret Cameron</a>, Public domain, via Wikimedia Commons</span></figcaption>
 </figure>
 
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name one extinct Australian megafauna animal. What do fossils tell us?
+
+    ??? success "Answer 1"
+        For example, *Diprotodon*. Fossils tell us about organisms that lived in the past and how living things have changed.
+
+2. **Developing.** Put these steps of natural selection in order: the best suited survive, there is variation, helpful genes are passed on, individuals compete.
+
+    ??? success "Answer 2"
+        There is variation → individuals compete → the best suited survive → helpful genes are passed on.
+
+3. **Competent.** Kangaroos live on two islands that were once joined. Explain how they could become two species.
+
+    ??? success "Answer 3"
+        The rising sea **isolated** the two groups, so they couldn't breed with each other. The islands have different environments, so natural selection favoured different features. Different mutations also happened in each group. After a very long time, they were so different that they couldn't breed together, so they are two species.
+
+4. **Proficient.** Explain how fossils and DNA both support the idea that birds are related to dinosaurs.
+
+    ??? success "Answer 4"
+        Fossils such as *Archaeopteryx* have features of both: feathers and wings like a bird, and teeth, claws and a long bony tail like a dinosaur. Dinosaur DNA hasn't survived, but the DNA of living animals shows that birds' closest living relatives are crocodiles, which fits a family tree where birds come from inside the dinosaur group. Two separate types of evidence agree.
+
+5. **Mastery.** Lizards on an island have an average leg length of 40 mm. After a cyclone with strong winds, the average for the survivors is 37 mm. Propose an explanation, and say what further data you would need to show that evolution has happened.
+
+    ??? success "Answer 5"
+        There was variation in leg length. Lizards with shorter legs may have held on to branches better, so more of them survived. This is selection. But no single lizard's legs got shorter. To show **evolution**, you must show that the change is inherited: measure the next generations, and check that their legs are also shorter in the same conditions. You could also compare with an island that the cyclone missed.
+
 ## Key words
 
 | Term | Meaning |
@@ -169,6 +284,7 @@ This shows how science works: ideas are tested against evidence, the wrong parts
 | Species | A group of organisms that can breed together and have fertile offspring. |
 | Isolation | When groups of a population are separated and can't breed together. |
 | Fossil | Preserved remains or traces of an organism from long ago. |
+| Transitional fossil | A fossil with some features of an older group and some of a newer group. |
 | Common ancestor | A species from which two or more later species evolved. |
 | Extinction | When every member of a species has died out. |
 | Megafauna | Giant animals that lived in Australia until about 40 000 years ago. |

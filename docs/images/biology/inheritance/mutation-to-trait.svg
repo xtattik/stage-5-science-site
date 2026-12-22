@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">From mutation to trait</title>
+  <desc id="d">Two rows. Normal: DNA A T G C C A, protein folds into the right shape, trait: makes purple colour. Mutation: one base changes, the protein has a different shape, trait: no colour, white flower.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">One changed base can change a trait</text>
+  <text x="40" y="128" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">Normal gene</text>
+  <rect x="205" y="100" width="38" height="42" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="224" y="129" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="247" y="100" width="38" height="42" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="266" y="129" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="289" y="100" width="38" height="42" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="308" y="129" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="331" y="100" width="38" height="42" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="350" y="129" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="373" y="100" width="38" height="42" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="392" y="129" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="415" y="100" width="38" height="42" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="434" y="129" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <line x1="470" y1="122" x2="515" y2="122" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M515.0 131.0 L530 122 L515.0 113.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="605" cy="122" r="30" fill="#a5d6a7" stroke="#263238" stroke-width="2"/>
+  <path d="M605 122 L640 104 L640 140 Z" fill="#fafafa" stroke="#fafafa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="605" y="174" font-size="17" fill="#1A1A1A" text-anchor="middle">protein makes colour</text>
+  <text x="330" y="174" font-size="17" fill="#1A1A1A" text-anchor="middle">the code for a protein</text>
+  <line x1="680" y1="122" x2="725" y2="122" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M725.0 131.0 L740 122 L725.0 113.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="800.0" cy="100.0" r="15" fill="#ce93d8" stroke="#7b1fa2" stroke-width="2"/>
+  <circle cx="819.0" cy="113.8" r="15" fill="#ce93d8" stroke="#7b1fa2" stroke-width="2"/>
+  <circle cx="811.8" cy="136.2" r="15" fill="#ce93d8" stroke="#7b1fa2" stroke-width="2"/>
+  <circle cx="788.2" cy="136.2" r="15" fill="#ce93d8" stroke="#7b1fa2" stroke-width="2"/>
+  <circle cx="781.0" cy="113.8" r="15" fill="#ce93d8" stroke="#7b1fa2" stroke-width="2"/>
+  <circle cx="800.0" cy="120.0" r="9" fill="#fdd835" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="800" y="174" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">purple flower</text>
+  <text x="40" y="278" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="start">Mutated gene</text>
+  <rect x="205" y="250" width="38" height="42" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="224" y="279" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="247" y="250" width="38" height="42" rx="4" fill="#90caf9" stroke="#263238" stroke-width="1.5"/>
+  <text x="266" y="279" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">T</text>
+  <rect x="289" y="250" width="38" height="42" rx="4" fill="#a5d6a7" stroke="#263238" stroke-width="1.5"/>
+  <text x="308" y="279" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">G</text>
+  <rect x="331" y="250" width="38" height="42" rx="4" fill="#ef9a9a" stroke="#c62828" stroke-width="5"/>
+  <text x="350" y="279" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <rect x="373" y="250" width="38" height="42" rx="4" fill="#ffe082" stroke="#263238" stroke-width="1.5"/>
+  <text x="392" y="279" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <rect x="415" y="250" width="38" height="42" rx="4" fill="#ef9a9a" stroke="#263238" stroke-width="1.5"/>
+  <text x="434" y="279" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">A</text>
+  <line x1="470" y1="272" x2="515" y2="272" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M515.0 281.0 L530 272 L515.0 263.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="560" y="248" width="90" height="48" rx="6" fill="#ffab91" stroke="#263238" stroke-width="2"/>
+  <text x="605" y="324" font-size="17" fill="#1A1A1A" text-anchor="middle">wrong shape: can’t work</text>
+  <text x="350" y="324" font-size="17" font-weight="bold" fill="#c62828" text-anchor="middle">one base has changed</text>
+  <line x1="680" y1="272" x2="725" y2="272" stroke="#455a64" stroke-width="4" stroke-linecap="round"/>
+  <path d="M725.0 281.0 L740 272 L725.0 263.0 Z" fill="#455a64" stroke="#455a64" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="800.0" cy="250.0" r="15" fill="#ffffff" stroke="#455a64" stroke-width="2"/>
+  <circle cx="819.0" cy="263.8" r="15" fill="#ffffff" stroke="#455a64" stroke-width="2"/>
+  <circle cx="811.8" cy="286.2" r="15" fill="#ffffff" stroke="#455a64" stroke-width="2"/>
+  <circle cx="788.2" cy="286.2" r="15" fill="#ffffff" stroke="#455a64" stroke-width="2"/>
+  <circle cx="781.0" cy="263.8" r="15" fill="#ffffff" stroke="#455a64" stroke-width="2"/>
+  <circle cx="800.0" cy="270.0" r="9" fill="#fdd835" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="800" y="324" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">white flower</text>
+  <text x="330" y="76" font-size="20" font-weight="bold" fill="#2d6a4f" text-anchor="middle">DNA</text>
+  <text x="605" y="76" font-size="20" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Protein</text>
+  <text x="800" y="76" font-size="20" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Trait</text>
+</svg>
