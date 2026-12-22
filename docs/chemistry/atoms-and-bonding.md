@@ -7,6 +7,11 @@
     - The **atomic number** is the number of protons, which equals the number of electrons in a neutral atom.
     - You can find an element's **group** (column) and **period** (row) on the [periodic table](../files/nesa-periodic-table.pdf).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Atoms, bonding and formulas"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/atoms-bonding.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   MAT-05 valency: how many electrons an atom gains, loses or shares (hard)
   MAT-06 noble gas configuration and its role in bonding
@@ -28,15 +33,58 @@ Electrons are arranged in **shells** (energy levels) around the nucleus. Each sh
 
 Fill the shells from the inside out. We write the arrangement as numbers separated by commas, called the **electron configuration**.
 
-### Worked example: sodium
+!!! tip "Picture it: seats in a theatre"
+    Think of the shells as rows of seats around a stage. The front row has only 2 seats. The next two rows have 8 seats each. Everyone wants to sit as close as they can, so the front row fills first, then the second row, then the third. Nobody sits in row 3 until row 2 is full.
 
-**Question:** What is the electron configuration of sodium (atomic number 11)?
+<figure markdown="span">
+  ![Three drawings of a sodium atom as its shells fill. The first shell takes 2 electrons, leaving 9. The second shell takes 8, leaving 1. The third shell takes the last 1, giving 2, 8, 1](../images/chemistry/atoms-and-bonding/filling-shells.svg)
+  <figcaption>Filling the shells of sodium, which has 11 electrons.</figcaption>
+</figure>
 
-1. Sodium has **11 electrons**.
-2. The 1st shell takes **2**. That leaves 9.
-3. The 2nd shell takes **8**. That leaves 1.
-4. The 3rd shell takes the last **1**.
-5. **Answer:** 2, 8, 1
+???+ example "Worked examples: electron configurations"
+
+    === "1. Follow: sodium"
+
+        **Question:** What is the electron configuration of sodium (atomic number 11)?
+
+        1. **How many electrons?** The atomic number is the number of protons. A neutral atom has the same number of electrons, so sodium has **11 electrons**.
+        2. **Fill the 1st shell.** It holds 2, so put 2 in. 11 − 2 = **9 left**.
+        3. **Fill the 2nd shell.** It holds 8, so put 8 in. 9 − 8 = **1 left**.
+        4. **Put the rest in the 3rd shell.** The last **1** goes here. The 3rd shell is not full, and that's fine.
+        5. **Check:** 2 + 8 + 1 = 11. That matches the atomic number.
+
+        **Answer:** 2, 8, 1
+
+    === "2. Less help: chlorine"
+
+        **Question:** What is the electron configuration of chlorine (atomic number 17)?
+
+        - 17 electrons.
+        - 1st shell: 2 (15 left). 2nd shell: 8 (7 left). 3rd shell: 7.
+        - Check: 2 + 8 + 7 = 17.
+
+        **Answer:** 2, 8, 7
+
+    === "3. Your turn: calcium"
+
+        **Question:** What is the electron configuration of calcium (atomic number 20)?
+
+        **Step 1.** How many electrons does a calcium atom have?
+
+        ??? success "Check step 1"
+            **20**, the same as the atomic number.
+
+        **Step 2.** Fill the 1st and 2nd shells. How many electrons are left?
+
+        ??? success "Check step 2"
+            2 + 8 = 10 used, so 20 − 10 = **10 left**.
+
+        **Step 3.** The 3rd shell takes 8. What happens to the rest, and what is the configuration?
+
+        ??? success "Check step 3"
+            The last **2** go into the 4th shell. The configuration is **2, 8, 8, 2**. Check: 2 + 8 + 8 + 2 = 20.
+
+Here are some common ones to check yourself against:
 
 | Element | Atomic number | Configuration | Electrons in outer shell |
 | --- | --- | --- | --- |
@@ -83,6 +131,50 @@ Other atoms react so they can end up with a full outer shell, the same as the ne
 
 *Memory hook:* it's easier to move a few electrons than many. Sodium (2, 8, **1**) loses 1 rather than gaining 7. Chlorine (2, 8, **7**) gains 1 rather than losing 7.
 
+!!! tip "Picture it: getting to a full tray of eggs"
+    An egg carton is tidy when it's full or completely empty. If you have a carton with **1** egg left over, the quickest fix is to give that egg away. If your carton is only missing **1** egg, the quickest fix is to get one more. Atoms do the same with outer electrons: they take the shortest path to a full outer shell.
+
+???+ example "Worked examples: valency"
+
+    === "1. Follow: magnesium"
+
+        **Question:** What is the valency of magnesium (atomic number 12), and what will it do when it reacts?
+
+        1. **Write the configuration:** 2, 8, 2.
+        2. **Look at the outer shell:** it has **2** electrons.
+        3. **Which is quicker: losing 2 or gaining 6?** Losing 2 is quicker. Once they're gone, the full shell of 8 underneath becomes the new outer shell.
+        4. **Count the electrons that move:** 2.
+
+        **Answer:** The valency is **2**. Magnesium **loses** 2 electrons.
+
+    === "2. Less help: nitrogen"
+
+        **Question:** What is the valency of nitrogen (atomic number 7)?
+
+        - Configuration: 2, 5. The outer shell has 5 electrons.
+        - A full shell has 8, so it needs 8 − 5 = **3 more**.
+
+        **Answer:** The valency is **3**. Nitrogen gains or shares 3 electrons.
+
+    === "3. Your turn: sulfur"
+
+        **Question:** What is the valency of sulfur (atomic number 16), and what will it do?
+
+        **Step 1.** Write the electron configuration.
+
+        ??? success "Check step 1"
+            **2, 8, 6**
+
+        **Step 2.** How many electrons does the outer shell need to be full?
+
+        ??? success "Check step 2"
+            8 − 6 = **2**
+
+        **Step 3.** State the valency and what sulfur does.
+
+        ??? success "Check step 3"
+            The valency is **2**. Sulfur **gains** 2 electrons from a metal, or **shares** 2 with a non-metal.
+
 ## Ions: cations and anions
 
 When an atom loses or gains electrons, it now has a different number of electrons and protons, so it has a **charge**. A charged atom is called an **ion**.
@@ -97,6 +189,66 @@ When an atom loses or gains electrons, it now has a different number of electron
 
 *Memory hook:* ca**t**ions are "**pawsitive**"; **an**ions are **n**egative.
 
+### How to work out the charge on an ion
+
+Count the protons (+) and the electrons (−), then compare them.
+
+| | Sodium atom, Na | Sodium ion, Na⁺ | Chlorine atom, Cl | Chloride ion, Cl⁻ |
+| --- | --- | --- | --- | --- |
+| Protons (+) | 11 | 11 | 17 | 17 |
+| Electrons (−) | 11 | 10 | 17 | 18 |
+| Overall charge | 0 | **1+** | 0 | **1−** |
+
+The number of **protons never changes** when an ion forms. Only electrons move. That's why it's still sodium.
+
+This also explains why the group tells you the charge. Atoms in the same group have the same number of outer electrons, so they lose or gain the same number. Group 1 atoms all lose 1, so they all form **1+** ions. Group 17 atoms all gain 1, so they all form **1−** ions.
+
+???+ example "Worked examples: charges on ions"
+
+    === "1. Follow: aluminium"
+
+        **Question:** What ion does aluminium (atomic number 13) form?
+
+        1. **Write the configuration:** 2, 8, 3.
+        2. **Decide: lose or gain?** Losing 3 is quicker than gaining 5, so it **loses 3 electrons**.
+        3. **Count what's left:** 13 protons but only 13 − 3 = 10 electrons.
+        4. **Compare:** there are 3 more positives than negatives, so the charge is **3+**.
+
+        **Answer:** Al³⁺, the aluminium ion. It has the configuration 2, 8, the same as neon.
+
+    === "2. Less help: oxygen"
+
+        **Question:** What ion does oxygen (atomic number 8) form?
+
+        - Configuration 2, 6, so it **gains 2** electrons.
+        - 8 protons and 10 electrons: 2 more negatives, so the charge is **2−**.
+
+        **Answer:** O²⁻, the oxide ion (2, 8, the same as neon).
+
+    === "3. Your turn: potassium"
+
+        **Question:** What ion does potassium (atomic number 19) form?
+
+        **Step 1.** Write the configuration of the atom.
+
+        ??? success "Check step 1"
+            **2, 8, 8, 1**
+
+        **Step 2.** Will it lose or gain electrons, and how many?
+
+        ??? success "Check step 2"
+            It **loses 1**. That is quicker than gaining 7.
+
+        **Step 3.** Count protons and electrons in the ion.
+
+        ??? success "Check step 3"
+            19 protons and **18** electrons.
+
+        **Step 4.** Write the symbol and name.
+
+        ??? success "Check step 4"
+            **K⁺**, the potassium ion (2, 8, 8, the same as argon).
+
 !!! misconception "Common mix-up"
     **Wrong idea:** Losing electrons makes an ion negative.
 
@@ -108,6 +260,21 @@ When an atom loses or gains electrons, it now has a different number of electron
 
 ## Three types of bonding
 
+To predict the bond type, find both elements on the periodic table. Metals are on the left and in the middle. Non-metals are on the right (and hydrogen).
+
+| Elements | Bond type | What happens to the electrons | Example |
+| --- | --- | --- | --- |
+| Metal + non-metal | Ionic | **Transferred** from metal to non-metal | Sodium chloride, NaCl |
+| Non-metal + non-metal | Covalent | **Shared** in pairs | Water, H₂O |
+| Metal + metal | Metallic | Free to **move** through the whole metal | Copper, Cu |
+
+!!! tip "Picture it: three ways to get two umbrellas sorted"
+    - **Ionic is giving.** One person has a spare umbrella and gives it to someone who has none.
+    - **Covalent is sharing.** Two people hold one umbrella between them, so they have to stay close together.
+    - **Metallic is a public pool of umbrellas.** Everyone puts theirs in, and anyone can use any of them.
+
+    The umbrellas are the electrons.
+
 ### Ionic bonding: metal + non-metal
 
 A metal atom **transfers** electrons to a non-metal atom. This makes a positive ion and a negative ion. Opposite charges attract, so the ions are held together by strong **ionic bonds**.
@@ -115,6 +282,13 @@ A metal atom **transfers** electrons to a non-metal atom. This makes a positive 
 <figure markdown="span">
   ![A sodium atom with configuration 2, 8, 1 gives its one outer electron to a chlorine atom with configuration 2, 8, 7. This forms a sodium ion, Na plus, with configuration 2, 8 and a chloride ion, Cl minus, with configuration 2, 8, 8. Both now have full outer shells](../images/chemistry/atoms-and-bonding/ionic-bonding.svg)
   <figcaption>Sodium gives one electron to chlorine. Both ions now have full outer shells.</figcaption>
+</figure>
+
+Sometimes more than one electron moves. Magnesium has 2 electrons to lose, and oxygen needs 2, so one of each is a perfect match:
+
+<figure markdown="span">
+  ![A magnesium atom with configuration 2, 8, 2 gives both outer electrons to an oxygen atom with configuration 2, 6. The magnesium ion has a 2 plus charge, the oxide ion has a 2 minus charge, and both have the configuration 2, 8](../images/chemistry/atoms-and-bonding/magnesium-oxide.svg)
+  <figcaption>Magnesium gives two electrons to oxygen. The square brackets and the charge show that these are ions.</figcaption>
 </figure>
 
 In a solid ionic compound, millions of ions are packed in a repeating 3D pattern called a **crystal lattice**. Table salt (sodium chloride) is an example.
@@ -132,6 +306,60 @@ Non-metal atoms **share** pairs of electrons. Each shared pair is one **covalent
   ![Three molecules shown as overlapping circles. Hydrogen, H2: two hydrogen atoms share one pair of electrons. Chlorine, Cl2: two chlorine atoms share one pair. Water, H2O: an oxygen atom shares one pair with each of two hydrogen atoms](../images/chemistry/atoms-and-bonding/covalent-bonding.svg)
   <figcaption>In a covalent bond, two atoms share a pair of electrons. Only outer shells are shown.</figcaption>
 </figure>
+
+### Electron dot diagrams
+
+An **electron dot diagram** shows only the outer electrons. Each pair of dots between two symbols is one covalent bond.
+
+<figure markdown="span">
+  ![Electron dot diagrams. Hydrogen has one shared pair. Water has oxygen sharing one pair with each of two hydrogens, plus two pairs of its own. Ammonia has nitrogen sharing three pairs, plus one pair of its own. Methane has carbon sharing four pairs with four hydrogens](../images/chemistry/atoms-and-bonding/dot-diagrams.svg)
+  <figcaption>Count the dots around each atom. Every hydrogen has 2 and every other atom has 8.</figcaption>
+</figure>
+
+???+ example "Worked examples: electron dot diagrams"
+
+    === "1. Follow: water"
+
+        **Question:** Draw an electron dot diagram for water, H₂O.
+
+        1. **Count outer electrons.** Oxygen (group 16) has 6. Each hydrogen has 1.
+        2. **What does each atom need?** Oxygen needs 2 more to reach 8. Each hydrogen needs 1 more to reach 2 (its only shell holds 2).
+        3. **Put the atom that needs the most in the middle.** That's oxygen, with a hydrogen on two of its sides.
+        4. **Draw one shared pair for each hydrogen:** one electron from oxygen and one from hydrogen.
+        5. **Add the leftover electrons.** Oxygen used 2 of its 6, so 4 are left. Draw them as 2 pairs on the empty sides.
+        6. **Check:** oxygen has 2 + 2 + 4 = 8. Each hydrogen has 2.
+
+    === "2. Less help: ammonia"
+
+        **Question:** Draw an electron dot diagram for ammonia, NH₃.
+
+        - Nitrogen has 5 outer electrons and needs 3 more, so it shares one pair with each of 3 hydrogens.
+        - It used 3 of its 5 electrons, so 2 are left: draw 1 pair on the empty side.
+        - Check: nitrogen has 2 + 2 + 2 + 2 = 8. Each hydrogen has 2.
+
+    === "3. Your turn: hydrogen chloride"
+
+        **Question:** Draw an electron dot diagram for hydrogen chloride, HCl.
+
+        **Step 1.** How many outer electrons does each atom have, and how many more does each need?
+
+        ??? success "Check step 1"
+            Hydrogen has 1 and needs 1. Chlorine has 7 and needs 1.
+
+        **Step 2.** How many pairs do they share?
+
+        ??? success "Check step 2"
+            **One** shared pair.
+
+        **Step 3.** How many electrons are left on chlorine, and how do you draw them?
+
+        ??? success "Check step 3"
+            7 − 1 = **6**, drawn as **3 pairs** around the chlorine.
+
+        **Step 4.** Check both atoms.
+
+        ??? success "Check step 4"
+            Chlorine has 2 + 6 = **8**. Hydrogen has **2**. Both are full.
 
 **Diatomic molecules:** some elements are never found as single atoms. Their atoms pair up into molecules of two atoms, called **diatomic** molecules. The seven are:
 
@@ -176,6 +404,48 @@ The type of bonding explains how a substance behaves.
 | Other | **Brittle**: shatters when hit | Often soft | **Malleable** (can be hammered into shape) and **ductile** (drawn into wires) |
 | Uses linked to properties | Salt for de-icing and food; ionic compounds in batteries | Water as a solvent; CO₂ in fire extinguishers (a gas that doesn't burn) | Copper wires (conducts, ductile); aluminium for aircraft (light, strong) |
 
+You don't need to memorise that table as a list. Three questions explain nearly all of it.
+
+### Question 1: does it melt easily?
+
+Melting means pulling particles apart. The stronger the forces between the particles, the hotter it needs to be.
+
+- **Ionic and metallic** substances are held together by strong attractions all the way through, so they need a lot of heat. Salt melts at 801°C and copper at 1085°C.
+- **Covalent molecules** are only weakly attracted to **each other**, so they separate easily. Ice melts at 0°C.
+
+### Question 2: does it conduct electricity?
+
+A current needs **charged particles that can move**. Look for charges, then ask if they can move.
+
+<figure markdown="span">
+  ![Three boxes. In solid salt the ions are locked in place, so it does not conduct. In melted or dissolved salt the ions are free to move, so it conducts. In a solid metal the electrons are free to move, so it conducts](../images/chemistry/atoms-and-bonding/conducting.svg)
+  <figcaption>To conduct, a substance needs charged particles that are free to move.</figcaption>
+</figure>
+
+Covalent molecules have no overall charge, so nothing in them can carry a current. That's why pure water, sugar and plastic don't conduct.
+
+### Question 3: does it shatter or bend?
+
+<figure markdown="span">
+  ![When an ionic crystal is hit, a layer shifts so that like charges line up, repel and split the crystal. When a metal is hit, a layer of ions slides but the sea of electrons still holds them all together, so it bends](../images/chemistry/atoms-and-bonding/brittle-malleable.svg)
+  <figcaption>Hit an ionic crystal and it shatters. Hit a metal and it changes shape.</figcaption>
+</figure>
+
+### From property to use
+
+To explain why a material suits a job, join three ideas: **bonding → property → use**.
+
+> Copper has a sea of free electrons (bonding), so it conducts electricity well (property). This makes it suitable for electrical wires (use).
+
+You can also work backwards, from test results to bond type:
+
+| Test result | Substance A | Substance B | Substance C |
+| --- | --- | --- | --- |
+| Melting point | 772°C | 80°C | 660°C |
+| Conducts as a solid? | No | No | Yes |
+| Conducts when melted? | Yes | No | Yes |
+| **So it is…** | **Ionic**: only conducts once its ions can move | **Covalent molecules**: melts easily, never conducts | **Metallic**: conducts even as a solid |
+
 !!! misconception "Common mix-up"
     **Wrong idea:** When water boils, the bonds between hydrogen and oxygen break.
 
@@ -192,12 +462,46 @@ The type of bonding explains how a substance behaves.
     - **[The Periodic Table in 3D](https://sael.net/periodic-table/){target="_blank" rel="noopener"}**: each element is a 3D column whose height shows a property you choose (ionisation energy, size, melting point, density and more), so the patterns across the table jump out. Click an element to see inside its atom.
     - **[Zperiod](https://zperiod.app/){target="_blank" rel="noopener"}**: a detailed periodic table with an ions page and chemistry tools, including an equation balancer, a molar mass calculator, 3D molecule shapes and orbital models. Choose English when it opens, then close the iPhone app pop-up.
 
+## Test yourself
+
+One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
+
+1. **Emerging.** Name the three types of bonds, and say which one joins a metal to a non-metal.
+
+    ??? success "Answer 1"
+        **Ionic, covalent and metallic.** An **ionic** bond joins a metal to a non-metal.
+
+2. **Developing.** Write the electron configuration of sulfur (atomic number 16), and say how many electrons are in its outer shell.
+
+    ??? success "Answer 2"
+        **2, 8, 6.** There are **6** electrons in the outer shell.
+
+3. **Competent.** Describe how a calcium atom (2, 8, 8, 2) forms an ion, and write the ion's symbol.
+
+    ??? success "Answer 3"
+        Calcium **loses its 2 outer electrons** to get a full outer shell, like argon. It now has 20 protons and 18 electrons, so its charge is 2+. The ion is **Ca²⁺**.
+
+4. **Proficient.** A white solid melts at 770°C. It does not conduct electricity as a solid, but it does when dissolved in water. Identify its bond type and justify your answer.
+
+    ??? success "Answer 4"
+        It is **ionic**. The high melting point shows strong attractions all through the solid. It can't conduct as a solid because its ions are locked in place, but once dissolved the ions are **free to move** and carry the current. A metal would conduct as a solid, and covalent molecules would not usually conduct at all.
+
+5. **Mastery.** The "sea of electrons" is a model of metallic bonding. Evaluate it: what does it explain well, and what is one thing it gets wrong or leaves out?
+
+    ??? success "Answer 5"
+        **Explains well:** why metals conduct (the electrons can move) and why they bend without breaking (the sea still holds the ions when layers slide).
+
+        **Limits:** a sea sounds like one smooth liquid, but electrons are tiny separate particles with mostly empty space around them. It also doesn't explain why some metals are much harder or melt at much higher temperatures than others.
+
+        **Judgement:** it's a useful model for explaining properties, as long as you remember it's simplified.
+
 ## Key words
 
 | Term | Meaning |
 | --- | --- |
 | Electron shell | An energy level around the nucleus that holds a set number of electrons. |
 | Electron configuration | How electrons are arranged in shells, for example 2, 8, 1. |
+| Electron dot diagram | A drawing that shows only the outer electrons, as dots around the symbols. |
 | Noble gas configuration | A full outer shell, like the noble gases. |
 | Valency | The number of electrons an atom loses, gains or shares to get a full outer shell. |
 | Ion | An atom that has lost or gained electrons, so it has a charge. |

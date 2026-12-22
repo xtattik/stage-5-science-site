@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="1000" height="390" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Making magnesium oxide</title>
+  <desc id="d">A magnesium atom, 2, 8, 2, gives both of its outer electrons to an oxygen atom, 2, 6. This makes a magnesium ion with a 2 plus charge and an oxide ion with a 2 minus charge. Both have the configuration 2, 8.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+    <marker id="arrow-weight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D55E00"/></marker>
+  </defs>
+  <rect width="1000" height="390" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Making magnesium oxide</text>
+  <circle cx="130" cy="170" r="34" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="130.0" cy="136.0" r="6.5" fill="#263238"/>
+  <circle cx="130.0" cy="204.0" r="6.5" fill="#263238"/>
+  <circle cx="130" cy="170" r="56" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="130.0" cy="114.0" r="6.5" fill="#263238"/>
+  <circle cx="169.6" cy="130.4" r="6.5" fill="#263238"/>
+  <circle cx="186.0" cy="170.0" r="6.5" fill="#263238"/>
+  <circle cx="169.6" cy="209.6" r="6.5" fill="#263238"/>
+  <circle cx="130.0" cy="226.0" r="6.5" fill="#263238"/>
+  <circle cx="90.4" cy="209.6" r="6.5" fill="#263238"/>
+  <circle cx="74.0" cy="170.0" r="6.5" fill="#263238"/>
+  <circle cx="90.4" cy="130.4" r="6.5" fill="#263238"/>
+  <circle cx="130" cy="170" r="78" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="130.0" cy="92.0" r="6.5" fill="#c62828"/>
+  <circle cx="130.0" cy="248.0" r="6.5" fill="#c62828"/>
+  <circle cx="130.0" cy="170.0" r="20" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="130" y="176" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Mg</text>
+  <circle cx="360" cy="170" r="34" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="360.0" cy="136.0" r="6.5" fill="#1565c0"/>
+  <circle cx="360.0" cy="204.0" r="6.5" fill="#1565c0"/>
+  <circle cx="360" cy="170" r="56" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="360.0" cy="114.0" r="6.5" fill="#1565c0"/>
+  <circle cx="408.5" cy="142.0" r="6.5" fill="#1565c0"/>
+  <circle cx="408.5" cy="198.0" r="6.5" fill="#1565c0"/>
+  <circle cx="360.0" cy="226.0" r="6.5" fill="#1565c0"/>
+  <circle cx="311.5" cy="198.0" r="6.5" fill="#1565c0"/>
+  <circle cx="311.5" cy="142.0" r="6.5" fill="#1565c0"/>
+  <circle cx="360.0" cy="170.0" r="20" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="360" y="176" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">O</text>
+  <path d="M130 84 C 180 40, 300 40, 350 100" fill="none" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-weight)"/>
+  <text x="245" y="108" font-size="18" fill="#a84a00" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">2 electrons move</text>
+  <line x1="450" y1="170" x2="540" y2="170" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+  <circle cx="660" cy="170" r="34" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="660.0" cy="136.0" r="6.5" fill="#263238"/>
+  <circle cx="660.0" cy="204.0" r="6.5" fill="#263238"/>
+  <circle cx="660" cy="170" r="56" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="660.0" cy="114.0" r="6.5" fill="#263238"/>
+  <circle cx="699.6" cy="130.4" r="6.5" fill="#263238"/>
+  <circle cx="716.0" cy="170.0" r="6.5" fill="#263238"/>
+  <circle cx="699.6" cy="209.6" r="6.5" fill="#263238"/>
+  <circle cx="660.0" cy="226.0" r="6.5" fill="#263238"/>
+  <circle cx="620.4" cy="209.6" r="6.5" fill="#263238"/>
+  <circle cx="604.0" cy="170.0" r="6.5" fill="#263238"/>
+  <circle cx="620.4" cy="130.4" r="6.5" fill="#263238"/>
+  <circle cx="660.0" cy="170.0" r="20" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="660" y="176" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Mg</text>
+  <circle cx="865" cy="170" r="34" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="865.0" cy="136.0" r="6.5" fill="#1565c0"/>
+  <circle cx="865.0" cy="204.0" r="6.5" fill="#1565c0"/>
+  <circle cx="865" cy="170" r="56" fill="none" stroke="#90a4ae" stroke-width="2"/>
+  <circle cx="865.0" cy="114.0" r="6.5" fill="#1565c0"/>
+  <circle cx="904.6" cy="130.4" r="6.5" fill="#1565c0"/>
+  <circle cx="921.0" cy="170.0" r="6.5" fill="#1565c0"/>
+  <circle cx="904.6" cy="209.6" r="6.5" fill="#1565c0"/>
+  <circle cx="865.0" cy="226.0" r="6.5" fill="#1565c0"/>
+  <circle cx="825.4" cy="209.6" r="6.5" fill="#1565c0"/>
+  <circle cx="809.0" cy="170.0" r="6.5" fill="#1565c0"/>
+  <circle cx="825.4" cy="130.4" r="6.5" fill="#1565c0"/>
+  <circle cx="865.0" cy="170.0" r="20" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="865" y="176" font-size="17" font-weight="bold" fill="#1A1A1A" text-anchor="middle">O</text>
+  <path d="M588 95 h-12 v150 h12" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M732 95 h12 v150 h-12" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M793 95 h-12 v150 h12" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M937 95 h12 v150 h-12" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="764" y="100" font-size="22" font-weight="bold" fill="#c62828" text-anchor="middle">2+</text>
+  <text x="970" y="100" font-size="22" font-weight="bold" fill="#1565c0" text-anchor="middle">2−</text>
+  <text x="130" y="300" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Magnesium atom</text>
+  <text x="130" y="328" font-size="18" fill="#1A1A1A" text-anchor="middle">2, 8, 2</text>
+  <text x="360" y="300" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Oxygen atom</text>
+  <text x="360" y="328" font-size="18" fill="#1A1A1A" text-anchor="middle">2, 6</text>
+  <text x="660" y="300" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Magnesium ion, Mg²⁺</text>
+  <text x="660" y="328" font-size="18" fill="#1A1A1A" text-anchor="middle">2, 8 (full)</text>
+  <text x="865" y="300" font-size="19" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Oxide ion, O²⁻</text>
+  <text x="865" y="328" font-size="18" fill="#1A1A1A" text-anchor="middle">2, 8 (full)</text>
+  <text x="500" y="368" font-size="19" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Opposite charges attract. That attraction is the ionic bond.</text>
+</svg>

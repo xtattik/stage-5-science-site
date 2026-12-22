@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Electron dot diagrams of four molecules</title>
+  <desc id="d">Hydrogen, H2: one shared pair. Water, H2O: oxygen shares one pair with each hydrogen and has two pairs left over. Ammonia, NH3: nitrogen shares three pairs and has one pair left over. Methane, CH4: carbon shares four pairs and has none left over.</desc>
+  <rect width="1000" height="400" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Electron dot diagrams of four molecules</text>
+  <text x="95" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="130.0" cy="182.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="130.0" cy="198.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="165" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <text x="360" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">O</text>
+  <text x="285" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="322.0" cy="182.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="322.0" cy="198.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="360" y="280" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="352.0" cy="229.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="368.0" cy="229.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <circle cx="352.0" cy="150.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="368.0" cy="150.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="398.0" cy="182.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="398.0" cy="198.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="620" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">N</text>
+  <text x="545" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="582.0" cy="182.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="582.0" cy="198.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="695" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="658.0" cy="182.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="658.0" cy="198.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="620" y="280" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="612.0" cy="229.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="628.0" cy="229.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <circle cx="612.0" cy="150.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="628.0" cy="150.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="870" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">C</text>
+  <text x="795" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="832.0" cy="182.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="832.0" cy="198.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="945" y="202" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="908.0" cy="182.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="908.0" cy="198.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="870" y="280" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="862.0" cy="229.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="878.0" cy="229.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="870" y="124" font-size="36" font-weight="bold" fill="#1A1A1A" text-anchor="middle">H</text>
+  <circle cx="862.0" cy="150.0" r="5.5" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <circle cx="878.0" cy="150.0" r="5.5" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="130" y="320" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Hydrogen, H₂</text>
+  <text x="130" y="346" font-size="18" fill="#1A1A1A" text-anchor="middle">1 shared pair</text>
+  <text x="350" y="320" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Water, H₂O</text>
+  <text x="350" y="346" font-size="18" fill="#1A1A1A" text-anchor="middle">2 shared pairs</text>
+  <text x="620" y="320" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Ammonia, NH₃</text>
+  <text x="620" y="346" font-size="18" fill="#1A1A1A" text-anchor="middle">3 shared pairs</text>
+  <text x="870" y="320" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Methane, CH₄</text>
+  <text x="870" y="346" font-size="18" fill="#1A1A1A" text-anchor="middle">4 shared pairs</text>
+  <circle cx="255.0" cy="378.0" r="6" fill="#c62828" stroke="#c62828" stroke-width="1.5"/>
+  <text x="270" y="384" font-size="17" fill="#1A1A1A" text-anchor="start">hydrogen's electron</text>
+  <circle cx="500.0" cy="378.0" r="6" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="515" y="384" font-size="17" fill="#1A1A1A" text-anchor="start">the other atom's electron</text>
+</svg>

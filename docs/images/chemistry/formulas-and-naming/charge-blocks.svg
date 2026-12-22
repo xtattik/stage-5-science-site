@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Balancing with building blocks</title>
+  <desc id="d">Charge blocks. One calcium 2 plus block is as wide as two chloride 1 minus blocks, so the formula is CaCl2. Two aluminium 3 plus blocks are as wide as three oxide 2 minus blocks, so the formula is Al2O3.</desc>
+  <rect width="1000" height="330" rx="16" fill="#fafafa"/>
+  <text x="500" y="38" font-size="24" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Balancing with building blocks</text>
+  <text x="230" y="85" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Calcium chloride</text>
+  <rect x="168" y="105" width="120" height="54" rx="10" fill="#ffcdd2" stroke="#263238" stroke-width="2"/>
+  <text x="228" y="139" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Ca²⁺</text>
+  <rect x="168" y="165" width="58" height="54" rx="10" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+  <text x="197" y="199" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Cl⁻</text>
+  <rect x="230" y="165" width="58" height="54" rx="10" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+  <text x="259" y="199" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Cl⁻</text>
+  <text x="230" y="250" font-size="18" fill="#1A1A1A" text-anchor="middle">1 calcium, 2 chlorides</text>
+  <text x="230" y="273.4" font-size="18" fill="#1A1A1A" text-anchor="middle">+2 and −2 make 0</text>
+  <text x="230" y="310" font-size="26" font-weight="bold" fill="#2d6a4f" text-anchor="middle">CaCl₂</text>
+  <text x="700" y="85" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Aluminium oxide</text>
+  <rect x="514" y="105" width="182" height="54" rx="10" fill="#ffcdd2" stroke="#263238" stroke-width="2"/>
+  <text x="605" y="139" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Al³⁺</text>
+  <rect x="700" y="105" width="182" height="54" rx="10" fill="#ffcdd2" stroke="#263238" stroke-width="2"/>
+  <text x="791" y="139" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Al³⁺</text>
+  <rect x="514" y="165" width="120" height="54" rx="10" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+  <text x="574" y="199" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">O²⁻</text>
+  <rect x="638" y="165" width="120" height="54" rx="10" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+  <text x="698" y="199" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">O²⁻</text>
+  <rect x="762" y="165" width="120" height="54" rx="10" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+  <text x="822" y="199" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">O²⁻</text>
+  <text x="700" y="250" font-size="18" fill="#1A1A1A" text-anchor="middle">2 aluminiums, 3 oxides</text>
+  <text x="700" y="273.4" font-size="18" fill="#1A1A1A" text-anchor="middle">+6 and −6 make 0</text>
+  <text x="700" y="310" font-size="26" font-weight="bold" fill="#2d6a4f" text-anchor="middle">Al₂O₃</text>
+</svg>
