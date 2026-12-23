@@ -136,6 +136,9 @@ By matching the line patterns to elements measured in a laboratory, astronomers 
 
 <p class="video-caption">🎥 <strong>Spectroscopy of Stars (Wonders of the Universe)</strong> (BBC; 4:17)</p>
 
+!!! tip "Try it: Spectrum Detective"
+    Open **[Spectrum Detective](https://classroom-sims.xtattik.workers.dev/spectrum-detective/){target="_blank" rel="noopener"}**. Match the dark lines in five stars to their elements, slide the hydrogen pattern to measure the **redshift** of some galaxies, then look for the pattern in your results. What does it tell you about the Universe?
+
 ### Using the whole EM spectrum
 
 Different objects give off different types of radiation, so astronomers use different telescopes.
