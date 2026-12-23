@@ -37,6 +37,9 @@ Natural selection always follows the same steps. Learn them in order: **V-O-C-S-
 
 <p class="video-caption">🧪 <strong>Simulation: Natural Selection</strong>. Try this: Add a mutation (brown fur) and a selection agent (wolves). Watch the population change over generations. <a href="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
+!!! tip "Try it: Natural Selection Lab"
+    Open the **[Natural Selection Lab](https://classroom-sims.xtattik.workers.dev/natural-selection/){target="_blank" rel="noopener"}**. Be a hungry bird and hunt beetles for four generations, then see what your hunting did to the population. In **Predict and test**, find out what happens with no birds, or with no variation. Then explain [real cases](https://classroom-sims.xtattik.workers.dev/natural-selection/?mode=cases){target="_blank" rel="noopener"} such as cane toads and antibiotic resistance.
+
 ???+ example "Worked examples: explaining natural selection with VOCSI"
 
     === "1. Follow: stick insects"
@@ -128,6 +131,9 @@ New species form when one population is split into groups that **can't breed wit
 
 !!! tip "Picture it: one language becomes many"
     Latin was once spoken across much of Europe. When people were cut off from each other, small changes added up in each place. Hundreds of years later, people in Italy, Spain and France could no longer understand each other. One language had become several. Species split in a similar way, but it usually takes much longer.
+
+!!! tip "Try it: Split a species"
+    In the Natural Selection Lab, open **[Split a species](https://classroom-sims.xtattik.workers.dev/natural-selection/?mode=islands){target="_blank" rel="noopener"}**. Raise the sea for a short time, then for a very long time. Predict when one species will become two.
 
 **An Australian example:** about 12 000 years ago, rising sea levels flooded Bass Strait and cut Tasmania off from the mainland. Animals on either side have evolved separately since then. Some Tasmanian populations, such as the Tasmanian wedge-tailed eagle, are now different enough to be counted as a separate **subspecies**: a step along the way to becoming a new species. Islands like the Galápagos have many species found nowhere else for the same reason.
 
