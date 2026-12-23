@@ -254,6 +254,9 @@ On the Great Barrier Reef, nutrient runoff from farms in Queensland is linked to
 
 **Solutions** include applying fertiliser more precisely (the right amount at the right time), planting vegetation along riverbanks to trap runoff, restoring wetlands that filter water, and keeping more water flowing in rivers.
 
+!!! tip "Try it: Algal Bloom Lab"
+    Open the **[Algal Bloom Lab](https://classroom-sims.xtattik.workers.dev/algal-bloom/){target="_blank" rel="noopener"}**. Run a season, then change one thing and predict what will happen. In the **Farm challenge**, try to get a good harvest without killing the fish. Then trace where the nutrients are getting in with the **Creek investigation**.
+
 ### Looking at the evidence
 
 A class tested a creek at three places on the same day. (This is practice data.)
