@@ -35,6 +35,19 @@ A vaccine contains [[a harmless form or part of a pathogen]]. Lymphocytes make [
 
 {box 50: Sketch a graph of antibody level against time, with a first dose and a second dose.}
 
+## Infection or vaccine: what is the difference?
+
+| | First infection (flu) | Flu vaccine |
+| --- | --- | --- |
+| Antibodies and memory cells made? | [[Yes]] | [[Yes]] |
+| Does the virus copy itself in your cells? | [[Yes]] | [[No]] |
+| How you feel | [[sick for about a week]] | [[fine, or a sore arm for a day or two]] |
+| Can you pass it on? | [[Yes]] | [[No]] |
+
+In one sentence, what is the same and what is different?
+
+{2}
+
 Herd immunity means that…
 
 {2}
