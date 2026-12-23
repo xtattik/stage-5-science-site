@@ -175,7 +175,7 @@ When you **assess** a method, ask: How well does it work? How much does it cost?
 </figure>
 
 !!! tip "Try it: test the methods"
-    In the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**, try masks, distancing and vaccination one at a time and compare the outbreaks. Each vaccination drive immunises 10% of the town. How many drives does it take before the disease struggles to spread?
+    In the **[Disease Spread Simulator](https://classroom-sims.xtattik.workers.dev/disease-spread/){target="_blank" rel="noopener"}**, start with the **Start here** walkthrough. Then in **Herd immunity**, work out the threshold for a disease and test it: vaccinate different shares of the town and see what happens to the people who weren't vaccinated.
 
 ???+ example "Worked examples: choosing the best method"
 
