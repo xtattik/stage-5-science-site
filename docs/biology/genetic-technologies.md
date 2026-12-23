@@ -66,6 +66,9 @@ People with type 1 diabetes need to inject **insulin** (see [Coordination and ho
 3. The plasmid is put back into a bacterium.
 4. The bacteria multiply in huge tanks. Every bacterium follows the human gene's instruction and makes human insulin.
 
+!!! tip "Try it: cut and paste a gene"
+    Open the **[Gene Cut and Paste Lab](https://classroom-sims.xtattik.workers.dev/gene-lab/){target="_blank" rel="noopener"}**. Put the steps in order, then do each one yourself: choose the right "scissors", pair up the loose ends and find the bacteria that make insulin. In **[What went wrong?](https://classroom-sims.xtattik.workers.dev/gene-lab/?mode=wrong){target="_blank" rel="noopener"}**, use the evidence to find each group's mistake. **[Other jobs](https://classroom-sims.xtattik.workers.dev/gene-lab/?mode=jobs){target="_blank" rel="noopener"}** uses the same method for cheese, cotton, canola and trees.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DIM38NlkWEo?rel=0" title="Genetic engineering (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Genetic engineering</strong> (FuseSchool; 4:59)</p>
