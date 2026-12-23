@@ -293,6 +293,9 @@ A **distance–time graph** shows how far an object has gone as time passes. Tim
 - A **steeper** line means a **faster** speed.
 - A **curve that gets steeper** means the object is **speeding up**. A curve that flattens out means it is slowing down.
 
+!!! tip "Try it: Graph Matcher"
+    Drive a car so that its graph matches the target. Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/graph-matcher/){target="_blank" rel="noopener"}**, then try the five **[distance–time levels](https://classroom-sims.xtattik.workers.dev/graph-matcher/?mode=distance){target="_blank" rel="noopener"}**. The pedal sets your speed, so work out how fast each section needs to be.
+
 ### Finding speed from a distance–time graph
 
 The **slope** (or **gradient**) of a straight distance–time graph is the speed. To find it, pick two points on the line and use:
@@ -388,6 +391,9 @@ A **speed–time graph** shows how the speed changes as time passes. It looks si
     **Wrong idea:** A flat line on any motion graph means the object has stopped.
 
     **Actually:** A flat line on a **distance–time** graph means stopped. A flat line on a **speed–time** graph means moving at a **steady speed**. Always check the axis labels.
+
+!!! tip "Try it: Graph Matcher"
+    Now match the **[speed–time levels](https://classroom-sims.xtattik.workers.dev/graph-matcher/?mode=speed){target="_blank" rel="noopener"}**: accelerate, use no pedal, or brake. Then decide **[which graph fits](https://classroom-sims.xtattik.workers.dev/graph-matcher/?mode=which){target="_blank" rel="noopener"}** each trip, and practise the **[calculations](https://classroom-sims.xtattik.workers.dev/graph-matcher/?mode=numbers){target="_blank" rel="noopener"}**, with hints.
 
 ??? extension "Extension: more from a speed–time graph"
 
