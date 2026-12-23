@@ -316,6 +316,9 @@ Half-lives vary hugely: technetium-99m is about 6 hours, carbon-14 is about 5700
 
 <p class="video-caption">🎥 <strong>Half life</strong> (FuseSchool; 4:54)</p>
 
+!!! tip "Try it: Half-life Lab"
+    New to half-life? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/half-life-lab/){target="_blank" rel="noopener"}**. Then **[shake 100 coins](https://classroom-sims.xtattik.workers.dev/half-life-lab/?mode=shake){target="_blank" rel="noopener"}** and see a decay curve appear, and **[predict and test](https://classroom-sims.xtattik.workers.dev/half-life-lab/?mode=predict){target="_blank" rel="noopener"}** which atom goes first and when they are all gone. When you are ready, try the **[half-life questions](https://classroom-sims.xtattik.workers.dev/half-life-lab/?mode=numbers){target="_blank" rel="noopener"}**, with hints.
+
 ## Uses of radioisotopes
 
 | Area | Use | Why that isotope suits it |
@@ -368,6 +371,9 @@ Ask two questions.
             **Days.** That's long enough to find the leak, but it soon decays, so the water and soil aren't radioactive for long.
 
 Most of Australia's nuclear medicine is made in the **OPAL research reactor** at Lucas Heights in Sydney, run by ANSTO (the Australian Nuclear Science and Technology Organisation).
+
+!!! tip "Try it: Choose the isotope"
+    In **[Choose the isotope](https://classroom-sims.xtattik.workers.dev/half-life-lab/?mode=choose){target="_blank" rel="noopener"}**, pick a radioisotope for each job by its half-life and its type of radiation, and see what goes wrong with a poor choice.
 
 ## Fission and fusion
 

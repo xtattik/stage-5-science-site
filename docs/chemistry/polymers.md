@@ -43,6 +43,9 @@ When the monomers join, the **double bond opens up** and links to the next monom
 
 <p class="video-caption">🎥 <strong>Polymerisation of Ethene</strong> (FuseSchool; 3:45)</p>
 
+!!! tip "Try it: Build a polymer"
+    Start with the **[Polymer Lab walkthrough](https://classroom-sims.xtattik.workers.dev/polymer-lab/){target="_blank" rel="noopener"}**. Then **[build three chains](https://classroom-sims.xtattik.workers.dev/polymer-lab/?mode=build){target="_blank" rel="noopener"}** from their monomers, see what happens to the double bonds, and name each polymer.
+
 ## Raw materials for polymers
 
 | Type | Raw material | Examples |
@@ -94,6 +97,9 @@ To choose a plastic for a job, use the same chain as before: **structure → pro
 > LDPE has branched chains that can't pack closely (structure), so it's soft and stretchy (property). This makes it suitable for cling wrap (use).
 
 **Investigating properties:** you could test samples of different plastics for flexibility (bend them), strength (hang masses until they break), hardness (scratch test), heat resistance (in hot water) and whether they float (density).
+
+!!! tip "Try it: Heat it and pull it"
+    In the **[Polymer Lab](https://classroom-sims.xtattik.workers.dev/polymer-lab/?mode=heat){target="_blank" rel="noopener"}**, heat and pull plastics with no cross-links, a few and many, and watch what the chains do. Then **[predict and test](https://classroom-sims.xtattik.workers.dev/polymer-lab/?mode=predict){target="_blank" rel="noopener"}** four ideas and **[choose the right plastic](https://classroom-sims.xtattik.workers.dev/polymer-lab/?mode=choose){target="_blank" rel="noopener"}** for each job.
 
 ## Surveying plastics in your area
 
