@@ -98,6 +98,9 @@ If pathogens get past the barriers, the **immune system** responds. Its main wea
         ??? success "Check step 3"
             It is destroyed before there is enough of it to make you feel sick. You are **immune**.
 
+!!! tip "Try it: be the immune system"
+    Open the **[Immune Response Lab](https://classroom-sims.xtattik.workers.dev/immune-lab/){target="_blank" rel="noopener"}** and work through **Start here**. Then **[fight an infection](https://classroom-sims.xtattik.workers.dev/immune-lab/?mode=fight){target="_blank" rel="noopener"}**: send in the phagocytes, find the lymphocyte that fits the flu virus, copy it and release the antibodies.
+
 This is why you usually catch diseases like chickenpox only once. The second time, your memory cells destroy the pathogen before you feel sick. You are **immune**.
 
 !!! misconception "Common mix-up"
@@ -125,6 +128,25 @@ A **vaccine** contains a harmless version of a pathogen, or just a part of it. I
 
 !!! tip "Picture it: a fire drill"
     A vaccine is a fire drill. Nothing is really burning, but everyone learns where to go. If a real fire starts, nobody has to stop and work it out. A booster is another drill, so that people don't forget.
+
+### Infection or vaccine: what is the difference?
+
+Both train your immune system with the **same antigen**. The training is the same, but the effect on your body is not.
+
+| | First infection (flu) | Flu vaccine |
+| --- | --- | --- |
+| Lymphocytes that fit the antigen copy themselves | Yes | Yes |
+| Antibodies are made | Yes | Yes |
+| Memory cells stay behind | Yes | Yes |
+| The virus copies itself inside your cells | Yes | No |
+| Body cells are damaged | Yes, in the airways | No |
+| How you feel | Sick for about a week, with a fever | Usually fine; some people have a sore arm, or feel tired or feverish, for a day or two |
+| Can you pass the disease on? | Yes | No |
+
+A few vaccines, such as those for measles and chickenpox, contain a **weakened** virus. It copies itself a little, but it can't make a healthy person seriously ill.
+
+!!! tip "Try it: infection and vaccine, side by side"
+    In the **[Immune Response Lab](https://classroom-sims.xtattik.workers.dev/immune-lab/?mode=vaccine){target="_blank" rel="noopener"}**, choose what goes into a vaccine and follow it for three weeks. Then **[compare](https://classroom-sims.xtattik.workers.dev/immune-lab/?mode=compare){target="_blank" rel="noopener"}** one person who catches the flu with one who has the vaccine, and see what happens when both meet the real virus six months later. **[Real diseases](https://classroom-sims.xtattik.workers.dev/immune-lab/?mode=real){target="_blank" rel="noopener"}** compares the risks of four diseases with the side effects of their vaccines, using Australian figures.
 
 **Herd immunity:** when most people in a community are vaccinated, a pathogen can't find enough people to infect, so it struggles to spread. This also protects people who can't be vaccinated, such as newborn babies and people with weak immune systems.
 
