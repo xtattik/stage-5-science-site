@@ -22,7 +22,7 @@ In a chemical reaction, atoms are [[rearranged]] to make new substances. No atom
 | Vinegar + bicarb soda: what happens to the mass reading? | [[goes down, gas escapes]] | [[stays the same]] |
 | Burning steel wool: what happens to the mass reading? | [[goes up, oxygen joins]] | [[stays the same]] |
 
-{box 50: Draw the balloon-and-flask experiment. Label the gas, and show why the reading does not change.}
+{box 50: Draw the sealed bottle experiment. Label the gas, and show why the reading does not change.}
 
 ## Word equations and balanced equations
 
@@ -222,7 +222,7 @@ A: Battery acid at the far left, milk just left of 7, sea water just right of 7,
 {5}
 A: (a) 2K + Cl₂ → 2KCl. (b) 2Ca + O₂ → 2CaO. (c) N₂ + 3H₂ → 2NH₃. (d) CuO + 2HCl → CuCl₂ + H₂O.
 12. Explain why the mass in an open beaker goes down when an antacid tablet fizzes in water. What would you change to show that mass is conserved?
-A: The tablet makes carbon dioxide gas, which escapes from the beaker and takes its mass with it. Seal the container, for example with a balloon over a flask, so the gas is trapped. Then the mass stays the same.
+A: The tablet makes carbon dioxide gas, which escapes from the beaker and takes its mass with it. Seal the container, for example in a strong plastic bottle with a screw cap, so the gas is trapped. Then the mass stays the same.
 13. Write a word equation and a balanced equation with states for sulfuric acid reacting with sodium hydroxide solution.
 {4}
 A: sulfuric acid + sodium hydroxide → sodium sulfate + water. **H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)**

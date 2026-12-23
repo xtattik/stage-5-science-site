@@ -50,11 +50,17 @@ Sometimes it **looks** as if mass changes.
 | Burning steel wool | Oxygen from the air **joins** the iron, so the mass **goes up** | The oxygen was already inside, so the mass **stays the same** |
 
 <figure markdown="span">
-  ![Two experiments on a balance. With an open flask the reading falls from 152.0 grams to 150.6 grams because gas escapes. With a balloon over the flask the reading stays at 160.0 grams because the gas is trapped](../images/chemistry/chemical-reactions/open-closed.svg)
+  ![Two experiments on a balance. With an open flask the reading falls from 152.0 grams to 150.6 grams because gas escapes. With a sealed bottle the reading stays at 160.0 grams because the gas is trapped](../images/chemistry/chemical-reactions/open-closed.svg)
   <figcaption>The reaction is the same both times. Only the open flask lets gas escape.</figcaption>
 </figure>
 
-**Demonstrating it:** put vinegar in a conical flask and bicarb soda in a balloon. Stretch the balloon over the neck, weigh the whole thing, then tip the bicarb in. The balloon inflates, but the reading on the balance doesn't change.
+**Demonstrating it:** put 50 mL of vinegar in a strong 1.25 L plastic soft drink bottle. Wrap 2 g of bicarb soda in a tissue. Weigh the bottle, cap, vinegar and wrapped bicarb together. Drop the bicarb in, screw the cap on quickly and weigh it all again. The bottle goes firm as gas builds up, but the reading doesn't change. Now loosen the cap slowly: the gas hisses out and the reading falls. Only do this with your teacher. Never use a glass bottle or more bicarb than this.
+
+!!! note "Why not a balloon?"
+    A balloon over a flask traps the gas too, but the reading still falls a little. As the balloon swells it pushes air aside, and that air holds it up slightly, the way water holds up a float. A bottle stays the same size, so it gives a fair test.
+
+!!! tip "Try it: Conservation of Mass Lab"
+    Start with the **[burning beam](https://classroom-sims.xtattik.workers.dev/conservation-lab/){target="_blank" rel="noopener"}**: predict what happens when steel wool burns on a pivot balance. Then test five reactions in **[open and sealed containers](https://classroom-sims.xtattik.workers.dev/conservation-lab/?mode=lab){target="_blank" rel="noopener"}**, and **[design your own test](https://classroom-sims.xtattik.workers.dev/conservation-lab/?mode=design){target="_blank" rel="noopener"}** to convince a friend that no mass is lost.
 
 ???+ example "Worked examples: using conservation of mass"
 
@@ -97,6 +103,8 @@ Sometimes it **looks** as if mass changes.
 
         ??? success "Check step 3"
             36 − 4 = **32 g of oxygen**
+
+For more practice with new numbers each time, try **[Find the missing mass](https://classroom-sims.xtattik.workers.dev/conservation-lab/?mode=missing){target="_blank" rel="noopener"}**.
 
 !!! misconception "Common mix-up"
     **Wrong idea:** When wood burns, the mass disappears because only a little ash is left.
