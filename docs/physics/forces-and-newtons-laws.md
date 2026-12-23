@@ -305,6 +305,9 @@ Many situations use more than one. A rocket is pushed up by its gas (third law),
 
 ## Newton's laws in real life: car safety
 
+!!! tip "Try it: Stopping Distance Lab"
+    What stops a car? In **[Forces on the car](https://classroom-sims.xtattik.workers.dev/stopping-lab/?mode=forces){target="_blank" rel="noopener"}**, choose the forces for five moments of a trip and see what they would do to its speed. Then **[predict](https://classroom-sims.xtattik.workers.dev/stopping-lab/?mode=predict){target="_blank" rel="noopener"}** what happens when the same friction force has to stop a car and a trailer, and use Newton's laws to make **[safer roads](https://classroom-sims.xtattik.workers.dev/stopping-lab/?mode=safer){target="_blank" rel="noopener"}**.
+
 Car safety features are designed around Newton's laws.
 
 - **Seatbelts** (first law): in a crash the car stops, but your body keeps moving. The seatbelt supplies the force that stops you, instead of the dashboard or windscreen.

@@ -450,6 +450,9 @@ When a driver sees danger, the car doesn't stop straight away. The **stopping di
 
 Anything that slows reactions, such as a phone, tiredness, alcohol or drugs, makes the reaction distance longer. A higher speed makes **both** parts longer. That's the science behind school-zone speed limits.
 
+!!! tip "Try it: Stopping Distance Lab"
+    A kangaroo hops onto the road. Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/stopping-lab/){target="_blank" rel="noopener"}**, then find the **[fastest speed that stops in time](https://classroom-sims.xtattik.workers.dev/stopping-lab/?mode=drive){target="_blank" rel="noopener"}** on dry, wet and icy roads. Next, **[predict and test](https://classroom-sims.xtattik.workers.dev/stopping-lab/?mode=predict){target="_blank" rel="noopener"}** what a phone, rain and double the speed do to each part. When you are ready, try the **[calculations](https://classroom-sims.xtattik.workers.dev/stopping-lab/?mode=numbers){target="_blank" rel="noopener"}**, with hints.
+
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/40_kmh_School_Zone_sign_on_a_dead_end_street.jpg/960px-40_kmh_School_Zone_sign_on_a_dead_end_street.jpg" alt="A 40 km/h school zone sign beside a suburban street" width="960" height="720" loading="lazy">
   <figcaption>A school zone in Wagga Wagga, NSW. Lower speed means a much shorter stopping distance.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:40_kmh_School_Zone_sign_on_a_dead_end_street.jpg">Bidgee</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</span></figcaption>
