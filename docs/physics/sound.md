@@ -124,6 +124,9 @@ Loudness is measured in **decibels (dB)**. A whisper is about 30 dB, normal talk
 
 <p class="video-caption">🧪 <strong>Simulation: Sound Waves</strong>. Try this: Change the frequency and amplitude of the speaker and listen to how pitch and loudness change. <a href="https://phet.colorado.edu/sims/html/sound-waves/latest/sound-waves_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
+!!! tip "Try it: see a sound and hear it"
+    New to sound waves? Start with the **[Sound Lab walkthrough](https://classroom-sims.xtattik.workers.dev/sound-lab/){target="_blank" rel="noopener"}**. Then use the **[sound scope](https://classroom-sims.xtattik.workers.dev/sound-lab/?mode=scope){target="_blank" rel="noopener"}** to change the frequency and amplitude, and watch and hear what happens. Turn your volume down before you start.
+
 !!! tip "Picture it: a guitar string"
     Pluck a string gently, then hard. It moves further each time, but the note stays the same. You changed the **amplitude**, so you changed the **loudness**.
 
@@ -176,6 +179,9 @@ A **microphone** connected to an **oscilloscope** (or a sound app on a phone) tu
         ??? success "Check step 3"
             A small height means it is **soft**. 200 Hz is near the bottom of the range we hear (20 to 20 000 Hz), so the pitch is fairly **low**.
 
+!!! tip "Try it: match the sound"
+    In **[Match the sound](https://classroom-sims.xtattik.workers.dev/sound-lab/?mode=match){target="_blank" rel="noopener"}**, make a sound that has the same wave as the target. The last one uses only your ears. Then practise finding frequencies with the **[sound questions](https://classroom-sims.xtattik.workers.dev/sound-lab/?mode=numbers){target="_blank" rel="noopener"}**.
+
 !!! misconception "Common mix-up"
     **Wrong idea:** High-pitched sounds are louder.
 
@@ -202,6 +208,9 @@ Have you noticed how an ambulance siren sounds higher as it comes towards you, t
     A friend throws you one tennis ball every second. If they stand still, you catch one every second. If they roll *towards* you on a skateboard, each ball has a shorter trip than the last, so they arrive more often. If they roll *away*, each ball has further to go, so they arrive less often. Your friend never changed how often they throw.
 
 The siren itself doesn't change. Only the sound you hear does.
+
+!!! tip "Try it: the Doppler car"
+    In the **[Doppler car](https://classroom-sims.xtattik.workers.dev/sound-lab/?mode=doppler){target="_blank" rel="noopener"}**, choose where to stand and how fast the car goes, then listen to its horn. What does the driver hear? Next, **[predict and test](https://classroom-sims.xtattik.workers.dev/sound-lab/?mode=predict){target="_blank" rel="noopener"}** what happens to the pitch as a car drives past.
 
 You can investigate this by swinging a buzzer around on a string, or by recording the sound of a car driving past at a steady speed and looking at the frequency on a phone app.
 
