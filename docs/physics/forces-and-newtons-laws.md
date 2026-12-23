@@ -314,6 +314,9 @@ Car safety features are designed around Newton's laws.
 - **Crumple zones and airbags** (second law): they make the stop take longer. If the change in velocity happens over a longer time, the deceleration is smaller, so by \(F = ma\) the force on the people inside is smaller.
 - **Headrests** (first law): in a rear-end crash, the car is pushed forward suddenly. Your head would stay behind and snap backwards without the headrest pushing it forward with the rest of you.
 
+!!! tip "Try it: Crash Lab"
+    Crash a trolley and a dummy in slow motion. Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/crash-lab/){target="_blank" rel="noopener"}**, then switch the seatbelt and crumple zone on and off in the **[crash tests](https://classroom-sims.xtattik.workers.dev/crash-lab/?mode=crash){target="_blank" rel="noopener"}** and compare the force on the dummy. Does a crumple zone help if you aren't wearing a belt? **[Predict and test](https://classroom-sims.xtattik.workers.dev/crash-lab/?mode=predict){target="_blank" rel="noopener"}** it. When you are ready, try the **[calculations](https://classroom-sims.xtattik.workers.dev/crash-lab/?mode=numbers){target="_blank" rel="noopener"}** or improve some **[real designs](https://classroom-sims.xtattik.workers.dev/crash-lab/?mode=design){target="_blank" rel="noopener"}**.
+
 ???+ example "Worked examples: why airbags work"
 
     === "1. Follow: without an airbag"
