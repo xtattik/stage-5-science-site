@@ -272,6 +272,9 @@ In **type 1 diabetes**, the pancreas can't make insulin, so people inject insuli
 !!! tip "Try it: Homeostasis Lab"
     In the **[Homeostasis Lab](https://classroom-sims.xtattik.workers.dev/homeostasis-lab/){target="_blank" rel="noopener"}** you are the body's control centre. Start with the **Tutorial**, then try to get through the three days. Switch effectors like sweating, shivering, insulin and glucagon on when a condition moves out of the safe range, and **off again** when it's back to normal. Which is faster to respond: your nerves or your hormones? Turn on **Feedback loop** to see each stimulus, receptor, control centre, effector and response as it happens.
 
+!!! tip "Try it: reaction time and reflex arcs"
+    Measure how fast you can catch a falling ruler in **[Reaction time](https://classroom-sims.xtattik.workers.dev/homeostasis-lab/learn.html?mode=reaction){target="_blank" rel="noopener"}**, then build a reflex arc and predict what happens when part of it is damaged in **[Reflex arc](https://classroom-sims.xtattik.workers.dev/homeostasis-lab/learn.html?mode=reflex){target="_blank" rel="noopener"}**.
+
 ### When homeostasis breaks down
 
 | Problem | What goes wrong | How treatment restores the balance |
