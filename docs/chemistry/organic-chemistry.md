@@ -288,6 +288,9 @@ A Bunsen burner shows this: with the air hole **open**, you get a hot blue flame
     - fit a **carbon monoxide alarm**
     - treat a **yellow flame** on a gas stove or heater as a warning sign.
 
+!!! tip "Try it: Burning Fuels Lab"
+    New to combustion? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/fuel-lab/){target="_blank" rel="noopener"}**. Then **[open and close the air hole](https://classroom-sims.xtattik.workers.dev/fuel-lab/?mode=burner){target="_blank" rel="noopener"}** of a Bunsen burner and test what each flame makes, **[share out the oxygen](https://classroom-sims.xtattik.workers.dev/fuel-lab/?mode=atoms){target="_blank" rel="noopener"}** atom by atom, **[predict and test](https://classroom-sims.xtattik.workers.dev/fuel-lab/?mode=predict){target="_blank" rel="noopener"}** four ideas about flames, and practise **[staying safe](https://classroom-sims.xtattik.workers.dev/fuel-lab/?mode=safe){target="_blank" rel="noopener"}** from carbon monoxide.
+
 ## How our use of hydrocarbons has changed
 
 | Time | Main use |

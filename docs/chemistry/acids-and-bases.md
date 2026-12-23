@@ -134,6 +134,9 @@ Hydrochloric acid is a **strong** acid. If you add a lot of water, it's still a 
   <figcaption>Universal indicator paper changes colour to show the pH.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Universal_indicator_paper.jpg">Bordercolliez</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Try it: Acids and Neutralisation Lab"
+    New to acids and bases? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/acid-lab/){target="_blank" rel="noopener"}**. Then **[test ten household liquids](https://classroom-sims.xtattik.workers.dev/acid-lab/?mode=test){target="_blank" rel="noopener"}** with universal indicator and a pH meter, and sort them into acids, bases and neutral.
+
 ## Neutralisation
 
 When an acid and a base react, they cancel each other out. This is called **neutralisation**.
@@ -215,6 +218,9 @@ If you slowly add a base to an acid and measure the pH after each addition, the 
 - **Steep jump:** the acid is almost used up. Now one more drop makes a big difference.
 - **Flat end:** there's no acid left. You're only adding more base.
 - **To find the neutral point,** go across from pH 7 to the line, then straight down to the volume. On this graph it's **20 mL**.
+
+!!! tip "Try it: Neutralise it drop by drop"
+    In **[Drop by drop](https://classroom-sims.xtattik.workers.dev/acid-lab/?mode=drops){target="_blank" rel="noopener"}**, add a base to an acid and watch the pH and the particles together. Then **[predict and test](https://classroom-sims.xtattik.workers.dev/acid-lab/?mode=predict){target="_blank" rel="noopener"}** what happens with half the base, or too much. You can also practise **[naming the salt](https://classroom-sims.xtattik.workers.dev/acid-lab/?mode=salt){target="_blank" rel="noopener"}** and **[fix real problems](https://classroom-sims.xtattik.workers.dev/acid-lab/?mode=fix){target="_blank" rel="noopener"}** like sour soil and heartburn.
 
 ### Neutralisation in everyday life
 
