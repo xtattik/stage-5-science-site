@@ -98,6 +98,9 @@ Waves are also sorted by which way the particles vibrate compared with the direc
 
     To remember them: **t**ransverse waves go **t**op to bottom. **Long**itudinal waves move a**long** the direction of travel.
 
+!!! tip "Try it: Wave Lab"
+    New to waves? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/wave-lab/){target="_blank" rel="noopener"}**. Then use the **[wave machine](https://classroom-sims.xtattik.workers.dev/wave-lab/?mode=machine){target="_blank" rel="noopener"}** to shake a rope and a slinky side by side and watch how one bit of each moves.
+
 ## Describing waves
 
 <figure markdown="span">
@@ -250,6 +253,9 @@ When a wave's speed stays the same, a **higher frequency** means a **shorter wav
     | giga (G) | × 1 000 000 000 | 2.4 GHz = 2 400 000 000 Hz |
     | nano (n) | ÷ 1 000 000 000 | 500 nm = 0.0000005 m |
 
+!!! tip "Try it: find and use the rule"
+    On the **[wave machine](https://classroom-sims.xtattik.workers.dev/wave-lab/?mode=machine){target="_blank" rel="noopener"}**, measure the wavelength at three frequencies and see what stays the same. Then **[predict and test](https://classroom-sims.xtattik.workers.dev/wave-lab/?mode=predict){target="_blank" rel="noopener"}** what happens when you shake faster, shake harder or tighten the rope. For more practice, **[match the wave](https://classroom-sims.xtattik.workers.dev/wave-lab/?mode=match){target="_blank" rel="noopener"}** or try the **[wave questions](https://classroom-sims.xtattik.workers.dev/wave-lab/?mode=numbers){target="_blank" rel="noopener"}**, with new numbers each time.
+
 ### Investigating waves
 
 You can investigate wave features with a **slinky spring** on the floor, a long rope, a ripple tank, or a free online wave simulator (see Explore more). Try:
@@ -258,6 +264,9 @@ You can investigate wave features with a **slinky spring** on the floor, a long 
 - shaking harder (bigger amplitude) and seeing whether the speed changes. (It doesn't. The speed depends on the medium, not on how hard you shake.)
 
 **To measure the speed of a slinky wave:** mark a 4 m length on the floor. Flick one pulse and time it for four trips (16 m), because one trip is too quick to time well. Then speed = distance ÷ time. Compare this with \(f\lambda\) when you shake it steadily. If the two answers are close, your measurements are good.
+
+!!! tip "Try it: sort real waves"
+    In **[Sort real waves](https://classroom-sims.xtattik.workers.dev/wave-lab/?mode=sort){target="_blank" rel="noopener"}**, decide whether sound, sunlight and an earthquake wave are transverse or longitudinal, and which ones could cross empty space.
 
 ## The electromagnetic spectrum
 
