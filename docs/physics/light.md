@@ -96,6 +96,33 @@ The colour of an object depends on which colours of light it **reflects** and wh
 
     **Actually:** It removes (absorbs) every colour except red, and reflects only the red. In pure blue light, a red apple looks **black**, because there's no red light for it to reflect.
 
+!!! tip "Try it: change the colour of the lamp"
+    New to this? Start with the **[Colour Lab walkthrough](https://classroom-sims.xtattik.workers.dev/colour-lab/){target="_blank" rel="noopener"}**. Then use **[coloured lights](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=objects){target="_blank" rel="noopener"}** to make a red apple look black and a white T-shirt look blue. Next, **[predict and test](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=predict){target="_blank" rel="noopener"}** your ideas, or practise with **[three-step questions](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=work){target="_blank" rel="noopener"}**.
+
+### Mixing light and using filters
+
+Your eye has three kinds of colour-detecting cells (cones). They respond mostly to red, green and blue light. When two or three of these colours reach your eye together, you see a new colour:
+
+| Light that reaches your eye | What you see |
+| --- | --- |
+| Red and green | Yellow |
+| Green and blue | Cyan (a bright blue-green) |
+| Red and blue | Magenta (a bright pink-purple) |
+| Red, green and blue | White |
+| None | Black |
+
+So a banana looks yellow because it reflects both red and green light, and absorbs blue.
+
+A **filter** is a sheet of clear coloured material. It lets some colours through and absorbs the rest. A red filter lets only red light through.
+
+!!! misconception "Common mix-up"
+    **Wrong idea:** A red filter adds red to the light, like a dye.
+
+    **Actually:** A filter can only take light away. If you shine pure blue light at a red filter, no light comes out.
+
+!!! tip "Try it: filters and secret messages"
+    **[Mix three torches](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=mix){target="_blank" rel="noopener"}** to make yellow and white light, then see what **[filters](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=filters){target="_blank" rel="noopener"}** take away. When you know how they work, use a filter to read a **[secret message](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=secret){target="_blank" rel="noopener"}** and write your own.
+
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Dispersion_of_White_Light_Through_a_Prism.jpg/960px-Dispersion_of_White_Light_Through_a_Prism.jpg" alt="A rainbow band of colours on a surface, made by light passing through a prism" width="960" height="924" loading="lazy">
   <figcaption>A prism splits white light into all the colours that it's made of.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dispersion_of_White_Light_Through_a_Prism.jpg">Aligatorigiganti</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
@@ -366,6 +393,7 @@ One question for each level of the topic [rubric](../resources/rubrics.md). Answ
 | Absorption | When a material takes in light energy, usually turning it into heat. |
 | Reflection | When light bounces off a surface. |
 | Refraction | When light changes direction as it passes from one material into another, because its speed changes. |
+| Filter | A clear coloured material that lets some colours of light through and absorbs the rest. |
 | Scattering | When light is sent off in many directions by tiny particles. |
 | Transparent | Lets almost all light through, so you can see clearly through it. |
 | Translucent | Lets some light through but scatters it. |
