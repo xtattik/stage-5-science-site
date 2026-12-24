@@ -18,6 +18,13 @@ Working scientifically: how scientists ask questions, plan and run investigation
 
 - [Data science: claims, pseudoscience and big data](data-science.md): testing claims, spotting pseudoscience and misleading data, correlation versus causation, and working with large datasets.
 
+## Statistics
+
+- [Statistics: what do your results really say?](statistics.md): fair samples, choosing the right average, spread, and checking whether two groups are really different.
+    - Practise: **[Data Lab](https://classroom-sims.xtattik.workers.dev/data-lab/){target="_blank" rel="noopener"}**, samples, averages, odd results and a whole investigation.
+- [Extension: statistics for bigger projects](statistics-extension.md): optional tools for student research projects: standard deviation, error bars, p-values and t-tests, correlation and chi-squared.
+    - Practise: **[Statistics Lab](https://classroom-sims.xtattik.workers.dev/stats-lab/){target="_blank" rel="noopener"}** (extension).
+
 ## Good lab practices
 
 - [Lab safety](lab-safety.md): handling hot equipment, Bunsen burners, spills and smelling chemicals safely.

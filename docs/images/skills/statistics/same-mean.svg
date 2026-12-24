@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="760"
+     font-family="Arial, Helvetica, sans-serif">
+  <title>Same mean, different data</title>
+  <desc>Four dot plots with a mean of 10.</desc>
+
+  <!-- background (required for dark mode) -->
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="250" y="50" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Bunched together</text>
+  <line x1="50" y1="200" x2="460" y2="200" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="200" x2="50" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="50" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">0</text>
+  <line x1="118.333" y1="200" x2="118.333" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="118.333" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">4</text>
+  <line x1="186.667" y1="200" x2="186.667" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="186.667" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">8</text>
+  <line x1="255" y1="200" x2="255" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="255" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">12</text>
+  <line x1="323.333" y1="200" x2="323.333" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="323.333" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">16</text>
+  <line x1="391.667" y1="200" x2="391.667" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="391.667" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">20</text>
+  <line x1="460" y1="200" x2="460" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="460" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">24</text>
+  <line x1="220.833" y1="80" x2="220.833" y2="200" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-dasharray="6,4"/>
+  <text x="228.833" y="95" font-size="17" font-weight="bold" fill="#A84A00" text-anchor="start">mean 10</text>
+  <circle cx="203.8" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="210.6" cy="175.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="215.7" cy="160.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="215.7" cy="145.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="220.8" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="220.8" cy="130.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="226.0" cy="175.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="226.0" cy="115.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="231.1" cy="160.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="237.9" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="750" y="50" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Spread out</text>
+  <line x1="550" y1="200" x2="960" y2="200" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="550" y1="200" x2="550" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="550" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">0</text>
+  <line x1="618.333" y1="200" x2="618.333" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="618.333" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">4</text>
+  <line x1="686.667" y1="200" x2="686.667" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="686.667" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">8</text>
+  <line x1="755" y1="200" x2="755" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="755" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">12</text>
+  <line x1="823.333" y1="200" x2="823.333" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="823.333" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">16</text>
+  <line x1="891.667" y1="200" x2="891.667" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="891.667" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">20</text>
+  <line x1="960" y1="200" x2="960" y2="207" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="960" y="227" font-size="17" fill="#1A1A1A" text-anchor="middle">24</text>
+  <line x1="720.833" y1="80" x2="720.833" y2="200" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-dasharray="6,4"/>
+  <text x="728.833" y="95" font-size="17" font-weight="bold" fill="#A84A00" text-anchor="start">mean 10</text>
+  <circle cx="584.2" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="626.9" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="661.0" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="686.7" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="712.3" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="729.4" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="755.0" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="780.6" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="814.8" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="857.5" cy="190.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="250" y="315" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Two bunches</text>
+  <line x1="50" y1="465" x2="460" y2="465" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="465" x2="50" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="50" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">0</text>
+  <line x1="118.333" y1="465" x2="118.333" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="118.333" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">4</text>
+  <line x1="186.667" y1="465" x2="186.667" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="186.667" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">8</text>
+  <line x1="255" y1="465" x2="255" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="255" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">12</text>
+  <line x1="323.333" y1="465" x2="323.333" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="323.333" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">16</text>
+  <line x1="391.667" y1="465" x2="391.667" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="391.667" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">20</text>
+  <line x1="460" y1="465" x2="460" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="460" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">24</text>
+  <line x1="220.833" y1="345" x2="220.833" y2="465" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-dasharray="6,4"/>
+  <text x="228.833" y="360" font-size="17" font-weight="bold" fill="#A84A00" text-anchor="start">mean 10</text>
+  <circle cx="118.3" cy="455.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="125.2" cy="440.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="130.3" cy="425.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="135.4" cy="455.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="142.2" cy="440.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="299.4" cy="455.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="306.2" cy="440.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="311.4" cy="425.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="316.5" cy="455.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="323.3" cy="440.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="750" y="315" font-size="21" font-weight="bold" fill="#1A1A1A" text-anchor="middle">One far outlier</text>
+  <line x1="550" y1="465" x2="960" y2="465" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="550" y1="465" x2="550" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="550" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">0</text>
+  <line x1="618.333" y1="465" x2="618.333" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="618.333" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">4</text>
+  <line x1="686.667" y1="465" x2="686.667" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="686.667" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">8</text>
+  <line x1="755" y1="465" x2="755" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="755" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">12</text>
+  <line x1="823.333" y1="465" x2="823.333" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="823.333" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">16</text>
+  <line x1="891.667" y1="465" x2="891.667" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="891.667" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">20</text>
+  <line x1="960" y1="465" x2="960" y2="472" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="960" y="492" font-size="17" fill="#1A1A1A" text-anchor="middle">24</text>
+  <line x1="720.833" y1="345" x2="720.833" y2="465" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-dasharray="6,4"/>
+  <text x="728.833" y="360" font-size="17" font-weight="bold" fill="#A84A00" text-anchor="start">mean 10</text>
+  <circle cx="679.8" cy="455.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="685.0" cy="440.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="690.1" cy="425.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="693.5" cy="410.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="696.9" cy="455.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="700.3" cy="440.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="703.8" cy="395.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="707.2" cy="425.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="710.6" cy="410.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="941.2" cy="455.0" r="7" fill="#0072B2" stroke="#1A1A1A" stroke-width="1"/>
+</svg>

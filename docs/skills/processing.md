@@ -93,6 +93,8 @@ When you are analysing your data, there are things you can do to help make sense
 
 You don't have to calculate every one of these for every investigation. Think about whether it will give you information that is relevant to your hypothesis **and/or** the quality of your experiment.
 
+For worked examples, and how to tell if two groups are really different, see [Statistics: what do your results really say?](statistics.md)
+
 Some things to think about working out for your data:
 
 - **Maximum value:** the highest value in your results.
@@ -107,6 +109,8 @@ Some things to think about working out for your data:
     *This part is optional. It goes beyond what you need in Year 9 or 10, but it is here if you want a challenge or you are planning a bigger project, such as one of your depth studies.*
 
     You can use formulas in Excel to find the **standard deviation**, confidence intervals and a bunch of other, far more in-depth statistical analysis. We won't need these much in Stage 4 and 5 (Years 7-10).
+
+    The [statistics extension page](statistics-extension.md) teaches these step by step.
 
     - **Standard deviation:** a slightly more advanced statistic that tells you how big the spread of your data is from the average value. Excel can calculate this for you without all the complicated maths.
     - **Error:** this is the **uncertainty** in your results.

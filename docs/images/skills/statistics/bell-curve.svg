@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="700"
+     font-family="Arial, Helvetica, sans-serif">
+  <title>The bell curve</title>
+  <desc>68, 95 and 99.7 per cent of results within 1, 2 and 3 standard deviations.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1A1A"/></marker>
+  </defs>
+
+  <!-- background (required for dark mode) -->
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <path d="M71.0 330 L71.0 328.8 L85.5 328.3 L100.1 327.6 L114.6 326.7 L129.2 325.4 L143.7 323.7 L158.3 321.5 L172.8 318.6 L187.3 315.0 L201.9 310.5 L216.4 305.0 L231.0 298.3 L245.5 290.3 L260.1 280.8 L274.6 269.9 L289.1 257.5 L303.7 243.7 L318.2 228.4 L332.8 212.0 L347.3 194.5 L361.8 176.5 L376.4 158.2 L390.9 140.1 L405.5 122.7 L420.0 106.6 L434.6 92.1 L449.1 79.9 L463.6 70.4 L478.2 63.8 L492.7 60.4 L507.3 60.4 L521.8 63.8 L536.4 70.4 L550.9 79.9 L565.4 92.1 L580.0 106.6 L594.5 122.7 L609.1 140.1 L623.6 158.2 L638.2 176.5 L652.7 194.5 L667.2 212.0 L681.8 228.4 L696.3 243.7 L710.9 257.5 L725.4 269.9 L739.9 280.8 L754.5 290.3 L769.0 298.3 L783.6 305.0 L798.1 310.5 L812.7 315.0 L827.2 318.6 L841.7 321.5 L856.3 323.7 L870.8 325.4 L885.4 326.7 L899.9 327.6 L914.5 328.3 L929.0 328.8 L929.0 330 Z" fill="#F5F5F5"/>
+  <path d="M240.0 330 L240.0 293.5 L248.8 288.2 L257.6 282.5 L266.4 276.2 L275.3 269.4 L284.1 262.0 L292.9 254.1 L301.7 245.7 L310.5 236.7 L319.3 227.2 L328.1 217.3 L336.9 207.0 L345.8 196.4 L354.6 185.6 L363.4 174.6 L372.2 163.5 L381.0 152.4 L389.8 141.5 L398.6 130.8 L407.5 120.4 L416.3 110.6 L425.1 101.3 L433.9 92.7 L442.7 85.0 L451.5 78.1 L460.3 72.3 L469.2 67.5 L478.0 63.9 L486.8 61.4 L495.6 60.2 L504.4 60.2 L513.2 61.4 L522.0 63.9 L530.8 67.5 L539.7 72.3 L548.5 78.1 L557.3 85.0 L566.1 92.7 L574.9 101.3 L583.7 110.6 L592.5 120.4 L601.4 130.8 L610.2 141.5 L619.0 152.4 L627.8 163.5 L636.6 174.6 L645.4 185.6 L654.2 196.4 L663.1 207.0 L671.9 217.3 L680.7 227.2 L689.5 236.7 L698.3 245.7 L707.1 254.1 L715.9 262.0 L724.7 269.4 L733.6 276.2 L742.4 282.5 L751.2 288.2 L760.0 293.5 L760.0 330 Z" fill="#D6EAF8"/>
+  <path d="M370.0 330 L370.0 166.2 L374.4 160.7 L378.8 155.2 L383.2 149.6 L387.6 144.2 L392.0 138.8 L396.4 133.4 L400.8 128.1 L405.3 123.0 L409.7 117.9 L414.1 113.0 L418.5 108.2 L422.9 103.6 L427.3 99.1 L431.7 94.8 L436.1 90.7 L440.5 86.8 L444.9 83.2 L449.3 79.8 L453.7 76.6 L458.1 73.6 L462.5 71.0 L466.9 68.6 L471.4 66.5 L475.8 64.7 L480.2 63.1 L484.6 61.9 L489.0 61.0 L493.4 60.3 L497.8 60.0 L502.2 60.0 L506.6 60.3 L511.0 61.0 L515.4 61.9 L519.8 63.1 L524.2 64.7 L528.6 66.5 L533.1 68.6 L537.5 71.0 L541.9 73.6 L546.3 76.6 L550.7 79.8 L555.1 83.2 L559.5 86.8 L563.9 90.7 L568.3 94.8 L572.7 99.1 L577.1 103.6 L581.5 108.2 L585.9 113.0 L590.3 117.9 L594.7 123.0 L599.2 128.1 L603.6 133.4 L608.0 138.8 L612.4 144.2 L616.8 149.6 L621.2 155.2 L625.6 160.7 L630.0 166.2 L630.0 330 Z" fill="#9CCBE8"/>
+  <path d="M71.0 328.8 L78.2 328.6 L85.4 328.3 L92.6 328.0 L99.8 327.6 L107.1 327.2 L114.3 326.7 L121.5 326.1 L128.7 325.4 L135.9 324.7 L143.1 323.8 L150.3 322.8 L157.5 321.6 L164.7 320.3 L171.9 318.8 L179.2 317.2 L186.4 315.3 L193.6 313.2 L200.8 310.9 L208.0 308.3 L215.2 305.5 L222.4 302.4 L229.6 299.0 L236.8 295.2 L244.0 291.1 L251.3 286.7 L258.5 281.9 L265.7 276.8 L272.9 271.3 L280.1 265.4 L287.3 259.2 L294.5 252.6 L301.7 245.6 L308.9 238.3 L316.1 230.7 L323.4 222.7 L330.6 214.5 L337.8 206.1 L345.0 197.4 L352.2 188.5 L359.4 179.6 L366.6 170.5 L373.8 161.4 L381.0 152.4 L388.2 143.4 L395.5 134.6 L402.7 126.0 L409.9 117.7 L417.1 109.7 L424.3 102.1 L431.5 95.0 L438.7 88.4 L445.9 82.4 L453.1 77.0 L460.3 72.3 L467.6 68.3 L474.8 65.0 L482.0 62.6 L489.2 60.9 L496.4 60.1 L503.6 60.1 L510.8 60.9 L518.0 62.6 L525.2 65.0 L532.4 68.3 L539.7 72.3 L546.9 77.0 L554.1 82.4 L561.3 88.4 L568.5 95.0 L575.7 102.1 L582.9 109.7 L590.1 117.7 L597.3 126.0 L604.5 134.6 L611.8 143.4 L619.0 152.4 L626.2 161.4 L633.4 170.5 L640.6 179.6 L647.8 188.5 L655.0 197.4 L662.2 206.1 L669.4 214.5 L676.6 222.7 L683.9 230.7 L691.1 238.3 L698.3 245.6 L705.5 252.6 L712.7 259.2 L719.9 265.4 L727.1 271.3 L734.3 276.8 L741.5 281.9 L748.7 286.7 L756.0 291.1 L763.2 295.2 L770.4 299.0 L777.6 302.4 L784.8 305.5 L792.0 308.3 L799.2 310.9 L806.4 313.2 L813.6 315.3 L820.8 317.2 L828.1 318.8 L835.3 320.3 L842.5 321.6 L849.7 322.8 L856.9 323.8 L864.1 324.7 L871.3 325.4 L878.5 326.1 L885.7 326.7 L892.9 327.2 L900.2 327.6 L907.4 328.0 L914.6 328.3 L921.8 328.6 L929.0 328.8" fill="none" stroke="#0072B2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="60" y1="330" x2="940" y2="330" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="110" y1="330" x2="110" y2="338" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="110" y="360" font-size="18" fill="#1A1A1A" text-anchor="middle">−3 SD</text>
+  <line x1="240" y1="330" x2="240" y2="338" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="240" y="360" font-size="18" fill="#1A1A1A" text-anchor="middle">−2 SD</text>
+  <line x1="370" y1="330" x2="370" y2="338" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="370" y="360" font-size="18" fill="#1A1A1A" text-anchor="middle">−1 SD</text>
+  <line x1="500" y1="330" x2="500" y2="338" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="500" y="360" font-size="18" font-weight="bold" fill="#1A1A1A" text-anchor="middle">mean</text>
+  <line x1="630" y1="330" x2="630" y2="338" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="630" y="360" font-size="18" fill="#1A1A1A" text-anchor="middle">+1 SD</text>
+  <line x1="760" y1="330" x2="760" y2="338" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="760" y="360" font-size="18" fill="#1A1A1A" text-anchor="middle">+2 SD</text>
+  <line x1="890" y1="330" x2="890" y2="338" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <text x="890" y="360" font-size="18" fill="#1A1A1A" text-anchor="middle">+3 SD</text>
+  <line x1="370" y1="385" x2="630" y2="385" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-ink)" marker-start="url(#arrow-ink)"/>
+  <rect x="462" y="373" width="76" height="24" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+  <text x="500" y="392" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">68%</text>
+  <line x1="240" y1="419" x2="760" y2="419" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-ink)" marker-start="url(#arrow-ink)"/>
+  <rect x="462" y="407" width="76" height="24" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+  <text x="500" y="426" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">95%</text>
+  <line x1="110" y1="453" x2="890" y2="453" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-ink)" marker-start="url(#arrow-ink)"/>
+  <rect x="462" y="441" width="76" height="24" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+  <text x="500" y="460" font-size="20" font-weight="bold" fill="#1A1A1A" text-anchor="middle">99.7%</text>
+</svg>
