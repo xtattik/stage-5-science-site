@@ -155,6 +155,9 @@ A **Sankey diagram** is an arrow diagram that shows where the energy goes. The *
   <figcaption>Only the width matters, not the length.</figcaption>
 </figure>
 
+!!! tip "Try it: Sankey Lab"
+    Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/sankey-lab/){target="_blank" rel="noopener"}**. Then drag the arrows to **[build five diagrams](https://classroom-sims.xtattik.workers.dev/sankey-lab/?mode=build){target="_blank" rel="noopener"}** to scale, from an LED globe to a solar panel. What happens on the screen if your arrows don't add up? Next, **[spot the mistake](https://classroom-sims.xtattik.workers.dev/sankey-lab/?mode=spot){target="_blank" rel="noopener"}** in six diagrams. If you have results from an experiment, you can **[draw your own diagram](https://classroom-sims.xtattik.workers.dev/sankey-lab/?mode=own){target="_blank" rel="noopener"}** and save it as a picture.
+
 ## Efficiency
 
 **Efficiency** tells you what fraction of the energy going in comes out as **useful** energy. It is usually given as a percentage:
@@ -247,6 +250,9 @@ A **Sankey diagram** is an arrow diagram that shows where the energy goes. The *
 
     **Actually:** That would mean getting out more energy than you put in, which would break the law of conservation of energy. Every real machine wastes some energy, so real efficiencies are always **less than 100%**.
 
+!!! tip "Try it: efficiency in the Sankey Lab"
+    If a machine runs for twice as long, does its efficiency change? What if two machines work one after the other? **[Predict and test](https://classroom-sims.xtattik.workers.dev/sankey-lab/?mode=predict){target="_blank" rel="noopener"}** both. Then practise the **[calculations](https://classroom-sims.xtattik.workers.dev/sankey-lab/?mode=numbers){target="_blank" rel="noopener"}**, with new numbers each time and a worked example if you need one.
+
 ### Typical efficiencies
 
 | Device | Rough efficiency |
@@ -272,6 +278,9 @@ Ways to improve efficiency usually target the **wasted** energy:
 - **Reduce unwanted heat transfer:** insulate hot water tanks, ovens and homes. Double-glazed windows and ceiling insulation keep heat in during winter and out during summer.
 - **Choose more efficient devices:** LED globes instead of incandescent globes, and appliances with more stars on their energy rating label (see [Electrical circuits](electrical-circuits.md#energy-ratings)).
 - **Use the wasted energy:** some power stations pipe their waste heat to nearby buildings to warm them. Regenerative braking in electric cars turns the car's kinetic energy back into electrical energy instead of heat.
+
+!!! tip "Try it: cut the waste"
+    Choose a change for **[five wasteful machines](https://classroom-sims.xtattik.workers.dev/sankey-lab/?mode=improve){target="_blank" rel="noopener"}** and compare the energy diagrams before and after.
 
 ### Is it worth paying more?
 
