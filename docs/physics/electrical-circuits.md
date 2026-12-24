@@ -428,6 +428,9 @@ Joules are tiny, so electricity companies use a bigger unit, the **kilowatt-hour
         ??? success "Check step 3"
             150 × 30 = 4500 cents = **$45**
 
+!!! tip "Try it: Power Bill Lab"
+    Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/power-bill/){target="_blank" rel="noopener"}**, then **[run a day in a family home](https://classroom-sims.xtattik.workers.dev/power-bill/?mode=home){target="_blank" rel="noopener"}** and find what costs the most. Next, **[predict and test](https://classroom-sims.xtattik.workers.dev/power-bill/?mode=predict){target="_blank" rel="noopener"}** which uses more energy: a kettle or a TV? When you are ready, try the **[calculations](https://classroom-sims.xtattik.workers.dev/power-bill/?mode=numbers){target="_blank" rel="noopener"}** and **[cut five power bills](https://classroom-sims.xtattik.workers.dev/power-bill/?mode=fix){target="_blank" rel="noopener"}**.
+
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Kos-Kos_city-Electricity_meter-01ASD.jpg/960px-Kos-Kos_city-Electricity_meter-01ASD.jpg" alt="Three electricity meters on the outside wall of a house" width="960" height="638" loading="lazy">
   <figcaption>Electricity meters count how many kilowatt-hours a home uses. The power bill is worked out from these readings.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kos-Kos_city-Electricity_meter-01ASD.jpg">Asurnipal</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
@@ -455,6 +458,9 @@ The ratings come from standard tests. Each type of appliance is tested in the sa
 Fridge B saves 120 − 75 = **$45 per year**. It costs $250 more to buy, so it pays for the difference in about 250 ÷ 45 = **5 and a half years**. After that, it saves money.
 
 A more efficient appliance often costs more to buy but less to run.
+
+!!! tip "Try it: choose from the label"
+    In the **[Power Bill Lab](https://classroom-sims.xtattik.workers.dev/power-bill/?mode=shop){target="_blank" rel="noopener"}**, use the labels to help three shoppers. Is the appliance with more stars always cheaper in the end?
 
 ??? extension "Extension: resistance in series and parallel"
 
