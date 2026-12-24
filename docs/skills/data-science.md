@@ -231,6 +231,9 @@ Data can be presented in ways that mislead, sometimes by accident and sometimes 
 
 **Why big datasets make findings more valid:** with lots of data, random errors and unusual results have less effect on the average, so real patterns are easier to see. Findings that hold up across large datasets collected in different places are more **reliable**. But big data can still be **biased** if it doesn't represent everyone (for example, if only some people have the app).
 
+!!! tip "Try it: how big should a sample be?"
+    Dig into a **[barrel of lollies](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=sample){target="_blank" rel="noopener"}**, test an ad with **[surveys of 5, 50 and 500 people](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=sample&part=size){target="_blank" rel="noopener"}**, and use 25 small packs to **[predict a family pack](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=sample&part=pack){target="_blank" rel="noopener"}**. Then see why a huge sample can **[still be wrong](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=sample&part=who){target="_blank" rel="noopener"}**.
+
 ## Analysing data
 
 ### Descriptive statistics
@@ -286,6 +289,9 @@ Data can be presented in ways that mislead, sometimes by accident and sometimes 
 
         ??? success "Check step 3"
             The **median**. Four of the five houses cost well under $1.4 million, because one very expensive house pulls the mean up. This is why news reports use the median house price.
+
+!!! tip "Try it: Data Lab"
+    Drag results along a number line and watch what happens to the mean and the median in **[Move the dots](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=average){target="_blank" rel="noopener"}**. Then decide what to do with five **[odd results](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=odd){target="_blank" rel="noopener"}**, and analyse **[an investigation](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=investigate){target="_blank" rel="noopener"}** with help or on your own.
 
 ### Univariate and bivariate analysis
 
@@ -381,6 +387,8 @@ Large datasets are often about *people*, so there are ethical questions to ask.
 ??? extension "Extension: sample size and confidence"
 
     Imagine flipping a coin 4 times and getting 3 heads (75%). You wouldn't conclude the coin is unfair, because 4 flips is too few. With 1000 flips, 750 heads would be very strong evidence that something is up. Scientists use statistics to calculate how likely it is that a result happened just by **chance**. The bigger the sample, the more confident they can be that a pattern is real. This is why medical trials test thousands of people.
+
+    **Try it:** the **[Statistics Lab](https://classroom-sims.xtattik.workers.dev/stats-lab/?mode=luck){target="_blank" rel="noopener"}** shows how scientists work out if a result could be luck. It goes beyond Stage 5, and it is optional.
 
 ## Test yourself
 

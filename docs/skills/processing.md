@@ -23,6 +23,9 @@ Depending on how you collected your results, you may need to **clean** your data
 
     **Actually:** Just because it is an outlier doesn't mean you can ignore it. Sometimes outliers are real results. Other times we know what went wrong and why. Or we choose to leave one out because it won't apply to most of the population the way the other results will, so we treat it as a special case.
 
+!!! tip "Try it: odd results"
+    Work through five cases in the **[Data Lab](https://classroom-sims.xtattik.workers.dev/data-lab/?mode=odd){target="_blank" rel="noopener"}**: find out why a result is different, decide what to do, then write an honest sentence about it. Never delete a result from your table.
+
 All of these cleaning rules are **relative**. How you clean your data, and deal with its structure, missing values and odd results, depends on the project. There is no magic rule that fits every situation.
 
 ## Averages and other calculations
@@ -115,6 +118,8 @@ Some things to think about working out for your data:
     This is often written as ± followed by a unit or a percentage. For example, 6 cm (± 0.5 cm) or 345.6 (± 2.2%). There are also statistical errors that can be calculated.
 
     All of this can be hard to calculate, and no one expects it in Year 9 or 10. But if you want a challenge, you can learn about errors and try to include them in your results!
+
+    **Try it:** the **[Statistics Lab](https://classroom-sims.xtattik.workers.dev/stats-lab/){target="_blank" rel="noopener"}** explains **[standard deviation](https://classroom-sims.xtattik.workers.dev/stats-lab/?mode=sd){target="_blank" rel="noopener"}**, **[measurement error](https://classroom-sims.xtattik.workers.dev/stats-lab/?mode=error){target="_blank" rel="noopener"}** and **[standard error](https://classroom-sims.xtattik.workers.dev/stats-lab/?mode=se){target="_blank" rel="noopener"}** one small step at a time.
 
 ## Graphing
 

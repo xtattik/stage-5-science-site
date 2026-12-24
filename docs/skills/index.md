@@ -10,6 +10,7 @@ Working scientifically: how scientists ask questions, plan and run investigation
 - [Performing](performing.md): carrying out the experiment: getting ready, repeating trials, recording results and packing up.
 - [Processing](processing.md): making sense of results: averages, graphs, trends, and whether you can trust your results (accuracy, reliability and validity).
     - Practise: **[Graphing Lab](https://classroom-sims.xtattik.workers.dev/graphing-lab/){target="_blank" rel="noopener"}**, choosing the right graph and building your own, checked against the graph checklist.
+    - Practise: **[Data Lab](https://classroom-sims.xtattik.workers.dev/data-lab/){target="_blank" rel="noopener"}**, samples, averages and what to do with outliers. Extension: **[Statistics Lab](https://classroom-sims.xtattik.workers.dev/stats-lab/){target="_blank" rel="noopener"}**.
 - [Problem solving and evaluating claims](problem-solving.md): solving problems step by step, judging solutions with criteria, and checking claims and sources.
 - [Presenting](presenting.md): writing science reports, referencing your sources, and making posters and slideshows.
 
