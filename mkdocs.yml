@@ -73,6 +73,9 @@ nav:
           - "Presenting": skills/presenting.md
       - Thinking like a scientist:
           - "Data science: claims, pseudoscience and big data": skills/data-science.md
+      - Statistics:
+          - "Statistics: what do your results really say?": skills/statistics.md
+          - "Extension: statistics for bigger projects": skills/statistics-extension.md
       - Good lab practices:
           - "Lab safety": skills/lab-safety.md
           - "Using equipment": skills/using-equipment.md

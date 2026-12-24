@@ -238,6 +238,8 @@ Data can be presented in ways that mislead, sometimes by accident and sometimes 
 
 ### Descriptive statistics
 
+*Analysing your own experiment? See [Statistics: what do your results really say?](statistics.md)*
+
 **Descriptive statistics** summarise a dataset with a few numbers, so patterns are easier to see.
 
 | Statistic | What it tells you | How to find it |
@@ -387,6 +389,8 @@ Large datasets are often about *people*, so there are ethical questions to ask.
 ??? extension "Extension: sample size and confidence"
 
     Imagine flipping a coin 4 times and getting 3 heads (75%). You wouldn't conclude the coin is unfair, because 4 flips is too few. With 1000 flips, 750 heads would be very strong evidence that something is up. Scientists use statistics to calculate how likely it is that a result happened just by **chance**. The bigger the sample, the more confident they can be that a pattern is real. This is why medical trials test thousands of people.
+
+    The [statistics extension page](statistics-extension.md#could-it-be-luck-the-p-value) shows you how to do this for your own results.
 
     **Try it:** the **[Statistics Lab](https://classroom-sims.xtattik.workers.dev/stats-lab/?mode=luck){target="_blank" rel="noopener"}** shows how scientists work out if a result could be luck. It goes beyond Stage 5, and it is optional.
 

@@ -104,6 +104,28 @@
           ]
         },
         {
+          code: "skills/statistics",
+          name: "Statistics: what do your results really say?",
+          branch: "Skills",
+          points: [
+            "Explain what makes a sample fair, using sample size, random choice and bias.",
+            "Choose between the mean, median and mode, and use the range to describe spread.",
+            "Decide if two groups are really different by comparing their means and checking for overlap.",
+            "Write a conclusion that only claims what the results show."
+          ]
+        },
+        {
+          code: "skills/statistics-extension",
+          name: "Extension: statistics for bigger projects",
+          branch: "Skills",
+          points: [
+            "Extension: calculate a standard deviation and explain what error bars show.",
+            "Extension: explain a p-value as how often luck alone would give a result at least this extreme, and use a t-test in a spreadsheet.",
+            "Extension: use a correlation coefficient to describe how strong a relationship is.",
+            "Extension: use chi-squared to compare counts with what is expected."
+          ]
+        },
+        {
           code: "skills/lab-safety",
           name: "Lab safety",
           branch: "Skills",
