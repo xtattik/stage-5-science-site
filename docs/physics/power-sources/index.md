@@ -71,6 +71,9 @@ The table and chart below use Australian dollars and the latest figures from **C
 
     Each cost is a range (for example \$53–\$89) because real projects differ. A solar farm in sunny Queensland makes more electricity than the same farm in cloudy Tasmania, so its cost per MWh is lower. Costs also depend on interest rates, how far the station is from the grid, and the price of fuel. For coal and gas, the range also depends on whether the station runs all the time or only some of the time. When a source is described as "the cheapest", it means its whole range sits below the others.
 
+!!! tip "Try it: plan a whole grid"
+    Use these costs in the **[Power Grid Lab](https://classroom-sims.xtattik.workers.dev/grid-lab/?mode=plan){target="_blank" rel="noopener"}**. Choose how much of each source to build, test it on an ordinary day, a still, cloudy week and a heatwave, and compare the cost and the carbon dioxide.
+
 ## Efficiency of power stations
 
 No power station turns all its energy into electricity. The rest is wasted, mostly as heat. A **Sankey diagram** (see [Energy and efficiency](../energy.md#sankey-diagrams)) shows this clearly: the arrow for wasted heat from a coal power station is wider than the arrow for electricity.
