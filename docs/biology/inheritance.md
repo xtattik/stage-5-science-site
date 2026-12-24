@@ -36,6 +36,9 @@ In humans, each sperm and each egg carries **23** chromosomes, one from each pai
   <figcaption>Mitosis makes identical copies. Meiosis halves the chromosome number, and fertilisation brings it back to 46.</figcaption>
 </figure>
 
+!!! tip "Try it: Mitosis Lab"
+    Watch mitosis stage by stage in the **[Mitosis Lab](https://classroom-sims.xtattik.workers.dev/mitosis-lab/?mode=watch){target="_blank" rel="noopener"}**. Then test **[what happens when a step goes wrong](https://classroom-sims.xtattik.workers.dev/mitosis-lab/?mode=whatif){target="_blank" rel="noopener"}**. Why must the DNA be copied first?
+
 !!! misconception "Common mix-up"
     **Wrong idea:** You get exactly half your looks from your mum and half from your dad, so you should look like a blend of both.
 
