@@ -196,6 +196,9 @@ Solar and wind change with the weather and time of day, but people need electric
   <figcaption>Big battery units like these store electricity from solar and wind for when it's needed later.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tesla_Megapack_set_of_4_with_solar_canopy.webp">Wikideas1</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Try it: Power Grid Lab"
+    Can you keep the lights on for a whole day? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/grid-lab/){target="_blank" rel="noopener"}**, then **[run the grid](https://classroom-sims.xtattik.workers.dev/grid-lab/?mode=run){target="_blank" rel="noopener"}** with coal, gas, solar, wind, hydro and a battery. **[Predict and test](https://classroom-sims.xtattik.workers.dev/grid-lab/?mode=predict){target="_blank" rel="noopener"}** what happens when you double the solar or add a battery. Then **[plan a grid](https://classroom-sims.xtattik.workers.dev/grid-lab/?mode=plan){target="_blank" rel="noopener"}** that is reliable, affordable and low in emissions.
+
 ## Energy use: past, present and future
 
 ### Where Australia's electricity comes from
@@ -365,3 +368,4 @@ One question for each level of the topic [rubric](../resources/rubrics.md). Answ
 - 🖥️ Interactive: [Australian electricity generation data](https://www.energy.gov.au/energy-data/australian-energy-statistics/electricity-generation) (the latest official figures, by state)
 - 🖥️ PhET: [Generator](https://phet.colorado.edu/en/simulations/generator) (spin a magnet near a coil and make a light glow)
 - 🖥️ Interactive: [Generator Lab](https://classroom-sims.xtattik.workers.dev/generator-lab/){target="_blank" rel="noopener"}. A 3D generator with challenge levels: change magnets, coil turns and speed to hit a target output.
+- 🖥️ Interactive: [Power Grid Lab](https://classroom-sims.xtattik.workers.dev/grid-lab/){target="_blank" rel="noopener"}. Balance supply and demand for a day, then plan your own grid.
