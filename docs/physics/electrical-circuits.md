@@ -49,6 +49,9 @@ If there's a gap anywhere in the loop, no current flows anywhere in that loop.
 
     No trucks are lost along the way. That's why the current is the same before and after a lamp.
 
+!!! tip "Try it: Circuit Lab"
+    New to circuits? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/circuit-lab/){target="_blank" rel="noopener"}**. Then **[fix five circuits that won’t light](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=light){target="_blank" rel="noopener"}**, and **[follow the current through a lamp](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=current){target="_blank" rel="noopener"}** to see what gets used up and what doesn't.
+
 ## Drawing circuit diagrams
 
 Scientists draw circuits with standard **symbols**, so anyone in the world can read them.
@@ -186,6 +189,9 @@ In a **parallel circuit**, the components are on **separate branches**. The curr
         ??? success "Check step 3"
             **Nothing changes.** Each still has 12 V and 0.5 A, because its own loop is still complete.
 
+!!! tip "Try it: brighter or dimmer?"
+    In Circuit Lab, **[add lamps in series and in parallel](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=add){target="_blank" rel="noopener"}** and predict what happens to the brightness. Then **[connect an ammeter and a voltmeter](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=measure){target="_blank" rel="noopener"}** and find the pattern in the readings. When you feel ready, **[predict and test seven tricky circuits](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=predict){target="_blank" rel="noopener"}**.
+
 ### Why homes use parallel circuits
 
 - Every power point gets the **full 230 V**, so appliances work properly however many are on.
@@ -193,6 +199,9 @@ In a **parallel circuit**, the components are on **separate branches**. The curr
 - If one globe fails, the others keep working.
 
 There's a catch. Every extra appliance adds to the **total current** in the main wires. Too much current makes wires hot and can start a fire. A **circuit breaker** switches the circuit off if the current gets too high.
+
+!!! tip "Try it: design a circuit"
+    **[Wire up a torch, party lights, a cubby house and a model house](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=jobs){target="_blank" rel="noopener"}**. Then **[overload a kitchen](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=jobs&job=5){target="_blank" rel="noopener"}** and see why the circuit breaker trips.
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Z0jhQeYDUE?rel=0" title="Series and Parallel Circuits (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
