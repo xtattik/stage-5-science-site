@@ -105,7 +105,7 @@ In a **parallel circuit**, the components are on **separate branches**. The curr
 - Adding more lamps doesn't make them dimmer, but the supply has to provide more total current, so a battery runs flat faster.
 
 <figure markdown="span">
-  ![Left: a series circuit with a 6 V battery and two identical lamps. Ammeters read 0.5 A everywhere; voltmeters read 3 V across each lamp. Right: a parallel circuit with a 6 V battery and two identical lamps on branches. Each branch ammeter reads 0.5 A, the main ammeter reads 1 A; each lamp has 6 V across it](../images/physics/electrical-circuits/series-parallel-readings.svg)
+  ![Left: a series circuit with a 6 V battery and two identical lamps. Ammeters read 0.25 A everywhere; voltmeters read 3 V across each lamp. Right: a parallel circuit with a 6 V battery and two identical lamps on branches. Each branch ammeter reads 0.5 A, the main ammeter reads 1 A; each lamp has 6 V across it](../images/physics/electrical-circuits/series-parallel-readings.svg)
   <figcaption>Typical meter readings with a 6 V battery and two identical lamps.</figcaption>
 </figure>
 
