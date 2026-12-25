@@ -97,6 +97,15 @@ If the net force is **zero**, the forces are **balanced** and the motion doesn't
 
 <p class="video-caption">🧪 <strong>Simulation: Forces and Motion: Basics</strong>. Try this: On the Net Force screen, add people to each side of the rope. When is the net force zero? <a href="https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
+??? extension "Extension: forces at an angle, and forces that turn"
+    On this page, forces act along one line. Real forces often point in different directions, and some make things turn. You will study both in Stage 6 Physics.
+
+    In the **[Vectors and Torque Lab](https://classroom-sims.xtattik.workers.dev/vectors-torque/){target="_blank" rel="noopener"}**, you can:
+
+    - [steer a ship with two tugboats](https://classroom-sims.xtattik.workers.dev/vectors-torque/?mode=tugs){target="_blank" rel="noopener"}. Why can 300 and 400 make 500?
+    - [draw every force on an object](https://classroom-sims.xtattik.workers.dev/vectors-torque/?mode=body){target="_blank" rel="noopener"}, from a book on a table to a box on a ramp. This is good practice for this page too.
+    - [turn a bolt](https://classroom-sims.xtattik.workers.dev/vectors-torque/?mode=turn){target="_blank" rel="noopener"} and [balance a seesaw or a crane](https://classroom-sims.xtattik.workers.dev/vectors-torque/?mode=balance){target="_blank" rel="noopener"}. How far from the pivot you push matters as much as how hard.
+
 ## Newton's first law: things keep doing what they're doing
 
 > An object stays still, or keeps moving at a constant speed in a straight line, unless a net force acts on it.
