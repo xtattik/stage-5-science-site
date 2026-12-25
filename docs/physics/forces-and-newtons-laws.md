@@ -230,6 +230,9 @@ Only change one variable at a time, and repeat each trial (see [Planning](../ski
 
 A 60 kg student has a weight of \(60 \times 9.8 = 588\ \text{N}\) on Earth. On the Moon, where \(g\) is about \(1.6\ \text{m/s}^2\), their weight is only about 96 N, but their mass is still 60 kg.
 
+!!! tip "Try it: Gravity Lab"
+    Need to revise mass and weight? **[Weigh a bag of rice on ten worlds](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=weigh){target="_blank" rel="noopener"}**, then practise some **[weight sums](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=sums){target="_blank" rel="noopener"}**. You can also **[drop a hammer and a feather on the Moon](https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=predict){target="_blank" rel="noopener"}**.
+
 ??? info "Why does a heavy ball fall at the same rate as a light one?"
     Gravity pulls harder on the heavy ball. But the heavy ball is also harder to speed up, because it has more mass. The two effects match exactly.
 
