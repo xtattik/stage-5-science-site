@@ -122,6 +122,9 @@ Other atoms react so they can end up with a full outer shell, the same as the ne
   <figcaption>Gas discharge tubes glow when electricity passes through noble gases such as neon and argon.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Geissler_tubes_%28switched_on%29.jpg">Paul Downey</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! info "“Full” really means stable"
+    We say a **full outer shell**, but what we really mean is a **stable** one: low in energy and unlikely to change. That happens with **8** outer electrons (2 for the first shell). From the 3rd shell on, a shell can actually hold more than 8. Argon (2, 8, 8) is stable even though its 3rd shell has room for 18. The [Stage 6 tabs of the Atom and Crystal Lab](https://classroom-sims.xtattik.workers.dev/atom-lab/?mode=inside){target="_blank" rel="noopener"} show why.
+
 ## Valency
 
 **Valency** is the number of electrons an atom needs to lose, gain or share to get a full outer shell. It's the "combining power" of an atom.
