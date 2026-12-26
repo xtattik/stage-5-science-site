@@ -104,6 +104,9 @@ Here are some common ones to check yourself against:
 
 <p class="video-caption">🧪 <strong>Simulation: Build an Atom</strong>. Try this: Add protons, neutrons and electrons. Can you build sodium with its electrons in the right shells? <a href="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
+!!! tip "Try it: Atom and Crystal Lab"
+    In the **[Atom and Crystal Lab](https://classroom-sims.xtattik.workers.dev/atom-lab/?mode=build){target="_blank" rel="noopener"}**, place electrons into shells and check each atom you build.
+
 ## Why atoms bond: the noble gases
 
 The **noble gases** (group 18: helium, neon, argon) have **full outer shells**. They are very **stable**: they hardly ever react with anything.
@@ -298,6 +301,9 @@ In a solid ionic compound, millions of ions are packed in a repeating 3D pattern
   <figcaption>Halite (rock salt) is sodium chloride. Its ions stack into cube-shaped crystals.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Halite-rock-salt-inowroclaw-poland.jpg">Zbynek Burival</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
+!!! tip "Try it: move electrons and grow a crystal"
+    In the **[Atom and Crystal Lab](https://classroom-sims.xtattik.workers.dev/atom-lab/?mode=transfer){target="_blank" rel="noopener"}**, move electrons from metals to non-metals, then **[grow the ions into a crystal lattice](https://classroom-sims.xtattik.workers.dev/atom-lab/?mode=lattice){target="_blank" rel="noopener"}**. Compare different ion ratios and see why their crystals have different shapes.
+
 ### Covalent bonding: non-metal + non-metal
 
 Non-metal atoms **share** pairs of electrons. Each shared pair is one **covalent bond**. The atoms join into a small group called a **molecule**.
@@ -461,6 +467,10 @@ You can also work backwards, from test results to bond type:
 
     - **[The Periodic Table in 3D](https://sael.net/periodic-table/){target="_blank" rel="noopener"}**: each element is a 3D column whose height shows a property you choose (ionisation energy, size, melting point, density and more), so the patterns across the table jump out. Click an element to see inside its atom.
     - **[Zperiod](https://zperiod.app/){target="_blank" rel="noopener"}**: a detailed periodic table with an ions page and chemistry tools, including an equation balancer, a molar mass calculator, 3D molecule shapes and orbital models. Choose English when it opens, then close the iPhone app pop-up.
+
+??? extension "Extension (Stage 6): inside the shells"
+
+    Each shell is really made of **sub-shells** called s, p, d and f. See **[their shapes](https://classroom-sims.xtattik.workers.dev/atom-lab/?mode=sub){target="_blank" rel="noopener"}** and **[the order they fill](https://classroom-sims.xtattik.workers.dev/atom-lab/?mode=fill){target="_blank" rel="noopener"}** in the Atom and Crystal Lab. This is senior Chemistry, so it is just for the curious.
 
 ## Test yourself
 
