@@ -263,6 +263,8 @@ Factories care about rate because time and energy cost money.
 
     **Try it:** switch on **Activation energy** in the **[Rates Lab](https://classroom-sims.xtattik.workers.dev/rates-lab/?mode=predict&q=6&show=labels,numbers,energy){target="_blank" rel="noopener"}**. Particles with enough energy glow, and the energy graph shows how heating and catalysts change how many collisions get over the hill (tests 6 and 7).
 
+    Then build and read energy profiles yourself in the **[Hot or Cold Lab](https://classroom-sims.xtattik.workers.dev/hot-cold/?mode=curves){target="_blank" rel="noopener"}**: exothermic or endothermic, activation energy and what a catalyst changes.
+
 ## Test yourself
 
 One question for each level of the topic [rubric](../resources/rubrics.md). Answer it before you open the answer. The [workbook](../resources/workbooks.md) has many more.
