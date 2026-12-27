@@ -25,7 +25,7 @@ In a spreadsheet: [[=STDEV.S(A2:A6)]]
 
 A small SD means…
 
-{1}
+{2}
 
 A: The results are close together (near the mean).
 

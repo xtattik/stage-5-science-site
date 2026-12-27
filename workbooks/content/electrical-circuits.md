@@ -11,19 +11,22 @@ pages:
 
 A working circuit needs an [[energy source]], [[conducting wires]], a [[load]] and usually a [[switch]]. If there's a gap, [[no current flows]].
 
-| Quantity | What it is | Unit | Meter | How the meter is connected |
-| --- | --- | --- | --- | --- |
-| Current (I) | [[flow of charge]] | [[amp (A)]] | [[ammeter]] | [[in series]] |
-| Voltage (V) | [[energy given to the charge]] | [[volt (V)]] | [[voltmeter]] | [[in parallel]] |
-| Resistance (R) | [[how hard it is for current to flow]] | [[ohm (Ω)]] | | |
+| | Current (I) | Voltage (V) | Resistance (R) |
+| --- | --- | --- | --- |
+| What it is | [[flow of charge]] | [[energy given to the charge]] | [[how hard it is for current to flow]] |
+| Unit | [[amp (A)]] | [[volt (V)]] | [[ohm (Ω)]] |
+| Meter | [[ammeter]] | [[voltmeter]] | – |
+| How the meter is connected | [[in series]] | [[in parallel]] | – |
 
 ## Circuit symbols
 
 Draw each symbol in its box.
 
-| Cell | Battery | Lamp | Resistor | Open switch | Closed switch | Ammeter | Voltmeter |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [[ ]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] |
+{boxes 30: Cell | Battery | Lamp}
+
+{boxes 30: Resistor | Open switch | Closed switch}
+
+{boxes 30: Ammeter | Voltmeter}
 
 {box 55: Draw a circuit with a battery, a switch and a lamp. Add an ammeter and a voltmeter in the right places.}
 

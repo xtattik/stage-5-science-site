@@ -43,9 +43,11 @@ For particles to react, they must:
 
 A catalyst is not [[used up]], so it can be used again.
 
-**My sentence chain.** Choose one factor and finish the chain.
+## My sentence chain
 
-When the ……………………………… increases, the particles
+Choose one factor and finish the chain.
+
+When the [[ ]] increases, the particles
 
 {1}
 

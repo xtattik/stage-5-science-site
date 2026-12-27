@@ -149,7 +149,7 @@ I can add information from a [[secondary]] source, such as a website or a book. 
 ### Analysis
 
 1. How do you change beats in 15 seconds into beats per minute?
-{1}
+{2}
 2. Which sample result is odd? Suggest what happened, and what the group should do.
 {3}
 3. A student didn't rest between trials. Explain how this would change their results.

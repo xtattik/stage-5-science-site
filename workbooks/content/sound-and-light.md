@@ -18,7 +18,7 @@ Sound can't travel through a [[vacuum]], because there are no [[particles]]. It 
 
 For an echo, remember to [[halve]] the time, because…
 
-{1}
+{2}
 
 ## Pitch and loudness
 

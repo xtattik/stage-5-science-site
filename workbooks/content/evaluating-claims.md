@@ -42,11 +42,11 @@ A claim is testable if [[you could collect data that would show it is right or w
 
 An investigable question from my own life: 
 
-{1}
+{2}
 
 A question that science can't answer:
 
-{1}
+{2}
 
 **CER** stands for [[claim]], [[evidence]] and [[reasoning]].
 
@@ -99,7 +99,7 @@ The placebo effect is [[feeling better because you expect to]].
 2. Which variables were kept the same?
 {2}
 3. Give one limitation of this test.
-{1}
+{2}
 4. Write a scientific argument about the claim.
 
 | Part | My argument |

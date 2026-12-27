@@ -32,10 +32,16 @@ The column is [[hot]] at the bottom and [[cool]] at the top. Small molecules hav
 
 General formula: [[CₙH₂ₙ₊₂]]. In words: double the carbons and [[add 2]].
 
-| Carbons | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prefix | [[meth-]] | [[eth-]] | [[prop-]] | [[but-]] | [[pent-]] | [[hex-]] | [[hept-]] | [[oct-]] |
-| Formula | [[CH₄]] | [[C₂H₆]] | [[C₃H₈]] | [[C₄H₁₀]] | [[C₅H₁₂]] | [[C₆H₁₄]] | [[C₇H₁₆]] | [[C₈H₁₈]] |
+| Carbons | Prefix | Formula |
+| --- | --- | --- |
+| 1 | [[meth-]] | [[CH₄]] |
+| 2 | [[eth-]] | [[C₂H₆]] |
+| 3 | [[prop-]] | [[C₃H₈]] |
+| 4 | [[but-]] | [[C₄H₁₀]] |
+| 5 | [[pent-]] | [[C₅H₁₂]] |
+| 6 | [[hex-]] | [[C₆H₁₄]] |
+| 7 | [[hept-]] | [[C₇H₁₆]] |
+| 8 | [[oct-]] | [[C₈H₁₈]] |
 
 Carbon always makes [[4]] bonds and hydrogen always makes [[1]].
 

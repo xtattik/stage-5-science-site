@@ -92,7 +92,7 @@ Draw a line of best fit on this graph. Circle the point that you left out.
 
 I don't join the dots because…
 
-{1}
+{2}
 
 A: The line goes through zero and close to (20, 13), (40, 25), (60, 37) and (100, 62). Leave out the outlier at a drop height of 80 cm. Joining the dots shows the small random errors, not the overall pattern.
 
