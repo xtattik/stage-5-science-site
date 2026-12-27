@@ -6,6 +6,11 @@
     - You can compare two groups using their **means** and **overlap** (see [Statistics](statistics.md)).
     - You can type a formula into a **spreadsheet** (see [Processing](processing.md#calculating-a-mean-in-excel)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Extension workbook: Extension statistics"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/statistics-extension.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
+
 !!! tip "When is it worth using?"
     Try one of these if you are doing a student research project, entering a science competition, or want a head start on senior science. **One** tool that you can explain is better than four that you can't.
 

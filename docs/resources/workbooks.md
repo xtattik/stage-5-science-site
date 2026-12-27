@@ -55,5 +55,23 @@ Print a workbook, or download it and write on it on your device. Each one has:
 
 | Workbook | Goes with |
 | --- | --- |
+| [Questioning and predicting (PDF)](../files/workbooks/questioning-and-predicting.pdf) | [Proposing: ask questions and make predictions](../skills/proposing.md) |
+| [Planning investigations (PDF)](../files/workbooks/planning-investigations.pdf) | [Planning: design a fair test](../skills/planning.md) |
+| [Conducting investigations (PDF)](../files/workbooks/conducting-investigations.pdf) | [Performing: carry out the experiment](../skills/performing.md) |
+| [Processing data and information (PDF)](../files/workbooks/processing-data.pdf) | [Processing: make sense of your results](../skills/processing.md) |
+| [Analysing data and information (PDF)](../files/workbooks/results-analysis.pdf) | [Processing: make sense of your results](../skills/processing.md) |
+| [Problem-solving (PDF)](../files/workbooks/problem-solving.pdf) | [Problem solving: work out what to do](../skills/problem-solving.md) |
+| [Communicating (PDF)](../files/workbooks/communicating.pdf) | [Presenting: share your work](../skills/presenting.md) |
 | [Big data (PDF)](../files/workbooks/big-data.pdf) | [Data science: claims, pseudoscience and big data](../skills/data-science.md) |
 | [Evaluating claims (PDF)](../files/workbooks/evaluating-claims.pdf) | [Data science: claims, pseudoscience and big data](../skills/data-science.md) |
+| [Statistics (PDF)](../files/workbooks/statistics.pdf) | [Statistics: what do your results really say?](../skills/statistics.md) |
+| [Lab safety (PDF)](../files/workbooks/lab-safety.pdf) | [Lab safety: precautions](../skills/lab-safety.md) |
+| [Observing and using equipment (PDF)](../files/workbooks/observing.pdf) | [Using equipment](../skills/using-equipment.md) |
+
+## Extension
+
+These go beyond Stage 5, so they have no Stage 5 rubric of their own. You don't have to do them for Year 9 or 10 Science, but they are useful for a big project, or if you plan to do senior science.
+
+| Workbook | Goes with | How it fits |
+| --- | --- | --- |
+| [Extension statistics (PDF)](../files/workbooks/statistics-extension.pdf) | [Extension: statistics for bigger projects](../skills/statistics-extension.md) | Standard deviation, error bars, p-values, correlation and chi-squared, for big projects and senior science. You don't need any of this for Year 9 or 10 Science. |

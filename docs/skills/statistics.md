@@ -7,6 +7,11 @@
     - You know what **mean**, **median**, **mode** and **range** are (see [Data science](data-science.md#descriptive-statistics)).
     - You know why we do **repeat trials** (see [Performing](performing.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Statistics"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/statistics.pdf) has note scaffolds, practice questions at five levels, a self-check and answers.
+<!-- /workbook-link -->
+
 All the results on this page are made up for practice.
 
 ## Start with a sample

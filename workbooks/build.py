@@ -1,4 +1,5 @@
-"""Build the printable student workbooks (PDF) for the site: one per rubric topic.
+"""Build the printable student workbooks (PDF) for the site: one per rubric topic,
+plus skills and extension topics that have no Stage 5 rubric.
 
 Usage (from the repo root):
     venv\\Scripts\\python.exe workbooks/build.py                 # every workbook
@@ -19,6 +20,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import markdown
+
+from diagrams import FIGURES
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'docs'
@@ -51,6 +54,13 @@ def read_workbook(path):
             key, _, value = line.partition(':')
             wb[key.strip()] = value.strip()
     wb['parts'] = split_on(text[m.end():], '#')
+    wb['own_check'] = 'rubric' not in wb
+    if wb['own_check']:
+        # No Stage 5 rubric covers this topic, so the workbook brings its own self-check.
+        body = dict(wb['parts']).get('Self-check', '')
+        wb['levels'] = {level: re.findall(r'^- (.+)$', text, re.M) for level, text in split_on(body, '##')}
+        if list(wb['levels']) != LEVELS:
+            sys.exit(f'{path.name}: a workbook with no rubric needs a "# Self-check" part with all five levels')
     return wb
 
 
@@ -92,7 +102,9 @@ def ruled(n):
 
 
 def directive(line):
-    """{3} = ruled lines, {box 60: caption} = drawing space, {grid 70: caption} = graph paper."""
+    """{3} = ruled lines, {box 60: caption} = drawing space, {grid 70: caption} = graph paper,
+    {boxes 40: one | two} = drawing spaces side by side,
+    {tall} = more room to write in the table that comes next, {wide} = a wide first column in it."""
     m = re.match(r'^\{(\d+)\}$', line.strip())
     if m:
         return ruled(int(m.group(1)))
@@ -100,7 +112,33 @@ def directive(line):
     if m:
         cap = f'<span>✎ {md_line(m.group(3))}</span>' if m.group(3) else ''
         return f'<div class="{m.group(1)}" style="height:{m.group(2)}mm">{cap}</div>'
+    if line.strip() in ('{tall}', '{wide}'):
+        return f'<div class="{line.strip()[1:-1]}"></div>'
+    m = re.match(r'^\{boxes (\d+): (.*)\}$', line.strip())
+    if m:
+        caps = [c.strip() for c in m.group(2).split('|')]
+        cols = len(caps) if len(caps) < 4 else 3 if len(caps) % 3 == 0 else 2
+        return f'<div class="boxes" style="grid-template-columns:repeat({cols},1fr)">' + ''.join(
+            f'<div class="box" style="height:{m.group(1)}mm"><span>✎ {md_line(c)}</span></div>' for c in caps) + '</div>'
     return None
+
+
+def figure(name, width, labels_out):
+    """A picture from diagrams.py with numbers for labels, the labels to choose from, and a line for each one."""
+    draw, labels = FIGURES[name]
+    svg = re.sub(r'<svg ', f'<svg style="width:{width}mm;height:auto;display:block;margin:0 auto" ', draw().strip(), count=1)
+    # Two pictures on one page must not share ids or class styles.
+    svg = re.sub(r'\bid="', f'id="{name}-', svg)
+    svg = re.sub(r'url\(#', f'url(#{name}-', svg)
+    svg = re.sub(r'href="#', f'href="#{name}-', svg)
+    svg = re.sub(r'<style>(.*?)</style>', lambda m: '<style>' + re.sub(r'(^|\})\s*([^{}@]+)\{', lambda r: r.group(1) + ','.join(
+        f'.fig-{name} {s.strip()}' for s in r.group(2).split(',')) + '{', m.group(1)) + '</style>', svg, flags=re.S)
+    out = f'<div class="fig fig-{name}">{svg}</div>'
+    if labels:
+        labels_out.append((name, labels))
+        out = ('<p class="bank"><b>Labels to use:</b> ' + ' &nbsp;·&nbsp; '.join(sorted(labels, key=str.lower)) + '</p>' + out
+               + '<div class="labels">' + ''.join(f'<div><b>{i}</b><span></span></div>' for i in range(1, len(labels) + 1)) + '</div>')
+    return out
 
 
 def fill(text, blanks):
@@ -111,13 +149,13 @@ def fill(text, blanks):
             return '<span class="gap"></span>'
         blanks.append(word)
         size = len(re.sub(r'<[^>]+>', '', word))
-        width = max(16, min(60, int(size * 3.2) + 8))
+        width = max(26, min(85, int(size * 4.5) + 10))  # handwriting takes about twice the room of print
         # in a table the blank fills the cell, and a longer answer gets a second line
         return f'<span class="gap{" long" if size > 13 else ""}" style="width:{width}mm"><sup>{len(blanks)}</sup></span>'
     return re.sub(r'\[\[(.*?)\]\]', blank, text)
 
 
-def body_html(text, blanks):
+def body_html(text, blanks, labels_out=None):
     """Markdown with directives. Image paths are relative to docs/."""
     out, chunk = [], []
 
@@ -128,6 +166,9 @@ def body_html(text, blanks):
 
     for line in fill(text, blanks).split('\n'):
         d = directive(line)
+        m = re.match(r'^\{label (\S+) (\d+)\}$', line.strip())
+        if m:
+            d = figure(m.group(1), m.group(2), labels_out)
         if d is None:
             chunk.append(line)
         else:
@@ -151,7 +192,7 @@ def questions(text):
 def question_html(n, ask, answer):
     body = body_html(ask, [])
     if not re.search(r'^\{', ask, re.M) and '[[' not in ask:
-        body += ruled(max(2, min(9, len(answer) // 75 + 2)))
+        body += ruled(max(2, min(9, len(answer) // 65 + 2)))
     return f'<div class="qa"><div class="qnum">{n}</div><div class="qbody">{body}</div></div>'
 
 
@@ -163,19 +204,33 @@ def band(kicker, title, note=''):
 def notes_part(page, body, answers, only=''):
     """`only`: the key words to include, separated by commas, when a page serves two workbooks."""
     title = page_title(page)
-    blanks = []
+    blanks, labels, worked = [], [], []
     out = ['<section>', band('Notes', title,
-           f'Read each part on the site first: <b>{SITE}/{page[:-3]}/</b>')]
+           f'Read each part on the website first: <b>{SITE}/{page[:-3]}/</b>')]
     for heading, text in split_on(body, '##'):
-        out.append(f'<div class="note"><h2>{md_line(heading)}</h2>{body_html(text, blanks)}</div>')
+        drawn = len(labels)
+        text, _, answer = text.partition('\nA: ')
+        if answer:
+            worked.append((heading.removeprefix('Extension: '), answer.strip()))
+        inner = body_html(text, blanks, labels)
+        extension = heading.startswith('Extension: ')
+        heading = heading.removeprefix('Extension: ')
+        labels[drawn:] = [(heading, words) for _, words in labels[drawn:]]
+        tag = '<span class="tag">Extension: only if you want to</span>' if extension else ''
+        out.append(f'<div class="note{" ext" if extension else ""}"><h2>{tag}{md_line(heading)}</h2>{inner}</div>')
     if blanks:
         answers.append((f'Notes: {title}', '<ol class="blanks">' + ''.join(f'<li>{md_line(b)}</li>' for b in blanks) + '</ol>'))
+    if worked:
+        answers.append((f'Longer answers: {title}', ''.join(f'<p><b>{md_line(h)}:</b> {md_line(a)}</p>' for h, a in worked)))
+    if labels:
+        answers.append((f'Labels: {title}', ''.join(
+            f'<p><b>{md_line(h)}:</b> ' + ', '.join(f'{i} {w}' for i, w in enumerate(words, 1)) + '</p>' for h, words in labels)))
     words = key_words(page)
     if only:
         words = [w for w in words if w in [o.strip() for o in only.split(',')]]
     if words:
         out.append('<h2 class="plain">Key words</h2><p class="hint">Write what each word means in your own words. '
-                   'Then check it against the Key words table at the bottom of the site page.</p>'
+                   'Then check the Key words table at the bottom of the website page.</p>'
                    '<table class="words"><tr><th>Word</th><th>In my own words</th><th>Example or quick sketch</th></tr>'
                    + ''.join(f'<tr><td><b>{md_line(w)}</b></td><td></td><td></td></tr>' for w in words) + '</table>')
     out.append('<div class="note keep"><h2>My summary</h2>'
@@ -198,8 +253,10 @@ def investigation_part(title, body, answers):
 
 
 def practice_part(wb, body, answers):
+    groups = ('There are five levels, from Emerging to Mastery. ' if wb['own_check']
+              else 'Each group matches one level of the topic rubric. ')
     out = ['<section>', band('Practice questions', wb['title'],
-           'The questions get harder as you go. Each group matches one level of the topic rubric. '
+           f'The questions get harder as you go. {groups}'
            'Start where you feel comfortable, then try the next level up.')]
     n = 0
     found = []
@@ -224,10 +281,16 @@ def practice_part(wb, body, answers):
 
 
 def self_check(wb):
-    levels = rubric_levels(wb['rubric'])
+    if wb['own_check']:
+        levels = wb['levels']
+        source = (('This is an extension workbook, so these' if wb.get('extension') else 'These')
+                  + ' statements are only for you to check your own learning. They are not from a Stage 5 rubric.')
+    else:
+        levels = rubric_levels(wb['rubric'])
+        source = 'These statements come from the topic rubric.'
     out = ['<section>', band('Self-check', 'Where am I now?',
            'Mark your practice questions first. Then tick the box that is true for you today.'),
-           '<p>These statements come from the topic rubric. The level where <b>most</b> of the statements are true for you is where you are now. '
+           f'<p>{source} The level where <b>most</b> of the statements are true for you is where you are now. '
            'The next level is your next step.</p>']
     for level in LEVELS:
         a, b = wb['ranges'][level]
@@ -251,16 +314,19 @@ def render(wb):
         elif kind == 'Investigation':
             sections.append(investigation_part(rest, body, answers))
             contents.append(f'Investigation: {rest}')
+        elif kind == 'Self-check':
+            continue
         elif kind == 'Practice':
             sections.append(practice_part(wb, body, answers))
             sections.append(self_check(wb))
-            contents += ['Practice questions, from Emerging to Mastery', 'Where am I now? Self-check against the rubric']
+            contents += ['Practice questions, from Emerging to Mastery', 'Where am I now? Self-check' + ('' if wb['own_check'] else ' against the rubric')]
         else:
             sys.exit(f'{wb["name"]}: unknown part "{heading}"')
     contents.append('Answers')
+    extra = f'<div class="extra"><b>Extension workbook</b><br>{html.escape(wb["extension"])}</div>' if wb.get('extension') else ''
     cover = f'''<section class="cover"><div class="cover-band"><div>Stage 5 Science · Student workbook</div>
 <h1>{html.escape(wb["title"])}</h1><div>{html.escape(wb["outcome"])}</div></div>
-<div class="who"><div>Name<span></span></div><div>Class<span></span></div><div>Teacher<span></span></div></div>
+<div class="who"><div>Name<span></span></div><div>Class<span></span></div><div>Teacher<span></span></div></div>{extra}
 <h2 class="plain">How to use this workbook</h2>
 <ol class="howto">
 <li><b>Read, then write.</b> Read one part of the site page, then fill in that part of the notes. The notes give you a start: finish the sentences, fill in the gaps and draw the diagrams.</li>
@@ -293,32 +359,40 @@ h2.plain { margin: 6mm 0 2mm; border-bottom: 1.5px solid #2d6a4f; padding-bottom
 .cover-band h1 { font-size: 29pt; margin: 3mm 0; }
 .who { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8mm; font-weight: bold; }
 .who span { display: block; border-bottom: 1px solid #1a1a1a; height: 9mm; }
+.extra { border: 1.5px solid #6a4fa3; background: #f3effa; border-radius: 2.5mm; padding: 3mm 5mm; margin-top: 7mm; }
 .howto li { margin-bottom: 2mm; } .contents li { margin-bottom: 1mm; } .site { margin-top: 8mm; color: #444; }
 .band { background: #e3f1ea; border-left: 3mm solid #2d6a4f; border-radius: 2mm; padding: 4mm 6mm; margin-bottom: 5mm; }
 .band p { margin: 1.5mm 0 0; } .kicker { font-size: 9.5pt; font-weight: bold; color: #2d6a4f; }
 p:has(+ .lines), ol:has(+ .lines), p:has(+ .box), p:has(+ .grid), p:has(+ table) { break-after: avoid; }
+.bank { background: #fff8e1; border-radius: 1.5mm; padding: 1.5mm 3mm; font-size: 10.5pt; }
 .hint { color: #444; font-size: 10pt; }
 .note { border: 1.3px solid #2d6a4f; border-radius: 2.5mm; padding: 0 4mm 3mm; margin-bottom: 5mm; break-inside: avoid; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .note > h2 { background: #f1f8f4; margin: 0 -4mm 3mm; padding: 2mm 4mm; border-bottom: 1px solid #b7d7c6; border-radius: 2.5mm 2.5mm 0 0; }
-.keep { break-inside: avoid; }
-.ln { height: 8.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
-.gap { display: inline-block; min-width: 24mm; border-bottom: 1px solid #1a1a1a; height: 6mm; vertical-align: baseline; }
-.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; }
-td .gap.long { height: 14mm; background: linear-gradient(#1a1a1a, #1a1a1a) 0 7mm/100% 1px no-repeat; }
+.keep { break-inside: avoid; } .band + .note { break-inside: auto; }  .words tr:last-child { break-before: avoid; }
+.ext { border-color: #6a4fa3; } .ext > h2 { background: #f3effa; border-color: #d3c7ea; } .tag { float: right; font-size: 9pt; color: #6a4fa3; padding-top: .8mm; }
+.boxes { display: grid; gap: 3mm; margin: 2mm 0 3mm; break-inside: avoid; } .boxes .box { margin: 0; padding: 1.5mm 2mm; line-height: 1.3; }
+.fig { margin: 2mm 0; break-inside: avoid; } .labels { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-bottom: 2mm; break-inside: avoid; }
+.labels > div { display: flex; gap: 2mm; align-items: flex-end; height: 11mm; } .labels b { width: 6mm; } .labels span { flex: 1; border-bottom: .8px solid #777; }
+.ln { height: 10.5mm; border-bottom: .8px solid #9a9a9a; } .lines { margin-bottom: 3mm; break-inside: avoid; }
+.gap { display: inline-block; min-width: 30mm; border-bottom: 1px solid #1a1a1a; height: 8mm; vertical-align: baseline; }
+.gap sup { font-size: 7pt; color: #666; line-height: 1; } td .gap { display: block; width: 100% !important; min-width: 0; height: 11mm; }
+td .gap.long { height: 21mm; background: linear-gradient(#1a1a1a, #1a1a1a) 0 11mm/100% 1px no-repeat; }
 td .gap:not(:first-child) { margin-top: 1mm; }
-table:has(.gap) { table-layout: fixed; } table:has(.gap) th:first-child { width: 22%; }
+table:has(.gap), table:has(td:empty) { table-layout: fixed; } table:has(.gap) th:first-child, table:has(td:empty) th:first-child { width: 22%; }
 .box, .grid { border: 1.3px dashed #777; border-radius: 2mm; margin: 2mm 0 3mm; padding: 2mm 3mm; font-size: 9.5pt; color: #444; break-inside: avoid; }
 .grid { border: 1px solid #999; border-radius: 0; background: linear-gradient(#dcdcdc 1px, transparent 1px) 0 0/5mm 5mm, linear-gradient(90deg, #dcdcdc 1px, transparent 1px) 0 0/5mm 5mm; }
 .grid span { background: #fff; padding: 0 1mm; }
 table { border-collapse: collapse; width: 100%; overflow-wrap: break-word; margin: 2mm 0 4mm; font-size: 10.5pt; }
 th, td { border: 1px solid #555; padding: 1.8mm 2.2mm; text-align: left; vertical-align: top; } th { background: #e3f1ea; }
-tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 10mm; }
-.words td { height: 12mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
+tr { break-inside: avoid; } thead { display: table-header-group; } td:empty { height: 18mm; }
+.tall + table { table-layout: fixed; } .tall + table td:empty { height: 24mm; } .tall + table th:first-child { width: 20%; }
+.wide + table { table-layout: fixed; } .wide + table th:first-child { width: 50% !important; }
+.words tr:first-child { break-after: avoid; } .words td, .words td:empty { height: 16mm; } .words td:first-child { width: 24%; } .words td:last-child { width: 30%; }
 img { display: block; max-width: 100%; max-height: 82mm; margin: 2mm auto; break-inside: avoid; }
 .three { display: grid; gap: 1mm; margin-bottom: 2mm; } .three > div { display: grid; grid-template-columns: 7mm 1fr; }
 .qa { display: flex; gap: 2mm; margin-bottom: 4mm; break-inside: avoid; } .qnum { font-weight: bold; min-width: 8mm; } .qbody { flex: 1; min-width: 0; }
 .qbody ul { list-style: none; padding-left: 3mm; } .qbody li { margin-bottom: 1mm; }
-p:has(.gap), li:has(.gap) { line-height: 1.85; }
+p:has(.gap), li:has(.gap) { line-height: 2.35; }
 .level { padding: 1.8mm 4mm; border-radius: 1.5mm; margin: 6mm 0 3mm; }
 .l1, .l1 th { background: #fdf3d7; } .l2, .l2 th { background: #fbe3cf; } .l3, .l3 th { background: #dcefe4; } .l4, .l4 th { background: #d8e8f6; } .l5, .l5 th { background: #e8dff3; }
 .check { break-inside: avoid; margin: 0 0 2.5mm; font-size: 9.5pt; line-height: 1.3; } .check th span { font-weight: normal; }
@@ -362,7 +436,11 @@ def link_pages(wb):
         # A page can have more than one workbook, when it covers more than one rubric topic.
         mine = [b for b in books if page in b['pages']]
         rubric = f'practice questions at every level of the [rubric]({up}resources/rubrics.md), a self-check and answers.'
-        if len(mine) == 1:
+        if len(mine) == 1 and mine[0]['own_check']:
+            title = f'{"Extension workbook" if mine[0].get("extension") else "Workbook"}: {mine[0]["title"]}'
+            body = (f'    Make your own notes as you read. The [printable workbook (PDF)]({up}files/workbooks/{mine[0]["name"]}.pdf) '
+                    'has note scaffolds, practice questions at five levels, a self-check and answers.')
+        elif len(mine) == 1:
             title = f'Workbook: {mine[0]["title"]}'
             body = (f'    Make your own notes as you read. The [printable workbook (PDF)]({up}files/workbooks/{mine[0]["name"]}.pdf) '
                     f'has note scaffolds, {rubric}')
@@ -375,9 +453,9 @@ def link_pages(wb):
             text = re.sub(re.escape(START) + '.*?' + re.escape(END), lambda _: block, text, count=1, flags=re.S)
         else:
             m = re.search(r'^!!! info "Before you start"\n(?:    .*\n|\n(?=    ))+', text, re.M)
-            if not m:
-                sys.exit(f'{page}: no "Before you start" box to put the workbook link under')
-            text = text[:m.end()] + '\n' + block + '\n' + text[m.end():]
+            # Pages with no "Before you start" box get the link above their first heading.
+            at = m.end() if m else text.index('\n## ') + 1
+            text = text[:at] + ('\n' if m else '') + block + '\n' + ('' if m else '\n') + text[at:]
         path.write_text(text, encoding='utf-8', newline='\n')
 
 
@@ -393,7 +471,7 @@ def write_list():
            '- **answers** at the back.', '']
     for branch in BRANCHES:
         here = [(b, next((p for p in b['pages'] if p.startswith(branch + '/')), None)) for b in books]
-        mine = [(b, p) for b, p in here if p]
+        mine = [(b, p) for b, p in here if p and not b.get('extension')]
         if not mine:
             continue
         order = re.findall(r'\]\(([a-z0-9-]+\.md)\)', (DOCS / branch / 'index.md').read_text(encoding='utf-8'))
@@ -403,6 +481,15 @@ def write_list():
             pages = ', '.join(f'[{page_title(p)}](../{p})' for p in b['pages'])
             out.append(f'| [{b["title"]} (PDF)](../files/workbooks/{b["name"]}.pdf) | {pages} |')
         out.append('')
+    out += ['## Extension', '',
+            'These go beyond Stage 5, so they have no Stage 5 rubric of their own. You don\'t have to do them for Year 9 or 10 Science, '
+            'but they are useful for a big project, or if you plan to do senior science.', '',
+            '| Workbook | Goes with | How it fits |', '| --- | --- | --- |']
+    for b in books:
+        if b.get('extension'):
+            pages = ', '.join(f'[{page_title(p)}](../{p})' for p in b['pages'])
+            out.append(f'| [{b["title"]} (PDF)](../files/workbooks/{b["name"]}.pdf) | {pages} | {b["extension"]} |')
+    out.append('')
     (DOCS / 'resources' / 'workbooks.md').write_text('\n'.join(out), encoding='utf-8', newline='\n')
 
 
