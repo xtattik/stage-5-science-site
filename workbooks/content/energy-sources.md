@@ -98,7 +98,7 @@ One question about fairness that I think matters, and why:
 2. Extend both lines with a dashed line. In what year would renewables pass coal, if the trend continues?
 {1}
 3. Coal and renewables don't add up to 100%. What makes up the rest?
-{1}
+{2}
 4. Give one reason that your prediction could be wrong.
 {2}
 5. World use is measured in thousands of TWh and Australia's in TWh. What percentage of the world's electricity did Australia use in 2024?

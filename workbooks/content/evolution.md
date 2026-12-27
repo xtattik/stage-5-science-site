@@ -103,7 +103,7 @@ Two ideas about why megafauna died out:
 2. Use VOCSI to explain the change.
 {4}
 3. What would happen on a white background?
-{1}
+{2}
 4. Give two ways in which this model is different from real life.
 {2}
 

@@ -79,13 +79,13 @@ To carry a current, a substance needs [[charged particles]] that can [[move]].
 
 **Bonding → property → use.** Write your own example for a metal.
 
-The bonding in ……………………… gives it ……………………………………………
+The bonding in [[ ]] gives it
 
-{1}
+{2}
 
 so it is a good choice for
 
-{1}
+{2}
 
 # Notes: chemistry/formulas-and-naming.md
 
@@ -107,9 +107,11 @@ Label this formula: what does each number tell you?
 | Prefixes? | [[never]] | [[yes]] |
 | My example | | |
 
-| Number | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prefix | [[mono]] | [[di]] | [[tri]] | [[tetra]] | [[penta]] | [[hexa]] |
+| Number | Prefix | Number | Prefix |
+| --- | --- | --- | --- |
+| 1 | [[mono]] | 4 | [[tetra]] |
+| 2 | [[di]] | 5 | [[penta]] |
+| 3 | [[tri]] | 6 | [[hexa]] |
 
 ## Writing ionic formulas
 

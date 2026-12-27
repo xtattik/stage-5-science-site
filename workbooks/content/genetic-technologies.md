@@ -89,7 +89,7 @@ Why does the story raise ethical questions?
 
 My question:
 
-{1}
+{2}
 
 **Step 2. Collect evidence.** Use at least three sources.
 
