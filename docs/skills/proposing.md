@@ -6,6 +6,11 @@
     - An **observation** is something you notice using your senses or measuring tools (see the Stage 4 [Perceiving](https://stage-4-science-help.xtattik.workers.dev/skills/perceiving/) page).
     - **Variables** are things that can change in an investigation (see [Planning](planning.md)).
 
+<!-- workbook-link: managed by workbooks/build.py -->
+!!! abstract "Workbook: Questioning and predicting"
+    Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/questioning-and-predicting.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
+<!-- /workbook-link -->
+
 <!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
   WS-03 questions or hypotheses that can be tested scientifically
   WS-04 predicting outcomes from observations and scientific knowledge

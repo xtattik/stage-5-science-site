@@ -1,6 +1,6 @@
 # Printable workbooks
 
-One workbook for each topic rubric: note scaffolds, key words, a summary, an investigation, practice questions at every rubric level, a self-check and answers. Students print them or write on the PDF.
+One workbook for each topic rubric, plus three skills workbooks with no rubric (lab safety, statistics and an extension statistics workbook): note scaffolds, key words, a summary, an investigation, practice questions at every rubric level, a self-check and answers. Students print them or write on the PDF.
 
 ```powershell
 venv\Scripts\python.exe workbooks/build.py                 # every workbook
@@ -49,6 +49,8 @@ A: Its answer.
 ```
 
 - `rubric` is the exact title in `docs/resources/rubrics.md`, without the outcome code.
+- For an extension topic (no Stage 5 rubric), leave out `rubric` and add `extension:` with one or two sentences that say how the topic fits. It goes on the cover and in the list. Then add a `# Self-check` part at the end, with `- I can ...` statements under all five levels.
+- For a core topic with no rubric, leave out both `rubric` and `extension`, and add the `# Self-check` part.
 - `words` (optional) lists the key words to include, for a page that serves two workbooks.
 - `# Practice` needs all five levels, Emerging to Mastery, in order. Number the questions straight through.
 - Each practice answer goes on one line that starts with `A: `.
@@ -60,6 +62,16 @@ A: Its answer.
 | `{3}` | Three ruled lines (`{0}` for none) |
 | `{box 60: caption}` | A drawing box, 60 mm high |
 | `{grid 70: caption}` | Graph paper, 70 mm high |
+| `{boxes 40: one \| two \| three}` | Drawing boxes side by side, 40 mm high |
+| `{tall}` | On the line above a table: taller rows and even columns, for tables that students fill in |
+| `{wide}` | On the line above a table: a wide first column, for sentences to sort or order |
+| `{label bunsen 110}` | A picture from `diagrams.py`, 110 mm wide, with numbers to label if it has them, and the answers at the back |
 | `![Alt text](images/...)` | A picture from `docs/images/` |
 
+End a notes section with one line that starts with `A: ` when it has a task with a longer answer. Start a notes heading with `Extension: ` to print its box in purple with an "only if you want to" tag.
+
 A `{...}` line stands alone. A practice question with none gets ruled lines automatically.
+
+## Room for handwriting
+
+Student handwriting takes about twice the room of print. The sizes are set once in `build.py`: empty table cells are 18 mm high (24 mm after `{tall}`), ruled lines are 10.5 mm apart, and gaps are wider than the printed answer. They apply to every workbook the next time it is built.
