@@ -1,6 +1,6 @@
 """Manim clips for the Stage 5 Chemistry pages (videos live in docs/videos/).
 
-Render:  manim -qh chemistry_clips.py CrissCross AlphaDecay BetaDecay
+Render:  manim -qh chemistry_clips.py CrissCross AlphaDecay BetaDecay BalanceWater
 
 The look matches the Stage 6 clips (animations/physics_clips.py in senior_science_website).
 """
@@ -336,3 +336,115 @@ class BetaDecay(Decay):
         self.say("Check: the top and bottom numbers add up on both sides", 0, FadeOut(w1), FadeOut(w2), FadeIn(c1), FadeIn(c2))
         self.wait(3)
         self.say("The electron came from the nucleus, not from the shells", 3.5)
+
+
+class BalanceWater(Clip):
+    """H2 + O2 -> H2O: add whole molecules until the atoms match, then rearrange them."""
+
+    H, O = BLUE_, RED_
+    XH, XO, XA, XW = -4.3, -1.2, 0.95, 3.7          # columns: H2, O2, arrow, H2O
+    ROWS = (0.25, -0.85)                            # first and second molecule in a column
+
+    def atom(self, kind, at):
+        col, r = (self.H, 0.25) if kind == "H" else (self.O, 0.37)
+        ball = Circle(radius=r, color=WHITE, stroke_width=3, fill_color=col, fill_opacity=1)
+        letter = words(kind, 24 if kind == "H" else 30, WHITE, BOLD)
+        return VGroup(ball, letter).move_to([*at, 0])
+
+    def pair(self, kind, x, y):
+        d = 0.22 if kind == "H" else 0.33
+        return VGroup(self.atom(kind, (x - d, y)), self.atom(kind, (x + d, y)))
+
+    def water(self, x, y):
+        hs = [self.atom("H", (x + s * 0.43, y - 0.27)) for s in (-1, 1)]
+        return VGroup(*hs, self.atom("O", (x, y + 0.08)))
+
+    def formula(self, s, x):
+        return MathTex(*s, font_size=80).move_to([x, 1.45, 0])
+
+    def number(self, x, y, n, col):
+        return MathTex(str(n), font_size=54, color=col).move_to([x, y, 0])
+
+    def recount(self, old, new, *also):
+        """Swap one count for another, with a small pop so the eye finds it."""
+        self.play(FadeOut(old), FadeIn(new, scale=1.6), *also, run_time=0.7)
+        return new
+
+    def construct(self):
+        self.ask("Balance this equation: hydrogen and oxygen make water.")
+        h2 = self.formula([r"\text{H}", "_2"], self.XH).set_color(self.H)
+        o2 = self.formula([r"\text{O}", "_2"], self.XO).set_color(self.O)
+        w = self.formula([r"\text{H}", "_2", r"\text{O}"], self.XW)
+        w[:2].set_color(self.H)
+        w[2].set_color(self.O)
+        for f in (o2, w):
+            f.shift((h2[0].get_bottom()[1] - f[0].get_bottom()[1]) * UP)
+        plus = MathTex("+", font_size=70).move_to([(self.XH + self.XO) / 2, 1.5, 0])
+        arrow = Arrow([self.XA - 0.6, 1.5, 0], [self.XA + 0.6, 1.5, 0], buff=0, color=INK, stroke_width=5, max_tip_length_to_length_ratio=0.22)
+        self.say("Start with one of each molecule", 0, FadeIn(VGroup(h2, plus, o2, arrow, w)))
+        y0, y1 = self.ROWS
+        hh, oo, w1 = self.pair("H", self.XH, y0), self.pair("O", self.XO, y0), self.water(self.XW, y0)
+        self.play(LaggedStart(*[FadeIn(m, shift=0.3 * DOWN) for m in (hh, oo, w1)], lag_ratio=0.35), run_time=1.5)
+        self.wait(1.2)
+
+        # Count the atoms on each side
+        yh, yo, xl = -2.3, -3.15, (self.XH + self.XO) / 2
+        self.say("Count the atoms on each side", 0,
+                 Create(Line([-6.6, -1.6, 0], [6.6, -1.6, 0], color="#d1d5db", stroke_width=2)),
+                 FadeIn(words("H atoms", 30, self.H).move_to([-5.6, yh, 0])), FadeIn(words("O atoms", 30, self.O).move_to([-5.6, yo, 0])))
+        hl, hr = self.number(xl, yh, 2, self.H), self.number(self.XW, yh, 2, self.H)
+        ol, or_ = self.number(xl, yo, 2, self.O), self.number(self.XW, yo, 1, self.O)
+        sign = lambda ok, y: MathTex("=" if ok else r"\neq", font_size=54, color=GREEN_ if ok else "#d81b60").move_to([self.XA, y, 0])
+        sh, so = sign(True, yh), sign(False, yo)
+        self.play(Indicate(hh, color=None, scale_factor=1.15), FadeIn(hl), run_time=0.8)
+        self.play(Indicate(w1[:2], color=None, scale_factor=1.15), FadeIn(hr), FadeIn(sh), run_time=0.8)
+        self.wait(0.5)
+        self.play(Indicate(oo, color=None, scale_factor=1.15), FadeIn(ol), run_time=0.8)
+        self.play(Indicate(w1[2], color=None, scale_factor=1.15), FadeIn(or_), FadeIn(so), run_time=0.8)
+        self.wait(0.6)
+        self.say("Oxygen doesn't match. An atom can't just disappear", 2.0, Circumscribe(VGroup(ol, or_), color="#d81b60", buff=0.12))
+        self.say("Leave the small numbers alone. They're part of the formula", 2.2, Indicate(h2[1], scale_factor=1.6), Indicate(o2[1], scale_factor=1.6),
+                 Indicate(w[1], scale_factor=1.6), run_time=1.3)
+
+        # Fix oxygen, which upsets hydrogen
+        big = lambda f: MathTex("2", font_size=80, color=PURPLE_).next_to(f[0], LEFT, 0.14).align_to(f[0], DOWN)
+        cw, ch = big(w), big(h2)
+        w2 = self.water(self.XW, y1)
+        self.say("You can add another whole molecule of water", 0, FadeIn(cw, scale=1.6), FadeIn(w2, shift=0.3 * DOWN))
+        self.wait(1)
+        or_ = self.recount(or_, self.number(self.XW, yo, 2, self.O), FadeOut(so))
+        so = sign(True, yo)
+        self.play(FadeIn(so), run_time=0.4)
+        self.wait(0.6)
+        self.say("But it brought 2 more hydrogens with it")
+        self.play(Indicate(w2[:2], color=None, scale_factor=1.25), run_time=0.8)
+        hr = self.recount(hr, self.number(self.XW, yh, 4, self.H), FadeOut(sh))
+        sh = sign(False, yh)
+        self.play(FadeIn(sh), run_time=0.4)
+        self.wait(1.5)
+
+        # Fix hydrogen
+        hh2 = self.pair("H", self.XH, y1)
+        self.say("So add another hydrogen molecule on the left", 0, FadeIn(ch, scale=1.6), FadeIn(hh2, shift=0.3 * DOWN))
+        self.wait(0.8)
+        hl = self.recount(hl, self.number(xl, yh, 4, self.H), FadeOut(sh))
+        sh = sign(True, yh)
+        self.play(FadeIn(sh), run_time=0.4)
+        self.wait(0.6)
+        self.say("Now both sides match, so it's balanced", 2.0, Circumscribe(VGroup(hl, hr, ol, or_), color=GREEN_, buff=0.12), run_time=1.4)
+
+        # What the balanced equation means: the same atoms, joined up in a new way
+        self.say("The reaction only rearranges the atoms", 0, w1.animate.set_opacity(0.15), w2.animate.set_opacity(0.15))
+        self.wait(0.5)
+        starts, ends = [*hh, *hh2, *oo], [w1[0], w1[1], w2[0], w2[1], w1[2], w2[2]]
+        movers = [a.copy() for a in starts]
+        self.play(*[m.animate.move_to(e.get_center()) for m, e in zip(movers, ends)],
+                  *[a.animate.set_opacity(0.15) for a in starts], run_time=2.6)
+        self.wait(1.8)
+
+        eq = MathTex("2", r"\text{H}_2", r"\text{(g)}", "+", r"\text{O}_2", r"\text{(g)}", r"\rightarrow", "2", r"\text{H}_2", r"\text{O}", r"\text{(l)}", font_size=80)
+        for i, c in {0: PURPLE_, 1: self.H, 2: GREY, 4: self.O, 5: GREY, 7: PURPLE_, 8: self.H, 9: self.O, 10: GREY}.items():
+            eq[i].set_color(c)
+        eq.move_to([0, 1.45, 0])
+        self.say("Last step: add the states, gas and liquid", 0, FadeOut(VGroup(h2, plus, o2, arrow, w, cw, ch)), FadeIn(eq))
+        self.wait(3.5)
