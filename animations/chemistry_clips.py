@@ -1,0 +1,338 @@
+"""Manim clips for the Stage 5 Chemistry pages (videos live in docs/videos/).
+
+Render:  manim -qh chemistry_clips.py CrissCross AlphaDecay BetaDecay
+
+The look matches the Stage 6 clips (animations/physics_clips.py in senior_science_website).
+"""
+from manim import *
+import numpy as np
+
+config.background_color = WHITE
+INK, GREY = "#1f2937", "#6b7280"
+BLUE_, RED_, PURPLE_, GREEN_ = "#1565c0", "#c62828", "#7b1fa2", "#2e7d32"
+MathTex.set_default(color=INK)
+
+
+def words(s, size=30, color=INK, weight=NORMAL):
+    # Draw at double size then shrink: small Pango text comes out with uneven gaps.
+    return MarkupText(s, font="Lato", font_size=size * 2, color=color, weight=weight).scale(0.5)
+
+
+def tex(s, at, col=INK, size=44):
+    return MathTex(s, font_size=size, color=col).move_to([*at, 0])
+
+
+class Clip(Scene):
+    """A question across the top, with one caption at a time under it."""
+
+    cap = None
+
+    def ask(self, first, second="", hold=2.0):
+        q = VGroup(*[words(s, 32) for s in (first, second) if s]).arrange(RIGHT, buff=0.18, aligned_edge=UP)
+        if second:
+            q[1].shift((q[0][0].get_bottom()[1] - q[1][0].get_bottom()[1]) * UP)   # same baseline
+        q.scale(min(1, 13.2 / q.width)).move_to([0, 3.4, 0])
+        rule = Line([-6.6, 2.95, 0], [6.6, 2.95, 0], color="#d1d5db", stroke_width=2)
+        self.play(FadeIn(q), Create(rule), run_time=0.8)
+        self.question = q
+        self.wait(hold)
+
+    def say(self, s, hold=0.0, *anims, run_time=0.8):
+        new = words(s, 34, weight=BOLD).move_to([0, 2.45, 0])
+        if self.cap:
+            self.play(FadeOut(self.cap), run_time=0.25)
+        self.play(FadeIn(new), *anims, run_time=run_time)
+        self.cap = new
+        if hold:
+            self.wait(hold)
+
+
+class CrissCross(Clip):
+    """Swap the numbers for Al3+ and O2-, then show why it works with bars of charge."""
+
+    UNIT = 0.8                                      # width of one unit of charge
+
+    def ion(self, symbol, number, sign, at, col, size=100):
+        s = MathTex(rf"\text{{{symbol}}}", font_size=size, color=col).move_to([*at, 0])
+        n = MathTex(number, font_size=size * 0.6, color=col).next_to(s, UR, 0.06).shift(0.22 * DOWN)
+        p = MathTex(sign, font_size=size * 0.6, color=col).next_to(n, RIGHT, 0.06)
+        return VGroup(s, n, p)
+
+    def swap(self, a, b, y):
+        """Drop the symbols down and send each number across to the other one."""
+        dy = (a[0].get_y() - y) * DOWN
+        fa, fb = a[0].copy().shift(dy), b[0].copy().shift(dy)
+        gap = 0.5
+        fa.shift((-gap / 2 - 0.35 - fa.get_right()[0]) * RIGHT)
+        fb.shift((gap / 2 - fb.get_left()[0]) * RIGHT)
+        size = a[1].font_size
+        na = MathTex(b[1].tex_string, font_size=size, color=b[1].get_color()).next_to(fa, DR, 0.05).shift(0.28 * UP)
+        nb = MathTex(a[1].tex_string, font_size=size, color=a[1].get_color()).next_to(fb, DR, 0.05).shift(0.28 * UP)
+        fb.align_to(fa, UP)       # tops, because the g in Mg hangs below the line
+        nb.align_to(na, DOWN)
+        lines = VGroup(DashedLine(a[1].get_bottom() + 0.08 * DOWN, nb.get_top() + 0.08 * UP, color=a[1].get_color(), stroke_width=3),
+                       DashedLine(b[1].get_bottom() + 0.08 * DOWN, na.get_top() + 0.08 * UP, color=b[1].get_color(), stroke_width=3)).set_opacity(0.5)
+        return fa, na, fb, nb, lines
+
+    def bar(self, n, left, y, col, label):
+        """One ion drawn as a strip n units long."""
+        w = n * self.UNIT
+        box = Rectangle(width=w, height=0.7, color=WHITE, stroke_width=4, fill_color=col, fill_opacity=1).move_to([left + w / 2, y, 0])
+        ticks = VGroup(*[Line([left + k * self.UNIT, y - 0.35, 0], [left + k * self.UNIT, y - 0.2, 0], color=WHITE, stroke_width=3)
+                         for k in range(1, n)])
+        return VGroup(box, ticks, MathTex(label, font_size=40, color=WHITE).move_to(box))
+
+    def construct(self):
+        self.ask("Write the formula for aluminium oxide.")
+
+        # 1. The shortcut
+        al, ox = self.ion("Al", "3", "+", (-1.8, 1.0), BLUE_), self.ion("O", "2", "-", (1.5, 1.0), RED_)
+        ox.align_to(al, UP)
+        self.say("Write the two ions side by side", 0, FadeIn(al), FadeIn(ox))
+        self.wait(1.6)
+        fa, na, fb, nb, lines = self.swap(al, ox, -1.4)
+        self.say("Bring the symbols down")
+        self.play(TransformFromCopy(al[0], fa), TransformFromCopy(ox[0], fb), run_time=1)
+        self.wait(0.6)
+        self.say("Now criss-cross: each number swaps to the other side")
+        self.play(Create(lines[0]), TransformFromCopy(al[1], nb), run_time=1.5)
+        self.wait(0.4)
+        self.play(Create(lines[1]), TransformFromCopy(ox[1], na), run_time=1.5)
+        self.wait(1)
+        self.say("Leave the + and − behind", 1.4, Indicate(al[2], color=BLUE_, scale_factor=1.6), Indicate(ox[2], color=RED_, scale_factor=1.6))
+        formula = VGroup(fa, na, fb, nb)
+        self.say("Close it up, and that's the formula: aluminium oxide", 0, FadeOut(lines),
+                 VGroup(fb, nb).animate.shift((na.get_right()[0] + 0.1 - fb.get_left()[0]) * RIGHT))
+        self.wait(1.8)
+
+        # 2. Why it works: strips of charge have to end up the same length
+        self.say("Why does it work? The charges have to cancel out", 0, FadeOut(al), FadeOut(ox),
+                 formula.animate.scale(0.75).move_to([0, 1.25, 0]).set_opacity(0.25))
+        L, yp, ym = -2.4, -0.3, -1.4
+        row1 = MathTex(r"\text{Al}^{3+}", font_size=48, color=BLUE_).move_to([L - 1.1, yp, 0])
+        row2 = MathTex(r"\text{O}^{2-}", font_size=48, color=RED_).move_to([L - 1.1, ym, 0])
+        self.play(FadeIn(row1), FadeIn(row2), run_time=0.5)
+        pos = [self.bar(3, L + 3 * i * self.UNIT, yp, BLUE_, "+3") for i in range(2)]
+        neg = [self.bar(2, L + 2 * i * self.UNIT, ym, RED_, "-2") for i in range(3)]
+        xt = L + 6 * self.UNIT + 0.75
+        tot = lambda s, y, col: MathTex(s, font_size=46, color=col).move_to([xt, y, 0])
+        t1, t2 = tot("+3", yp, BLUE_), tot("-2", ym, RED_)
+        self.play(FadeIn(pos[0], shift=0.4 * DOWN), FadeIn(t1), run_time=0.7)
+        self.play(FadeIn(neg[0], shift=0.4 * UP), FadeIn(t2), run_time=0.7)
+        self.say("One of each doesn't balance: +3 and −2", 1.6)
+
+        def add(piece, old, s, y, col, shift):
+            new = tot(s, y, col)
+            self.play(FadeIn(piece, shift=shift), FadeOut(old), FadeIn(new), run_time=0.8)
+            self.wait(0.9)
+            return new
+        self.say("Keep adding ions to the shorter row")
+        t2 = add(neg[1], t2, "-4", ym, RED_, 0.4 * UP)
+        t1 = add(pos[1], t1, "+6", yp, BLUE_, 0.4 * DOWN)
+        t2 = add(neg[2], t2, "-6", ym, RED_, 0.4 * UP)
+        end = DashedLine([L + 6 * self.UNIT, yp + 0.55, 0], [L + 6 * self.UNIT, ym - 0.55, 0], color=GREEN_, stroke_width=5)
+        self.say("Now they match: +6 and −6 add to 0", 1.6, Create(end))
+        c1 = words("2 aluminium ions and 3 oxide ions", 30, INK).move_to([0, -2.6, 0])
+        self.say("That's the same answer the shortcut gave", 0, FadeIn(c1), formula.animate.set_opacity(1))
+        self.play(Circumscribe(formula, color=GREEN_, buff=0.15), run_time=1.4)
+        self.wait(1.8)
+
+        # 3. The trap: simplify
+        self.play(FadeOut(VGroup(formula, row1, row2, *pos, *neg, t1, t2, end, c1, self.question, self.cap)), run_time=0.6)
+        self.cap = None
+        self.question = words("Now try magnesium oxide.", 32).move_to([0, 3.4, 0])
+        mg, ox = self.ion("Mg", "2", "+", (-1.9, 1.25), BLUE_), self.ion("O", "2", "-", (1.5, 1.25), RED_)
+        ox.align_to(mg, UP)
+        self.play(FadeIn(self.question), FadeIn(mg), FadeIn(ox), run_time=0.7)
+        fa, na, fb, nb, lines = self.swap(mg, ox, -0.6)
+        self.say("Criss-cross again", 0, TransformFromCopy(mg[0], fa), TransformFromCopy(ox[0], fb))
+        self.play(Create(lines[0]), TransformFromCopy(mg[1], nb), run_time=1.3)
+        self.play(Create(lines[1]), TransformFromCopy(ox[1], na), run_time=1.3)
+        self.wait(1)
+        self.say("Both numbers divide by 2, so simplify")
+        marks = VGroup(*[Line(m.get_corner(DL) + 0.08 * DL, m.get_corner(UR) + 0.08 * UR, color="#d81b60", stroke_width=6) for m in (na, nb)])
+        self.play(Create(marks), run_time=0.7)
+        self.wait(0.8)
+        final = VGroup(MathTex(r"\text{Mg}", font_size=100, color=BLUE_), MathTex(r"\text{O}", font_size=100, color=RED_))
+        final.arrange(RIGHT, buff=0.08, aligned_edge=UP).move_to([-0.35, -2.75, 0])
+        self.play(TransformFromCopy(fa, final[0]), TransformFromCopy(fb, final[1]), run_time=1)
+        self.wait(1.4)
+        self.say("Swap the numbers, simplify, then check the charges", 3.5)
+
+
+PROTON, NEUTRON, ELECTRON = "#d32f2f", "#9ca3af", "#1565c0"
+
+
+class Decay(Clip):
+    """Shared parts of the two decay clips: nuclei, isotope symbols and the equation row."""
+
+    XS = (-4.0, -2.15, 0.0, 1.9, 3.8)               # parent, arrow, daughter, plus, particle
+    EY = -2.75
+    HOME = np.array([-4.0, 0.75, 0])                # centre of the nucleus
+
+    def particle(self, kind, r):
+        return Circle(r, color=WHITE, stroke_width=1.2 if r < 0.1 else 3, fill_color=kind, fill_opacity=1)
+
+    def nucleus(self, protons, neutrons, r, seed):
+        """Every particle drawn, mixed at random in a round bunch."""
+        n = protons + neutrons
+        kinds = [PROTON] * protons + [NEUTRON] * neutrons
+        np.random.default_rng(seed).shuffle(kinds)
+        golden = PI * (3 - np.sqrt(5))
+        return VGroup(*[self.particle(k, r).move_to(self.HOME + 1.06 * r * np.sqrt(i + 0.5)
+                        * np.array([np.cos(i * golden), np.sin(i * golden), 0])) for i, k in enumerate(kinds)])
+
+    def iso(self, top, bottom, symbol, x, col=INK):
+        """Isotope symbol with the two numbers lined up on the right. The proton number is red."""
+        s = MathTex(symbol, font_size=84, color=col)
+        t, b = MathTex(top, font_size=46), MathTex(bottom, font_size=46, color=PROTON)
+        t.next_to(s, LEFT, 0.08).align_to(s, UP).shift(0.16 * UP)
+        b.next_to(s, LEFT, 0.08).align_to(s, DOWN).shift(0.16 * DOWN)
+        return VGroup(s, t, b).move_to([x, self.EY, 0])
+
+    def counts(self, protons, neutrons):
+        g = VGroup(words(f"{protons} protons", 28, PROTON), words(f"{neutrons} neutrons", 28, GREY),
+                   words(f"{protons + neutrons} in total", 28, INK, BOLD)).arrange(DOWN, buff=0.12)
+        return g.move_to([self.HOME[0], -1.3, 0])
+
+
+class AlphaDecay(Decay):
+    """Uranium-238 throws out two protons and two neutrons."""
+
+    def construct(self):
+        self.ask("Uranium-238 gives off an alpha particle.", "Write the nuclear equation.")
+        nuc = self.nucleus(92, 146, 0.08, 4)
+        # Four neighbours on the right-hand edge become the alpha particle
+        order = sorted(range(238), key=lambda i: np.linalg.norm(nuc[i].get_center() - (self.HOME + 1.6 * RIGHT)))[:1]
+        order = sorted(range(238), key=lambda i: np.linalg.norm(nuc[i].get_center() - nuc[order[0]].get_center()))[:4]
+        want = [PROTON, NEUTRON, PROTON, NEUTRON]
+        for i, k in zip(order, want):               # swap colours so the totals stay at 92 and 146
+            have = nuc[i].get_fill_color().to_hex().lower()
+            if have != k:
+                j = next(j for j in range(60) if nuc[j].get_fill_color().to_hex().lower() == k)
+                nuc[j].set_fill(have)
+                nuc[i].set_fill(k)
+        four = VGroup(*[nuc[i] for i in order])
+        rest = VGroup(*[m for i, m in enumerate(nuc) if i not in order])
+        assert sum(m.get_fill_color().to_hex().lower() == PROTON for m in nuc) == 92
+
+        # 1. The nucleus and what the two numbers mean
+        cnt = self.counts(92, 146)
+        self.say("Here are all 238 particles in the nucleus", 0, FadeIn(nuc), FadeIn(cnt))
+        self.wait(1.6)
+        par = self.iso("238", "92", r"\text{U}", self.XS[0])
+        note_t = words("top number: total particles", 26, INK).next_to(par, RIGHT, 0.5).shift(0.32 * UP)
+        note_b = words("bottom number: protons", 26, PROTON).next_to(par, RIGHT, 0.5).shift(0.32 * DOWN)
+        note_b.align_to(note_t, LEFT)
+        self.say("The symbol for uranium shows two of those numbers", 0, FadeIn(par), FadeIn(note_t), FadeIn(note_b))
+        self.wait(2.4)
+
+        # 2. The alpha particle leaves
+        self.say("It's too big to be stable, so a small piece breaks off", 0, FadeOut(note_t), FadeOut(note_b))
+        self.wait(0.5)
+        target = VGroup(*[self.particle(k, 0.3) for k in want])
+        for m, d in zip(target, ((-0.28, 0.28), (0.28, 0.28), (0.28, -0.28), (-0.28, -0.28))):
+            m.move_to([self.XS[4] + d[0], self.HOME[1] + d[1], 0])
+        self.bring_to_front(four)
+        self.play(four.animate.shift(0.5 * RIGHT), run_time=0.7)
+        self.play(*[Transform(a, b) for a, b in zip(four, target)], run_time=1.8, rate_func=rush_from)
+        lab = VGroup(words("2 protons", 28, PROTON), words("2 neutrons", 28, GREY), words("4 in total", 28, INK, BOLD)).arrange(DOWN, buff=0.12)
+        lab.move_to([self.XS[4], -1.3, 0])
+        arrow = MathTex(r"\rightarrow", font_size=70).move_to([self.XS[1], self.EY, 0])
+        plus = MathTex("+", font_size=60).move_to([self.XS[3], self.EY, 0])
+        he = self.iso("4", "2", r"\text{He}", self.XS[4])
+        ask = MathTex("?", font_size=84, color=PURPLE_).move_to([self.XS[2], self.EY, 0])
+        self.say("An alpha particle is 2 protons and 2 neutrons", 0, FadeIn(lab), FadeIn(arrow), FadeIn(plus), FadeIn(he), FadeIn(ask))
+        self.wait(2.2)
+
+        # 3. Work out the new nucleus
+        new = self.iso("234", "90", r"\text{Th}", self.XS[2])
+        w1 = tex(r"238 - 4 = 234", (0, 1.1), INK, 48)
+        w2 = tex(r"92 - 2 = 90", (0, 0.3), PROTON, 48)
+        self.say("Top number: take away 4", 0, FadeOut(ask))
+        self.play(Write(w1), run_time=1)
+        self.play(TransformFromCopy(w1[0][-3:], new[1]), run_time=0.8)
+        self.wait(0.8)
+        self.say("Bottom number: take away 2")
+        self.play(Write(w2), run_time=1)
+        self.play(TransformFromCopy(w2[0][-2:], new[2]), run_time=0.8)
+        cnt2 = self.counts(90, 144)
+        self.play(FadeOut(cnt), FadeIn(cnt2), run_time=0.6)
+        self.wait(1)
+        self.say("Element 90 on the periodic table is thorium, Th", 0, FadeIn(new[0], scale=1.4))
+        self.wait(2.2)
+        self.say("Different number of protons, so it's a new element", 2.4)
+        c1 = tex(r"238 = 234 + 4", (0, 1.1), INK, 48)
+        c2 = tex(r"92 = 90 + 2", (0, 0.3), PROTON, 48)
+        self.say("Check: the top and bottom numbers add up on both sides", 0, FadeOut(w1), FadeOut(w2), FadeIn(c1), FadeIn(c2))
+        self.wait(4)
+
+
+class BetaDecay(Decay):
+    """In carbon-14, a neutron turns into a proton and an electron."""
+
+    def construct(self):
+        self.ask("Carbon-14 gives off a beta particle.", "Write the nuclear equation.")
+        nuc = self.nucleus(6, 8, 0.3, 3)
+        pick = next(i for i in (8, 13, 11, 10, 12, 9) if nuc[i].get_fill_color().to_hex().lower() == NEUTRON)
+        one = nuc[pick]
+        cnt = self.counts(6, 8)
+        par = self.iso("14", "6", r"\text{C}", self.XS[0])
+        self.say("Here is the nucleus of a carbon-14 atom", 0, FadeIn(nuc), FadeIn(cnt), FadeIn(par))
+        self.wait(2)
+
+        # 1. The neutron changes
+        self.say("It has too many neutrons to be stable", 1.6)
+        ring = Circle(0.36, color=PURPLE_, stroke_width=6).move_to(one)
+        self.say("One neutron is about to change", 0, Create(ring))
+        big_n = self.particle(NEUTRON, 0.55).move_to([-0.9, 0.9, 0])
+        ln = words("neutron", 26, GREY).next_to(big_n, DOWN, 0.15)
+        self.play(TransformFromCopy(one, big_n), FadeIn(ln), run_time=1)
+        self.wait(1)
+        self.say("It turns into a proton and an electron")
+        big_p = self.particle(PROTON, 0.55).move_to(big_n)
+        big_e = self.particle(ELECTRON, 0.2).move_to([0.75, 0.9, 0])
+        lp, le = words("proton", 26, PROTON).move_to(ln), words("electron", 26, ELECTRON).next_to(big_e, DOWN, 0.5)
+        le.align_to(lp, UP)
+        start_e = big_e.copy().move_to(big_n).scale(0.3)
+        self.add(start_e, big_n)
+        self.play(FadeOut(big_n), FadeIn(big_p), ReplacementTransform(start_e, big_e), FadeOut(ln), FadeIn(lp), FadeIn(le),
+                  one.animate.set_fill(PROTON), run_time=1.4)
+        self.wait(1.8)
+
+        # 2. The proton stays and the electron leaves
+        cnt2 = self.counts(7, 7)
+        self.say("The proton stays in the nucleus", 0, FadeOut(ring), FadeOut(lp),
+                 big_p.animate.move_to(one).scale(0.3 / 0.55), FadeOut(cnt), FadeIn(cnt2), run_time=1.2)
+        self.remove(big_p)
+        self.wait(1.4)
+        gone = np.array([self.XS[4], self.HOME[1], 0])
+        self.say("The electron shoots out. That's the beta particle", 0, FadeOut(le))
+        self.play(big_e.animate(rate_func=rush_from).move_to(gone), run_time=0.9)
+        lab = words("beta particle", 28, ELECTRON).next_to(big_e, DOWN, 0.25)
+        arrow = MathTex(r"\rightarrow", font_size=70).move_to([self.XS[1], self.EY, 0])
+        plus = MathTex("+", font_size=60).move_to([self.XS[3], self.EY, 0])
+        el = self.iso("0", "-1", r"\text{e}", self.XS[4])
+        ask = MathTex("?", font_size=84, color=PURPLE_).move_to([self.XS[2], self.EY, 0])
+        self.play(FadeIn(lab), FadeIn(arrow), FadeIn(plus), FadeIn(el), FadeIn(ask), run_time=0.7)
+        self.wait(1.6)
+
+        # 3. The new nucleus
+        new = self.iso("14", "7", r"\text{N}", self.XS[2])
+        w1 = tex(r"14 - 0 = 14", (0, 1.1), INK, 48)
+        w2 = tex(r"6 + 1 = 7", (0, 0.3), PROTON, 48)
+        self.say("Top number: still 14 particles, so it stays the same", 0, FadeOut(ask))
+        self.play(Write(w1), run_time=1)
+        self.play(TransformFromCopy(w1[0][-2:], new[1]), run_time=0.8)
+        self.wait(1)
+        self.say("Bottom number: one more proton, so it goes up by 1")
+        self.play(Write(w2), run_time=1)
+        self.play(TransformFromCopy(w2[0][-1:], new[2]), run_time=0.8)
+        self.wait(1)
+        self.say("Element 7 on the periodic table is nitrogen, N", 0, FadeIn(new[0], scale=1.4))
+        self.wait(2)
+        c1 = tex(r"14 = 14 + 0", (0, 1.1), INK, 48)
+        c2 = tex(r"6 = 7 + (-1)", (0, 0.3), PROTON, 48)
+        self.say("Check: the top and bottom numbers add up on both sides", 0, FadeOut(w1), FadeOut(w2), FadeIn(c1), FadeIn(c2))
+        self.wait(3)
+        self.say("The electron came from the nucleus, not from the shells", 3.5)

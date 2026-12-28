@@ -262,6 +262,16 @@ figure.photo .credit {
   opacity: 0.8;
 }
 
+/* Silent worked-example clips, self-hosted in docs/videos */
+.md-typeset video.clip {
+  display: block;
+  width: 100%;
+  max-width: 820px;
+  height: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.2rem;
+}
+
 /* Picture link to one of our own sims: the picture, then an "Explore virtually" button */
 .md-typeset .sim-shot {
   display: block;
