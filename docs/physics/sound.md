@@ -120,12 +120,14 @@ Humans can hear frequencies from about **20 Hz to 20 000 Hz**. The top of this r
 
 Loudness is measured in **decibels (dB)**. A whisper is about 30 dB, normal talking about 60 dB, and a rock concert about 110 dB. Long exposure to sounds above about 85 dB can permanently damage your hearing.
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/sound-waves/latest/sound-waves_all.html" title="Sound Waves (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: Sound Waves</strong>. Try this: Change the frequency and amplitude of the speaker and listen to how pitch and loudness change. <a href="https://phet.colorado.edu/sims/html/sound-waves/latest/sound-waves_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
-
 !!! tip "Try it: see a sound and hear it"
+    [![A speaker sending a sound wave through air to a microphone, with the wave shown on a scope](../images/sims/sound.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/sound-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/sound-lab/){ .md-button target="_blank" rel="noopener" }
+
     New to sound waves? Start with the **[Sound Lab walkthrough](https://classroom-sims.xtattik.workers.dev/sound-lab/){target="_blank" rel="noopener"}**. Then use the **[sound scope](https://classroom-sims.xtattik.workers.dev/sound-lab/?mode=scope){target="_blank" rel="noopener"}** to change the frequency and amplitude, and watch and hear what happens. Turn your volume down before you start.
+
+    Another option: [PhET's Sound Waves](https://phet.colorado.edu/sims/html/sound-waves/latest/sound-waves_all.html){target="_blank" rel="noopener"}.
 
 !!! tip "Picture it: a guitar string"
     Pluck a string gently, then hard. It moves further each time, but the note stays the same. You changed the **amplitude**, so you changed the **loudness**.

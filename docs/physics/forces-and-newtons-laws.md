@@ -93,9 +93,14 @@ If the net force is **zero**, the forces are **balanced** and the motion doesn't
   <figcaption>A free-body diagram. The up and down forces are balanced; the forwards and backwards forces are not, so the car speeds up.</figcaption>
 </figure>
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html" title="Forces and Motion: Basics (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+!!! tip "Try it: Push and Pull Lab"
+    [![People pushing a crate from both sides, with force arrows and a speed graph](../images/sims/push.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/push-pull/){target="_blank" rel="noopener"}
 
-<p class="video-caption">🧪 <strong>Simulation: Forces and Motion: Basics</strong>. Try this: On the Net Force screen, add people to each side of the rope. When is the net force zero? <a href="https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/push-pull/){ .md-button target="_blank" rel="noopener" }
+
+    Add people pushing on each side of a crate. Watch what it does when the forces are balanced and when they are not.
+
+    Another option: [PhET's Forces and Motion: Basics](https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html){target="_blank" rel="noopener"}.
 
 ??? extension "Extension: forces at an angle, and forces that turn"
     On this page, forces act along one line. Real forces often point in different directions, and some make things turn. You will study both in Stage 6 Physics.

@@ -190,7 +190,13 @@ In a **parallel circuit**, the components are on **separate branches**. The curr
             **Nothing changes.** Each still has 12 V and 0.5 A, because its own loop is still complete.
 
 !!! tip "Try it: brighter or dimmer?"
+    [![Two circuits side by side, each with a power pack, a switch and a glowing lamp](../images/sims/circuit.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/circuit-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/circuit-lab/){ .md-button target="_blank" rel="noopener" }
+
     In Circuit Lab, **[add lamps in series and in parallel](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=add){target="_blank" rel="noopener"}** and predict what happens to the brightness. Then **[connect an ammeter and a voltmeter](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=measure){target="_blank" rel="noopener"}** and find the pattern in the readings. When you feel ready, **[predict and test seven tricky circuits](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=predict){target="_blank" rel="noopener"}**.
+
+    Another option: [PhET's Circuit Construction Kit: DC](https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html){target="_blank" rel="noopener"}.
 
 ### Why homes use parallel circuits
 
@@ -206,10 +212,6 @@ There's a catch. Every extra appliance adds to the **total current** in the main
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Z0jhQeYDUE?rel=0" title="Series and Parallel Circuits (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Series and Parallel Circuits</strong> (FuseSchool; 4:56)</p>
-
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html" title="Circuit Construction Kit: DC (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: Circuit Construction Kit: DC</strong>. Try this: Build a series and a parallel circuit with two bulbs. Which bulbs are brighter? What happens when you remove one? <a href="https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ## Ohm's law
 

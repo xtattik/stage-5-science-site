@@ -121,16 +121,18 @@ A **filter** is a sheet of clear coloured material. It lets some colours through
     **Actually:** A filter can only take light away. If you shine pure blue light at a red filter, no light comes out.
 
 !!! tip "Try it: filters and secret messages"
+    [![Red, green and blue torch light overlapping to make yellow, cyan, magenta and white](../images/sims/colour.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/colour-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/colour-lab/){ .md-button target="_blank" rel="noopener" }
+
     **[Mix three torches](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=mix){target="_blank" rel="noopener"}** to make yellow and white light, then see what **[filters](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=filters){target="_blank" rel="noopener"}** take away. When you know how they work, use a filter to read a **[secret message](https://classroom-sims.xtattik.workers.dev/colour-lab/?mode=secret){target="_blank" rel="noopener"}** and write your own.
+
+    Another option: [PhET's Color Vision](https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_all.html){target="_blank" rel="noopener"}.
 
 <figure class="photo">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Dispersion_of_White_Light_Through_a_Prism.jpg/960px-Dispersion_of_White_Light_Through_a_Prism.jpg" alt="A rainbow band of colours on a surface, made by light passing through a prism" width="960" height="924" loading="lazy">
   <figcaption>A prism splits white light into all the colours that it's made of.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dispersion_of_White_Light_Through_a_Prism.jpg">Aligatorigiganti</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
-
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_all.html" title="Color Vision (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: Color Vision</strong>. Try this: Mix red, green and blue light. What colours can you make? <a href="https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ## Reflection
 

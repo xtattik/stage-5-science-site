@@ -116,10 +116,6 @@ Hydrochloric acid is a **strong** acid. If you add a lot of water, it's still a 
 
 <p class="video-caption">🎥 <strong>What Is The pH Scale</strong> (FuseSchool; 3:11)</p>
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_all.html" title="pH Scale: Basics (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: pH Scale: Basics</strong>. Try this: Test everyday liquids. What happens to the pH when you add water? <a href="https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
-
 ## Measuring pH
 
 | Method | How it works | Pros and cons |
@@ -135,7 +131,13 @@ Hydrochloric acid is a **strong** acid. If you add a lot of water, it's still a 
 </figure>
 
 !!! tip "Try it: Acids and Neutralisation Lab"
+    [![A flask of acid and universal indicator under a burette, with a pH graph and particle view](../images/sims/acid.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/acid-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/acid-lab/){ .md-button target="_blank" rel="noopener" }
+
     New to acids and bases? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/acid-lab/){target="_blank" rel="noopener"}**. Then **[test ten household liquids](https://classroom-sims.xtattik.workers.dev/acid-lab/?mode=test){target="_blank" rel="noopener"}** with universal indicator and a pH meter, and sort them into acids, bases and neutral.
+
+    Another option: [PhET's pH Scale: Basics](https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_all.html){target="_blank" rel="noopener"}.
 
 ## Neutralisation
 

@@ -112,15 +112,17 @@ The natural greenhouse effect is **essential for life**.
     (One difference: a doona mostly traps warm air. Greenhouse gases absorb infrared radiation and send some of it back.)
 
 !!! tip "Try it: Climate Lab, part 1"
+    [![Sunlight reaching Earth while greenhouse gases send some heat back to the surface](../images/sims/climate.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/climate-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/climate-lab/){ .md-button target="_blank" rel="noopener" }
+
     Open the **[Climate Lab](https://classroom-sims.xtattik.workers.dev/climate-lab/#how){target="_blank" rel="noopener"}**. Tick **Take away all greenhouse gases** and read Earth's temperature. Then put them back and slide the carbon dioxide from 280 ppm (the 1800s) to 424 ppm (now). What happens to the heat dots and the temperature? Turn on **Labels** if you need them.
+
+    Another option: [PhET's The Greenhouse Effect](https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_all.html){target="_blank" rel="noopener"}.
 
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SN5-DnOHQmE?rel=0" title="What Is the Greenhouse Effect? (NASA Space Place)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>What Is the Greenhouse Effect?</strong> (NASA Space Place; 2:30)</p>
-
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_all.html" title="The Greenhouse Effect (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: The Greenhouse Effect</strong>. Try this: Add greenhouse gases and watch what happens to the infrared light and the temperature. <a href="https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ## The enhanced greenhouse effect
 
