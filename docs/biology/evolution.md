@@ -33,12 +33,14 @@ Natural selection always follows the same steps. Learn them in order: **V-O-C-S-
   <figcaption>Natural selection in four steps: brown beetles are better camouflaged, so they become more common.</figcaption>
 </figure>
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html" title="Natural Selection (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: Natural Selection</strong>. Try this: Add a mutation (brown fur) and a selection agent (wolves). Watch the population change over generations. <a href="https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
-
 !!! tip "Try it: Natural Selection Lab"
+    [![Beetles of different shades of brown on dark rock](../images/sims/selection.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/natural-selection/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/natural-selection/){ .md-button target="_blank" rel="noopener" }
+
     Open the **[Natural Selection Lab](https://classroom-sims.xtattik.workers.dev/natural-selection/){target="_blank" rel="noopener"}**. Be a hungry bird and hunt beetles for four generations, then see what your hunting did to the population. In **Predict and test**, find out what happens with no birds, or with no variation. Then explain [real cases](https://classroom-sims.xtattik.workers.dev/natural-selection/?mode=cases){target="_blank" rel="noopener"} such as cane toads and antibiotic resistance.
+
+    Another option: [PhET's Natural Selection](https://phet.colorado.edu/sims/html/natural-selection/latest/natural-selection_all.html){target="_blank" rel="noopener"}.
 
 ???+ example "Worked examples: explaining natural selection with VOCSI"
 

@@ -99,7 +99,13 @@ Waves are also sorted by which way the particles vibrate compared with the direc
     To remember them: **t**ransverse waves go **t**op to bottom. **Long**itudinal waves move a**long** the direction of travel.
 
 !!! tip "Try it: Wave Lab"
+    [![A transverse wave on a rope above a longitudinal wave on a slinky](../images/sims/wave.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/wave-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/wave-lab/){ .md-button target="_blank" rel="noopener" }
+
     New to waves? Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/wave-lab/){target="_blank" rel="noopener"}**. Then use the **[wave machine](https://classroom-sims.xtattik.workers.dev/wave-lab/?mode=machine){target="_blank" rel="noopener"}** to shake a rope and a slinky side by side and watch how one bit of each moves.
+
+    Another option: [PhET's Wave on a String](https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html){target="_blank" rel="noopener"}.
 
 ## Describing waves
 
@@ -118,10 +124,6 @@ Waves are also sorted by which way the particles vibrate compared with the direc
     **Wrong idea:** Amplitude is the total height from the bottom of a trough to the top of a crest.
 
     **Actually:** Amplitude is measured from the **middle** (the rest position) to the top of a crest. Trough-to-crest is **double** the amplitude.
-
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html" title="Wave on a String (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: Wave on a String</strong>. Try this: Change the frequency and amplitude. Measure the wavelength with the ruler. <a href="https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
 
 ### Measuring a wave from a graph
 

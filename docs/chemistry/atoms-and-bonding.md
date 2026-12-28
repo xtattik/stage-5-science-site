@@ -100,12 +100,14 @@ Here are some common ones to check yourself against:
 
 **Shortcut:** for groups 1, 2 and 13 to 18, the number of outer-shell electrons matches the group. Group 1 has 1, group 2 has 2, group 13 has 3, and so on up to group 17 with 7.
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html" title="Build an Atom (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: Build an Atom</strong>. Try this: Add protons, neutrons and electrons. Can you build sodium with its electrons in the right shells? <a href="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
-
 !!! tip "Try it: Atom and Crystal Lab"
+    [![A lithium atom being built, with electrons placed in two shells](../images/sims/atom.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/atom-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/atom-lab/){ .md-button target="_blank" rel="noopener" }
+
     In the **[Atom and Crystal Lab](https://classroom-sims.xtattik.workers.dev/atom-lab/?mode=build){target="_blank" rel="noopener"}**, place electrons into shells and check each atom you build.
+
+    Another option: [PhET's Build an Atom](https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html){target="_blank" rel="noopener"}.
 
 ## Why atoms bond: the noble gases
 
@@ -381,12 +383,14 @@ An **electron dot diagram** shows only the outer electrons. Each pair of dots be
   <figcaption>A raw diamond: carbon atoms covalently bonded in a giant network, so it's extremely hard.<br><span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Raw_light_brown_diamond_crystal_cut_in_half_5.jpg">W.carter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></figcaption>
 </figure>
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_all.html" title="Build a Molecule (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
-
-<p class="video-caption">🧪 <strong>Simulation: Build a Molecule</strong>. Try this: Join atoms to make water, carbon dioxide and methane. <a href="https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
-
 !!! tip "Try it: Bond Builder"
+    [![A methane molecule in Bond Builder: one carbon atom bonded to four hydrogen atoms](../images/sims/bond.jpg){ .sim-shot loading=lazy }](https://chem-bonding-practice.xtattik.workers.dev/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://chem-bonding-practice.xtattik.workers.dev/){ .md-button target="_blank" rel="noopener" }
+
     Open **[Bond Builder](https://chem-bonding-practice.xtattik.workers.dev/){target="_blank" rel="noopener"}**. Drag elements onto the bench and join them in the right ratio to make ionic compounds, or share pairs of electrons to build covalent molecules.
+
+    Another option: [PhET's Build a Molecule](https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_all.html){target="_blank" rel="noopener"}.
 
 ### Metallic bonding: metal + metal
 

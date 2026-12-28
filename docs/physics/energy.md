@@ -28,9 +28,14 @@ We can show a transformation as a flow chart. For a torch:
 
 **chemical energy** (battery) → **electrical energy** (wires) → **light energy** + **thermal energy** (globe)
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html" title="Energy Forms and Changes (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+!!! tip "Try it: Where Did the Energy Go?"
+    [![A tennis ball hitting the floor, with its energy shown as elastic, kinetic and missing blocks](../images/sims/energy.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/energy-hunt/){target="_blank" rel="noopener"}
 
-<p class="video-caption">🧪 <strong>Simulation: Energy Forms and Changes</strong>. Try this: Build an energy system and follow the energy chunks from source to output. <a href="https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/energy-hunt/){ .md-button target="_blank" rel="noopener" }
+
+    Drop a ball and watch its energy change form as it bounces. Then find where the missing energy went.
+
+    Another option: [PhET's Energy Forms and Changes](https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html){target="_blank" rel="noopener"}.
 
 ## The law of conservation of energy
 

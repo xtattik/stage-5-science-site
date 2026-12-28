@@ -261,3 +261,11 @@ figure.photo .credit {
   font-size: 0.75em;
   opacity: 0.8;
 }
+
+/* Picture link to one of our own sims: the picture, then an "Explore virtually" button */
+.md-typeset .sim-shot {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  border-radius: 6px;
+}
