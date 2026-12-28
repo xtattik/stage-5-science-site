@@ -202,6 +202,13 @@ When the charges are awkward, such as 3+ and 2−, there's a quick way: **swap t
   <figcaption>Criss-cross: each charge number becomes the other ion's subscript.</figcaption>
 </figure>
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/criss-cross.jpg" aria-label="Animation: the criss-cross method for aluminium oxide, why the charges cancel out, and simplifying magnesium oxide.">
+  <source src="../../videos/chemistry/criss-cross.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/criss-cross.mp4">Download the clip</a>
+</video>
+
+*Watch (55 s, no sound): the numbers swap over, then the charges are lined up to show why it works. These are the first two worked examples below. Pause it whenever you like.*
+
 ???+ example "Worked examples: the criss-cross method"
 
     === "1. Follow: aluminium oxide"

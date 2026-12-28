@@ -139,6 +139,13 @@ The nucleus loses 2 protons and 2 neutrons, so:
 - the mass number goes **down by 4**
 - the atomic number goes **down by 2**, making a **new element**.
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/alpha-decay.jpg" aria-label="Animation: uranium-238 loses an alpha particle and becomes thorium-234, with the nuclear equation built step by step.">
+  <source src="../../videos/chemistry/alpha-decay.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/alpha-decay.mp4">Download the clip</a>
+</video>
+
+*Watch (35 s, no sound): an alpha particle breaks off a uranium-238 nucleus, and the equation is built up beside it. It's the same problem as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: alpha decay"
 
     === "1. Follow: uranium-238"
@@ -195,6 +202,13 @@ A neutron turns into a proton and an electron. The electron shoots out as a beta
 
 !!! note "Why does the atomic number go up?"
     The electron **doesn't** come from the shells. It's made inside the nucleus when a **neutron** turns into a **proton and an electron**. The nucleus keeps the proton, so it has one more proton than before. The total number of particles in the nucleus hasn't changed, so the mass number stays the same.
+
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/beta-decay.jpg" aria-label="Animation: a neutron in carbon-14 turns into a proton and an electron, making nitrogen-14, with the nuclear equation built step by step.">
+  <source src="../../videos/chemistry/beta-decay.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/beta-decay.mp4">Download the clip</a>
+</video>
+
+*Watch (40 s, no sound): a neutron in a carbon-14 nucleus turns into a proton and an electron. It's the same problem as the first worked example below. Pause it whenever you like.*
 
 ???+ example "Worked examples: beta decay"
 
