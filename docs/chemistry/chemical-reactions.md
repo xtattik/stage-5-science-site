@@ -150,6 +150,13 @@ A **balanced (symbol) equation** uses formulas, and has the **same number of eac
 
 <p class="video-caption">🎥 <strong>Introduction to Balancing Chemical Equations</strong> (Tyler DeWitt; 12:23)</p>
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/balancing-water.jpg" aria-label="Animation: hydrogen and oxygen molecules are added until the atoms match on both sides, then the atoms rearrange to make water.">
+  <source src="../../videos/chemistry/balancing-water.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/balancing-water.mp4">Download the clip</a>
+</video>
+
+*Watch (45 s, no sound): whole molecules are added until the atoms match on both sides. It's the same equation as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: balancing equations"
 
     === "1. Follow: hydrogen + oxygen"
