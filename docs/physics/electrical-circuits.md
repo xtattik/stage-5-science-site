@@ -294,6 +294,13 @@ The **gradient** (steepness) of this graph is current ÷ voltage. Resistance is 
 
 **resistance = 1 ÷ gradient** (when current is on the y-axis)
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/resistance-from-graph.jpg" aria-label="Animation: the gradient of a current-voltage graph is 0.05, and 1 divided by the gradient gives a resistance of 20 ohms.">
+  <source src="../../videos/physics/resistance-from-graph.mp4" type="video/mp4">
+  <a href="../../videos/physics/resistance-from-graph.mp4">Download the clip</a>
+</video>
+
+*Watch (44 s, no sound): what the gradient means, and why resistance is 1 divided by it. It's the same problem as the first worked example below.*
+
 ???+ example "Worked examples: resistance from a graph"
 
     === "1. Follow: the graph above"
