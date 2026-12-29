@@ -92,7 +92,7 @@ You can rearrange \(v = \dfrac{d}{t}\) to find the distance or the time:
   <a href="../../videos/physics/rearranging-speed.mp4">Download the clip</a>
 </video>
 
-*Watch (63 s, no sound): why the triangle works. Do the same thing to both sides to get distance, then time. Pause it whenever you like.*
+*Watch (63 s, no sound): where the distance and time versions come from. Do the same thing to both sides. Pause it whenever you like.*
 
 ???+ example "Worked examples: speed, distance and time"
 
