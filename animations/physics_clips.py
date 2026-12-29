@@ -1,6 +1,6 @@
 """Manim clips for the Stage 5 Physics pages (videos live in docs/videos/).
 
-Render:  manim -qh physics_clips.py LightRefraction RearrangeSpeed
+Render:  manim -qh physics_clips.py LightRefraction RearrangeSpeed FormulaTriangle
 """
 from manim import *
 import numpy as np
@@ -286,14 +286,69 @@ class RearrangeSpeed(Clip):
             self.wait(1.6)
         self.say("All three agree. It's one formula, written three ways", 3)
 
-        # The triangle is a shortcut for this
-        tri = Polygon([-2.0, -2.9, 0], [2.0, -2.9, 0], [0, 0.9, 0], color=INK, stroke_width=5)
-        mid = Line([-1.05, -1.1, 0], [1.05, -1.1, 0], color=INK, stroke_width=5)
-        split = Line([0, -1.1, 0], [0, -2.9, 0], color=INK, stroke_width=5)
-        ld = self.eq("d", at=(0, -0.45), size=84)
-        lv = self.eq("v", at=(-0.7, -2.1), size=84)
-        lt = self.eq("t", at=(0.7, -2.1), size=84)
-        self.say("The formula triangle is a shortcut for these three", 0, FadeOut(VGroup(r1, r2, r3)),
-                 FadeIn(VGroup(tri, mid, split, ld, lv, lt)))
+        self.say("Forgotten one? Do the same thing to both sides", 3.5)
+
+
+class FormulaTriangle(Clip):
+    """Cover what you want; how the other two sit tells you to multiply or divide."""
+
+    def construct(self):
+        self.ask("How do you use the speed formula triangle?")
+        X = -3.4
+        at = lambda x, y: [X + x, y, 0]
+        tri = Polygon(at(-2.5, -3.2), at(2.5, -3.2), at(0, 1.6), color=INK, stroke_width=5)
+        half = 2.5 * (1.6 + 1.1) / 4.8                    # half width of the triangle at the middle line
+        mid = Line(at(-half, -1.1), at(half, -1.1), color=INK, stroke_width=5)
+        split = Line(at(0, -1.1), at(0, -3.2), color=INK, stroke_width=5)
+        spot = {"d": at(0, -0.2), "v": at(-0.8, -2.2), "t": at(0.8, -2.2)}
+        col = {"d": D, "v": V, "t": T}
+        letter = {k: MathTex(k, font_size=110, color=col[k]).move_to(spot[k]) for k in spot}
+        key = VGroup(*[words(s, 40, col[k]) for k, s in (("d", "d = distance"), ("v", "v = speed"), ("t", "t = time"))])
+        key.arrange(DOWN, aligned_edge=LEFT, buff=0.35).move_to([3.4, -0.8, 0])
+        self.say("Each letter has its own spot, with d on top", 0,
+                 FadeIn(VGroup(tri, mid, split, *letter.values())), FadeIn(key))
         self.wait(2.4)
-        self.say("If you forget it, do the same thing to both sides", 4)
+        self.play(FadeOut(key), run_time=0.4)
+
+        def cover(k):
+            disc = Circle(0.6, color=INK, stroke_width=3, fill_color="#fde68a", fill_opacity=1).move_to(spot[k])
+            return VGroup(disc, MathTex("?", font_size=80, color=INK).move_to(spot[k]))
+
+        def answer(subject, a, b, stacked):
+            lhs = MathTex(subject, "=", font_size=110)
+            lhs[0].set_color(col[subject])
+            x, y = MathTex(a, font_size=110, color=col[a]), MathTex(b, font_size=110, color=col[b])
+            if stacked:
+                bar = Line(LEFT * 0.55, RIGHT * 0.55, color=INK, stroke_width=6)
+                rhs = VGroup(x, bar, y).arrange(DOWN, buff=0.2)
+            else:
+                rhs = VGroup(x, MathTex(r"\times", font_size=90), y).arrange(RIGHT, buff=0.3)
+            return VGroup(lhs, rhs).arrange(RIGHT, buff=0.35).move_to([3.4, -0.8, 0])
+
+        for want, a, b, stacked, first, then in (
+                ("d", "v", "t", False, "Want distance? Cover d", "v and t are side by side, so multiply them"),
+                ("v", "d", "t", True, "Want speed? Cover v", "d is above t, so divide d by t"),
+                ("t", "d", "v", True, "Want time? Cover t", "d is above v, so divide d by v")):
+            c = cover(want)
+            self.say(first, 0, FadeIn(c, scale=1.8))
+            self.wait(1.2)
+            ans = answer(want, a, b, stacked)
+            self.say(then, 0, Indicate(letter[a], scale_factor=1.25, color=col[a]), Indicate(letter[b], scale_factor=1.25, color=col[b]))
+            self.play(FadeIn(ans[0][0], ans[0][1]), TransformFromCopy(letter[a], ans[1][0]),
+                      TransformFromCopy(letter[b], ans[1][-1]), FadeIn(ans[1][1]), run_time=1.2)
+            self.wait(2.4)
+            self.play(FadeOut(c), FadeOut(ans), run_time=0.5)
+
+        # One go with numbers
+        self.say("Try it: a car goes 120 m in 8 s. How fast is it?", 2.2)
+        c = cover("v")
+        self.say("We want speed, so cover v", 0, FadeIn(c, scale=1.8))
+        self.wait(1)
+        s1 = answer("v", "d", "t", True)
+        self.say("d is above t, so divide", 0, FadeIn(s1))
+        self.wait(1.6)
+        s2 = MathTex("v", "=", r"\frac{120}{8}", "=", r"15\ \text{m/s}", font_size=80).move_to([3.4, -0.8, 0])
+        s2[0].set_color(V)
+        self.say("Put the numbers in", 0, FadeOut(s1), FadeIn(s2))
+        self.wait(2.6)
+        self.say("Cover what you want. The other two show you what to do", 4)
