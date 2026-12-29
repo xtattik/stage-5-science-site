@@ -282,6 +282,13 @@ If you know the type of reaction, you can predict what it makes.
 | A metal + a solution of a less reactive metal | Displacement | the metals **swap places** |
 | An acid + a base | Neutralisation | a **salt** + **water** |
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/displacement-iron-copper.jpg" aria-label="Animation: iron is above copper in the reactivity series, so iron and copper swap places in copper sulfate solution.">
+  <source src="../../videos/chemistry/displacement-iron-copper.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/displacement-iron-copper.mp4">Download the clip</a>
+</video>
+
+*Watch (45 s, no sound): iron and copper swap places. It's the same reaction as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: predicting displacement products"
 
     === "1. Follow: iron and copper sulfate"
