@@ -80,6 +80,20 @@ You can rearrange \(v = \dfrac{d}{t}\) to find the distance or the time:
   <figcaption>The formula triangle. Cover the quantity you want, and the triangle shows you how to find it.</figcaption>
 </figure>
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/formula-triangle.jpg" aria-label="Animation: covering each letter of the speed formula triangle in turn shows whether to multiply or divide.">
+  <source src="../../videos/physics/formula-triangle.mp4" type="video/mp4">
+  <a href="../../videos/physics/formula-triangle.mp4">Download the clip</a>
+</video>
+
+*Watch (45 s, no sound): how to use the triangle. Cover what you want, and the other two letters show you what to do.*
+
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/rearranging-speed.jpg" aria-label="Animation: the speed formula is rearranged to find distance, then time, by doing the same thing to both sides.">
+  <source src="../../videos/physics/rearranging-speed.mp4" type="video/mp4">
+  <a href="../../videos/physics/rearranging-speed.mp4">Download the clip</a>
+</video>
+
+*Watch (63 s, no sound): where the distance and time versions come from. Do the same thing to both sides. Pause it whenever you like.*
+
 ???+ example "Worked examples: speed, distance and time"
 
     === "1. Follow: finding speed"

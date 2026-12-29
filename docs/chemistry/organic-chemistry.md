@@ -229,6 +229,13 @@ methane + oxygen → carbon dioxide + water
 
     Less oxygen joining means less energy released.
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/balancing-propane.jpg" aria-label="Animation: the combustion of propane is balanced by counting atoms, carbon first, then hydrogen, then oxygen.">
+  <source src="../../videos/chemistry/balancing-propane.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/balancing-propane.mp4">Download the clip</a>
+</video>
+
+*Watch (53 s, no sound): propane burns, and molecules are added until the atoms match. It's the same problem as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: balancing complete combustion"
 
     === "1. Follow: propane"
