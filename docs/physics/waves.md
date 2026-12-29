@@ -156,6 +156,13 @@ To find a different quantity, rearrange the equation:
 | frequency | \(f = \dfrac{v}{\lambda}\) | speed ÷ wavelength |
 | wavelength | \(\lambda = \dfrac{v}{f}\) | speed ÷ frequency |
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/wave-equation.jpg" aria-label="Animation: 100 MHz is changed to hertz, then the wave equation is rearranged to give a wavelength of 3 metres.">
+  <source src="../../videos/physics/wave-equation.mp4" type="video/mp4">
+  <a href="../../videos/physics/wave-equation.mp4">Download the clip</a>
+</video>
+
+*Watch (53 s, no sound): change MHz to Hz first, then find the wavelength of a radio wave. Pause it whenever you like.*
+
 ???+ example "Worked examples: the wave equation"
 
     === "1. Follow: water wave speed"

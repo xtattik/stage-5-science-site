@@ -1,6 +1,7 @@
 """Manim clips for the Stage 5 Physics pages (videos live in docs/videos/).
 
-Render:  manim -qh physics_clips.py LightRefraction RearrangeSpeed FormulaTriangle SpeedFromGraph
+Render:  manim -qh physics_clips.py LightRefraction RearrangeSpeed FormulaTriangle SpeedFromGraph WaveEquation
+    manim -qh physics_clips.py ResistanceFromGraph
 """
 from manim import *
 import numpy as np
@@ -438,3 +439,171 @@ class SpeedFromGraph(Clip):
         self.say("So always use the changes between two points", 0, FadeOut(drop), FadeOut(start), FadeIn(a), FadeIn(la),
                  Create(run), Create(rise), Write(right))
         self.wait(4)
+
+
+class WaveEquation(Clip):
+    """A 100 MHz radio wave: change the units first, then rearrange v = f x wavelength."""
+
+    def construct(self):
+        self.ask("A radio station broadcasts at 100 MHz.", "What is its wavelength?")
+        F, L, S = "#2e7d32", PURPLE_, BLUE_
+
+        def colour(m, *pairs):
+            for i, c in pairs:
+                m[i].set_color(c)
+            return m
+
+        def row(label, *parts, y, col=INK, size=52):
+            a = words(label, 32, GREY).move_to([-4.6, y, 0])
+            b = MathTex(*parts, font_size=size, color=col).move_to([1.0, y, 0])
+            return a, b
+
+        # 1. What we know
+        kf = row("frequency", "f", "=", r"100\ \text{MHz}", y=1.2, col=F)
+        kv = row("wave speed", "v", "=", r"300\,000\,000\ \text{m/s}", y=0.1, col=S)
+        kl = row("wavelength", r"\lambda", "=", "?", y=-1.0, col=L)
+        self.say("Write down what you know", 0, FadeIn(VGroup(*kf)))
+        self.wait(1)
+        self.say("Radio waves travel at the speed of light", 0, FadeIn(VGroup(*kv)))
+        self.wait(1.8)
+        self.say("We want the wavelength", 0, FadeIn(VGroup(*kl)))
+        self.wait(1.6)
+
+        # 2. Units first
+        self.say("Stop: MHz isn't Hz. Change the units first", 0,
+                 Indicate(kf[1][2], color="#d81b60", scale_factor=1.3))
+        self.wait(1.6)
+        m1 = MathTex(r"1\ \text{MHz} = 1\,000\,000\ \text{Hz}", font_size=48).move_to([1.0, -2.3, 0])
+        self.say("M means mega: a million", 0, Write(m1))
+        self.wait(1.6)
+        m2 = MathTex(r"100 \times 1\,000\,000 = 100\,000\,000\ \text{Hz}", font_size=48).move_to([1.0, -3.3, 0])
+        self.say("So 100 MHz is 100 million waves every second", 0, Write(m2))
+        self.wait(2)
+        new_f = MathTex("f", "=", r"100\,000\,000\ \text{Hz}", font_size=52, color=F).move_to(kf[1])
+        self.play(FadeOut(kf[1]), TransformFromCopy(m2[0][-11:], new_f[2]), FadeIn(new_f[0], new_f[1]), run_time=1.2)
+        self.wait(1)
+        self.play(FadeOut(VGroup(m1, m2, *kf[:1], new_f, *kv, *kl)), run_time=0.6)
+
+        # 3. Rearrange
+        e1 = colour(MathTex("v", "=", "f", r"\times", r"\lambda", font_size=96), (0, S), (2, F), (4, L)).move_to([0, 0.4, 0])
+        self.say("The wave equation: speed = frequency × wavelength", 0, FadeIn(e1))
+        self.wait(2)
+        e2 = colour(MathTex(r"\frac{v}{f}", "=", r"\lambda", font_size=96), (2, L)).move_to([0, 0.4, 0])
+        e2[0][0].set_color(S)
+        e2[0][2].set_color(F)
+        self.say("We want λ on its own, so divide both sides by f")
+        self.play(FadeOut(e1, shift=0.2 * UP), FadeIn(e2, shift=0.2 * UP), run_time=1.2)
+        self.wait(1.6)
+        e3 = colour(MathTex(r"\lambda", "=", r"\frac{v}{f}", font_size=96), (0, L)).move_to([0, 0.4, 0])
+        e3[2][0].set_color(S)
+        e3[2][2].set_color(F)
+        self.say("Swap the sides so λ comes first", 0, TransformMatchingTex(e2, e3), run_time=1.4)
+        self.wait(1.4)
+
+        # 4. Numbers, cancelling the zeros
+        top, bot = r"300\,000\,000", r"100\,000\,000"
+        lam = MathTex(r"\lambda", "=", font_size=80, color=L)
+        a, b = MathTex(top, font_size=72, color=S), MathTex(bot, font_size=72, color=F)
+        frac = VGroup(a, Line(LEFT * 2.0, RIGHT * 2.0, color=INK, stroke_width=5), b).arrange(DOWN, buff=0.2)
+        e4 = VGroup(lam, frac).arrange(RIGHT, buff=0.35).move_to([-1.2, 0.3, 0])
+        self.say("Now put the numbers in", 0, FadeOut(e3), FadeIn(e4))
+        self.wait(1.6)
+
+        def zeros(m):                                    # the last eight digits are all zeros
+            return [Line(d.get_corner(DL), d.get_corner(UR), color="#d81b60", stroke_width=5) for d in m[0][-8:]]
+        cuts = VGroup(*zeros(a), *zeros(b))
+        self.say("Cross out the same number of zeros, top and bottom", 0, Create(cuts), run_time=2)
+        self.wait(1.4)
+        ans = MathTex("=", r"\frac{3}{1}", "=", r"3\ \text{m}", font_size=80).next_to(e4, RIGHT, 0.4)
+        ans[3].set_color(L)
+        self.say("That leaves 3 ÷ 1", 0, Write(ans))
+        self.wait(2)
+
+        # 5. Check
+        check = MathTex(r"100\,000\,000 \times 3 = 300\,000\,000\ \text{m/s}\ \checkmark", font_size=48, color=GREEN_)
+        check.move_to([0, -2.2, 0])
+        self.say("Check: 100 million waves, each 3 m long, every second", 0, Write(check))
+        self.wait(2.8)
+        miss = MathTex(r"\frac{300\,000\,000}{100} = 3\,000\,000\ \text{m}", font_size=48, color="#d81b60").move_to([0, -3.35, 0])
+        self.say("Skip the units step and you get 3000 km. Way too long!", 0, FadeIn(miss))
+        self.wait(2.6)
+        self.say("Change to Hz first, then use the equation", 3.5, FadeOut(miss))
+
+
+class ResistanceFromGraph(Clip):
+    """Gradient of the current-voltage graph on the page, then why resistance is 1 over it."""
+
+    X0, Y0, SX, SY = -5.6, -3.15, 0.46, 6.4           # origin, units per volt, units per amp
+
+    def pt(self, v, i):
+        return np.array([self.X0 + v * self.SX, self.Y0 + i * self.SY, 0])
+
+    def construct(self):
+        self.ask("Find the resistance from this current–voltage graph.")
+        axes = VGroup()
+        for v in range(0, 13, 2):
+            axes.add(Line(self.pt(v, 0), self.pt(v, 0.7), color="#e5e7eb", stroke_width=2),
+                     MathTex(str(v), font_size=28).next_to(self.pt(v, 0), DOWN, 0.1))
+        for k in range(8):
+            axes.add(Line(self.pt(0, k / 10), self.pt(12, k / 10), color="#e5e7eb", stroke_width=2),
+                     MathTex(f"{k / 10:g}", font_size=28).next_to(self.pt(0, k / 10), LEFT, 0.12))
+        axes.add(Line(self.pt(0, 0), self.pt(12, 0), color=INK, stroke_width=4),
+                 Line(self.pt(0, 0), self.pt(0, 0.7), color=INK, stroke_width=4),
+                 words("Voltage (V)", 26).move_to([self.pt(10, 0)[0], self.Y0 - 0.62, 0]),
+                 words("Current (A)", 26).next_to(self.pt(0, 0.7), RIGHT, 0.12).shift(0.1 * UP))
+        line = Line(self.pt(0, 0), self.pt(12, 0.6), color=INK, stroke_width=7)
+        self.say("More voltage pushes more current through the resistor", 0, FadeIn(axes))
+        self.play(Create(line), run_time=2, rate_func=linear)
+        self.wait(1)
+
+        dots = VGroup(Dot(self.pt(0, 0), radius=0.11, color=PURPLE_), Dot(self.pt(12, 0.6), radius=0.11, color=PURPLE_))
+        lab = words("(12 V, 0.6 A)", 26, PURPLE_).next_to(dots[1], UL, 0.08)
+        self.say("Pick two points far apart: (0, 0) and (12 V, 0.6 A)", 0, FadeIn(dots, scale=2), FadeIn(lab))
+        self.wait(1.6)
+
+        run = Line(self.pt(0, 0), self.pt(12, 0), color=V, stroke_width=9)
+        rise = Line(self.pt(12, 0), self.pt(12, 0.6), color=RED_, stroke_width=9)
+        x = 3.9
+        run_l = words("run = 12 V", 30, V).next_to(run, UP, 0.15).shift(0.8 * RIGHT)
+        rise_l = words("rise = 0.6 A", 30, RED_).next_to(rise, RIGHT, 0.12)
+        self.say("Draw the triangle: across is the run, up is the rise", 0, Create(run), FadeIn(run_l))
+        self.play(Create(rise), FadeIn(rise_l), run_time=1)
+        self.wait(1.4)
+        g = MathTex(r"\text{gradient} = \frac{0.6}{12} = 0.05", font_size=52).move_to([x + 0.3, 0.9, 0])
+        self.say("Gradient is rise ÷ run", 0, Write(g))
+        self.wait(2)
+
+        # What the gradient means: a small step for every volt
+        def steps(slope, col):
+            return VGroup(*[VMobject(color=col, stroke_width=5).set_points_as_corners(
+                [self.pt(k, k * slope), self.pt(k + 2, k * slope), self.pt(k + 2, (k + 2) * slope)]) for k in range(0, 12, 2)])
+        st = steps(0.05, PURPLE_)
+        self.say("It means each extra volt gives 0.05 A more current", 0, FadeOut(run_l))
+        self.play(LaggedStart(*[Create(m) for m in st], lag_ratio=0.8), run_time=3)
+        self.wait(2)
+
+        # Resistance is the other way up
+        d1 = MathTex(r"\text{gradient} = \frac{\text{current}}{\text{voltage}}", font_size=48).move_to([x + 0.3, 0.9, 0])
+        d2 = MathTex(r"R = \frac{\text{voltage}}{\text{current}}", font_size=48, color=GREEN_).move_to([x + 0.3, -0.6, 0])
+        self.say("Gradient is current ÷ voltage", 0, FadeOut(st), FadeOut(g), FadeIn(d1))
+        self.wait(1.4)
+        self.say("Resistance is voltage ÷ current: the same, upside down", 0, TransformFromCopy(d1, d2), run_time=1.6)
+        self.wait(2)
+        r = MathTex(r"R = \frac{1}{0.05} = 20\ \Omega", font_size=56, color=GREEN_).move_to([x + 0.3, -2.3, 0])
+        self.say("So resistance = 1 ÷ gradient", 0, Write(r))
+        self.wait(2.4)
+        chk = MathTex(r"\frac{12\ \text{V}}{0.6\ \text{A}} = 20\ \Omega\ \checkmark", font_size=52, color=GREEN_).move_to([x + 0.3, -1.9, 0])
+        self.say("Check with one point: 12 V ÷ 0.6 A", 0, FadeOut(d1), FadeOut(d2), r.animate.move_to([x + 0.3, 0.2, 0]))
+        self.play(Write(chk), run_time=1.2)
+        self.wait(2.6)
+
+        # Steeper means less resistance
+        steep = Line(self.pt(0, 0), self.pt(6, 0.6), color=RED_, stroke_width=7)
+        sl = words("5 Ω", 30, RED_).next_to(steep.get_end(), UP, 0.1)
+        wl = words("20 Ω", 30, INK).next_to(self.pt(12, 0.6), RIGHT, 0.2)
+        self.play(FadeOut(VGroup(run, rise, rise_l, lab, dots, chk, r)), FadeIn(wl), run_time=0.6)
+        self.say("A steeper line has more current for each volt", 0, Create(steep), FadeIn(sl))
+        self.wait(1.6)
+        note = VGroup(words("steeper line", 36, RED_, BOLD), words("= less resistance", 36, RED_, BOLD)).arrange(DOWN).move_to([x + 0.3, -0.8, 0])
+        self.say("So it has less resistance", 0, FadeIn(note))
+        self.wait(3.5)
