@@ -1,6 +1,6 @@
 """Manim clips for the Stage 5 Physics pages (videos live in docs/videos/).
 
-Render:  manim -qh physics_clips.py LightRefraction RearrangeSpeed FormulaTriangle
+Render:  manim -qh physics_clips.py LightRefraction RearrangeSpeed FormulaTriangle SpeedFromGraph
 """
 from manim import *
 import numpy as np
@@ -352,3 +352,89 @@ class FormulaTriangle(Clip):
         self.say("Put the numbers in", 0, FadeOut(s1), FadeIn(s2))
         self.wait(2.6)
         self.say("Cover what you want. The other two show you what to do", 4)
+
+
+class SpeedFromGraph(Clip):
+    """A triangle on a distance-time graph: rise over run, using the numbers in the page's figure."""
+
+    X0, Y0, SX, SY = -5.6, -3.15, 0.86, 0.078       # origin, units per second, units per metre
+
+    def pt(self, t, d):
+        return np.array([self.X0 + t * self.SX, self.Y0 + d * self.SY, 0])
+
+    def label(self, s, col=INK, size=26):
+        return words(s, size, col)
+
+    def construct(self):
+        self.ask("Find the speed from this distance–time graph.")
+        axes = VGroup()
+        for t in range(9):
+            axes.add(Line(self.pt(t, 0), self.pt(t, 60), color="#e5e7eb", stroke_width=2),
+                     MathTex(str(t), font_size=28).next_to(self.pt(t, 0), DOWN, 0.1))
+        for d in range(0, 61, 10):
+            axes.add(Line(self.pt(0, d), self.pt(8, d), color="#e5e7eb", stroke_width=2),
+                     MathTex(str(d), font_size=28).next_to(self.pt(0, d), LEFT, 0.12))
+        axes.add(Line(self.pt(0, 0), self.pt(8, 0), color=INK, stroke_width=4),
+                 Line(self.pt(0, 0), self.pt(0, 60), color=INK, stroke_width=4),
+                 self.label("Time (s)").move_to([self.pt(7, 0)[0], self.Y0 - 0.62, 0]),
+                 self.label("Distance (m)").next_to(self.pt(0, 60), RIGHT, 0.12).shift(0.1 * UP))
+        line = Line(self.pt(0, 10), self.pt(8, 50), color=INK, stroke_width=7)
+        self.say("The line shows how far something has gone over time", 0, FadeIn(axes))
+        self.play(Create(line), run_time=2, rate_func=linear)
+        self.wait(0.8)
+
+        def dot(t, d):
+            return Dot(self.pt(t, d), radius=0.11, color=PURPLE_)
+        a, b = dot(2, 20), dot(7, 45)
+        la = self.label("(2 s, 20 m)", PURPLE_).next_to(a, UL, 0.08).shift(0.2 * RIGHT + 0.05 * UP)
+        lb = self.label("(7 s, 45 m)", PURPLE_).next_to(b, UL, 0.08)
+        self.say("Pick two points that are far apart, and easy to read", 0, FadeIn(a, scale=2), FadeIn(la))
+        self.play(FadeIn(b, scale=2), FadeIn(lb), run_time=0.8)
+        self.wait(1.6)
+
+        corner = self.pt(7, 20)
+        run = Line(self.pt(2, 20), corner, color=T, stroke_width=9)
+        rise = Line(corner, self.pt(7, 45), color=D, stroke_width=9)
+        x = 4.3
+        self.say("Go across first. That's the run: the change in time", 0, Create(run))
+        run_l = self.label("run = 5 s", T, 30).next_to(run, DOWN, 0.1)
+        w_run = MathTex(r"\text{run} = 7 - 2 = 5\ \text{s}", font_size=48, color=T).move_to([x, 0.9, 0])
+        self.play(FadeIn(run_l), Write(w_run), run_time=1.2)
+        self.wait(1.6)
+        self.say("Then go up. That's the rise: the change in distance", 0, Create(rise))
+        rise_l = self.label("rise = 25 m", D, 30).next_to(rise, RIGHT, 0.12)
+        w_rise = MathTex(r"\text{rise} = 45 - 20 = 25\ \text{m}", font_size=48, color=D).move_to([x, 0.0, 0])
+        self.play(FadeIn(rise_l), Write(w_rise), run_time=1.2)
+        self.wait(1.8)
+
+        self.say("Speed is rise ÷ run: metres divided by seconds")
+        f1 = MathTex(r"\text{speed} = \frac{\text{rise}}{\text{run}}", font_size=52).move_to([x, -1.3, 0])
+        self.play(Write(f1), run_time=1.2)
+        self.wait(1.2)
+        f2 = MathTex(r"= \frac{25\ \text{m}}{5\ \text{s}} = 5\ \text{m/s}", font_size=52).move_to([x, -2.7, 0])
+        self.play(Write(f2), run_time=1.5)
+        self.wait(2)
+
+        # What 5 m/s means: one small step for each second
+        steps = VGroup(*[VMobject(color=RED_, stroke_width=5).set_points_as_corners(
+            [self.pt(t, 10 + 5 * t), self.pt(t + 1, 10 + 5 * t), self.pt(t + 1, 15 + 5 * t)]) for t in range(2, 7)])
+        self.say("5 m/s means: every 1 s across, it goes 5 m up", 0, FadeOut(run_l), FadeOut(rise_l))
+        for st in steps:
+            self.play(Create(st), run_time=0.7)
+        self.wait(2)
+
+        # The trap
+        self.play(FadeOut(steps), FadeOut(VGroup(w_run, w_rise, f1, f2)), FadeOut(run), FadeOut(rise), run_time=0.6)
+        drop = VGroup(DashedLine(self.pt(7, 0), self.pt(7, 45), color="#d81b60", stroke_width=4),
+                      DashedLine(self.pt(0, 45), self.pt(7, 45), color="#d81b60", stroke_width=4))
+        wrong = MathTex(r"\frac{45}{7} \approx 6.4", font_size=60, color="#d81b60").move_to([x, -0.3, 0])
+        self.say("The trap: just dividing one point's numbers, 45 ÷ 7", 0, FadeOut(a), FadeOut(la), Create(drop), Write(wrong))
+        self.wait(2.2)
+        cross = Line(wrong.get_corner(DL), wrong.get_corner(UR), color="#d81b60", stroke_width=7)
+        start = Circle(0.25, color="#d81b60", stroke_width=6).move_to(self.pt(0, 10))
+        self.say("Wrong, because this line starts at 10 m, not at 0", 0, Create(cross), Create(start))
+        self.wait(2.6)
+        right = MathTex(r"\frac{45 - 20}{7 - 2} = 5\ \text{m/s}", font_size=56, color=GREEN_).move_to([x, -2.0, 0])
+        self.say("So always use the changes between two points", 0, FadeOut(drop), FadeOut(start), FadeIn(a), FadeIn(la),
+                 Create(run), Create(rise), Write(right))
+        self.wait(4)
