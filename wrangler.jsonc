@@ -3,7 +3,7 @@
   "name": "stage-5-science-help",
   "compatibility_date": "2026-12-14",
   "workers_dev": true,
-  "preview_urls": false,
+  "previews": {},
   "assets": {
     "directory": "./site"
   }
