@@ -255,6 +255,13 @@ When the charges are awkward, such as 3+ and 2−, there's a quick way: **swap t
 
 Treat the whole polyatomic ion as **one block**. Never change the numbers inside it. If you need more than one, put it in **brackets** and write the number outside.
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/calcium-hydroxide.jpg" aria-label="Animation: two hydroxide ions balance one calcium ion, and brackets show that the 2 counts the whole hydroxide group.">
+  <source src="../../videos/chemistry/calcium-hydroxide.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/calcium-hydroxide.mp4">Download the clip</a>
+</video>
+
+*Watch (45 s, no sound): why the brackets matter. It's the same compound as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: polyatomic ions"
 
     === "1. Follow: calcium hydroxide"

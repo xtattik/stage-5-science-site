@@ -279,6 +279,13 @@ Radioactive decay is **random**: you can't predict when one particular nucleus w
   <figcaption>After every half-life, half of the remaining radioactive atoms have decayed.</figcaption>
 </figure>
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/half-life.jpg" aria-label="Animation: 80 grams of iodine-131 halves three times in 24 days, leaving 10 grams, while a decay graph is drawn.">
+  <source src="../../videos/chemistry/half-life.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/half-life.mp4">Download the clip</a>
+</video>
+
+*Watch (45 s, no sound): 80 g of iodine-131 halves again and again. It's the same question as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: half-life problems"
 
     === "1. Follow: how much is left?"

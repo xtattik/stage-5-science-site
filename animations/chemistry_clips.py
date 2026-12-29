@@ -1,6 +1,7 @@
 """Manim clips for the Stage 5 Chemistry pages (videos live in docs/videos/).
 
 Render:  manim -qh chemistry_clips.py CrissCross AlphaDecay BetaDecay BalanceWater BalancePropane
+    manim -qh chemistry_clips.py DotWater CalciumHydroxide HalfLife Displacement
 
 The look matches the Stage 6 clips (animations/physics_clips.py in senior_science_website).
 """
@@ -597,3 +598,325 @@ class BalancePropane(Clip):
         self.say("Last step: add the states. The water comes off as a gas", 0, FadeOut(VGroup(eqn, c3, c4, c5)), FadeIn(eq))
         self.wait(2.5)
         self.say("Carbon, then hydrogen, then oxygen", 3.5)
+
+
+def left(s, at, size=30, col=INK, weight=NORMAL):
+    """Text that starts at a point, for lines of working."""
+    return words(s, size, col, weight).move_to([*at, 0], aligned_edge=LEFT)
+
+
+class DotWater(Clip):
+    """Electron dot diagram for water: oxygen's six electrons are spent one at a time."""
+
+    O = np.array([-3.3, -0.35, 0])
+    X = 0.65                                        # where the working starts
+
+    def dot(self, at, col):
+        return Dot([*at, 0], radius=0.115, color=col)
+
+    def construct(self):
+        self.ask("Draw an electron dot diagram for water, H₂O.")
+        ox, oy = self.O[:2]
+        letter = lambda s, x, col: MathTex(rf"\text{{{s}}}", font_size=96, color=col).move_to([x, oy, 0])
+        O = letter("O", ox, RED_)
+        H = [letter("H", ox + s * 3.0, BLUE_) for s in (-1, 1)]
+
+        # 1. Count
+        pool = [self.dot((ox + (i - 2.5) * 0.42, -2.55), RED_) for i in range(6)]
+        name = words("Oxygen's outer electrons", 24, GREY).move_to([ox, -3.05, 0])
+        he = [self.dot((ox + s * 2.3, oy), BLUE_) for s in (-1, 1)]
+        self.say("Step 1: count the outer electrons", 0, FadeIn(O), *[FadeIn(h) for h in H])
+        self.play(LaggedStart(*[FadeIn(d, scale=2) for d in pool], lag_ratio=0.25), FadeIn(name), run_time=1.5)
+        t1 = left("Oxygen (group 16) has 6", (self.X, 1.45), 28, RED_)
+        t2 = left("Each hydrogen has 1", (self.X, 0.9), 28, BLUE_)
+        self.play(FadeIn(t1), run_time=0.5)
+        self.wait(0.8)
+        self.play(*[FadeIn(d, scale=2) for d in he], FadeIn(t2), run_time=0.7)
+        self.wait(1.6)
+
+        # 2. Need
+        self.say("Step 2: how many more does each atom need?")
+        t3 = left("Oxygen needs 2 more to reach 8", (self.X, 0.05), 28, RED_)
+        t4 = left("Hydrogen needs 1 more to reach 2", (self.X, -0.5), 28, BLUE_)
+        self.play(FadeIn(t3), run_time=0.6)
+        self.wait(1.4)
+        self.play(FadeIn(t4), run_time=0.6)
+        self.wait(1.8)
+        self.say("Oxygen needs the most, so it goes in the middle", 2.2, Indicate(O, color=None, scale_factor=1.25))
+
+        # 3. Share
+        self.say("Step 3: share one pair with each hydrogen")
+        rings = []
+        for k, s in enumerate((-1, 1)):
+            mid = ox + s * 0.95
+            mine = pool[0] if s < 0 else pool[5]
+            self.play(H[k].animate.move_to([ox + s * 1.9, oy, 0]), he[k].animate.move_to([mid, oy - 0.17, 0]),
+                      mine.animate.move_to([mid, oy + 0.17, 0]), run_time=1.5)
+            ring = Ellipse(width=0.52, height=0.95, color=PURPLE_, stroke_width=4).move_to([mid, oy, 0])
+            self.play(Create(ring), run_time=0.5)
+            rings.append(ring)
+            self.wait(0.7)
+        self.say("One electron comes from each atom. Each pair is one bond", 2.6)
+
+        # 4. Leftovers
+        t5 = left("6 − 2 = 4 left over", (self.X, -1.35), 28, RED_)
+        self.say("Step 4: oxygen used 2 of its 6, so 4 are left", 0, FadeIn(t5), *[Indicate(d, color=None, scale_factor=1.6) for d in pool[1:5]])
+        self.wait(1.4)
+        spots = [(ox - 0.17, oy + 0.78), (ox + 0.17, oy + 0.78), (ox - 0.17, oy - 0.78), (ox + 0.17, oy - 0.78)]
+        self.say("Put them in pairs on oxygen's empty sides", 0, FadeOut(name))
+        self.play(*[d.animate.move_to([*p, 0]) for d, p in zip(pool[1:5], spots)], run_time=1.6)
+        self.wait(1.4)
+
+        # 5. Check
+        self.say("Check: count every dot around each atom", 0, FadeOut(VGroup(*rings)))
+        big = Circle(1.22, color=RED_, stroke_width=5).move_to([ox, oy, 0])
+        t6 = left("Oxygen: 2 + 2 + 4 = 8", (self.X, -2.2), 28, RED_, weight=BOLD)
+        self.play(Create(big), FadeIn(t6), run_time=1)
+        self.wait(1.8)
+        small = [Ellipse(width=2.1, height=1.45, color=BLUE_, stroke_width=5).move_to([ox + s * 1.62, oy, 0]) for s in (-1, 1)]
+        t7 = left("Each hydrogen: 2", (self.X, -2.75), 28, BLUE_, weight=BOLD)
+        self.play(*[Create(c) for c in small], FadeIn(t7), run_time=1)
+        self.wait(1.8)
+        self.say("The shared pairs count for both atoms, so all are full", 2.8)
+        self.say("Count, share, add the leftovers, then check", 3.2, FadeOut(big), *[FadeOut(c) for c in small])
+
+
+class CalciumHydroxide(CrissCross):
+    """Balance Ca2+ with two OH- blocks, bracket the group, then show what the bracket does."""
+
+    UNIT = 1.25
+
+    def ball(self, kind, x, y):
+        col = {"Ca": BLUE_, "O": RED_, "H": GREY}[kind]
+        c = Circle({"Ca": 0.4, "O": 0.32, "H": 0.24}[kind], color=WHITE, stroke_width=2, fill_color=col, fill_opacity=1)
+        return VGroup(c, words(kind, 24 if kind != "H" else 20, WHITE, BOLD)).move_to([x, y, 0])
+
+    def construct(self):
+        self.ask("Write the formula for calcium hydroxide.")
+
+        # 1. The ions
+        ca = MathTex(r"\text{Ca}", "^{2+}", font_size=84, color=BLUE_).move_to([-1.9, 1.3, 0])
+        oh = MathTex(r"\text{OH}", "^{-}", font_size=84, color=RED_).move_to([1.9, 1.3, 0])
+        oh.align_to(ca, DOWN)
+        self.say("Write the two ions", 1.6, FadeIn(ca), FadeIn(oh))
+        frame = SurroundingRectangle(oh, color=RED_, buff=0.15, stroke_width=4, corner_radius=0.12)
+        self.say("OH⁻ is a group that sticks together, with one charge: 1−", 2.6, Create(frame))
+
+        # 2. Balance with blocks
+        L, yp, ym = -1.25, -0.35, -1.25
+        c1 = self.bar(2, L, yp, BLUE_, r"\text{Ca}^{2+}")
+        c1[1].set_opacity(0)                        # the tick would run into the label
+        o = [self.bar(1, L + i * self.UNIT, ym, RED_, r"\text{OH}^{-}") for i in range(2)]
+        xt = L + 2 * self.UNIT + 0.8
+        tot = lambda s, y, col: MathTex(s, font_size=46, color=col).move_to([xt, y, 0])
+        t1, t2, t3 = tot("+2", yp, BLUE_), tot("-1", ym, RED_), tot("-2", ym, RED_)
+        self.say("Balance the charges: one of each isn't enough", 0, FadeOut(frame), FadeIn(c1, shift=0.3 * DOWN), FadeIn(t1))
+        self.play(FadeIn(o[0], shift=0.3 * UP), FadeIn(t2), run_time=0.7)
+        self.wait(2)
+        end = DashedLine([L + 2 * self.UNIT, yp + 0.5, 0], [L + 2 * self.UNIT, ym - 0.5, 0], color=GREEN_, stroke_width=5)
+        self.say("Add another OH⁻. Now +2 and −2 add to 0", 0, FadeIn(o[1], shift=0.3 * UP), FadeOut(t2), FadeIn(t3))
+        self.play(Create(end), run_time=0.5)
+        self.wait(2)
+
+        # 3. Brackets
+        f = MathTex(r"\text{Ca}", "(", r"\text{OH}", ")", "_2", font_size=96).move_to([0, -2.75, 0])
+        f[0].set_color(BLUE_)
+        f[2].set_color(RED_)
+        for i in (1, 3, 4):
+            f[i].set_color(PURPLE_)
+        self.say("One calcium and two hydroxide groups", 0, TransformFromCopy(ca[0], f[0]), TransformFromCopy(oh[0], f[2]), run_time=1.2)
+        self.wait(1.2)
+        self.say("Two groups, so put the whole group in brackets", 0, FadeIn(f[1], shift=0.3 * RIGHT), FadeIn(f[3], shift=0.3 * LEFT))
+        self.wait(1.4)
+        self.say("The 2 goes outside, so it counts the whole group", 0, FadeIn(f[4], scale=2))
+        self.wait(2.4)
+
+        # 4. What the brackets do
+        self.play(FadeOut(VGroup(ca, oh, c1, *o, t1, t3, end)), f.animate.scale(0.85).move_to([3.4, 1.1, 0]), run_time=1)
+        bad = MathTex(r"\text{Ca}", r"\text{O}", r"\text{H}", "_2", font_size=82).move_to([-3.4, 1.1, 0])
+        bad[0].set_color(BLUE_)
+        bad[1:3].set_color(RED_)
+        bad[3].set_color(PURPLE_)
+        bar = Line([0, 1.7, 0], [0, -3.5, 0], color="#d1d5db", stroke_width=2)
+        self.say("What if you leave the brackets out?", 1.2, FadeIn(bad), Create(bar))
+        self.say("Now the 2 only counts the H", 0, Indicate(bad[2:], color=None, scale_factor=1.3))
+        y = -0.6
+        b1 = [self.ball("Ca", -4.9, y), self.ball("O", -3.7, y), self.ball("H", -2.6, y), self.ball("H", -1.95, y)]
+        self.play(LaggedStart(*[FadeIn(b, scale=1.5) for b in b1], lag_ratio=0.3), run_time=1.3)
+        n1 = words("1 O and 2 H", 30).move_to([-3.4, -1.75, 0])
+        w1 = words("Not two hydroxides", 30, "#d81b60", BOLD).move_to([-3.4, -2.5, 0])
+        self.play(FadeIn(n1), run_time=0.5)
+        self.wait(0.8)
+        self.play(FadeIn(w1), run_time=0.5)
+        self.wait(1.6)
+        self.say("With brackets, the 2 counts the O and the H", 0, Indicate(f[1:], color=None, scale_factor=1.2))
+        g = [VGroup(self.ball("O", x, y), self.ball("H", x + 0.5, y)) for x in (3.35, 4.85)]
+        box = [RoundedRectangle(width=1.3, height=0.95, corner_radius=0.15, color=PURPLE_, stroke_width=3).move_to(m) for m in g]
+        self.play(FadeIn(self.ball("Ca", 2.0, y), scale=1.5), run_time=0.5)
+        for m, b in zip(g, box):
+            self.play(FadeIn(m, scale=1.3), Create(b), run_time=0.7)
+        n2 = words("2 O and 2 H", 30).move_to([3.6, -1.75, 0])
+        w2 = words("Two whole hydroxides", 30, GREEN_, BOLD).move_to([3.6, -2.5, 0])
+        self.play(FadeIn(n2), run_time=0.5)
+        self.wait(0.8)
+        self.play(FadeIn(w2), run_time=0.5)
+        self.wait(2)
+        self.say("Use brackets when you need two or more of a group", 3.5, Circumscribe(f, color=GREEN_, buff=0.15), run_time=1.4)
+
+
+class HalfLife(Clip):
+    """80 g of iodine-131 for 24 days: count the half-lives, then halve that many times."""
+
+    X0, DX = 1.0, 1.75                              # first column of the graph and the gap between columns
+    Y0, K = -2.95, 0.031                            # bottom of the graph, screen units for each gram
+
+    def construct(self):
+        self.ask("Iodine-131 has a half-life of 8 days.", "How much of 80 g is left after 24 days?")
+        rng = np.random.default_rng(4)
+
+        # The sample
+        dots = [Dot([-6.2 + (i % 10) * 0.46, 1.35 - (i // 10) * 0.46, 0], radius=0.17, color=RED_) for i in range(80)]
+        key = words("1 dot = 1 g", 24, GREY).move_to([-4.13, -2.45, 0])
+        mass = words("80 g left", 36, RED_, BOLD).move_to([-4.13, -3.1, 0])
+        self.say("Start with 80 g. Every dot is radioactive", 0, LaggedStart(*[FadeIn(d) for d in dots], lag_ratio=0.01), FadeIn(key), FadeIn(mass), run_time=1.4)
+        self.wait(1.8)
+
+        # 1. How many half-lives
+        xs = [self.X0 + i * self.DX for i in range(4)]
+        self.say("Step 1: how many half-lives fit into 24 days?")
+        ty = 1.0
+        line = Line([xs[0], ty, 0], [xs[3], ty, 0], color=INK, stroke_width=5)
+        ticks = VGroup(*[Line([x, ty - 0.12, 0], [x, ty + 0.12, 0], color=INK, stroke_width=5) for x in (xs[0], xs[3])])
+        ends = VGroup(words("0", 26).move_to([xs[0], ty - 0.4, 0]), words("24 days", 26).move_to([xs[3], ty - 0.4, 0]))
+        self.play(Create(line), FadeIn(ticks), FadeIn(ends), run_time=0.8)
+        self.wait(0.8)
+        hops = []
+        for i in range(3):
+            a = ArcBetweenPoints([xs[i], ty + 0.12, 0], [xs[i + 1], ty + 0.12, 0], angle=-1.4, color=PURPLE_, stroke_width=5)
+            m = words("8 days", 24, PURPLE_, BOLD).move_to([(xs[i] + xs[i + 1]) / 2, ty + 0.78, 0])
+            hops.append(VGroup(a, m))
+            self.play(Create(a), FadeIn(m), run_time=0.7)
+        sumw = MathTex(r"24 \div 8 =", r"3 \text{ half-lives}", font_size=46).move_to([(xs[0] + xs[3]) / 2, -0.35, 0])
+        sumw[1].set_color(PURPLE_)
+        self.play(FadeIn(sumw), run_time=0.7)
+        self.wait(2)
+
+        # 2. Halve three times
+        self.say("Step 2: halve it 3 times", 1, FadeOut(sumw))
+        axis = Line([xs[0] - 0.6, self.Y0, 0], [xs[3] + 0.6, self.Y0, 0], color=GREY, stroke_width=4)
+        days = [words(t, 24, GREY).move_to([x, self.Y0 - 0.3, 0]) for x, t in zip(xs, ("0", "8", "16", "24 days"))]
+        self.play(Create(axis), *[FadeIn(d) for d in days], run_time=0.6)
+
+        def column(i, g):
+            r = Rectangle(width=0.95, height=g * self.K, stroke_width=0, fill_color=RED_, fill_opacity=0.85).move_to([xs[i], self.Y0 + g * self.K / 2, 0])
+            return r, words(f"{g} g", 28, RED_, BOLD).next_to(r, UP, 0.1).shift(0.32 * RIGHT)    # clear of the curve
+        r, t = column(0, 80)
+        self.play(GrowFromEdge(r, DOWN), FadeIn(t), run_time=0.7)
+        cols = [r]
+        alive, g = list(range(80)), 80
+        for i, cap in enumerate(("After 8 days, half has decayed", "The next 8 days take half of what's left, not all of it", "Halve it once more"), 1):
+            self.say(cap)
+            gone = rng.choice(alive, g // 2, replace=False)
+            alive = [k for k in alive if k not in set(gone)]
+            g //= 2
+            new = words(f"{g} g left", 36, RED_, BOLD).move_to(mass)
+            r, t = column(i, g)
+            self.play(LaggedStart(*[dots[k].animate.set_color("#d1d5db") for k in gone], lag_ratio=0.02),
+                      Circumscribe(hops[i - 1][1], color=PURPLE_, buff=0.08), run_time=1.6)
+            self.play(FadeOut(mass), FadeIn(new), GrowFromEdge(r, DOWN), FadeIn(t), run_time=0.8)
+            mass = new
+            cols.append(r)
+            self.wait(1.7)
+
+        self.say("After 24 days, 10 g is still radioactive", 2.2, Create(SurroundingRectangle(mass, color=GREEN_, buff=0.13, stroke_width=4)))
+        curve = FunctionGraph(lambda x: self.Y0 + 80 * self.K * 0.5 ** ((x - self.X0) / self.DX), x_range=[xs[0], xs[3] + 0.5], color=INK, stroke_width=5)
+        self.say("The amount halves each time, so the curve gets flatter", 0, *[c.animate.set_opacity(0.35) for c in cols])
+        self.play(Create(curve), run_time=2)
+        self.wait(2)
+        self.say("Count the half-lives, then halve that many times", 3.5)
+
+
+class Displacement(Clip):
+    """Iron nail in copper sulfate: check the reactivity series, swap the metals, watch it happen."""
+
+    COPPER, IRON = "#b45309", "#475569"
+
+    def construct(self):
+        self.ask("An iron nail is put in copper sulfate solution.", "Predict the products.")
+        # 1. The reactivity series
+        names = ["Magnesium", "Aluminium", "Zinc", "Iron", "Lead", "Copper", "Silver"]
+        rows = {}
+        for i, n in enumerate(names):
+            y = 1.25 - i * 0.52
+            box = RoundedRectangle(width=2.0, height=0.44, corner_radius=0.08, color="#cbd5e1", stroke_width=2, fill_color="#f1f5f9", fill_opacity=1)
+            rows[n] = VGroup(box, words(n, 24, GREY)).move_to([-5.55, y, 0])
+        more = words("more reactive", 20, GREY).move_to([-5.55, 1.68, 0])
+        less = words("less reactive", 20, GREY).move_to([-5.55, -2.3, 0])
+        self.say("Step 1: find both metals in the reactivity series", 0, *[FadeIn(r) for r in rows.values()], FadeIn(more), FadeIn(less))
+        self.wait(0.8)
+        for n, c in (("Iron", self.IRON), ("Copper", self.COPPER)):
+            new = VGroup(rows[n][0].copy().set_fill(c).set_stroke(c), words(n, 24, WHITE, BOLD).move_to(rows[n]))
+            self.play(FadeIn(new, scale=1.15), run_time=0.6)
+            rows[n + "+"] = new
+            self.wait(0.5)
+        push = CurvedArrow(rows["Iron"].get_right() + 0.05 * RIGHT, rows["Copper"].get_right() + 0.05 * RIGHT, angle=-1.9, color=GREEN_, stroke_width=6, tip_length=0.22)
+        self.say("Iron is higher, so it can push the copper out", 2.2, Create(push))
+
+        # 2. Swap the metals
+        X = 0.95
+        size = 32
+        self.say("Step 2: the metals swap places")
+        span = lambda t, col: f'<span foreground="{col}" font_weight="bold">{t}</span>'
+        iron, copper = lambda t: span(t, self.IRON), span("copper", self.COPPER)
+        # One string per line keeps the words on one baseline; then split it by letters (spaces don't count)
+        a = left(f"{iron('iron')} + {copper} sulfate", (X, 1.45), size)
+        b = left(f"→ {iron('iron(II)')} sulfate + {copper}", (X, 0.75), size)
+        a = [a[:4], a[4:5], a[5:11], a[11:]]
+        b = [b[:1], b[1:9], b[9:16], b[16:17], b[17:]]
+        self.play(*[FadeIn(m) for m in a], run_time=0.7)
+        self.wait(1)
+        self.play(FadeIn(b[0]), TransformFromCopy(a[3], b[2]), run_time=0.8)
+        self.play(TransformFromCopy(a[0], b[1]), run_time=1.1)
+        self.play(FadeIn(b[3]), TransformFromCopy(a[2], b[4]), run_time=1.1)
+        self.wait(1.8)
+
+        # 3. Watch it
+        cx, top, bot, w = -1.65, 0.75, -2.3, 3.3
+        water = Rectangle(width=w, height=top - bot - 0.25, stroke_width=0, fill_color="#60a5fa", fill_opacity=0.55).move_to([cx, (top - 0.25 + bot) / 2, 0])
+        glass = VMobject(color=INK, stroke_width=5).set_points_as_corners([[cx - w / 2, top + 0.25, 0], [cx - w / 2, bot, 0], [cx + w / 2, bot, 0], [cx + w / 2, top + 0.25, 0]])
+
+        def ball(sym, col, x, y, r=0.24):
+            return VGroup(Circle(r, color=WHITE, stroke_width=2, fill_color=col, fill_opacity=1), words(sym, 19, WHITE, BOLD)).move_to([x, y, 0])
+        nail = [ball("Fe", self.IRON, cx + (j - 0.5) * 0.48, 1.35 - i * 0.48) for i in range(7) for j in range(2)]
+        spots = [(-1.3, -0.15), (1.3, -0.35), (-1.2, -1.5), (1.2, -1.6)]
+        cu = [ball("Cu", self.COPPER, cx + x, y) for x, y in spots]
+        self.say("In the beaker, copper is dissolved in the blue solution", 0, FadeIn(water), FadeIn(glass), *[FadeIn(m) for m in nail + cu])
+        self.wait(2)
+        self.say("Iron atoms go into the solution. Copper comes out")
+        swap = [6, 7, 10, 11]                       # iron atoms next to the solution: left, right, left, right
+        fades = ["#7fb2ee", "#a3c4dd", "#c3d6cf", "#d5e3cf"]
+        for k, i in enumerate(swap):
+            there, here = cu[k].get_center(), nail[i].get_center()
+            self.play(nail[i].animate.move_to(there), cu[k].animate.move_to(here), water.animate.set_fill(fades[k]), run_time=1.3, path_arc=1.3)
+            self.wait(0.2)
+        self.wait(1)
+        see = VGroup(left("You'd see:", (X, -0.15), 28, INK, BOLD), left("brown copper on the nail", (X, -0.65), 28, self.COPPER),
+                     left("the blue colour fading", (X, -1.1), 28, BLUE_))
+        self.play(FadeIn(see), run_time=0.7)
+        self.wait(2.4)
+
+        # 4. Symbols
+        eq = MathTex(r"\text{Fe}", r"\text{(s)}", "+", r"\text{Cu}", r"\text{SO}_4", r"\text{(aq)}", r"\rightarrow",
+                     r"\text{Fe}", r"\text{SO}_4", r"\text{(aq)}", "+", r"\text{Cu}", r"\text{(s)}", font_size=58).move_to([0, -3.15, 0])
+        for i in (0, 7):
+            eq[i].set_color(self.IRON)
+        for i in (3, 11):
+            eq[i].set_color(self.COPPER)
+        for i in (1, 5, 9, 12):
+            eq[i].set_color(GREY)
+        self.say("Step 3: write the formulas and states", 0, FadeIn(eq[:6]))
+        self.wait(1)
+        self.play(FadeIn(eq[6:]), run_time=0.8)
+        self.wait(2)
+        self.say("Check: 1 Fe, 1 Cu and 1 SO₄ on each side", 2.4, Circumscribe(eq, color=GREEN_, buff=0.12), run_time=1.4)
+        self.say("A higher metal pushes a lower one out, never the reverse", 3.5)

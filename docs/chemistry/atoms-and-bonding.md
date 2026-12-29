@@ -327,6 +327,13 @@ An **electron dot diagram** shows only the outer electrons. Each pair of dots be
   <figcaption>Count the dots around each atom. Every hydrogen has 2 and every other atom has 8.</figcaption>
 </figure>
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/chemistry/electron-dot-water.jpg" aria-label="Animation: an electron dot diagram for water is built by counting outer electrons, sharing a pair with each hydrogen, then placing the four left over.">
+  <source src="../../videos/chemistry/electron-dot-water.mp4" type="video/mp4">
+  <a href="../../videos/chemistry/electron-dot-water.mp4">Download the clip</a>
+</video>
+
+*Watch (50 s, no sound): each electron gets counted, shared or placed. It's the same molecule as the first worked example below. Pause it whenever you like.*
+
 ???+ example "Worked examples: electron dot diagrams"
 
     === "1. Follow: water"
