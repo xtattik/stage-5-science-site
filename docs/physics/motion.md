@@ -321,6 +321,13 @@ The **slope** (or **gradient**) of a straight distance–time graph is the speed
   <figcaption>Make the triangle big. It makes your answer more accurate.</figcaption>
 </figure>
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/speed-from-graph.jpg" aria-label="Animation: a triangle is drawn under a distance-time line, and rise divided by run gives a speed of 5 metres per second.">
+  <source src="../../videos/physics/speed-from-graph.mp4" type="video/mp4">
+  <a href="../../videos/physics/speed-from-graph.mp4">Download the clip</a>
+</video>
+
+*Watch (44 s, no sound): the triangle from the figure above is built step by step, then the common trap. Pause it whenever you like.*
+
 **Reading a whole journey**
 
 <figure markdown="span">

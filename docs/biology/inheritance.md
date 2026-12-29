@@ -139,6 +139,13 @@ We use letters for alleles. A **capital letter** is the **dominant** allele, and
 
 A **Punnett square** predicts the possible genotypes of offspring.
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/biology/punnett-square.jpg" aria-label="Animation: the alleles of two Pp pea plants move into a Punnett square, the boxes are filled and counted, giving 1 in 4 white.">
+  <source src="../../videos/biology/punnett-square.mp4" type="video/mp4">
+  <a href="../../videos/biology/punnett-square.mp4">Download the clip</a>
+</video>
+
+*Watch (52 s, no sound): the letters from two Pp parents move into the boxes, then the boxes are counted. It's the same problem as the first worked example below.*
+
 ???+ example "Worked examples: Punnett squares"
 
     === "1. Follow: Pp × Pp"
