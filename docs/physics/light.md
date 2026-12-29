@@ -232,6 +232,13 @@ Light travels at different speeds in different materials. It is fastest in a vac
 
 To remember which way it bends: **FAST** means **F**aster → **A**way, **S**lower → **T**owards (the normal).
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/physics/refraction.jpg" aria-label="Animation: a trolley swings as one wheel rolls onto grass, then the front of a light beam swings the same way as it enters glass.">
+  <source src="../../videos/physics/refraction.mp4" type="video/mp4">
+  <a href="../../videos/physics/refraction.mp4">Download the clip</a>
+</video>
+
+*Watch (69 s, no sound): a trolley rolls onto grass, then light does the same thing going into glass. Pause it whenever you like.*
+
 ???+ example "Worked examples: which way does it bend?"
 
     === "1. Follow: air into glass"

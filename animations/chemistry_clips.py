@@ -1,6 +1,6 @@
 """Manim clips for the Stage 5 Chemistry pages (videos live in docs/videos/).
 
-Render:  manim -qh chemistry_clips.py CrissCross AlphaDecay BetaDecay BalanceWater
+Render:  manim -qh chemistry_clips.py CrissCross AlphaDecay BetaDecay BalanceWater BalancePropane
 
 The look matches the Stage 6 clips (animations/physics_clips.py in senior_science_website).
 """
@@ -448,3 +448,152 @@ class BalanceWater(Clip):
         eq.move_to([0, 1.45, 0])
         self.say("Last step: add the states, gas and liquid", 0, FadeOut(VGroup(h2, plus, o2, arrow, w, cw, ch)), FadeIn(eq))
         self.wait(3.5)
+
+
+class BalancePropane(Clip):
+    """C3H8 + 5O2 -> 3CO2 + 4H2O: carbon first, then hydrogen, then oxygen last."""
+
+    COL = {"C": "#374151", "H": BLUE_, "O": RED_}
+    R = {"C": 0.23, "H": 0.155, "O": 0.22}
+    YC, YH, YO = -2.3, -2.95, -3.6                  # rows of the atom count
+    XL, XA, XR = -3.3, 0.0, 3.4
+
+    def atom(self, kind, x, y):
+        ball = Circle(self.R[kind], color=WHITE, stroke_width=2, fill_color=self.COL[kind], fill_opacity=1)
+        return VGroup(ball, words(kind, 14 if kind == "H" else 20, WHITE, BOLD)).move_to([x, y, 0])
+
+    def propane(self, x, y):
+        cs = [self.atom("C", x + i * 0.56, y) for i in (-1, 0, 1)]
+        hs = [self.atom("H", x + i * 0.56, y + s * 0.37) for s in (1, -1) for i in (-1, 0, 1)]
+        hs += [self.atom("H", x + s * 0.93, y) for s in (-1, 1)]
+        return VGroup(*hs, *cs)                     # 8 hydrogens, then 3 carbons
+
+    def o2(self, i):
+        x, y = -2.35 + (i % 2) * 1.15, 0.4 - (i // 2) * 0.75
+        return VGroup(self.atom("O", x - 0.19, y), self.atom("O", x + 0.19, y))
+
+    def co2(self, i):
+        y = 0.4 - i * 0.75
+        return VGroup(self.atom("O", 2.0 - 0.42, y), self.atom("O", 2.0 + 0.42, y), self.atom("C", 2.0, y))
+
+    def water(self, i):
+        x, y = 4.3 + (i % 2) * 1.35, 0.3 - (i // 2) * 0.9
+        return VGroup(self.atom("H", x - 0.29, y - 0.17), self.atom("H", x + 0.29, y - 0.17), self.atom("O", x, y + 0.05))
+
+    def number(self, x, y, n, kind):
+        return MathTex(str(n), font_size=50, color=self.COL[kind]).move_to([x, y, 0])
+
+    def sign(self, ok, y):
+        return MathTex("=" if ok else r"\neq", font_size=50, color=GREEN_ if ok else "#d81b60").move_to([self.XA, y, 0])
+
+    def recount(self, side, kind, n):
+        """Swap one count, then show whether that row now matches."""
+        y = {"C": self.YC, "H": self.YH, "O": self.YO}[kind]
+        old, new = self.count[side, kind], self.number(self.XL if side == "l" else self.XR, y, n, kind)
+        self.n[side, kind] = n
+        self.count[side, kind] = new
+        self.play(FadeOut(old), FadeIn(new, scale=1.6), run_time=0.7)
+        ok = self.n["l", kind] == self.n["r", kind]
+        mark = self.sign(ok, y)
+        self.play(FadeOut(self.marks[kind]), FadeIn(mark), run_time=0.4)
+        self.marks[kind] = mark
+
+    def big(self, n, f):
+        return MathTex(str(n), font_size=72, color=PURPLE_).next_to(f, LEFT, 0.12).align_to(f, DOWN).shift(0.14 * UP)
+
+    def construct(self):
+        self.ask("Balance the complete combustion of propane, C₃H₈.")
+
+        def formula(s, x, col):
+            m = MathTex(s, font_size=68, color=col)
+            return m.move_to([x, 1.45, 0])
+        f1 = formula(r"\text{C}_3\text{H}_8", -5.1, INK)
+        f2 = formula(r"\text{O}_2", -1.75, self.COL["O"])
+        f3 = formula(r"\text{CO}_2", 2.1, INK)
+        f4 = formula(r"\text{H}_2\text{O}", 4.95, INK)
+        plus1 = MathTex("+", font_size=60).move_to([-3.35, 1.45, 0])
+        plus2 = MathTex("+", font_size=60).move_to([3.45, 1.45, 0])
+        arrow = Arrow([-0.5, 1.45, 0], [0.5, 1.45, 0], buff=0, color=INK, stroke_width=5, max_tip_length_to_length_ratio=0.25)
+        eqn = VGroup(f1, plus1, f2, arrow, f3, plus2, f4)
+        self.say("Complete combustion makes carbon dioxide and water", 0, FadeIn(eqn))
+        fuel, ox, cd, wat = self.propane(-5.1, 0.0), [self.o2(0)], [self.co2(0)], [self.water(0)]
+        self.play(LaggedStart(*[FadeIn(m, shift=0.3 * DOWN) for m in (fuel, ox[0], cd[0], wat[0])], lag_ratio=0.35), run_time=1.8)
+        self.wait(1.5)
+
+        # Count the atoms
+        self.say("Count the atoms on each side")
+        self.play(Create(Line([-6.6, -1.85, 0], [6.6, -1.85, 0], color="#d1d5db", stroke_width=2)), run_time=0.4)
+        self.n = {("l", "C"): 3, ("l", "H"): 8, ("l", "O"): 2, ("r", "C"): 1, ("r", "H"): 2, ("r", "O"): 3}
+        self.count, self.marks = {}, {}
+        for kind, y in (("C", self.YC), ("H", self.YH), ("O", self.YO)):
+            label = words(f"{kind} atoms", 28, self.COL[kind]).move_to([-5.7, y, 0])
+            for side, x in (("l", self.XL), ("r", self.XR)):
+                self.count[side, kind] = self.number(x, y, self.n[side, kind], kind)
+            self.marks[kind] = self.sign(self.n["l", kind] == self.n["r", kind], y)
+            self.play(FadeIn(label), FadeIn(self.count["l", kind]), FadeIn(self.count["r", kind]), FadeIn(self.marks[kind]), run_time=0.7)
+            self.wait(0.4)
+        self.say("None of them match yet", 1.6)
+
+        # 1. Carbon
+        c3 = self.big(3, f3)
+        cd += [self.co2(1), self.co2(2)]
+        self.say("Carbon first. The fuel has 3, so make 3 lots of CO₂", 0, FadeIn(c3, scale=1.6),
+                 *[FadeIn(m, shift=0.3 * DOWN) for m in cd[1:]])
+        self.wait(0.8)
+        self.recount("r", "C", 3)
+        self.recount("r", "O", 7)
+        self.wait(1.2)
+
+        # 2. Hydrogen
+        c4 = self.big(4, f4)
+        wat += [self.water(i) for i in (1, 2, 3)]
+        self.say("Hydrogen next. 8 H makes 4 waters, with 2 H in each", 0, FadeIn(c4, scale=1.6),
+                 *[FadeIn(m, shift=0.3 * DOWN) for m in wat[1:]])
+        self.wait(1)
+        self.recount("r", "H", 8)
+        self.recount("r", "O", 10)
+        self.wait(1.4)
+
+        # 3. Oxygen last
+        self.say("Oxygen last: O₂ is on its own, so it upsets nothing else", 2.4)
+        self.say("The right side has 10 O atoms: 6 in CO₂ and 4 in water", 0,
+                 *[Indicate(m[:2], color=None, scale_factor=1.3) for m in cd])
+        self.play(*[Indicate(m[2], color=None, scale_factor=1.3) for m in wat], run_time=1)
+        self.wait(1.2)
+        c5 = self.big(5, f2)
+        ox += [self.o2(i) for i in (1, 2, 3, 4)]
+        self.say("Each O₂ brings 2, so you need 10 ÷ 2 = 5 of them", 0, FadeIn(c5, scale=1.6),
+                 *[FadeIn(m, shift=0.3 * DOWN) for m in ox[1:]], run_time=1.2)
+        self.wait(1)
+        self.recount("l", "O", 10)
+        self.say("Every row matches, so it's balanced", 2.2,
+                 Circumscribe(VGroup(*self.count.values()), color=GREEN_, buff=0.15), run_time=1.4)
+
+        # The same atoms, joined up in a new way
+        self.say("The same atoms, just joined up in a new way", 0,
+                 *[m.animate.set_opacity(0.15) for m in cd + wat])
+        starts = {"C": [*fuel[8:]], "H": [*fuel[:8]], "O": [a for m in ox for a in m]}
+        ends = {"C": [m[2] for m in cd], "H": [a for m in wat for a in m[:2]],
+                "O": [a for m in cd for a in m[:2]] + [m[2] for m in wat]}
+        movers, moves = [], []
+        for k in "CHO":
+            assert len(starts[k]) == len(ends[k])
+            for a, b in zip(starts[k], ends[k]):
+                m = a.copy()
+                movers.append(m)
+                moves += [m.animate.move_to(b.get_center()), a.animate.set_opacity(0.15)]
+        self.add(*movers)
+        self.play(*moves, run_time=3)
+        self.wait(2)
+
+        eq = MathTex(r"\text{C}_3\text{H}_8", r"\text{(g)}", "+", "5", r"\text{O}_2", r"\text{(g)}", r"\rightarrow",
+                     "3", r"\text{CO}_2", r"\text{(g)}", "+", "4", r"\text{H}_2\text{O}", r"\text{(g)}", font_size=64)
+        for i in (1, 5, 9, 13):
+            eq[i].set_color(GREY)
+        for i in (3, 7, 11):
+            eq[i].set_color(PURPLE_)
+        eq[4].set_color(self.COL["O"])
+        eq.move_to([0, 1.45, 0])
+        self.say("Last step: add the states. The water comes off as a gas", 0, FadeOut(VGroup(eqn, c3, c4, c5)), FadeIn(eq))
+        self.wait(2.5)
+        self.say("Carbon, then hydrogen, then oxygen", 3.5)
