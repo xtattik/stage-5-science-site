@@ -1,5 +1,15 @@
 # Biomass
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Biomass power burns plant material (or gas made from it) to boil water and spin a turbine. It is renewable if the plants are regrown, and can run whenever it is needed, but it can cause air pollution and is only as "green" as the way the plants are grown.**
 
 !!! info "Quick facts"

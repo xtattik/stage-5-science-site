@@ -1,5 +1,25 @@
 # Immunity and preventing disease
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Disease** (SC5-DIS-01)
+
+    - [Identify how the body keeps pathogens out and responds to those that get in](#layer-1-keeping-pathogens-out)
+    - [Outline how a vaccine makes the body produce antibodies](#how-vaccines-work)
+    - [Describe ways to reduce non-infectious disease](#reducing-the-risk-of-non-infectious-disease)
+    - [Assess ways to reduce the spread of infectious disease](#reducing-the-spread-of-infectious-disease)
+    - [Investigate Aboriginal and/or Torres Strait Islander Peoples' use of plants to prevent or control disease](#aboriginal-and-torres-strait-islander-peoples-use-of-plants)
+    - [Analyse immunisation data for trends and write up conclusions](#investigating-immunisation-data)
+    - [In context: Australian technology developed to address disease, disorders or trauma](#in-context-australian-medical-technology)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Your body has layers of defence against pathogens. The first layer keeps them out. If they get in, white blood cells find and destroy them, and remember them for next time. Vaccines use that memory to protect you before you ever get sick.**
 
 !!! info "Before you start"
@@ -11,15 +31,6 @@
 !!! abstract "Workbook: Immunity and preventing disease"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/immunity.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  DIS-11 how the body keeps pathogens out and responds to those that get in
-  DIS-12 how a vaccine makes the body produce antibodies
-  DIS-13 ways to reduce non-infectious disease
-  DIS-14 assessing ways to reduce the spread of infectious disease
-  DIS-15 Aboriginal and Torres Strait Islander Peoples' use of plants to prevent or control disease
-  DIS-16 analysing immunisation data
-  DIS-17 Australian technology addressing disease, disorders or trauma -->
 
 !!! tip "Picture it: a castle"
     Your body defends itself like a castle.

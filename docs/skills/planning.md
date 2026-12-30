@@ -1,5 +1,28 @@
 # Planning: design a fair test
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-03)
+
+    - Describe the purpose of an investigation
+    - [Explain variables and experimental controls in a valid investigation](#variables)
+    - [Decide what type of data an investigation needs](#what-type-of-data-do-you-need)
+    - [Choose and explain methods (fieldwork, lab work) that give reliable data](#lab-work-or-fieldwork)
+    - [Identify risks, consider ethical issues and choose suitable materials and technology](#ethics-in-investigations)
+    - [Change an investigation when new evidence appears](#changing-an-investigation-when-new-evidence-appears)
+
+    **Working scientifically** (SC5-WS-04)
+
+    - [Use safe work practices and manage risks](#planning-for-safety)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Planning means working out exactly how you will test your hypothesis fairly and safely: what you will change, what you will measure, what you will keep the same, and the steps you will follow.**
 
 !!! info "Before you start"

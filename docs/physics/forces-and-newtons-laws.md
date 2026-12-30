@@ -1,5 +1,24 @@
 # Forces and Newton's laws
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Waves and motion** (SC5-WAM-02)
+
+    - [Investigate the relationship between force, mass and acceleration](#investigating-force-mass-and-acceleration) *(practical)*
+    - [Investigate applications of Newton's laws](#newtons-laws-in-real-life-car-safety)
+    - [Find the net force in one dimension with vectors](#net-force)
+    - [Use graphs and formulas (v = d/t, a = Δv/t, F = ma) to relate the motion quantities](#newtons-second-law-f-ma)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **An object's motion only changes when an unbalanced (net) force acts on it. Newton's three laws of motion describe exactly how forces and motion are linked.** They explain everything from why you lurch forward when a bus brakes to how rockets fly.
 
 !!! info "Before you start"
@@ -12,12 +31,6 @@
 !!! abstract "Workbook: Motion and Newton's laws"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/motion-and-forces.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  WAM-21 relationship between force, mass and acceleration
-  WAM-22 applications of Newton's laws
-  WAM-23 net force in one dimension (vector analysis)
-  WAM-24 F = ma (v = d/t and a = (v - u)/t are on the Motion page) -->
 
 ## Forces have size and direction
 

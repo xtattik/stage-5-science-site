@@ -7,12 +7,13 @@ Shape carried over from the Stage 4 site (its pilot page was chemistry/density.m
 Writing for Years 9-10 (ages about 14-16). The core text is for students working at D-C and
 lower B: short sentences, plain friendly words, define a word the first time it is used, keep
 the good teaching analogies ("Think of it like this..."), and use worked examples and diagrams
-for the harder points (marked * in each page's syllabus comment). All syllabus content stays in
+for the harder points (marked `hard` in specs/syllabus-map.yaml). All syllabus content stays in
 the core text; only depth beyond it goes in a collapsible `??? extension` box.
 Hard ideas get a `!!! tip "Picture it: ..."` analogy that a NSW student would know, and each skill
 gets worked examples in threes (see below). Just before Key words, `## Test yourself` has five
 questions, one for each level of the topic rubric. More practice belongs in the workbook
-(workbooks/README.md). No tiers or syllabus-mapping boxes.
+(workbooks/README.md). No tiers. The closed "Syllabus mapping" box under the title is made by
+tools/syllabus_boxes.py: add the page to specs/syllabus-map.yaml, don't write the box by hand.
 -->
 
 # Page title

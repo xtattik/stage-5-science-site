@@ -1,5 +1,27 @@
 # Chemical reactions and equations
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Reactions** (SC5-RXN-01)
+
+    - [Explain the law of conservation of mass](#the-law-of-conservation-of-mass)
+    - [Demonstrate conservation of mass in a reaction by experiment](#the-law-of-conservation-of-mass) *(practical)*
+    - [Explain how mass is conserved in closed systems](#open-and-closed-systems)
+    - [Predict products and write word and balanced equations with states](#balanced-equations)
+    - [Model reactions to show atoms rearranging and mass conserved](#atoms-are-rearranged-not-lost)
+    - [Carry out synthesis, decomposition, displacement and neutralisation reactions to find their features](#investigating-the-four-types) *(practical)*
+    - [In context: a chemical or nuclear reaction used in industry to make an important product](#in-context-making-ammonia-the-haber-process)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **In a chemical reaction, atoms are rearranged to make new substances. No atoms are created or destroyed, so the total mass stays the same. A balanced equation shows this: it has the same number of each type of atom on both sides.**
 
 !!! info "Before you start"
@@ -11,15 +33,6 @@
 !!! abstract "Workbook: Chemical reactions and equations"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/chemical-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  RXN-01 law of conservation of mass
-  RXN-02 demonstrating conservation of mass by experiment
-  RXN-03 mass conserved in closed systems
-  RXN-05 predicting products; word and balanced equations with states (hard)
-  RXN-06 modelling reactions: atoms rearrange, mass conserved
-  RXN-07 synthesis, decomposition, displacement and neutralisation reactions
-  RXN-19 in context: an industrial reaction (Haber process) -->
 
 ## Atoms are rearranged, not lost
 

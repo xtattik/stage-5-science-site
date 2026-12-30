@@ -1,5 +1,15 @@
 # Nuclear
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Nuclear power stations split uranium atoms to release heat, which boils water to spin a turbine. They make huge amounts of electricity with almost no carbon dioxide, but they are very expensive and slow to build, create radioactive waste, and are currently banned in Australia.**
 
 !!! info "Quick facts"

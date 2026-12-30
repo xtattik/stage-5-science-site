@@ -1,5 +1,15 @@
 # Oil and diesel
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Crude oil is refined into fuels like diesel. Diesel generators are cheap to buy and can be put almost anywhere, so they power many remote towns, islands and mines that are too far from the main grid, but the fuel is expensive and polluting.**
 
 !!! info "Quick facts"

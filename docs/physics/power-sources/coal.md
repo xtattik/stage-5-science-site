@@ -1,5 +1,15 @@
 # Coal
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Coal is burned to boil water, and the steam spins a turbine. It has powered Australia for over 100 years and still makes more of our electricity than any other source, but it releases the most carbon dioxide and the old stations are closing.**
 
 !!! info "Quick facts"

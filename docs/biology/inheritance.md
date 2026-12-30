@@ -1,5 +1,23 @@
 # Inheritance and variation
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Genetics and evolutionary change** (SC5-GEV-02)
+
+    - [Outline how genetic information passes on in sexual and asexual reproduction](#passing-on-genes-asexual-and-sexual-reproduction)
+    - [Identify that many genes and environmental factors shape most traits](#variation-genes-and-environment)
+    - [Explain how mutations cause variation with helpful, harmful or little effect](#mutations-and-variation)
+    - [Connect genotype and phenotype using Mendelian inheritance in plants and animals](#genotype-and-phenotype)
+    - [Use pedigrees and Punnett squares to predict single-gene inheritance](#punnett-squares)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Offspring inherit genes from their parents. In sexual reproduction, half the genes come from each parent, so offspring are similar to their parents but not identical. We can use Punnett squares and pedigrees to predict how some traits are passed on.**
 
 !!! info "Before you start"
@@ -11,13 +29,6 @@
 !!! abstract "Workbook: DNA and inheritance"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/dna-inheritance.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  GEV-05 genetic information in sexual and asexual reproduction
-  GEV-06 many genes and environmental factors shape most traits
-  GEV-07 mutations cause variation with helpful, harmful or little effect
-  GEV-08 genotype and phenotype, Mendelian inheritance (hard)
-  GEV-09 pedigrees and Punnett squares for single-gene inheritance (hard) -->
 
 ## Passing on genes: asexual and sexual reproduction
 

@@ -1,5 +1,22 @@
 # Climate change and its impacts
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Environmental sustainability** (SC5-ENV-01)
+
+    - [Identify the characteristics of climate change](#what-climate-change-looks-like)
+    - [Investigate and report on the consequences of climate change](#investigating-a-consequence-report-structure)
+    - [Investigate effects of climate change on the water cycle and ecosystems](#effects-on-the-water-cycle)
+    - [Investigate how satellites collect global climate data and how it is used](#satellites-watching-the-whole-planet)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Climate change is a long-term change in Earth's climate. Today it means global warming caused mainly by human greenhouse gas emissions. It brings hotter extremes, rising seas, changing rainfall and stress on ecosystems. Satellites help scientists measure these changes across the whole planet.**
 
 !!! info "Before you start"
@@ -11,12 +28,6 @@
 !!! abstract "Workbook: Climate and climate change"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/climate.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  ENV-09 characteristics of climate change
-  ENV-10 investigate and report on the consequences of climate change
-  ENV-11 effects of climate change on the water cycle and ecosystems
-  ENV-12 how satellites collect global climate data and how it is used -->
 
 ## What climate change looks like
 

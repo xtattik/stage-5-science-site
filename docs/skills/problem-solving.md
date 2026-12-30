@@ -1,20 +1,33 @@
 # Problem solving: work out what to do
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-06)
+
+    - [Judge the validity of information from secondary sources](#judging-secondary-sources)
+
+    **Working scientifically** (SC5-WS-07)
+
+    - [Choose and use strategies to solve a problem](#the-problem-solving-cycle)
+    - [Develop criteria to judge solutions to a problem](#developing-criteria-and-assessing-solutions)
+    - [Assess proposed solutions against the criteria](#developing-criteria-and-assessing-solutions)
+    - [Use cause and effect and models to explain and predict](#using-cause-and-effect-and-models)
+    - [Evaluate different approaches to solving problems](#evaluating-different-approaches)
+    - [Evaluate claims using scientific knowledge and investigation findings](#evaluating-claims-with-evidence)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Problem solving means getting from where you are to where you want to be when the way isn't obvious yet. There is no single "right" way, but there are tools and steps that make it much easier.**
 
 A **problem** is any situation where you want to get from where you are to somewhere else, and the way to get there isn't obvious yet. Scientists, engineers and doctors solve problems every day. So do you. Working out how to fit a new game into your phone's storage, or how to get to training on time when the bus is late, is problem solving!
 
 Think of this page as a **toolbox**. You won't use every tool every time, but the more tools you know, the more problems you can fix.
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  WS-28 judging the validity of information from secondary sources
-  WS-29 choosing and using strategies to solve a problem
-  WS-30 developing criteria to judge solutions
-  WS-31 assessing proposed solutions against the criteria
-  WS-32 cause and effect and models to explain and predict
-  WS-33 evaluating different approaches to solving problems
-  WS-34 evaluating claims using scientific knowledge and investigation findings
-  (Base copied from the Stage 4 site; Stage 5 sections added.) -->
 
 <!-- workbook-link: managed by workbooks/build.py -->
 !!! abstract "Workbook: Problem-solving"

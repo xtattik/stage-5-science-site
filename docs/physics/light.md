@@ -1,5 +1,23 @@
 # Light
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Waves and motion** (SC5-WAM-01)
+
+    - [Describe how the eye responds to light](#how-the-eye-sees)
+    - [Investigate absorption, reflection, refraction and scattering of light](#what-happens-when-light-hits-something) *(practical)*
+    - [Investigate everyday uses of absorption, reflection and refraction](#reflection)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Light is an electromagnetic wave. When it meets a material, it can be absorbed, reflected, refracted (bent) or scattered, and these four behaviours explain how we see, why the sky is blue, and how glasses, mirrors and optical fibres work.**
 
 !!! info "Before you start"
@@ -11,11 +29,6 @@
 !!! abstract "Workbook: Sound and light"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sound-and-light.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  WAM-14 how the eye responds to light
-  WAM-15 absorption, reflection, refraction and scattering
-  WAM-16 everyday applications of absorption, reflection and refraction -->
 
 ## What happens when light hits something?
 

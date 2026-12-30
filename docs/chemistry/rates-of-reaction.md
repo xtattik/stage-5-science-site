@@ -1,5 +1,22 @@
 # Rates of reaction
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Reactions** (SC5-RXN-02)
+
+    - [Explain how concentration, surface area, temperature and catalysts change reaction rate](#four-factors-that-change-the-rate)
+    - [Test a hypothesis about reaction rate, graph the data and write a scientific report](#investigating-rate-a-sample-fair-test) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **The rate of a reaction is how fast reactants turn into products. Particles must collide with enough energy to react. Anything that makes collisions happen more often or with more energy speeds up a reaction: higher concentration, larger surface area, higher temperature, or a catalyst.**
 
 !!! info "Before you start"
@@ -11,10 +28,6 @@
 !!! abstract "Workbook: Rates of reaction"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/rates-of-reaction.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  RXN-10 how concentration, surface area, temperature and catalysts change reaction rate
-  RXN-11 test a hypothesis about reaction rate, graph data and write a scientific report -->
 
 ## What is reaction rate?
 

@@ -1,5 +1,38 @@
 # Data science: claims, pseudoscience and big data
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Data science 2** (SC5-DA2-01)
+
+    - [Investigate how knowledge is checked through hypothesis testing and peer review](#how-science-checks-itself)
+    - [Build and use criteria to judge whether online content is valid and reliable](#judging-online-content)
+    - [Identify a claim that can be tested by investigation](#testing-claims)
+    - [Explain the evidence and reasoning behind conclusions about claims](#claim-evidence-and-reasoning)
+    - [Write a scientific argument showing how evidence supports a claim](#claim-evidence-and-reasoning)
+    - [Explain the difference between science and pseudoscience with examples](#science-or-pseudoscience)
+    - [Identify pseudoscientific claims](#spotting-pseudoscience-in-the-media)
+    - [Investigate pseudoscience in popular media](#spotting-pseudoscience-in-the-media)
+    - [Investigate how data or its analysis can be distorted to support a viewpoint](#how-data-can-be-distorted)
+    - [Decide whether a claim or theory is pseudoscientific](#science-or-pseudoscience)
+    - [Outline the features, collection and uses of large datasets](#big-data)
+    - [Use a large dataset to develop and test a question](#using-a-large-dataset) *(practical)*
+    - [Do a descriptive analysis of a large dataset](#descriptive-statistics) *(practical)*
+    - [Outline how descriptive statistics help show patterns](#descriptive-statistics)
+    - [Do a univariate and a bivariate analysis of large datasets](#univariate-and-bivariate-analysis) *(practical)*
+    - [Recognise the difference between causation and correlation](#correlation-is-not-causation)
+    - [Explore how large datasets and statistics validate findings](#big-data)
+    - [In context: use data to make and assess a decision about a familiar issue](#in-context-using-data-to-make-a-decision)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Scientists test claims with evidence, and check each other's work through peer review. Pseudoscience looks like science but doesn't follow these rules. Data can be used honestly or twisted to mislead. Large datasets, analysed with statistics, help us find real patterns, but a pattern alone doesn't prove one thing causes another.**
 
 !!! info "Before you start"
@@ -14,20 +47,6 @@
     - [Big data (PDF)](../files/workbooks/big-data.pdf)
     - [Evaluating claims (PDF)](../files/workbooks/evaluating-claims.pdf)
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  DA2-02 hypothesis testing and peer review
-  DA2-03 criteria to judge whether online content is valid and reliable
-  DA2-04 claims that can be tested by investigation
-  DA2-05 evidence and reasoning behind conclusions about claims
-  DA2-06 writing a scientific argument
-  DA2-07, DA2-08, DA2-10 science vs pseudoscience; spotting it in media
-  DA2-09 how data or its analysis can be distorted
-  DA2-11, DA2-12, DA2-16 large datasets: features, collection, uses, validating findings
-  DA2-13 descriptive, univariate and bivariate analysis (hard)
-  DA2-14 descriptive statistics show patterns
-  DA2-15 causation vs correlation
-  DA2-17 in context: using data to make a decision about a familiar issue -->
 
 ## How science checks itself
 

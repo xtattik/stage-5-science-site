@@ -1,5 +1,22 @@
 # DNA and genes
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Genetics and evolutionary change** (SC5-GEV-02)
+
+    - [Identify that all organisms carry information coded in genetic material](#all-living-things-carry-genetic-information)
+    - [Model and compare DNA, gene, chromosome and genome](#dna-genes-chromosomes-and-the-genome)
+    - [Relate the double helix structure of DNA to its functions](#how-the-structure-matches-its-jobs)
+    - [Compare contributions of the scientists who discovered the double helix](#who-discovered-the-double-helix)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Every living thing carries a set of instructions for building and running its body. These instructions are written in a chemical called DNA. A gene is one instruction, a chromosome is a long package of DNA, and a genome is the complete set.**
 
 !!! info "Before you start"
@@ -11,12 +28,6 @@
 !!! abstract "Workbook: DNA and inheritance"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/dna-inheritance.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  GEV-01 all organisms carry information coded in genetic material
-  GEV-02 model and compare DNA, gene, chromosome and genome
-  GEV-03 double helix structure of DNA and its functions
-  GEV-04 contributions of the scientists who discovered the double helix -->
 
 ## All living things carry genetic information
 

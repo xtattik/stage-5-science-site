@@ -1,18 +1,27 @@
 # Power sources in detail
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Energy** (SC5-EGY-01)
+
+    - Describe how electricity is produced from different sources
+    - Evaluate renewable and non-renewable sources for electricity (efficiency, cost, technology)
+    - In context: use data and research to evaluate alternative energy sources for meeting global demand
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Every way of making electricity has a cost to build, a cost to run, and an effect on people and the environment. To judge which power source is "best", you have to compare all of these, not just one.** This section looks at each power source used (or tested) in Australia, one page each.
 
 !!! info "Before you start"
     - Most power stations spin a **turbine** connected to a **generator** (see [Energy sources and the future](../energy-sources.md)).
     - **Renewable** sources won't run out. **Non-renewable** sources will.
     - **Efficiency** is how much of the energy put in comes out as useful energy (see [Energy and efficiency](../energy.md)).
-
-<!-- Syllabus points supported (codes from specs/stage-5-syllabus-map.md):
-  EGY-05 how electricity is produced from different sources
-  EGY-06 renewable vs non-renewable for electricity (efficiency, economics, technology)
-  EGY-16 (in context) evaluating alternative sources to meet global demand
-  Source: nathan's Obsidian notes (Teaching Resources > Earth and Environmental > Power Generation),
-  rewritten for D-C / lower B readers. Costs checked December 2026 against CSIRO GenCost 2026-27 (draft). -->
 
 ## How each page is set out
 

@@ -1,5 +1,25 @@
 # Coordination and homeostasis
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Disease** (SC5-DIS-01)
+
+    - [Identify why stable internal conditions matter in the body](#why-the-body-needs-stable-conditions)
+    - [Investigate an organism's response to a stimulus](#stimulus-and-response) *(practical)*
+    - [Identify the role of feedback loops in homeostasis](#feedback-loops)
+    - [Compare the nervous and endocrine systems](#nervous-and-endocrine-systems-compared)
+    - [Describe how the nervous and endocrine systems coordinate responses to stimuli](#working-together-fight-or-flight)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Your body works best when conditions inside it, like temperature, water and blood sugar, stay within a narrow range. Keeping them steady is called homeostasis. The nervous system and the endocrine (hormone) system work together to detect changes and respond to them.**
 
 !!! info "Before you start"
@@ -11,13 +31,6 @@
 !!! abstract "Workbook: Coordination and homeostasis"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/homeostasis.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  DIS-01 importance of stable internal conditions
-  DIS-02 an organism's observable response to a stimulus
-  DIS-03 feedback loops in homeostasis
-  DIS-04 compare nervous and endocrine systems
-  DIS-05 how the two systems coordinate responses to stimuli -->
 
 ## Why the body needs stable conditions
 

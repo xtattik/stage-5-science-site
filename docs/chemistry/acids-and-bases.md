@@ -1,5 +1,22 @@
 # Acids, bases and pH
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Reactions** (SC5-RXN-01)
+
+    - [Identify pH as a measure of acidity and compare common substances with pure water](#the-ph-scale)
+    - [Use indicators or pH meters to track pH change in neutralisation](#tracking-ph-during-neutralisation) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **The pH scale measures how acidic or basic a substance is, from 0 to 14. Pure water is neutral, at pH 7. Acids are below 7 and bases are above 7. When an acid and a base react, they neutralise each other, making a salt and water.**
 
 !!! info "Before you start"
@@ -11,10 +28,6 @@
 !!! abstract "Workbook: Chemical reactions and equations"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/chemical-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  RXN-08 pH as a measure of acidity; common substances compared with pure water
-  RXN-09 indicators or pH meters to track pH change during neutralisation -->
 
 ## Acids and bases
 

@@ -1,5 +1,15 @@
 # Tidal
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Tidal power uses the rise and fall of the ocean tides to spin turbines. Tides are completely predictable, so tidal power is reliable, but it only works in a few places with very strong tides, it is still very expensive, and Australia doesn't have any tidal power stations yet.**
 
 !!! info "Quick facts"

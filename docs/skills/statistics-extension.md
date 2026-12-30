@@ -1,5 +1,15 @@
 # Extension: statistics for bigger projects
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page goes beyond the Stage 5 syllabus. It is there for longer projects and depth studies.
+
+</div>
+<!-- /syllabus-box -->
+
 **Everything on this page is extension. You don't need it for Year 9 or 10 science.** It shows you the tools that scientists use to answer one big question: *could this result be luck?*
 
 !!! info "Before you start"

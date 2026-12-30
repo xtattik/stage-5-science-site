@@ -1,5 +1,15 @@
 # Hydro
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Hydroelectricity uses water flowing downhill from a dam to spin turbines. It is renewable, reliable and can be switched on almost instantly. Pumped hydro also works as a giant "water battery", but Australia is so dry that there are few good places left to build it, and big projects have become very expensive.**
 
 !!! info "Quick facts"

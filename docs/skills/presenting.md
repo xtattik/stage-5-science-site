@@ -1,5 +1,29 @@
 # Presenting: share your work
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-04)
+
+    - [Find information in reliable secondary sources and reference them in an accepted style](#acknowledging-your-sources)
+
+    **Working scientifically** (SC5-WS-06)
+
+    - [Combine data and information into evidence-based arguments](#evidence-based-arguments)
+
+    **Working scientifically** (SC5-WS-08)
+
+    - [Present scientific arguments with evidence and correct terminology for the audience](#evidence-based-arguments)
+    - [Write texts that report investigations, explain theories, argue and evaluate findings](#types-of-scientific-texts)
+    - [Recognise how scientific texts position the reader to accept their view](#how-texts-position-the-reader)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Presenting means sharing what you did and what you found out, so that other people can follow your investigation and trust it.** You tie all the earlier stages together in one place.
 
 !!! info "Before you start"

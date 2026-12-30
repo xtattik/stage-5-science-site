@@ -1,5 +1,23 @@
 # The Universe and stars
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Reactions** (SC5-RXN-01)
+
+    - [Outline how the first elements formed after the Big Bang](#how-the-first-elements-formed)
+
+    **Waves and motion** (SC5-WAM-01)
+
+    - [Explain how the EM spectrum is used to learn about stars](#learning-about-stars-from-light)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **The Universe began about 13.8 billion years ago in the Big Bang. In the first few minutes, the simplest elements, hydrogen and helium, formed. Heavier elements were made later inside stars. Almost everything we know about stars comes from studying the light and other electromagnetic radiation they give off.**
 
 !!! info "Before you start"
@@ -11,10 +29,6 @@
 !!! abstract "Workbook: Nuclear reactions and the Universe"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/nuclear-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  RXN-12 how the first elements formed after the Big Bang
-  WAM-17 how the EM spectrum is used to learn about stars -->
 
 ## The Big Bang
 

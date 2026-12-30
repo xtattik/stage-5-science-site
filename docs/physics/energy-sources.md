@@ -1,5 +1,25 @@
 # Energy sources and the future
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Energy** (SC5-EGY-01)
+
+    - [Identify different types of energy sources](#types-of-energy-sources)
+    - [Describe how electricity is produced from different sources](#how-electricity-is-generated)
+    - [Evaluate renewable and non-renewable sources for electricity (efficiency, cost, technology)](#comparing-energy-sources)
+    - [Evaluate ways to make current energy use better](#using-energy-better)
+    - [Use data to find past trends in energy use and predict future demand (state, national, global)](#reading-trends-and-making-predictions)
+    - [Explain why alternative energy sources are being developed](#why-we-are-developing-alternative-energy-sources)
+    - [In context: use data and research to evaluate alternative energy sources for meeting global demand](#weighing-up-a-source-for-a-place)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Electricity has to be made from another energy source. Non-renewable sources like coal and gas will run out and release greenhouse gases, while renewable sources like solar and wind won't run out but change with the weather.** Australia is in the middle of a big switch from one to the other.
 
 !!! info "Before you start"
@@ -11,15 +31,6 @@
 !!! abstract "Workbook: Energy sources and the future"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/energy-sources.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  EGY-04 types of energy sources
-  EGY-05 how electricity is produced from different sources
-  EGY-06 renewable vs non-renewable for electricity (efficiency, economics, technology)
-  EGY-13 optimising current energy use
-  EGY-14 trends in energy use and future demand (state, national, global)
-  EGY-15 why alternative sources are developed
-  EGY-16 (in context) evaluating alternative sources to meet global demand -->
 
 ## Types of energy sources
 

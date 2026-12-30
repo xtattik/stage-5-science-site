@@ -1,5 +1,32 @@
 # Waves
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Waves and motion** (SC5-WAM-01)
+
+    - [Show that mechanical waves need a medium and EM waves do not](#mechanical-and-electromagnetic-waves) *(practical)*
+    - [Use the wave model to explain energy transfer without moving particles along](#what-is-a-wave)
+    - [Compare transverse and longitudinal waves using models](#transverse-and-longitudinal-waves)
+    - [Compare the regions of the electromagnetic spectrum](#the-electromagnetic-spectrum)
+    - [Investigate amplitude, frequency, speed and wavelength](#describing-waves) *(practical)*
+    - [Use v = fλ to relate frequency, speed and wavelength](#the-wave-equation)
+    - [Use secondary data to compare uses of EM waves](#the-electromagnetic-spectrum)
+    - [Explain how the EM spectrum is used to learn about stars](#reading-the-light-from-stars)
+
+    **Waves and motion** (SC5-WAM-02)
+
+    - [In context: argue how waves and motion have changed society](#how-waves-changed-society)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A wave carries energy from one place to another without carrying the stuff it travels through. All waves can be described by their amplitude, wavelength, frequency and speed, and these are linked by the wave equation \(v = f\lambda\).** Sound, light, radio and the waves at the beach all follow the same rules.
 
 !!! info "Before you start"
@@ -11,16 +38,6 @@
 !!! abstract "Workbook: Waves and the electromagnetic spectrum"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/waves.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  WAM-01 mechanical waves need a medium, EM waves do not
-  WAM-02 wave model: energy transferred without net transfer of particles
-  WAM-03 transverse and longitudinal waves
-  WAM-04 regions of the EM spectrum
-  WAM-05 amplitude, frequency, speed, wavelength
-  WAM-06 * v = f lambda
-  WAM-07 uses of EM waves from secondary data
-  WAM-25 (in context) how waves and motion have changed society -->
 
 ## What is a wave?
 

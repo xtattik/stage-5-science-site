@@ -1,5 +1,24 @@
 # Atoms and bonding
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Materials** (SC5-MAT-01)
+
+    - [Use valency to describe how many electrons an atom gains, loses or shares](#valency)
+    - [Explain noble gas configuration and its role in bonding](#why-atoms-bond-the-noble-gases)
+    - [Describe ionic, covalent and metallic bonds](#three-types-of-bonding)
+    - [Use models to describe how cations and anions form](#ions-cations-and-anions)
+    - [Recognise that some elements exist as diatomic molecules](#covalent-bonding-non-metal-non-metal)
+    - [Compare properties of ionic, covalent and metallic substances and link them to uses](#properties-and-uses)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Atoms join together by losing, gaining or sharing electrons in their outer shell. Atoms do this to get a full outer shell, like the noble gases. The way atoms bond (ionic, covalent or metallic) decides the properties of a substance, and so what we can use it for.**
 
 !!! info "Before you start"
@@ -11,14 +30,6 @@
 !!! abstract "Workbook: Atoms, bonding and formulas"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/atoms-bonding.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  MAT-05 valency: how many electrons an atom gains, loses or shares (hard)
-  MAT-06 noble gas configuration and its role in bonding
-  MAT-07 ionic, covalent and metallic bonds
-  MAT-08 models of how cations and anions form
-  MAT-09 diatomic molecules
-  MAT-11 properties of ionic, covalent and metallic substances linked to uses -->
 
 !!! tip "Revise it: Atomic Odyssey"
     Need a refresher on protons, neutrons and electrons? Play **[Atomic Odyssey](https://atomic-odyssey.xtattik.workers.dev/){target="_blank" rel="noopener"}** to see how scientists found each one, from Democritus to Mendeleev's periodic table, with a hands-on mini lab at every stop.

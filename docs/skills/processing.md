@@ -1,5 +1,32 @@
 # Processing: make sense of your results
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-05)
+
+    - [Organise data with graphs, keys, models, diagrams, tables and spreadsheets](#graphing)
+    - [Extract information from texts, diagrams, flow charts, tables, databases, graphs and media](#describing-a-trend)
+    - [Calculate descriptive statistics using SI units](#averages-and-other-calculations)
+    - [Identify data that supports or refutes a hypothesis or proposed solution](#does-the-data-support-or-refute-the-hypothesis)
+    - [Describe ways to improve the quality of data](#improving-the-quality-of-data)
+
+    **Working scientifically** (SC5-WS-06)
+
+    - [Describe patterns, trends and inconsistencies in data](#describing-a-trend)
+    - [Describe relationships between variables](#describing-a-trend)
+    - [Assess the validity and reliability of first-hand data](#can-we-trust-our-results)
+    - [Interpolate and extrapolate from graphs to make predictions](#interpolating-and-extrapolating)
+    - [Draw conclusions consistent with the evidence](#conclusion)
+    - [Evaluate conclusions, including uncertainty and other possible explanations](#uncertainty-and-other-explanations)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Processing means working out what useful information your experiment gives you: tidy the data, calculate, graph, look for patterns, check whether you can trust the results, and then write your discussion and conclusion.**
 
 !!! info "Before you start"
