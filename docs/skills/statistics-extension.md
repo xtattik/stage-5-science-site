@@ -32,6 +32,17 @@ The range only uses two results: the highest and the lowest. The **standard devi
 
 **In a spreadsheet:** `=STDEV.S(A2:A6)`
 
+<video class="clip" controls playsinline preload="none" width="1920" height="1080" poster="../../videos/statistics/standard-deviation.jpg" aria-label="Animation: five results sit on a number line; each distance from the mean becomes a square, the squares add to 16, share out into four squares of area 4, and the side of one is 2 millimetres">
+  <source src="../../videos/statistics/standard-deviation.mp4" type="video/mp4">
+  <a href="../../videos/statistics/standard-deviation.mp4">Download the clip</a>
+</video>
+
+*Watch (40 s, no sound): the distances from the mean become squares, then one average square. It's the same five plants as the worked example below. Pause it whenever you like.*
+
+**Why square them?** Some results are above the mean and some are below. If you just add the distances, they cancel out and you always get zero.
+
+**Why divide by one less?** You worked out the mean from these same results, so they sit a little closer to it than to the true mean. Dividing by one less makes up for that.
+
 ???+ example "Worked example: SD by hand"
 
     Five plants grew 7, 12, 11, 11 and 9 mm in a week.
