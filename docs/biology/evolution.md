@@ -1,5 +1,22 @@
 # Evolution and natural selection
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Genetics and evolutionary change** (SC5-GEV-01)
+
+    - [Explain how natural selection and isolation lead to change within and between species](#natural-selection-step-by-step)
+    - [Use evidence to show how life's complexity and diversity changed over geological time](#life-over-geological-time)
+    - [Identify and discuss Aboriginal and/or Torres Strait Islander artworks showing changes in plants and animals, including megafauna](#megafauna-in-aboriginal-and-torres-strait-islander-art)
+    - [Discuss how the theory of evolution was developed and refined, and why origins of species matter](#how-the-theory-was-developed)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Living things change over many generations. This is evolution. It happens mainly by natural selection: individuals with features that suit their environment survive and reproduce more, so those features become more common. Over millions of years, this has produced all the variety of life on Earth.**
 
 !!! info "Before you start"
@@ -11,12 +28,6 @@
 !!! abstract "Workbook: Evolution and natural selection"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/evolution.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  GEV-13 natural selection and isolation lead to change within and between species
-  GEV-14 evidence that life's complexity and diversity changed over geological time
-  GEV-15 Aboriginal and Torres Strait Islander artworks showing changes in plants and animals, including megafauna
-  GEV-16 how the theory of evolution was developed and refined; why origins of species matter -->
 
 ## Natural selection, step by step
 

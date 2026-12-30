@@ -1,5 +1,30 @@
 # Statistics: what do your results really say?
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-05)
+
+    - [Calculate descriptive statistics using SI units](#choose-the-right-average)
+
+    **Working scientifically** (SC5-WS-06)
+
+    - [Describe relationships between variables](#are-two-things-related)
+
+    **Data science 2** (SC5-DA2-01)
+
+    - [Outline how descriptive statistics help show patterns](#say-how-spread-out-the-results-are)
+    - [Recognise the difference between causation and correlation](#are-two-things-related)
+
+    Comparing two groups by how much they overlap goes a little further than Stage 5 asks.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Statistics helps you turn a list of results into an answer you can trust. You need three things: a typical value, how spread out the results are, and how many results you have.** This page is about the skills that you will use in most Year 9 and 10 investigations.
 
 !!! info "Before you start"

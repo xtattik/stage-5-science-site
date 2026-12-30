@@ -1,5 +1,26 @@
 # Sustainability, pollution and recycling
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Environmental sustainability** (SC5-ENV-01)
+
+    - [Identify the principles and goals of sustainability](#what-is-sustainability)
+    - [Propose valid solutions to sustainability problems](#proposing-a-valid-solution)
+    - [Describe causes of environmental pollution and their implications](#pollution)
+    - [Research Aboriginal and Torres Strait Islander sustainable harvesting practices and Cultural protocols](#aboriginal-and-torres-strait-islander-sustainable-practices)
+    - [Discuss alternatives to current resource use (reduce, reuse, recycle)](#reduce-reuse-recycle)
+    - [Describe current recycling processes](#how-recycling-works)
+    - [Investigate new ways scientists have developed to recycle materials](#new-ways-to-recycle)
+    - [In context: link human activity to one specific pollution concern](#in-context-farm-fertiliser-and-algal-blooms)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Sustainability means meeting our needs today without stopping future generations from meeting theirs. Pollution and wasting resources make life less sustainable. We can do better by reducing what we use, reusing and recycling, and learning from people who have managed Country sustainably for tens of thousands of years.**
 
 !!! info "Before you start"
@@ -11,16 +32,6 @@
 !!! abstract "Workbook: Sustainability, pollution and recycling"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sustainability.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  ENV-01 principles and goals of sustainability
-  ENV-02 proposing valid solutions to sustainability problems
-  ENV-13 causes of environmental pollution and their implications
-  ENV-14 Aboriginal and Torres Strait Islander sustainable harvesting practices and Cultural protocols
-  ENV-15 alternatives to current resource use (reduce, reuse, recycle)
-  ENV-16 current recycling processes
-  ENV-17 new ways scientists have developed to recycle materials
-  ENV-18 in context: linking human activity to one pollution concern (nutrient runoff) -->
 
 ## What is sustainability?
 

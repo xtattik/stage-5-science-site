@@ -1,5 +1,24 @@
 # Climate and the greenhouse effect
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Environmental sustainability** (SC5-ENV-01)
+
+    - [Distinguish climate and weather](#weather-and-climate)
+    - [Use data to find trends in world climate](#what-the-data-shows)
+    - [Explain the natural greenhouse effect](#the-natural-greenhouse-effect)
+    - [Use emissions and temperature data to explain the enhanced greenhouse effect and its impacts](#the-enhanced-greenhouse-effect)
+    - [Identify pros and cons of ways to reduce greenhouse gas emissions](#reducing-greenhouse-gas-emissions)
+    - [Analyse data linking industrialisation and rising global temperature](#industry-and-emissions)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Weather is what's happening in the atmosphere today; climate is the average pattern over many years. Greenhouse gases trap heat and keep Earth warm enough for life. Since the Industrial Revolution, humans have added large amounts of these gases, mostly by burning fossil fuels, and Earth's average temperature has risen.**
 
 !!! info "Before you start"
@@ -11,14 +30,6 @@
 !!! abstract "Workbook: Climate and climate change"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/climate.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  ENV-03 climate vs weather
-  ENV-04 data to find trends in world climate
-  ENV-05 the natural greenhouse effect
-  ENV-06 emissions and temperature data: the enhanced greenhouse effect and its impacts (hard)
-  ENV-07 pros and cons of ways to reduce greenhouse gas emissions
-  ENV-08 data linking industrialisation and rising global temperature -->
 
 ## Weather and climate
 

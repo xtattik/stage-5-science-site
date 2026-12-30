@@ -1,5 +1,26 @@
 # Electrical circuits
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Energy** (SC5-EGY-01)
+
+    - [Identify the parts of a complete circuit](#what-makes-a-complete-circuit)
+    - [Build circuits with several components and draw circuit diagrams](#drawing-circuit-diagrams) *(practical)*
+    - [Measure and compare voltage and current in series and parallel circuits](#series-and-parallel-circuits) *(practical)*
+    - [Investigate the relationship between voltage, current and resistance (Ohm's law, V = IR)](#ohms-law) *(practical)*
+    - [Compare energy transformed over time in circuits or appliances](#energy-and-power-in-circuits) *(practical)*
+    - [Investigate energy star ratings of appliances and how they are decided](#energy-ratings) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **In a circuit, the voltage pushes the current around the loop and the resistance holds it back. Ohm's law (\(V = IR\)) links all three, and the way components are joined (in series or in parallel) changes how current and voltage are shared.** Knowing this lets us measure circuits, predict them, and work out how much energy appliances use.
 
 !!! info "Before you start"
@@ -13,14 +34,6 @@
 !!! abstract "Workbook: Electrical circuits"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/electrical-circuits.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  EGY-07 elements of a complete circuit
-  EGY-08 construct circuits and draw circuit diagrams with several components
-  EGY-09 measure and compare V and I in series and parallel circuits
-  EGY-10 * Ohm's law investigation (V = IR)
-  EGY-11 energy transformed over time in circuits or appliances
-  EGY-12 energy star ratings -->
 
 ## What makes a complete circuit?
 

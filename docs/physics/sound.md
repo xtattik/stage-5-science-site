@@ -1,5 +1,27 @@
 # Sound
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Waves and motion** (SC5-WAM-01)
+
+    - [Show that mechanical waves need a medium and EM waves do not](#sound-needs-a-medium) *(practical)*
+    - [Model sound as compressions and rarefactions](#how-sound-travels)
+    - [Investigate how amplitude and frequency affect volume and pitch](#pitch-and-loudness) *(practical)*
+    - [Investigate the Doppler effect](#the-doppler-effect) *(practical)*
+    - [Describe how the ear responds to sound](#how-we-hear)
+    - [Investigate how material choice affects sound in Aboriginal and/or Torres Strait Islander instruments](#sound-in-aboriginal-and-torres-strait-islander-instruments) *(practical)*
+    - [Describe how sound waves are used in medical diagnosis](#using-sound-in-medicine-ultrasound)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Sound is a longitudinal wave: vibrations passed from particle to particle as compressions and rarefactions. The frequency of a sound wave sets its pitch, and the amplitude sets its loudness.** Our ears turn these tiny air vibrations into signals the brain understands, and doctors use sound we can't even hear to see inside the body.
 
 !!! info "Before you start"
@@ -11,14 +33,6 @@
 !!! abstract "Workbook: Sound and light"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/sound-and-light.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  WAM-08 sound as compressions and rarefactions
-  WAM-09 amplitude and frequency vs volume and pitch
-  WAM-10 Doppler effect
-  WAM-11 how the ear responds to sound
-  WAM-12 material selection in Aboriginal and/or Torres Strait Islander instruments
-  WAM-13 sound waves in medical diagnosis -->
 
 ## How sound travels
 

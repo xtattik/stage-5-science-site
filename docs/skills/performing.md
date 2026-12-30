@@ -1,5 +1,23 @@
 # Performing: carry out the experiment
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-04)
+
+    - [Assemble and use equipment to carry out the investigation](#get-ready-checklist) *(practical)*
+    - [Follow the procedure, and notice and respond to errors](#noticing-and-responding-to-errors) *(practical)*
+    - [Collect and record data accurately and systematically](#recording-your-results) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Performing means carrying out your method carefully and safely, and recording what happens as it happens.** Good preparation, careful recording and repeated trials make your results worth trusting.
 
 !!! info "Before you start"

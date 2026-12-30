@@ -1,5 +1,15 @@
 # Solar
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Solar panels turn sunlight directly into electricity, with no moving parts and no fuel. Solar is now the cheapest way to make new electricity in Australia, and Australia has more rooftop solar per person than almost anywhere in the world, but it only works in daylight.**
 
 !!! info "Quick facts"

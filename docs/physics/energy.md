@@ -1,5 +1,21 @@
 # Energy and efficiency
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Energy** (SC5-EGY-01)
+
+    - [Use the law of conservation of energy, with calculations, for transfers and transformations in a closed system](#the-law-of-conservation-of-energy)
+    - [Explain efficiency in energy transfers](#efficiency)
+    - [Explain how to improve energy efficiency](#improving-energy-efficiency)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Energy can't be created or destroyed. It can only be transferred or changed into other forms. But in every real machine, some of it ends up as energy we didn't want, so no machine is 100% efficient.** Efficiency tells us how much of the energy we put in does the job we wanted.
 
 !!! info "Before you start"
@@ -11,11 +27,6 @@
 !!! abstract "Workbook: Energy conservation and efficiency"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/energy-efficiency.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  EGY-01 law of conservation of energy, with calculations, in a closed system
-  EGY-02 efficiency of energy transfers
-  EGY-03 improving energy efficiency -->
 
 ## Transfers and transformations
 

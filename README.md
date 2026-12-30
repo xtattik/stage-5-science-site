@@ -67,6 +67,12 @@ After that, every push to `main` rebuilds and redeploys. To check a build locall
 3. Add a matching focus area (same `code` as the page path) to `docs/javascripts/prompt-builder.js`. The tests check that every topic page has one.
 4. Write or extend its workbook in `workbooks/content/`, then build it.
 
+## Syllabus mapping
+
+Each topic page has a closed "Syllabus mapping" box under its title, for teachers. It lists the Stage 5 points that the page covers, with a link to each section. The boxes are left out of the site search.
+
+To change what a page covers, edit `specs/syllabus-map.yaml` and run `python tools/syllabus_boxes.py`. It rewrites the boxes and the full list in [specs/stage-5-syllabus-map.md](specs/stage-5-syllabus-map.md). The tests check that every link goes to a real section, so renaming a heading that the map uses fails until the map is updated.
+
 ## Printable workbooks
 
 There is one workbook for each topic rubric. After you change a workbook, a page's key words or a rubric, rebuild:

@@ -1,5 +1,15 @@
 # Natural gas
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Natural gas is burned to spin a turbine, a bit like a jet engine bolted to the ground. Gas power stations can switch on in minutes, so they are used to fill the gaps when solar and wind are low, but gas is still a fossil fuel that releases carbon dioxide.**
 
 !!! info "Quick facts"

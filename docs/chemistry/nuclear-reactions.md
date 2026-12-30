@@ -1,5 +1,24 @@
 # Radioactivity and nuclear reactions
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Reactions** (SC5-RXN-01)
+
+    - [Describe what makes a nucleus unstable](#isotopes-and-unstable-nuclei)
+    - [Write alpha and beta decay as nuclear equations](#nuclear-equations)
+    - [Identify half-life as the time for half the atoms in a sample to decay](#half-life)
+    - [Evaluate uses of radioisotopes in medicine, industry and environmental monitoring](#uses-of-radioisotopes)
+    - [Describe nuclear fission and fusion](#fission-and-fusion)
+    - [Outline environmental impacts of nuclear reactions, from raw materials to waste](#environmental-impacts-of-nuclear-power)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Some atoms have an unstable nucleus. To become more stable, the nucleus gives out radiation and turns into a different element. This is radioactive decay. Radioactive substances are used in medicine, industry and science, and nuclear reactions (fission and fusion) release huge amounts of energy.**
 
 !!! info "Before you start"
@@ -11,14 +30,6 @@
 !!! abstract "Workbook: Nuclear reactions and the Universe"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/nuclear-reactions.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  RXN-13 what makes a nucleus unstable
-  RXN-14 alpha and beta decay as nuclear equations (hard)
-  RXN-15 half-life
-  RXN-16 uses of radioisotopes in medicine, industry and environmental monitoring
-  RXN-17 nuclear fission and fusion
-  RXN-18 environmental impacts of nuclear reactions, from raw materials to waste -->
 
 ## Isotopes and unstable nuclei
 

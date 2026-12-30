@@ -1,5 +1,22 @@
 # Earth's resources
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Materials** (SC5-MAT-01)
+
+    - [Identify that Australia's extracted minerals and resources are finite](#finite-resources)
+    - [Investigate products made from Australian minerals and resources](#australian-resources-and-the-products-made-from-them)
+    - [Explain how Aboriginal and Torres Strait Islander Peoples used minerals and resources](#aboriginal-and-torres-strait-islander-peoples-use-of-minerals-and-resources)
+    - [Evaluate the environmental impact of extracting and using one resource, as a written report](#evaluating-the-impact-of-extracting-a-resource)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Australia digs up huge amounts of minerals, metals and fossil fuels, and turns them into products we use every day. These resources took millions of years to form, so once they are used up they are gone. Mining them has environmental and cultural impacts that need to be weighed against the benefits.**
 
 !!! info "Before you start"
@@ -11,12 +28,6 @@
 !!! abstract "Workbook: Earth's resources"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/earths-resources.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  MAT-01 Australia's extracted minerals and resources are finite
-  MAT-02 products made from Australian minerals and resources
-  MAT-03 how Aboriginal and Torres Strait Islander Peoples used minerals and resources
-  MAT-04 evaluate the environmental impact of extracting and using one resource (written report) -->
 
 ## Finite resources
 

@@ -1,5 +1,23 @@
 # Chemical formulas and naming
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Materials** (SC5-MAT-01)
+
+    - [Write formulas for common ionic compounds and covalent molecules](#writing-ionic-formulas-balance-the-charges)
+
+    **Reactions** (SC5-RXN-01)
+
+    - [Use IUPAC naming to write formulas for common ionic and covalent compounds](#naming-ionic-compounds)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A chemical formula tells you which elements are in a compound and how many atoms of each. Ionic compounds are named metal first, then the non-metal ending in "-ide". To write an ionic formula, balance the charges so they add up to zero. Covalent compounds use prefixes like "di" and "tri" to show how many atoms there are.**
 
 !!! info "Before you start"
@@ -11,10 +29,6 @@
 !!! abstract "Workbook: Atoms, bonding and formulas"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/atoms-bonding.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  MAT-10 formulas for common ionic compounds and covalent molecules (hard)
-  RXN-04 IUPAC naming to write formulas for ionic and covalent compounds (hard) -->
 
 ## Reading a chemical formula
 

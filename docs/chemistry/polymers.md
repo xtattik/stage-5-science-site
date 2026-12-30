@@ -1,5 +1,26 @@
 # Polymers and plastics
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Materials** (SC5-MAT-01)
+
+    - [Identify the raw materials for polymers](#raw-materials-for-polymers)
+    - [Investigate the properties of a range of polymers](#properties-of-common-plastics) *(practical)*
+    - [Survey the local area for the amount and types of polymers](#surveying-plastics-in-your-area) *(practical)*
+    - [Investigate the biodegradability of packaging materials](#biodegradability) *(practical)*
+    - [Use case studies to explain bioaccumulation of microplastics](#microplastics-and-bioaccumulation)
+    - [In context: environmental impacts of alternatives to crude-oil materials](#in-context-alternatives-to-crude-oil-plastics)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A polymer is a very long molecule made by joining thousands of small molecules, called monomers, into a chain. Plastics are polymers mostly made from crude oil. They are useful because they are light, strong and long-lasting, but that also means they stay in the environment for a very long time.**
 
 !!! info "Before you start"
@@ -11,14 +32,6 @@
 !!! abstract "Workbook: Polymers and plastics"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/polymers.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  MAT-18 raw materials for polymers
-  MAT-19 properties of a range of polymers
-  MAT-20 surveying the local area for polymers
-  MAT-21 biodegradability of packaging materials
-  MAT-22 bioaccumulation of microplastics (case studies)
-  MAT-23 in context: environmental impacts of alternatives to crude-oil materials -->
 
 ## What is a polymer?
 

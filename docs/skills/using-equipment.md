@@ -1,5 +1,22 @@
 # Using equipment
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-01)
+
+    - [Select and use equipment correctly, including digital tools, to make accurate measurements](#comparing-measuring-devices) *(practical)*
+    - [Make a series of precise observations](#measuring-liquid-volume) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Every piece of lab equipment has a right way to be used. Using it properly gives you more accurate readings and keeps you safe.**
 
 !!! info "Before you start"

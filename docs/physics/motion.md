@@ -1,5 +1,24 @@
 # Motion
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Waves and motion** (SC5-WAM-02)
+
+    - [Analyse distance, time, speed, displacement and velocity by experiment](#distance-and-displacement) *(practical)*
+    - [Represent motion with motion diagrams](#motion-diagrams) *(practical)*
+    - [Graph and analyse distance, time and speed results](#distancetime-graphs) *(practical)*
+    - [Use graphs and formulas (v = d/t, a = Δv/t, F = ma) to relate the motion quantities](#speed-and-velocity)
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Motion is described by how far something travels, how long it takes and which direction it goes. From those, we can work out its speed, its velocity and its acceleration.** Scientists use a few exact words and three simple formulas to do this, and graphs to show it.
 
 !!! info "Before you start"
@@ -12,12 +31,6 @@
 !!! abstract "Workbook: Motion and Newton's laws"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/motion-and-forces.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  WAM-18 distance, time, speed, displacement, velocity
-  WAM-19 motion diagrams
-  WAM-20 distance-time graphs
-  WAM-24 formulas v = d/t and a = (v - u)/t (F = ma is on the Forces and Newton's laws page) -->
 
 ## Distance and displacement
 

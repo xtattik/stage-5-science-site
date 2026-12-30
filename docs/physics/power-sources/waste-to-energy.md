@@ -1,5 +1,15 @@
 # Waste to energy
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Waste-to-energy plants burn rubbish that would otherwise go to landfill, using the heat to make steam and spin a turbine. They shrink the amount of waste buried in the ground and make electricity at the same time, but they are expensive, release some pollution and carbon dioxide, and can take away the reason to recycle.**
 
 !!! info "Quick facts"

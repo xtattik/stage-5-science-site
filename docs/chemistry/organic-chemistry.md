@@ -1,5 +1,24 @@
 # Hydrocarbons and organic chemistry
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Materials** (SC5-MAT-01)
+
+    - [Distinguish organic and inorganic compounds](#organic-and-inorganic-compounds)
+    - [Describe how hydrocarbons are separated from crude oil, and their uses](#fractional-distillation)
+    - [Use IUPAC rules to name simple organic compounds](#iupac-names)
+    - [Identify and draw the structures of alkanes C1 to C8](#drawing-alkanes)
+    - [Compare complete and incomplete combustion of hydrocarbons (products and energy)](#combustion-of-hydrocarbons)
+    - [Research how uses of hydrocarbons have changed over time](#how-our-use-of-hydrocarbons-has-changed)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Organic compounds are based on carbon. Hydrocarbons are organic compounds made of only hydrogen and carbon, and most come from crude oil. The simplest family is the alkanes. When hydrocarbons burn in plenty of oxygen they release energy, carbon dioxide and water.**
 
 !!! info "Before you start"
@@ -11,14 +30,6 @@
 !!! abstract "Workbook: Hydrocarbons"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/hydrocarbons.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  MAT-12 organic vs inorganic compounds
-  MAT-13 separating hydrocarbons from crude oil; uses
-  MAT-14 IUPAC rules for naming simple organic compounds (hard)
-  MAT-15 structures of alkanes C1 to C8 (hard)
-  MAT-16 complete vs incomplete combustion (products and energy)
-  MAT-17 how uses of hydrocarbons have changed over time -->
 
 ## Organic and inorganic compounds
 

@@ -1,0 +1,860 @@
+# Where each Stage 5 syllabus point is taught on this site.
+#
+# After a change here, run: python tools/syllabus_boxes.py
+# It rewrites the closed "Syllabus mapping" box on each page and specs/stage-5-syllabus-map.md.
+#
+# code       our own label (the syllabus doesn't number its points)
+# text       our short summary. Never paste the official wording: it is Crown copyright.
+# outcome    the NESA outcome code
+# at         page#section, one or more. The first is the main place.
+# practical  true if students also have to do something in class
+# partly     what the site doesn't cover yet
+# hard       true for points that need extra scaffolding
+# beyond     pages, or parts of the site, that go past this stage, and what to say about them
+
+stage: 5
+syllabus: https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80
+
+points:
+  'Working scientifically':
+    - code: WS-01
+      text: 'Select and use equipment correctly, including digital tools, to make accurate measurements'
+      outcome: SC5-WS-01
+      at: ['skills/using-equipment#comparing-measuring-devices']
+      practical: true
+    - code: WS-02
+      text: 'Make a series of precise observations'
+      outcome: SC5-WS-01
+      at: ['skills/using-equipment#measuring-liquid-volume']
+      practical: true
+    - code: WS-03
+      text: 'Write questions or hypotheses that can be tested scientifically'
+      outcome: SC5-WS-02
+      at: ['skills/proposing#hypotheses-and-predictions']
+    - code: WS-04
+      text: 'Predict outcomes from observations and scientific knowledge'
+      outcome: SC5-WS-02
+      at: ['skills/proposing#making-predictions-from-knowledge']
+    - code: WS-05
+      text: 'Describe the purpose of an investigation'
+      outcome: SC5-WS-03
+      at: ['skills/planning', 'skills/proposing#writing-your-aim']
+    - code: WS-06
+      text: 'Explain variables and experimental controls in a valid investigation'
+      outcome: SC5-WS-03
+      at: ['skills/planning#variables']
+    - code: WS-07
+      text: 'Decide what type of data an investigation needs'
+      outcome: SC5-WS-03
+      at: ['skills/planning#what-type-of-data-do-you-need']
+    - code: WS-08
+      text: 'Choose and explain methods (fieldwork, lab work) that give reliable data'
+      outcome: SC5-WS-03
+      at: ['skills/planning#lab-work-or-fieldwork']
+    - code: WS-09
+      text: 'Identify risks, consider ethical issues and choose suitable materials and technology'
+      outcome: SC5-WS-03
+      at: ['skills/planning#ethics-in-investigations']
+    - code: WS-10
+      text: 'Change an investigation when new evidence appears'
+      outcome: SC5-WS-03
+      at: ['skills/planning#changing-an-investigation-when-new-evidence-appears']
+    - code: WS-11
+      text: 'Use safe work practices and manage risks'
+      outcome: SC5-WS-04
+      at: ['skills/lab-safety#handling-hot-equipment', 'skills/planning#planning-for-safety']
+    - code: WS-12
+      text: 'Assemble and use equipment to carry out the investigation'
+      outcome: SC5-WS-04
+      at: ['skills/performing#get-ready-checklist']
+      practical: true
+    - code: WS-13
+      text: 'Follow the procedure, and notice and respond to errors'
+      outcome: SC5-WS-04
+      at: ['skills/performing#noticing-and-responding-to-errors']
+      practical: true
+    - code: WS-14
+      text: 'Collect and record data accurately and systematically'
+      outcome: SC5-WS-04
+      at: ['skills/performing#recording-your-results']
+      practical: true
+    - code: WS-15
+      text: 'Find information in reliable secondary sources and reference them in an accepted style'
+      outcome: SC5-WS-04
+      at: ['skills/presenting#acknowledging-your-sources']
+    - code: WS-16
+      text: 'Organise data with graphs, keys, models, diagrams, tables and spreadsheets'
+      outcome: SC5-WS-05
+      at: ['skills/processing#graphing']
+    - code: WS-17
+      text: 'Extract information from texts, diagrams, flow charts, tables, databases, graphs and media'
+      outcome: SC5-WS-05
+      at: ['skills/processing#describing-a-trend']
+    - code: WS-18
+      text: 'Calculate descriptive statistics using SI units'
+      outcome: SC5-WS-05
+      at: ['skills/processing#averages-and-other-calculations', 'skills/statistics#choose-the-right-average']
+    - code: WS-19
+      text: 'Identify data that supports or refutes a hypothesis or proposed solution'
+      outcome: SC5-WS-05
+      at: ['skills/processing#does-the-data-support-or-refute-the-hypothesis']
+    - code: WS-20
+      text: 'Describe ways to improve the quality of data'
+      outcome: SC5-WS-05
+      at: ['skills/processing#improving-the-quality-of-data']
+    - code: WS-21
+      text: 'Describe patterns, trends and inconsistencies in data'
+      outcome: SC5-WS-06
+      at: ['skills/processing#describing-a-trend']
+    - code: WS-22
+      text: 'Describe relationships between variables'
+      outcome: SC5-WS-06
+      at: ['skills/processing#describing-a-trend', 'skills/statistics#are-two-things-related']
+    - code: WS-23
+      text: 'Assess the validity and reliability of first-hand data'
+      outcome: SC5-WS-06
+      at: ['skills/processing#can-we-trust-our-results']
+    - code: WS-24
+      text: 'Interpolate and extrapolate from graphs to make predictions'
+      outcome: SC5-WS-06
+      at: ['skills/processing#interpolating-and-extrapolating']
+      hard: true
+    - code: WS-25
+      text: 'Draw conclusions consistent with the evidence'
+      outcome: SC5-WS-06
+      at: ['skills/processing#conclusion']
+    - code: WS-26
+      text: 'Combine data and information into evidence-based arguments'
+      outcome: SC5-WS-06
+      at: ['skills/presenting#evidence-based-arguments']
+      hard: true
+    - code: WS-27
+      text: 'Evaluate conclusions, including uncertainty and other possible explanations'
+      outcome: SC5-WS-06
+      at: ['skills/processing#uncertainty-and-other-explanations']
+      hard: true
+    - code: WS-28
+      text: 'Judge the validity of information from secondary sources'
+      outcome: SC5-WS-06
+      at: ['skills/problem-solving#judging-secondary-sources']
+    - code: WS-29
+      text: 'Choose and use strategies to solve a problem'
+      outcome: SC5-WS-07
+      at: ['skills/problem-solving#the-problem-solving-cycle']
+    - code: WS-30
+      text: 'Develop criteria to judge solutions to a problem'
+      outcome: SC5-WS-07
+      at: ['skills/problem-solving#developing-criteria-and-assessing-solutions']
+    - code: WS-31
+      text: 'Assess proposed solutions against the criteria'
+      outcome: SC5-WS-07
+      at: ['skills/problem-solving#developing-criteria-and-assessing-solutions']
+    - code: WS-32
+      text: 'Use cause and effect and models to explain and predict'
+      outcome: SC5-WS-07
+      at: ['skills/problem-solving#using-cause-and-effect-and-models']
+    - code: WS-33
+      text: 'Evaluate different approaches to solving problems'
+      outcome: SC5-WS-07
+      at: ['skills/problem-solving#evaluating-different-approaches']
+    - code: WS-34
+      text: 'Evaluate claims using scientific knowledge and investigation findings'
+      outcome: SC5-WS-07
+      at: ['skills/problem-solving#evaluating-claims-with-evidence']
+    - code: WS-35
+      text: 'Present scientific arguments with evidence and correct terminology for the audience'
+      outcome: SC5-WS-08
+      at: ['skills/presenting#evidence-based-arguments']
+    - code: WS-36
+      text: 'Write texts that report investigations, explain theories, argue and evaluate findings'
+      outcome: SC5-WS-08
+      at: ['skills/presenting#types-of-scientific-texts']
+    - code: WS-37
+      text: 'Recognise how scientific texts position the reader to accept their view'
+      outcome: SC5-WS-08
+      at: ['skills/presenting#how-texts-position-the-reader']
+      hard: true
+  'Energy':
+    - code: EGY-01
+      text: 'Use the law of conservation of energy, with calculations, for transfers and transformations in a closed system'
+      outcome: SC5-EGY-01
+      at: ['physics/energy#the-law-of-conservation-of-energy']
+    - code: EGY-02
+      text: 'Explain efficiency in energy transfers'
+      outcome: SC5-EGY-01
+      at: ['physics/energy#efficiency']
+    - code: EGY-03
+      text: 'Explain how to improve energy efficiency'
+      outcome: SC5-EGY-01
+      at: ['physics/energy#improving-energy-efficiency']
+    - code: EGY-04
+      text: 'Identify different types of energy sources'
+      outcome: SC5-EGY-01
+      at: ['physics/energy-sources#types-of-energy-sources']
+    - code: EGY-05
+      text: 'Describe how electricity is produced from different sources'
+      outcome: SC5-EGY-01
+      at: ['physics/energy-sources#how-electricity-is-generated', 'physics/power-sources/index']
+    - code: EGY-06
+      text: 'Evaluate renewable and non-renewable sources for electricity (efficiency, cost, technology)'
+      outcome: SC5-EGY-01
+      at: ['physics/energy-sources#comparing-energy-sources', 'physics/power-sources/index']
+    - code: EGY-07
+      text: 'Identify the parts of a complete circuit'
+      outcome: SC5-EGY-01
+      at: ['physics/electrical-circuits#what-makes-a-complete-circuit']
+    - code: EGY-08
+      text: 'Build circuits with several components and draw circuit diagrams'
+      outcome: SC5-EGY-01
+      at: ['physics/electrical-circuits#drawing-circuit-diagrams']
+      practical: true
+    - code: EGY-09
+      text: 'Measure and compare voltage and current in series and parallel circuits'
+      outcome: SC5-EGY-01
+      at: ['physics/electrical-circuits#series-and-parallel-circuits']
+      practical: true
+    - code: EGY-10
+      text: 'Investigate the relationship between voltage, current and resistance (Ohm''s law, V = IR)'
+      outcome: SC5-EGY-01
+      at: ['physics/electrical-circuits#ohms-law']
+      practical: true
+      hard: true
+    - code: EGY-11
+      text: 'Compare energy transformed over time in circuits or appliances'
+      outcome: SC5-EGY-01
+      at: ['physics/electrical-circuits#energy-and-power-in-circuits']
+      practical: true
+    - code: EGY-12
+      text: 'Investigate energy star ratings of appliances and how they are decided'
+      outcome: SC5-EGY-01
+      at: ['physics/electrical-circuits#energy-ratings']
+      practical: true
+    - code: EGY-13
+      text: 'Evaluate ways to make current energy use better'
+      outcome: SC5-EGY-01
+      at: ['physics/energy-sources#using-energy-better']
+    - code: EGY-14
+      text: 'Use data to find past trends in energy use and predict future demand (state, national, global)'
+      outcome: SC5-EGY-01
+      at: ['physics/energy-sources#reading-trends-and-making-predictions']
+    - code: EGY-15
+      text: 'Explain why alternative energy sources are being developed'
+      outcome: SC5-EGY-01
+      at: ['physics/energy-sources#why-we-are-developing-alternative-energy-sources']
+    - code: EGY-16
+      text: 'In context: use data and research to evaluate alternative energy sources for meeting global demand'
+      outcome: SC5-EGY-01
+      at: ['physics/energy-sources#weighing-up-a-source-for-a-place', 'physics/power-sources/index']
+  'Disease':
+    - code: DIS-01
+      text: 'Identify why stable internal conditions matter in the body'
+      outcome: SC5-DIS-01
+      at: ['biology/coordination-and-homeostasis#why-the-body-needs-stable-conditions']
+    - code: DIS-02
+      text: 'Investigate an organism''s response to a stimulus'
+      outcome: SC5-DIS-01
+      at: ['biology/coordination-and-homeostasis#stimulus-and-response']
+      practical: true
+    - code: DIS-03
+      text: 'Identify the role of feedback loops in homeostasis'
+      outcome: SC5-DIS-01
+      at: ['biology/coordination-and-homeostasis#feedback-loops']
+    - code: DIS-04
+      text: 'Compare the nervous and endocrine systems'
+      outcome: SC5-DIS-01
+      at: ['biology/coordination-and-homeostasis#nervous-and-endocrine-systems-compared']
+    - code: DIS-05
+      text: 'Describe how the nervous and endocrine systems coordinate responses to stimuli'
+      outcome: SC5-DIS-01
+      at: ['biology/coordination-and-homeostasis#working-together-fight-or-flight']
+    - code: DIS-06
+      text: 'Distinguish infectious and non-infectious diseases'
+      outcome: SC5-DIS-01
+      at: ['biology/disease#two-kinds-of-disease']
+    - code: DIS-07
+      text: 'Identify causes of infectious and non-infectious diseases'
+      outcome: SC5-DIS-01
+      at: ['biology/disease#causes-of-infectious-disease-pathogens']
+    - code: DIS-08
+      text: 'Compare epidemics, endemics and pandemics'
+      outcome: SC5-DIS-01
+      at: ['biology/disease#epidemics-endemics-and-pandemics']
+    - code: DIS-09
+      text: 'Investigate data on a common non-infectious disease in Australia'
+      outcome: SC5-DIS-01
+      at: ['biology/disease#a-non-infectious-disease-in-australia-type-2-diabetes']
+    - code: DIS-10
+      text: 'Model how infectious diseases spread'
+      outcome: SC5-DIS-01
+      at: ['biology/disease#modelling-how-diseases-spread']
+      practical: true
+    - code: DIS-11
+      text: 'Identify how the body keeps pathogens out and responds to those that get in'
+      outcome: SC5-DIS-01
+      at: ['biology/immunity-and-prevention#layer-1-keeping-pathogens-out']
+    - code: DIS-12
+      text: 'Outline how a vaccine makes the body produce antibodies'
+      outcome: SC5-DIS-01
+      at: ['biology/immunity-and-prevention#how-vaccines-work']
+    - code: DIS-13
+      text: 'Describe ways to reduce non-infectious disease'
+      outcome: SC5-DIS-01
+      at: ['biology/immunity-and-prevention#reducing-the-risk-of-non-infectious-disease']
+    - code: DIS-14
+      text: 'Assess ways to reduce the spread of infectious disease'
+      outcome: SC5-DIS-01
+      at: ['biology/immunity-and-prevention#reducing-the-spread-of-infectious-disease']
+    - code: DIS-15
+      text: 'Investigate Aboriginal and/or Torres Strait Islander Peoples'' use of plants to prevent or control disease'
+      outcome: SC5-DIS-01
+      at: ['biology/immunity-and-prevention#aboriginal-and-torres-strait-islander-peoples-use-of-plants']
+    - code: DIS-16
+      text: 'Analyse immunisation data for trends and write up conclusions'
+      outcome: SC5-DIS-01
+      at: ['biology/immunity-and-prevention#investigating-immunisation-data']
+    - code: DIS-17
+      text: 'In context: Australian technology developed to address disease, disorders or trauma'
+      outcome: SC5-DIS-01
+      at: ['biology/immunity-and-prevention#in-context-australian-medical-technology']
+  'Materials':
+    - code: MAT-01
+      text: 'Identify that Australia''s extracted minerals and resources are finite'
+      outcome: SC5-MAT-01
+      at: ['earth-and-space/resources#finite-resources']
+    - code: MAT-02
+      text: 'Investigate products made from Australian minerals and resources'
+      outcome: SC5-MAT-01
+      at: ['earth-and-space/resources#australian-resources-and-the-products-made-from-them']
+    - code: MAT-03
+      text: 'Explain how Aboriginal and Torres Strait Islander Peoples used minerals and resources'
+      outcome: SC5-MAT-01
+      at: ['earth-and-space/resources#aboriginal-and-torres-strait-islander-peoples-use-of-minerals-and-resources']
+    - code: MAT-04
+      text: 'Evaluate the environmental impact of extracting and using one resource, as a written report'
+      outcome: SC5-MAT-01
+      at: ['earth-and-space/resources#evaluating-the-impact-of-extracting-a-resource']
+    - code: MAT-05
+      text: 'Use valency to describe how many electrons an atom gains, loses or shares'
+      outcome: SC5-MAT-01
+      at: ['chemistry/atoms-and-bonding#valency']
+      hard: true
+    - code: MAT-06
+      text: 'Explain noble gas configuration and its role in bonding'
+      outcome: SC5-MAT-01
+      at: ['chemistry/atoms-and-bonding#why-atoms-bond-the-noble-gases']
+    - code: MAT-07
+      text: 'Describe ionic, covalent and metallic bonds'
+      outcome: SC5-MAT-01
+      at: ['chemistry/atoms-and-bonding#three-types-of-bonding']
+    - code: MAT-08
+      text: 'Use models to describe how cations and anions form'
+      outcome: SC5-MAT-01
+      at: ['chemistry/atoms-and-bonding#ions-cations-and-anions']
+    - code: MAT-09
+      text: 'Recognise that some elements exist as diatomic molecules'
+      outcome: SC5-MAT-01
+      at: ['chemistry/atoms-and-bonding#covalent-bonding-non-metal-non-metal']
+    - code: MAT-10
+      text: 'Write formulas for common ionic compounds and covalent molecules'
+      outcome: SC5-MAT-01
+      at: ['chemistry/formulas-and-naming#writing-ionic-formulas-balance-the-charges']
+      hard: true
+    - code: MAT-11
+      text: 'Compare properties of ionic, covalent and metallic substances and link them to uses'
+      outcome: SC5-MAT-01
+      at: ['chemistry/atoms-and-bonding#properties-and-uses']
+    - code: MAT-12
+      text: 'Distinguish organic and inorganic compounds'
+      outcome: SC5-MAT-01
+      at: ['chemistry/organic-chemistry#organic-and-inorganic-compounds']
+    - code: MAT-13
+      text: 'Describe how hydrocarbons are separated from crude oil, and their uses'
+      outcome: SC5-MAT-01
+      at: ['chemistry/organic-chemistry#fractional-distillation']
+    - code: MAT-14
+      text: 'Use IUPAC rules to name simple organic compounds'
+      outcome: SC5-MAT-01
+      at: ['chemistry/organic-chemistry#iupac-names']
+      hard: true
+    - code: MAT-15
+      text: 'Identify and draw the structures of alkanes C1 to C8'
+      outcome: SC5-MAT-01
+      at: ['chemistry/organic-chemistry#drawing-alkanes']
+      hard: true
+    - code: MAT-16
+      text: 'Compare complete and incomplete combustion of hydrocarbons (products and energy)'
+      outcome: SC5-MAT-01
+      at: ['chemistry/organic-chemistry#combustion-of-hydrocarbons']
+    - code: MAT-17
+      text: 'Research how uses of hydrocarbons have changed over time'
+      outcome: SC5-MAT-01
+      at: ['chemistry/organic-chemistry#how-our-use-of-hydrocarbons-has-changed']
+    - code: MAT-18
+      text: 'Identify the raw materials for polymers'
+      outcome: SC5-MAT-01
+      at: ['chemistry/polymers#raw-materials-for-polymers']
+    - code: MAT-19
+      text: 'Investigate the properties of a range of polymers'
+      outcome: SC5-MAT-01
+      at: ['chemistry/polymers#properties-of-common-plastics']
+      practical: true
+    - code: MAT-20
+      text: 'Survey the local area for the amount and types of polymers'
+      outcome: SC5-MAT-01
+      at: ['chemistry/polymers#surveying-plastics-in-your-area']
+      practical: true
+    - code: MAT-21
+      text: 'Investigate the biodegradability of packaging materials'
+      outcome: SC5-MAT-01
+      at: ['chemistry/polymers#biodegradability']
+      practical: true
+    - code: MAT-22
+      text: 'Use case studies to explain bioaccumulation of microplastics'
+      outcome: SC5-MAT-01
+      at: ['chemistry/polymers#microplastics-and-bioaccumulation']
+    - code: MAT-23
+      text: 'In context: environmental impacts of alternatives to crude-oil materials'
+      outcome: SC5-MAT-01
+      at: ['chemistry/polymers#in-context-alternatives-to-crude-oil-plastics']
+  'Environmental sustainability':
+    - code: ENV-01
+      text: 'Identify the principles and goals of sustainability'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#what-is-sustainability']
+    - code: ENV-02
+      text: 'Propose valid solutions to sustainability problems'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#proposing-a-valid-solution']
+    - code: ENV-03
+      text: 'Distinguish climate and weather'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-and-greenhouse-effect#weather-and-climate']
+    - code: ENV-04
+      text: 'Use data to find trends in world climate'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-and-greenhouse-effect#what-the-data-shows']
+    - code: ENV-05
+      text: 'Explain the natural greenhouse effect'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-and-greenhouse-effect#the-natural-greenhouse-effect']
+    - code: ENV-06
+      text: 'Use emissions and temperature data to explain the enhanced greenhouse effect and its impacts'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-and-greenhouse-effect#the-enhanced-greenhouse-effect']
+      hard: true
+    - code: ENV-07
+      text: 'Identify pros and cons of ways to reduce greenhouse gas emissions'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-and-greenhouse-effect#reducing-greenhouse-gas-emissions']
+    - code: ENV-08
+      text: 'Analyse data linking industrialisation and rising global temperature'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-and-greenhouse-effect#industry-and-emissions']
+    - code: ENV-09
+      text: 'Identify the characteristics of climate change'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-change#what-climate-change-looks-like']
+    - code: ENV-10
+      text: 'Investigate and report on the consequences of climate change'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-change#investigating-a-consequence-report-structure']
+    - code: ENV-11
+      text: 'Investigate effects of climate change on the water cycle and ecosystems'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-change#effects-on-the-water-cycle']
+    - code: ENV-12
+      text: 'Investigate how satellites collect global climate data and how it is used'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/climate-change#satellites-watching-the-whole-planet']
+    - code: ENV-13
+      text: 'Describe causes of environmental pollution and their implications'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#pollution']
+    - code: ENV-14
+      text: 'Research Aboriginal and Torres Strait Islander sustainable harvesting practices and Cultural protocols'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#aboriginal-and-torres-strait-islander-sustainable-practices']
+    - code: ENV-15
+      text: 'Discuss alternatives to current resource use (reduce, reuse, recycle)'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#reduce-reuse-recycle']
+    - code: ENV-16
+      text: 'Describe current recycling processes'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#how-recycling-works']
+    - code: ENV-17
+      text: 'Investigate new ways scientists have developed to recycle materials'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#new-ways-to-recycle']
+    - code: ENV-18
+      text: 'In context: link human activity to one specific pollution concern'
+      outcome: SC5-ENV-01
+      at: ['earth-and-space/sustainability#in-context-farm-fertiliser-and-algal-blooms']
+  'Genetics and evolutionary change':
+    - code: GEV-01
+      text: 'Identify that all organisms carry information coded in genetic material'
+      outcome: SC5-GEV-02
+      at: ['biology/dna-and-genes#all-living-things-carry-genetic-information']
+    - code: GEV-02
+      text: 'Model and compare DNA, gene, chromosome and genome'
+      outcome: SC5-GEV-02
+      at: ['biology/dna-and-genes#dna-genes-chromosomes-and-the-genome']
+    - code: GEV-03
+      text: 'Relate the double helix structure of DNA to its functions'
+      outcome: SC5-GEV-02
+      at: ['biology/dna-and-genes#how-the-structure-matches-its-jobs']
+    - code: GEV-04
+      text: 'Compare contributions of the scientists who discovered the double helix'
+      outcome: SC5-GEV-02
+      at: ['biology/dna-and-genes#who-discovered-the-double-helix']
+    - code: GEV-05
+      text: 'Outline how genetic information passes on in sexual and asexual reproduction'
+      outcome: SC5-GEV-02
+      at: ['biology/inheritance#passing-on-genes-asexual-and-sexual-reproduction']
+    - code: GEV-06
+      text: 'Identify that many genes and environmental factors shape most traits'
+      outcome: SC5-GEV-02
+      at: ['biology/inheritance#variation-genes-and-environment']
+    - code: GEV-07
+      text: 'Explain how mutations cause variation with helpful, harmful or little effect'
+      outcome: SC5-GEV-02
+      at: ['biology/inheritance#mutations-and-variation']
+    - code: GEV-08
+      text: 'Connect genotype and phenotype using Mendelian inheritance in plants and animals'
+      outcome: SC5-GEV-02
+      at: ['biology/inheritance#genotype-and-phenotype']
+      hard: true
+    - code: GEV-09
+      text: 'Use pedigrees and Punnett squares to predict single-gene inheritance'
+      outcome: SC5-GEV-02
+      at: ['biology/inheritance#punnett-squares']
+      hard: true
+    - code: GEV-10
+      text: 'Identify current and emerging genetic technologies'
+      outcome: SC5-GEV-02
+      at: ['biology/genetic-technologies#what-are-the-technologies']
+    - code: GEV-11
+      text: 'Discuss uses of genetic technology in conservation, agriculture, industry and medicine'
+      outcome: SC5-GEV-02
+      at: ['biology/genetic-technologies#uses-of-genetic-technology']
+    - code: GEV-12
+      text: 'Discuss genetic testing and its social, economic and ethical implications'
+      outcome: SC5-GEV-02
+      at: ['biology/genetic-technologies#genetic-testing-benefits-and-concerns']
+    - code: GEV-13
+      text: 'Explain how natural selection and isolation lead to change within and between species'
+      outcome: SC5-GEV-01
+      at: ['biology/evolution#natural-selection-step-by-step']
+    - code: GEV-14
+      text: 'Use evidence to show how life''s complexity and diversity changed over geological time'
+      outcome: SC5-GEV-01
+      at: ['biology/evolution#life-over-geological-time']
+    - code: GEV-15
+      text: 'Identify and discuss Aboriginal and/or Torres Strait Islander artworks showing changes in plants and animals, including megafauna'
+      outcome: SC5-GEV-01
+      at: ['biology/evolution#megafauna-in-aboriginal-and-torres-strait-islander-art']
+    - code: GEV-16
+      text: 'Discuss how the theory of evolution was developed and refined, and why origins of species matter'
+      outcome: SC5-GEV-01
+      at: ['biology/evolution#how-the-theory-was-developed']
+    - code: GEV-17
+      text: 'In context: ethical, evidence-based written argument about a genetic technology, including the HeLa cell line'
+      outcome: SC5-GEV-02
+      at: ['biology/genetic-technologies#writing-an-evidence-based-argument']
+      hard: true
+  'Reactions':
+    - code: RXN-01
+      text: 'Explain the law of conservation of mass'
+      outcome: SC5-RXN-01
+      at: ['chemistry/chemical-reactions#the-law-of-conservation-of-mass']
+    - code: RXN-02
+      text: 'Demonstrate conservation of mass in a reaction by experiment'
+      outcome: SC5-RXN-01
+      at: ['chemistry/chemical-reactions#the-law-of-conservation-of-mass']
+      practical: true
+    - code: RXN-03
+      text: 'Explain how mass is conserved in closed systems'
+      outcome: SC5-RXN-01
+      at: ['chemistry/chemical-reactions#open-and-closed-systems']
+    - code: RXN-04
+      text: 'Use IUPAC naming to write formulas for common ionic and covalent compounds'
+      outcome: SC5-RXN-01
+      at: ['chemistry/formulas-and-naming#naming-ionic-compounds']
+      hard: true
+    - code: RXN-05
+      text: 'Predict products and write word and balanced equations with states'
+      outcome: SC5-RXN-01
+      at: ['chemistry/chemical-reactions#balanced-equations']
+      hard: true
+    - code: RXN-06
+      text: 'Model reactions to show atoms rearranging and mass conserved'
+      outcome: SC5-RXN-01
+      at: ['chemistry/chemical-reactions#atoms-are-rearranged-not-lost']
+    - code: RXN-07
+      text: 'Carry out synthesis, decomposition, displacement and neutralisation reactions to find their features'
+      outcome: SC5-RXN-01
+      at: ['chemistry/chemical-reactions#investigating-the-four-types']
+      practical: true
+    - code: RXN-08
+      text: 'Identify pH as a measure of acidity and compare common substances with pure water'
+      outcome: SC5-RXN-01
+      at: ['chemistry/acids-and-bases#the-ph-scale']
+    - code: RXN-09
+      text: 'Use indicators or pH meters to track pH change in neutralisation'
+      outcome: SC5-RXN-01
+      at: ['chemistry/acids-and-bases#tracking-ph-during-neutralisation']
+      practical: true
+    - code: RXN-10
+      text: 'Explain how concentration, surface area, temperature and catalysts change reaction rate'
+      outcome: SC5-RXN-02
+      at: ['chemistry/rates-of-reaction#four-factors-that-change-the-rate']
+    - code: RXN-11
+      text: 'Test a hypothesis about reaction rate, graph the data and write a scientific report'
+      outcome: SC5-RXN-02
+      at: ['chemistry/rates-of-reaction#investigating-rate-a-sample-fair-test']
+      practical: true
+    - code: RXN-12
+      text: 'Outline how the first elements formed after the Big Bang'
+      outcome: SC5-RXN-01
+      at: ['earth-and-space/universe#how-the-first-elements-formed']
+    - code: RXN-13
+      text: 'Describe what makes a nucleus unstable'
+      outcome: SC5-RXN-01
+      at: ['chemistry/nuclear-reactions#isotopes-and-unstable-nuclei']
+    - code: RXN-14
+      text: 'Write alpha and beta decay as nuclear equations'
+      outcome: SC5-RXN-01
+      at: ['chemistry/nuclear-reactions#nuclear-equations']
+      hard: true
+    - code: RXN-15
+      text: 'Identify half-life as the time for half the atoms in a sample to decay'
+      outcome: SC5-RXN-01
+      at: ['chemistry/nuclear-reactions#half-life']
+    - code: RXN-16
+      text: 'Evaluate uses of radioisotopes in medicine, industry and environmental monitoring'
+      outcome: SC5-RXN-01
+      at: ['chemistry/nuclear-reactions#uses-of-radioisotopes']
+    - code: RXN-17
+      text: 'Describe nuclear fission and fusion'
+      outcome: SC5-RXN-01
+      at: ['chemistry/nuclear-reactions#fission-and-fusion']
+    - code: RXN-18
+      text: 'Outline environmental impacts of nuclear reactions, from raw materials to waste'
+      outcome: SC5-RXN-01
+      at: ['chemistry/nuclear-reactions#environmental-impacts-of-nuclear-power']
+    - code: RXN-19
+      text: 'In context: a chemical or nuclear reaction used in industry to make an important product'
+      outcome: SC5-RXN-01
+      at: ['chemistry/chemical-reactions#in-context-making-ammonia-the-haber-process']
+  'Waves and motion':
+    - code: WAM-01
+      text: 'Show that mechanical waves need a medium and EM waves do not'
+      outcome: SC5-WAM-01
+      at: ['physics/waves#mechanical-and-electromagnetic-waves', 'physics/sound#sound-needs-a-medium']
+      practical: true
+    - code: WAM-02
+      text: 'Use the wave model to explain energy transfer without moving particles along'
+      outcome: SC5-WAM-01
+      at: ['physics/waves#what-is-a-wave']
+    - code: WAM-03
+      text: 'Compare transverse and longitudinal waves using models'
+      outcome: SC5-WAM-01
+      at: ['physics/waves#transverse-and-longitudinal-waves']
+    - code: WAM-04
+      text: 'Compare the regions of the electromagnetic spectrum'
+      outcome: SC5-WAM-01
+      at: ['physics/waves#the-electromagnetic-spectrum']
+    - code: WAM-05
+      text: 'Investigate amplitude, frequency, speed and wavelength'
+      outcome: SC5-WAM-01
+      at: ['physics/waves#describing-waves']
+      practical: true
+    - code: WAM-06
+      text: 'Use v = fλ to relate frequency, speed and wavelength'
+      outcome: SC5-WAM-01
+      at: ['physics/waves#the-wave-equation']
+      hard: true
+    - code: WAM-07
+      text: 'Use secondary data to compare uses of EM waves'
+      outcome: SC5-WAM-01
+      at: ['physics/waves#the-electromagnetic-spectrum']
+    - code: WAM-08
+      text: 'Model sound as compressions and rarefactions'
+      outcome: SC5-WAM-01
+      at: ['physics/sound#how-sound-travels']
+    - code: WAM-09
+      text: 'Investigate how amplitude and frequency affect volume and pitch'
+      outcome: SC5-WAM-01
+      at: ['physics/sound#pitch-and-loudness']
+      practical: true
+    - code: WAM-10
+      text: 'Investigate the Doppler effect'
+      outcome: SC5-WAM-01
+      at: ['physics/sound#the-doppler-effect']
+      practical: true
+    - code: WAM-11
+      text: 'Describe how the ear responds to sound'
+      outcome: SC5-WAM-01
+      at: ['physics/sound#how-we-hear']
+    - code: WAM-12
+      text: 'Investigate how material choice affects sound in Aboriginal and/or Torres Strait Islander instruments'
+      outcome: SC5-WAM-01
+      at: ['physics/sound#sound-in-aboriginal-and-torres-strait-islander-instruments']
+      practical: true
+    - code: WAM-13
+      text: 'Describe how sound waves are used in medical diagnosis'
+      outcome: SC5-WAM-01
+      at: ['physics/sound#using-sound-in-medicine-ultrasound']
+    - code: WAM-14
+      text: 'Describe how the eye responds to light'
+      outcome: SC5-WAM-01
+      at: ['physics/light#how-the-eye-sees']
+    - code: WAM-15
+      text: 'Investigate absorption, reflection, refraction and scattering of light'
+      outcome: SC5-WAM-01
+      at: ['physics/light#what-happens-when-light-hits-something']
+      practical: true
+    - code: WAM-16
+      text: 'Investigate everyday uses of absorption, reflection and refraction'
+      outcome: SC5-WAM-01
+      at: ['physics/light#reflection']
+    - code: WAM-17
+      text: 'Explain how the EM spectrum is used to learn about stars'
+      outcome: SC5-WAM-01
+      at: ['earth-and-space/universe#learning-about-stars-from-light', 'physics/waves#reading-the-light-from-stars']
+    - code: WAM-18
+      text: 'Analyse distance, time, speed, displacement and velocity by experiment'
+      outcome: SC5-WAM-02
+      at: ['physics/motion#distance-and-displacement']
+      practical: true
+    - code: WAM-19
+      text: 'Represent motion with motion diagrams'
+      outcome: SC5-WAM-02
+      at: ['physics/motion#motion-diagrams']
+      practical: true
+    - code: WAM-20
+      text: 'Graph and analyse distance, time and speed results'
+      outcome: SC5-WAM-02
+      at: ['physics/motion#distancetime-graphs']
+      practical: true
+    - code: WAM-21
+      text: 'Investigate the relationship between force, mass and acceleration'
+      outcome: SC5-WAM-02
+      at: ['physics/forces-and-newtons-laws#investigating-force-mass-and-acceleration']
+      practical: true
+    - code: WAM-22
+      text: 'Investigate applications of Newton''s laws'
+      outcome: SC5-WAM-02
+      at: ['physics/forces-and-newtons-laws#newtons-laws-in-real-life-car-safety']
+    - code: WAM-23
+      text: 'Find the net force in one dimension with vectors'
+      outcome: SC5-WAM-02
+      at: ['physics/forces-and-newtons-laws#net-force']
+      hard: true
+    - code: WAM-24
+      text: 'Use graphs and formulas (v = d/t, a = Δv/t, F = ma) to relate the motion quantities'
+      outcome: SC5-WAM-02
+      at: ['physics/motion#speed-and-velocity', 'physics/forces-and-newtons-laws#newtons-second-law-f-ma']
+      hard: true
+    - code: WAM-25
+      text: 'In context: argue how waves and motion have changed society'
+      outcome: SC5-WAM-02
+      at: ['physics/waves#how-waves-changed-society']
+  'Data science 2':
+    - code: DA2-01
+      text: 'Discuss investigable and non-investigable questions, including resources available'
+      outcome: SC5-DA2-01
+      at: ['skills/proposing#can-it-be-investigated']
+    - code: DA2-02
+      text: 'Investigate how knowledge is checked through hypothesis testing and peer review'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#how-science-checks-itself']
+    - code: DA2-03
+      text: 'Build and use criteria to judge whether online content is valid and reliable'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#judging-online-content']
+    - code: DA2-04
+      text: 'Identify a claim that can be tested by investigation'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#testing-claims']
+    - code: DA2-05
+      text: 'Explain the evidence and reasoning behind conclusions about claims'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#claim-evidence-and-reasoning']
+    - code: DA2-06
+      text: 'Write a scientific argument showing how evidence supports a claim'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#claim-evidence-and-reasoning']
+    - code: DA2-07
+      text: 'Explain the difference between science and pseudoscience with examples'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#science-or-pseudoscience']
+    - code: DA2-08
+      text: 'Identify pseudoscientific claims'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#spotting-pseudoscience-in-the-media']
+    - code: DA2-09
+      text: 'Investigate pseudoscience in popular media'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#spotting-pseudoscience-in-the-media']
+    - code: DA2-10
+      text: 'Investigate how data or its analysis can be distorted to support a viewpoint'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#how-data-can-be-distorted']
+    - code: DA2-11
+      text: 'Decide whether a claim or theory is pseudoscientific'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#science-or-pseudoscience']
+    - code: DA2-12
+      text: 'Outline the features, collection and uses of large datasets'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#big-data']
+    - code: DA2-13
+      text: 'Use a large dataset to develop and test a question'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#using-a-large-dataset']
+      practical: true
+    - code: DA2-14
+      text: 'Do a descriptive analysis of a large dataset'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#descriptive-statistics']
+      practical: true
+      hard: true
+    - code: DA2-15
+      text: 'Outline how descriptive statistics help show patterns'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#descriptive-statistics', 'skills/statistics#say-how-spread-out-the-results-are']
+    - code: DA2-16
+      text: 'Do a univariate and a bivariate analysis of large datasets'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#univariate-and-bivariate-analysis']
+      practical: true
+      hard: true
+    - code: DA2-17
+      text: 'Recognise the difference between causation and correlation'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#correlation-is-not-causation', 'skills/statistics#are-two-things-related']
+    - code: DA2-18
+      text: 'Explore how large datasets and statistics validate findings'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#big-data']
+    - code: DA2-19
+      text: 'In context: use data to make and assess a decision about a familiar issue'
+      outcome: SC5-DA2-01
+      at: ['skills/data-science#in-context-using-data-to-make-a-decision']
+
+beyond:
+  skills/statistics-extension: 'This page goes beyond the Stage 5 syllabus. It is there for longer projects and depth studies.'
+  skills/statistics: 'Comparing two groups by how much they overlap goes a little further than Stage 5 asks.'
+  physics/power-sources/coal: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/natural-gas: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/oil-and-diesel: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/nuclear: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/solar: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/wind: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/hydro: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/geothermal: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/biomass: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/waste-to-energy: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/tidal: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'
+  physics/power-sources/wave: 'This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.'

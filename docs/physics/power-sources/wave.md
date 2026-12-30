@@ -1,5 +1,15 @@
 # Wave
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Wave power captures the up-and-down motion of ocean waves to make electricity. Australia's southern coast has some of the best waves in the world, and Australian companies have tested wave machines, but the technology is still experimental, very expensive, and has to survive powerful storms.**
 
 !!! info "Quick facts"

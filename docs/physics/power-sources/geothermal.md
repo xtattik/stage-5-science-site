@@ -1,5 +1,15 @@
 # Geothermal and hydrothermal
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Geothermal power uses heat from deep inside the Earth to boil water and spin a turbine. It is renewable and works day and night, but Australia has no volcanoes, so its underground heat is very deep and hard to reach. Australia currently makes no geothermal electricity.**
 
 !!! info "Quick facts"

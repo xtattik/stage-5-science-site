@@ -1,5 +1,28 @@
 # Proposing: ask questions and make predictions
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Working scientifically** (SC5-WS-02)
+
+    - [Write questions or hypotheses that can be tested scientifically](#hypotheses-and-predictions)
+    - [Predict outcomes from observations and scientific knowledge](#making-predictions-from-knowledge)
+
+    **Working scientifically** (SC5-WS-03)
+
+    - [Describe the purpose of an investigation](#writing-your-aim)
+
+    **Data science 2** (SC5-DA2-01)
+
+    - [Discuss investigable and non-investigable questions, including resources available](#can-it-be-investigated)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Proposing means putting forward an idea that can be tested: a good question, an aim, a hypothesis and a prediction.** This is where an investigation really begins.
 
 !!! info "Before you start"
@@ -10,12 +33,6 @@
 !!! abstract "Workbook: Questioning and predicting"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/questioning-and-predicting.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  WS-03 questions or hypotheses that can be tested scientifically
-  WS-04 predicting outcomes from observations and scientific knowledge
-  DA2-01 investigable and non-investigable questions, including resources available
-  (Base copied from the Stage 4 site; Stage 5 sections added.) -->
 
 ## Asking a good question
 

@@ -1,5 +1,15 @@
 # Wind
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    This page has more detail than Stage 5 asks for. Students can use it to compare energy sources.
+
+</div>
+<!-- /syllabus-box -->
+
 **Wind turbines use the kinetic energy of moving air to spin a generator. Wind is renewable, makes no pollution while running and is one of the cheapest new power sources in Australia, but it only works when the wind blows.**
 
 !!! info "Quick facts"

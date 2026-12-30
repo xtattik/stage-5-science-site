@@ -1,5 +1,22 @@
 # Genetic technologies
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Genetics and evolutionary change** (SC5-GEV-02)
+
+    - [Identify current and emerging genetic technologies](#what-are-the-technologies)
+    - [Discuss uses of genetic technology in conservation, agriculture, industry and medicine](#uses-of-genetic-technology)
+    - [Discuss genetic testing and its social, economic and ethical implications](#genetic-testing-benefits-and-concerns)
+    - [In context: ethical, evidence-based written argument about a genetic technology, including the HeLa cell line](#writing-an-evidence-based-argument)
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **Genetic technologies are ways of reading, using or changing DNA. They help us grow better crops, make medicines, protect endangered species and diagnose disease. They also raise big questions about safety, fairness and privacy.**
 
 !!! info "Before you start"
@@ -11,12 +28,6 @@
 !!! abstract "Workbook: Genetic technologies"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/genetic-technologies.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  GEV-10 current and emerging genetic technologies
-  GEV-11 uses in conservation, agriculture, industry and medicine
-  GEV-12 genetic testing and its social, economic and ethical implications
-  GEV-17 ethical, evidence-based written argument about a genetic technology, including HeLa (hard) -->
 
 ## What are the technologies?
 

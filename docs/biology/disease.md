@@ -1,5 +1,25 @@
 # Disease
 
+<!-- syllabus-box: made by tools/syllabus_boxes.py -->
+<div data-search-exclude markdown>
+
+??? note "Syllabus mapping (Stage 5, for teachers)"
+
+    **Disease** (SC5-DIS-01)
+
+    - [Distinguish infectious and non-infectious diseases](#two-kinds-of-disease)
+    - [Identify causes of infectious and non-infectious diseases](#causes-of-infectious-disease-pathogens)
+    - [Compare epidemics, endemics and pandemics](#epidemics-endemics-and-pandemics)
+    - [Investigate data on a common non-infectious disease in Australia](#a-non-infectious-disease-in-australia-type-2-diabetes)
+    - [Model how infectious diseases spread](#modelling-how-diseases-spread) *(practical)*
+
+    Points marked *practical* need a class activity too. This page has the background.
+
+    These are short summaries, not the official wording. Check the [NESA syllabus](https://curriculum.nsw.edu.au/learning-areas/science/science-7-10-2023/content/stage-5/fa9f532d80){ target="_blank" rel="noopener" } when you write a program.
+
+</div>
+<!-- /syllabus-box -->
+
 **A disease is anything that stops the body working normally. Infectious diseases are caused by pathogens and can spread from person to person. Non-infectious diseases can't be caught, and are caused by things like genes, lifestyle and the environment.**
 
 !!! info "Before you start"
@@ -11,13 +31,6 @@
 !!! abstract "Workbook: Disease and how it spreads"
     Make your own notes as you read. The [printable workbook (PDF)](../files/workbooks/disease.pdf) has note scaffolds, practice questions at every level of the [rubric](../resources/rubrics.md), a self-check and answers.
 <!-- /workbook-link -->
-
-<!-- Syllabus points covered (codes from specs/stage-5-syllabus-map.md):
-  DIS-06 infectious vs non-infectious diseases
-  DIS-07 causes of infectious and non-infectious diseases
-  DIS-08 epidemics, endemics and pandemics
-  DIS-09 data on a common non-infectious disease in Australia
-  DIS-10 modelling how infectious diseases spread -->
 
 ## Two kinds of disease
 
