@@ -142,7 +142,7 @@ The **properties** of a material decide what it's good for.
 
 Aboriginal and Torres Strait Islander Peoples have used Earth's minerals for tens of thousands of years, with detailed knowledge of where to find them, how to extract them and how to use them sustainably.
 
-- **Ochre** is a natural earth pigment coloured by iron oxides (red and yellow). It was mined, traded across large distances, and used in rock art, body painting, ceremony, and as a medicine and insect repellent. **Wilgie Mia** in Western Australia, on Wajarri Yamatji Country, is one of the oldest continuously used mines in the world and is listed on the National Heritage List.
+- **Ochre** is a natural earth pigment coloured by iron oxides (red and yellow). It was mined, traded across large distances, and used in rock art, body painting, ceremony, and as a medicine and insect repellent. **Wilgie Mia** in Western Australia, on Wajarri Yamatji Country, is one of the oldest continuously used mines in the world and is listed on the National Heritage List. Heat can turn yellow ochre red: [see the chemistry](../chemistry/chemical-reactions.md#investigation-turning-yellow-ochre-red).
 - **Stone tools:** hard, fine-grained rocks such as basalt and greenstone (an old volcanic rock changed by heat and pressure) were quarried and ground into axe heads. Axes from the **Mount William** quarry in Victoria, on Wurundjeri Country, were traded hundreds of kilometres away.
 - **Grindstones** were made from sandstone to grind seeds into flour, one of the oldest known examples of making flour in the world. [Investigate one below](#investigation-what-was-ground-on-this-stone).
 - **Silcrete and quartzite** were flaked to make sharp cutting tools and spear points.

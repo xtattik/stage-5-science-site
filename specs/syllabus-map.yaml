@@ -593,7 +593,7 @@ points:
     - code: RXN-07
       text: 'Carry out synthesis, decomposition, displacement and neutralisation reactions to find their features'
       outcome: SC5-RXN-01
-      at: ['chemistry/chemical-reactions#investigating-the-four-types']
+      at: ['chemistry/chemical-reactions#investigating-the-four-types', 'chemistry/chemical-reactions#investigation-turning-yellow-ochre-red']
       practical: true
     - code: RXN-08
       text: 'Identify pH as a measure of acidity and compare common substances with pure water'
