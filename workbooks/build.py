@@ -373,13 +373,14 @@ def render(wb):
     back = '<section class="answers">' + band('Back of the book', 'Answers',
         'Your words can be different from these. Check that the main ideas match.') + ''.join(
         f'<h2 class="plain">{html.escape(t)}</h2>{b}' for t, b in answers) + '</section>'
-    return (TEMPLATE.replace('%TITLE%', html.escape(wb['title'] + ' workbook'))
+    footer = (wb['title'] + ' workbook').replace('\\', r'\\').replace('"', r'\"')  # a CSS string, so no HTML escapes
+    return (TEMPLATE.replace('%TITLE%', html.escape(wb['title'] + ' workbook')).replace('%FOOTER%', footer)
             .replace('%BODY%', '\n'.join([cover, *sections, back])))
 
 
 TEMPLATE = r'''<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><title>%TITLE%</title><style>
 @page { size: A4; margin: 14mm 14mm 16mm;
-  @bottom-left { content: "%TITLE%"; font: 8pt Arial, sans-serif; color: #666; }
+  @bottom-left { content: "%FOOTER%"; font: 8pt Arial, sans-serif; color: #666; }
   @bottom-right { content: "Page " counter(page); font: 8pt Arial, sans-serif; color: #666; } }
 @page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
 * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
