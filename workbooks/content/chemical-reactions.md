@@ -161,6 +161,39 @@ A: 1. **20 mL**. The pH was 7.0, which is neutral.
 3. At the start there is a lot of acid, so a little base makes hardly any difference. Near 20 mL the acid is almost used up, so a small amount of base has a big effect.
 4. The pH jumps over a very small volume, so 5 mL steps go straight past it. Use small steps, such as 0.5 mL or single drops, when the volume is close to 20 mL.
 
+# Investigation: Turning yellow ochre red
+
+*Based on an ochre activity by David Harrington (Stone and Bones), used with thanks. The full method and safety notes are on the site.*
+
+**Aim:** To heat yellow iron oxide pigment and decide what type of reaction takes place.
+
+**Safety:** Wear safety glasses. Don't put a stopper in the tube or point it at anyone. Let it cool before you touch it.
+
+{tall}
+| | Before heating | While hot | After cooling |
+| --- | --- | --- | --- |
+| Colour of the powder | | | |
+| Cool end of the tube | | | |
+
+### Analysis
+
+1. Why must you wait for the powder to cool before you decide?
+{2}
+2. Where did the drops of water come from?
+{2}
+3. What type of reaction is this? How do you know?
+{2}
+4. Balance the equation: FeO(OH) → Fe₂O₃ + H₂O
+{1}
+5. 5.00 g of FeO(OH) leaves 4.49 g of red powder. Where did the rest of the mass go?
+{3}
+
+A: 1. Some powders only change colour while they are hot. This one stays red, so a new substance has formed.
+2. Most of it was made in the reaction, from hydrogen and oxygen atoms in the FeO(OH).
+3. Decomposition. One substance breaks down into two when it is heated.
+4. 2FeO(OH) → Fe₂O₃ + H₂O
+5. 0.51 g left the open tube as water vapour. No mass was destroyed, because the red powder and the water together still have a mass of 5.00 g.
+
 # Practice
 
 ## Emerging

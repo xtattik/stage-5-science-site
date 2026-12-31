@@ -358,6 +358,77 @@ If you know the type of reaction, you can predict what it makes.
 
 See [Lab safety](../skills/lab-safety.md) before doing any of these.
 
+### Investigation: turning yellow ochre red
+
+Red ochre is highly valued by many Aboriginal Peoples. On the Tiwi Islands, artists heat **yellow ochre** (arrikirninga) on a campfire, and it changes to **red ochre** (yaringa). What is the fire doing?
+
+!!! abstract "Where this activity comes from"
+    This investigation is based on an ochre activity by **David Harrington (Stone and Bones)**, who shared his ideas with us for teaching. The words and diagrams here are our own.
+
+The colours come from iron compounds. Yellow ochre contains **iron oxide hydroxide**, FeO(OH), also called goethite. Red ochre contains **iron oxide**, Fe₂O₃, also called haematite.
+
+**Aim:** to heat yellow iron oxide pigment and decide what type of reaction takes place.
+
+<figure markdown="span">
+  ![Before: yellow iron oxide hydroxide in a test tube. After heating: red iron oxide is left, and drops of water collect near the open end, which points slightly down](../images/chemistry/chemical-reactions/ochre-heating.svg)
+  <figcaption>The open end points slightly down, so that water can't run back onto the hot glass and crack it.</figcaption>
+</figure>
+
+You need a small spatula of yellow iron oxide pigment, a dry heat-resistant test tube, a retort stand, boss head and clamp, a Bunsen burner, a heatproof mat, safety glasses and a white tile.
+
+!!! danger "Safety first"
+    - Wear safety glasses and tie back long hair. Never point the open end of the tube at anyone.
+    - Don't put a stopper in the tube. The gas must be able to escape.
+    - Hot glass looks the same as cold glass. Let it cool for 10 minutes before you touch it.
+    - Don't breathe in the dry powder. Keep it in the tube, and wipe up spills with a damp cloth.
+
+1. Put a small spatula of pigment in the tube. Keep a little on the tile to compare.
+2. Clamp the tube near its open end, with the open end pointing **slightly down**.
+3. Heat gently, moving the flame, then more strongly for about 3 minutes. Watch the powder **and** the cool end of the tube.
+4. Turn off the burner. Let the tube cool **completely**, then compare the colour with the powder on the tile.
+
+| | Before heating | While hot | After cooling |
+| --- | --- | --- | --- |
+| Colour of the powder | | | |
+| Cool end of the tube | | | |
+
+**Think about it**
+
+1. Why must you wait for the powder to cool before you decide?
+
+    ??? success "Answer 1"
+        Some powders change colour when they are hot and change back as they cool. That is a **physical** change. This powder **stays** red, which is evidence that a new substance has formed.
+
+2. The powder was dry. Where did the drops of water come from?
+
+    ??? success "Answer 2"
+        Most of it was **made in the reaction**. The hydrogen and oxygen atoms were part of the FeO(OH). Water leaves as a gas and condenses on the cool glass. (A little may be dampness from the air that was held by the powder.)
+
+3. Which of the four types of reaction is this? How do you know?
+
+    ??? success "Answer 3"
+        **Decomposition.** One substance breaks down into two, when it is heated.
+
+4. Balance the equation: FeO(OH)(s) → Fe₂O₃(s) + H₂O(g)
+
+    ??? success "Answer 4"
+        **2FeO(OH)(s) → Fe₂O₃(s) + H₂O(g)**
+
+        Each side has 2 Fe, 4 O and 2 H atoms.
+
+5. A student heats 5.00 g of dry FeO(OH) until it stops changing. The red powder has a mass of 4.49 g. Has mass been destroyed? Explain.
+
+    ??? success "Answer 5"
+        No. The missing 5.00 − 4.49 = **0.51 g** left the open tube as **water vapour**. The total mass of iron oxide and water is still 5.00 g. This is an **open system**.
+
+??? note "For teachers: before you run this"
+    - **Don't collect ochre from Country.** Some ochre places are sacred, and there are rules about who can visit them and use the ochre. Use synthetic yellow iron oxide (Pigment Yellow 42) from an art or hardware supplier.
+    - **Check the label and safety data sheet.** Some yellow pigments contain lead, chromium or cadmium compounds and must never be heated. Mixed "ochre" colours can also contain other substances.
+    - Use a small amount, because fine powder can spit as the water leaves. Trial it first, and do your own risk assessment.
+    - The change happens from about 300 °C, so a Bunsen flame or a campfire is hot enough.
+    - Talk with your Aboriginal Education team or the local AECG about ochre where you are.
+    - Sources: Jilamara Arts and Crafts, [Tiwi art](https://jilamara.com/tiwi-art/){ target="_blank" rel="noopener" }; Chemistry World, [Simple campfire chemistry hints at how ancient humans produced pigments](https://chemistryworld.com/news/simple-campfire-chemistry-hints-how-ancient-humans-produced-pigments/4014845.article){ target="_blank" rel="noopener" }.
+
 ## In context: making ammonia (the Haber process)
 
 **Ammonia** (NH₃) is used to make **fertilisers** and explosives for mining. Around half of the world's food depends on fertilisers made from ammonia. In Australia, ammonia is made at large plants such as the one on Kooragang Island in Newcastle.
