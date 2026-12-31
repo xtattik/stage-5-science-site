@@ -222,6 +222,13 @@ There's a catch. Every extra appliance adds to the **total current** in the main
 !!! tip "Try it: design a circuit"
     **[Wire up a torch, party lights, a cubby house and a model house](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=jobs){target="_blank" rel="noopener"}**. Then **[overload a kitchen](https://classroom-sims.xtattik.workers.dev/circuit-lab/?mode=jobs&job=5){target="_blank" rel="noopener"}** and see why the circuit breaker trips.
 
+!!! tip "Try it (extension): what's in the box?"
+    [![A box of hidden parts with its lid off. Three resistors join terminals A, B and C, and orange dots show the current](../images/sims/black-box.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/black-box/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/black-box/){ .md-button target="_blank" rel="noopener" }
+
+    In Black Box Circuits, a circuit is sealed in a box and you can only test it from the outside. Start with **[wires and a test lamp](https://classroom-sims.xtattik.workers.dev/black-box/?mode=lineup&level=1){target="_blank" rel="noopener"}**, then **[work out how some equal resistors are joined](https://classroom-sims.xtattik.workers.dev/black-box/?mode=lineup&level=2){target="_blank" rel="noopener"}**. The walkthrough shows you how to find the resistance of parts in series and in parallel.
+
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Z0jhQeYDUE?rel=0" title="Series and Parallel Circuits (FuseSchool)" loading="lazy" allowfullscreen></iframe></div>
 
 <p class="video-caption">🎥 <strong>Series and Parallel Circuits</strong> (FuseSchool; 4:56)</p>
