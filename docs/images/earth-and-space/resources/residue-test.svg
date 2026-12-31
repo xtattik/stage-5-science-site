@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 345" width="900" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Testing a grindstone for starch</title>
+  <desc id="d">Three steps. 1: starch grains are trapped in tiny pits in a sandstone grindstone. 2: a drop of water and a clean cotton bud pick up a sample. 3: iodine stays orange-brown when there is no starch and turns blue-black when there is starch.</desc>
+  <defs></defs>
+  <!-- background (required for dark mode) -->
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="150" y="36" font-size="20" fill="#1A1A1A" text-anchor="middle" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">1. Grinding leaves traces</text>
+  <text x="450" y="36" font-size="20" fill="#1A1A1A" text-anchor="middle" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">2. Wash out a sample</text>
+  <line x1="300.0" y1="20.0" x2="300.0" y2="330.0" stroke="#E5E5E5" stroke-width="1" stroke-linecap="round" />
+  <text x="750" y="36" font-size="20" fill="#1A1A1A" text-anchor="middle" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">3. Test it with iodine</text>
+  <line x1="600.0" y1="20.0" x2="600.0" y2="330.0" stroke="#E5E5E5" stroke-width="1" stroke-linecap="round" />
+  <path d="M48,190 l24,0 l8,16 l14,0 l8,-16 l30,0 l8,16 l14,0 l8,-16 l30,0 l8,16 l14,0 l8,-16 l30,0 l0,75 l-204,0 Z" fill="#D9B67E" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="84" cy="199" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="91" cy="200" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="87" cy="193" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="144" cy="199" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="151" cy="200" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="147" cy="193" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="204" cy="199" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="211" cy="200" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="207" cy="193" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <ellipse cx="150" cy="160" rx="62" ry="24" fill="#8C8C8C" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="150" y="120" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">top stone</text>
+  <text x="150" y="295" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">Starch grains get trapped</text>
+  <text x="150" y="318" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">in tiny pits in the sandstone.</text>
+  <path d="M348,190 l24,0 l8,16 l14,0 l8,-16 l30,0 l8,16 l14,0 l8,-16 l30,0 l8,16 l14,0 l8,-16 l30,0 l0,75 l-204,0 Z" fill="#D9B67E" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="384" cy="199" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="391" cy="200" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="387" cy="193" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="444" cy="199" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="451" cy="200" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="447" cy="193" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="504" cy="199" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="511" cy="200" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="507" cy="193" r="4" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <line x1="520.0" y1="80.0" x2="455.0" y2="178.0" stroke="#F2F2F2" stroke-width="8" stroke-linecap="round" />
+  <line x1="520.0" y1="80.0" x2="455.0" y2="178.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" />
+  <ellipse cx="451" cy="183" rx="9" ry="15" transform="rotate(33 451 183)" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M385,130 c-12,18 -12,28 0,28 c12,0 12,-10 0,-28 Z" fill="#8CC4E8" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="385" y="115" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">water</text>
+  <text x="450" y="295" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">One drop of water, then rub</text>
+  <text x="450" y="318" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">with a clean cotton bud.</text>
+  <ellipse cx="690" cy="180" rx="44" ry="30" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+  <ellipse cx="690" cy="182" rx="28" ry="18" fill="#C9822B"/>
+  <text x="690" y="240" font-size="18" fill="#1A1A1A" text-anchor="middle" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">no starch</text>
+  <ellipse cx="810" cy="180" rx="44" ry="30" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+  <ellipse cx="810" cy="182" rx="28" ry="18" fill="#1F2350"/>
+  <text x="810" y="240" font-size="18" fill="#1A1A1A" text-anchor="middle" font-weight="bold" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">starch</text>
+  <text x="690" y="130" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">orange-brown</text>
+  <text x="810" y="130" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">blue-black</text>
+  <text x="750" y="295" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">The colour shows whether</text>
+  <text x="750" y="318" font-size="18" fill="#1A1A1A" text-anchor="middle" paint-order="stroke" stroke="#FFFFFF" stroke-width="4">there is starch.</text>
+</svg>

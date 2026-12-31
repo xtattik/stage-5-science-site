@@ -143,8 +143,8 @@ The **properties** of a material decide what it's good for.
 Aboriginal and Torres Strait Islander Peoples have used Earth's minerals for tens of thousands of years, with detailed knowledge of where to find them, how to extract them and how to use them sustainably.
 
 - **Ochre** is a natural earth pigment coloured by iron oxides (red and yellow). It was mined, traded across large distances, and used in rock art, body painting, ceremony, and as a medicine and insect repellent. **Wilgie Mia** in Western Australia, on Wajarri Yamatji Country, is one of the oldest continuously used mines in the world and is listed on the National Heritage List.
-- **Stone tools:** hard, fine-grained rocks such as greenstone (basalt) were quarried and ground into axe heads. Axes from the **Mount William** quarry in Victoria, on Wurundjeri Country, were traded hundreds of kilometres away.
-- **Grindstones** were made from sandstone to grind seeds into flour, one of the oldest known examples of making flour in the world.
+- **Stone tools:** hard, fine-grained rocks such as basalt and greenstone (an old volcanic rock changed by heat and pressure) were quarried and ground into axe heads. Axes from the **Mount William** quarry in Victoria, on Wurundjeri Country, were traded hundreds of kilometres away.
+- **Grindstones** were made from sandstone to grind seeds into flour, one of the oldest known examples of making flour in the world. [Investigate one below](#investigation-what-was-ground-on-this-stone).
 - **Silcrete and quartzite** were flaked to make sharp cutting tools and spear points.
 - **Resin** from spinifex grass was heated to make a strong glue for fixing stone points to handles.
 
@@ -159,6 +159,75 @@ Each choice shows detailed knowledge of properties:
 | Spinifex resin | Soft when hot, hard when cool | It can be shaped around a handle, then sets |
 
 Access to these places was managed through Cultural law, including rules about who could collect materials and how much.
+
+### Investigation: what was ground on this stone?
+
+Grinding seeds into flour is very old technology in Australia. Pieces of grindstone from **Cuddie Springs**, in western NSW, are about **30 000 years** old. At **Madjedbebe**, on **Mirarr** Country in the Northern Territory, grinding stones have been found in layers up to about **65 000 years** old. How can anyone tell what a stone was used for, so long after?
+
+!!! abstract "Where this activity comes from"
+    This investigation is based on a starch residue activity by **David Harrington (Stone and Bones)**, who shared his ideas with us for teaching. The words and diagrams here are our own.
+
+**The idea.** Grinding pushes tiny traces of food into the pits of a rough stone. These traces are called **residues**. Seeds, roots and tubers contain **starch**, and iodine turns **blue-black** when it touches starch.
+
+<figure markdown="span">
+  ![Three steps. 1: starch grains are trapped in tiny pits in sandstone. 2: a drop of water and a clean cotton bud pick up a sample. 3: iodine stays orange-brown with no starch and turns blue-black with starch](../images/earth-and-space/resources/residue-test.svg)
+  <figcaption>From grindstone to evidence.</figcaption>
+</figure>
+
+**Aim:** to work out what each mystery stone was used for.
+
+You need four pieces of sandstone that your teacher has prepared (labelled A to D), clean cotton buds, a white spotting tile, water, iodine solution, starch solution, droppers, gloves and safety glasses.
+
+!!! danger "Safety first"
+    - Iodine stains and can irritate. Wear gloves and safety glasses, and rinse off any splashes.
+    - Don't scrape or grind the stones dry. Fine sandstone dust harms your lungs.
+    - Don't eat or taste anything in the lab.
+
+1. **Look** at each stone with a hand lens. Record any colour or marks **before** you test it.
+2. **Set up two controls** on the tile. For the **positive control**, add iodine to a drop of starch solution. For the **negative control**, wet a clean cotton bud and add iodine to it.
+3. **Sample** stone A. Put one drop of water on it, rub it with a clean cotton bud, and press the bud onto the tile.
+4. **Test** it with one drop of iodine. Record the colour.
+5. Repeat for the other stones. Use a **new cotton bud and a clean dropper** each time.
+
+| Sample | What I can see | Colour with iodine | Starch? | What was it used for? |
+| --- | --- | --- | --- | --- |
+| Positive control | | | | |
+| Negative control | | | | |
+| Stone A | | | | |
+| Stone B | | | | |
+| Stone C | | | | |
+| Stone D | | | | |
+
+**Think about it**
+
+1. Why do you need both controls?
+
+    ??? success "Answer 1"
+        The **positive** control shows that the iodine works and what a "yes" looks like. The **negative** control shows that the cotton bud and water contain no starch of their own. Some cotton buds have starch in them, which would make every stone look positive!
+
+2. Why must you use a new cotton bud for each stone?
+
+    ??? success "Answer 2"
+        To stop starch moving from one stone to the next. This is called **cross-contamination**, and it would give a false positive.
+
+3. A stone tests positive. Does that prove that people ground seeds on it?
+
+    ??? success "Answer 3"
+        No. It shows that **starch is there**. The starch might come from roots or tubers, from soil, or from someone's hands. Archaeologists also test the soil around the stone, wear gloves, and use a microscope to look at the shape of the starch grains.
+
+4. Two of the oldest grinding stones from Madjedbebe have wear marks like those made by grinding seeds, but no starch was found on them. Suggest why. What does this tell you about negative results?
+
+    ??? success "Answer 4"
+        Starch can break down or wash away over tens of thousands of years. So "no starch found" doesn't mean "never used for plants". Scientists use **more than one kind of evidence**, such as wear marks, chemical traces and residues.
+
+??? note "For teachers: preparing the stones"
+    - Use small pieces of clean sandstone from a garden centre, never real artefacts or stones from the bush.
+    - **A:** rub with cut raw potato and let it dry. **B:** rub with red powder paint, which stands in for ochre. **C:** leave clean. **D:** use both. Change the order so that the answers don't get around, and trial your stones first.
+    - We use red paint because ochre has deep cultural meaning, and there are rules about who can collect and use it. Don't collect ochre from Country without permission.
+    - Talk with your Aboriginal Education team or the local AECG. A local Knowledge holder may be able to share how seeds are ground and used where you are.
+    - Sources: Australian Museum, [Grindstones](https://australian.museum/learn/cultures/atsi-collection/cultural-objects/grindstones/){ target="_blank" rel="noopener" }; Hayes and others (2022), [65,000 years of continuous grinding stone use at Madjedbebe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9273753/){ target="_blank" rel="noopener" }, done in partnership with the Mirarr people.
+
+    For an easier activity on rocks and tools, see the Stage 4 [Rock cycle](https://stage-4-science-help.xtattik.workers.dev/earth-and-space/rock-cycle/#investigation-which-rock-for-which-tool){ target="_blank" rel="noopener" } page.
 
 ## Evaluating the impact of extracting a resource
 

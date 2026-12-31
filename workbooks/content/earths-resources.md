@@ -101,6 +101,40 @@ A: 1. Yes: 27 − 13 = $14, more than double.
 3. As the easy deposits run out, mining gets slower, costs more and does more damage.
 4. For example: real sites have living things, water and people; ore can't be seen from the surface; real mining uses a lot of energy; land can't be put back so easily.
 
+# Investigation: What was ground on this stone?
+
+*Based on a starch residue activity by David Harrington (Stone and Bones), used with thanks. The full method and safety notes are on the site.*
+
+**Aim:** To use iodine to work out what each mystery stone was used for.
+
+**Safety:** Wear gloves and safety glasses. Don't scrape or grind the stones dry.
+
+{tall}
+| Sample | What I can see | Colour with iodine | Starch? | Used for? |
+| --- | --- | --- | --- | --- |
+| Positive control | | | | |
+| Negative control | | | | |
+| Stone A | | | | |
+| Stone B | | | | |
+| Stone C | | | | |
+| Stone D | | | | |
+
+### Analysis
+
+1. What does each control tell you?
+{3}
+2. Why do you use a new cotton bud each time?
+{2}
+3. A stone tests positive for starch. Why doesn't this prove that people ground seeds on it?
+{3}
+4. No starch was found on some very old grinding stones, but they have wear marks from grinding seeds. Explain how both can be true.
+{3}
+
+A: 1. The positive control shows that the iodine works and what a "yes" looks like. The negative control shows that the cotton bud and water have no starch of their own.
+2. To stop starch moving from one stone to the next (cross-contamination).
+3. It only shows that starch is there. It could come from roots, soil or someone's hands.
+4. Starch can break down or wash away over thousands of years, but the marks in the stone stay. Scientists use more than one kind of evidence.
+
 # Practice
 
 ## Emerging

@@ -328,7 +328,7 @@ points:
     - code: MAT-03
       text: 'Explain how Aboriginal and Torres Strait Islander Peoples used minerals and resources'
       outcome: SC5-MAT-01
-      at: ['earth-and-space/resources#aboriginal-and-torres-strait-islander-peoples-use-of-minerals-and-resources']
+      at: ['earth-and-space/resources#aboriginal-and-torres-strait-islander-peoples-use-of-minerals-and-resources', 'earth-and-space/resources#investigation-what-was-ground-on-this-stone']
     - code: MAT-04
       text: 'Evaluate the environmental impact of extracting and using one resource, as a written report'
       outcome: SC5-MAT-01
