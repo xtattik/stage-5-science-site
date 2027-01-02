@@ -310,9 +310,14 @@ To remember which way it bends: **FAST** means **F**aster → **A**way, **S**low
 
 <p class="video-caption">🎥 <strong>Wave Behaviour</strong> (FuseSchool; 4:15)</p>
 
-<div class="sim"><iframe src="https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_all.html" title="Bending Light (PhET simulation)" loading="lazy" allowfullscreen></iframe></div>
+!!! tip "Try it: mirrors, lenses and prisms"
+    [![A ray box sending three rays through a convex lens, which brings them together before they hit a mirror](../images/sims/light-bench.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/light-bench/){target="_blank" rel="noopener"}
 
-<p class="video-caption">🧪 <strong>Simulation: Bending Light</strong>. Try this: Shine the laser from air into water and glass. Which way does the ray bend? <a href="https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_all.html">Open full screen</a>. (PhET Interactive Simulations, University of Colorado Boulder, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/light-bench/){ .md-button target="_blank" rel="noopener" }
+
+    New to this? Start with the **[Light Bench walkthrough](https://classroom-sims.xtattik.workers.dev/light-bench/){target="_blank" rel="noopener"}**. Then **[put the kit together](https://classroom-sims.xtattik.workers.dev/light-bench/?mode=bench){target="_blank" rel="noopener"}**: bounce light over a wall, bring rays to a focus and make a rainbow. Next, **[find the focus](https://classroom-sims.xtattik.workers.dev/light-bench/?mode=focus){target="_blank" rel="noopener"}** of thin and thick lenses, **[predict and test](https://classroom-sims.xtattik.workers.dev/light-bench/?mode=predict){target="_blank" rel="noopener"}** your ideas, or **[build a telescope](https://classroom-sims.xtattik.workers.dev/light-bench/?mode=scope){target="_blank" rel="noopener"}** and look at the Moon.
+
+    Another option: [PhET's Bending Light](https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_all.html){target="_blank" rel="noopener"}. Shine the laser from air into water and glass. Which way does the ray bend?
 
 ## Scattering
 
@@ -359,6 +364,20 @@ The eye is a living camera. It focuses light onto a light-sensitive layer and se
   ![Four eyes. Short-sighted: light meets in front of the retina. A concave lens spreads the light so that it meets on the retina. Long-sighted: light would meet behind the retina. A convex lens brings the light together so that it meets on the retina](../images/physics/light/fixing-vision.svg)
   <figcaption>The image is sharp only when the light meets on the retina.</figcaption>
 </figure>
+
+**Laser surgery** fixes sight by changing the shape of the cornea. In the most common kind (LASIK), a surgeon lifts a thin flap, and a laser removes a tiny amount of tissue from the thick middle layer underneath. Then the flap is laid back down.
+
+- **Short-sighted:** tissue is removed from the centre, so the cornea gets **flatter** and bends light less.
+- **Long-sighted:** a ring around the centre is removed, so the middle gets **steeper** and bends light more.
+
+It is only for adults whose eyes have stopped changing. It can't fix a lens that has gone stiff with age.
+
+!!! tip "Try it: the Eye Lab"
+    [![A short-sighted eye from the side. Light from a bus meets in front of the retina, so the bus looks blurry but a book looks clear](../images/sims/eye.jpg){ .sim-shot loading=lazy }](https://classroom-sims.xtattik.workers.dev/eye-lab/){target="_blank" rel="noopener"}
+
+    [Explore virtually (opens in a new tab)](https://classroom-sims.xtattik.workers.dev/eye-lab/){ .md-button target="_blank" rel="noopener" }
+
+    Start with the **[walkthrough](https://classroom-sims.xtattik.workers.dev/eye-lab/){target="_blank" rel="noopener"}** to see why the picture is upside down. **[Name the parts](https://classroom-sims.xtattik.workers.dev/eye-lab/?mode=parts){target="_blank" rel="noopener"}** and find your own blind spot, then **[be the eye's muscles](https://classroom-sims.xtattik.workers.dev/eye-lab/?mode=focus){target="_blank" rel="noopener"}**. When you know how it works, **[choose glasses](https://classroom-sims.xtattik.workers.dev/eye-lab/?mode=glasses){target="_blank" rel="noopener"}** for four people, **[plan laser surgery](https://classroom-sims.xtattik.workers.dev/eye-lab/?mode=laser){target="_blank" rel="noopener"}**, or work out what is wrong in the **[eye clinic](https://classroom-sims.xtattik.workers.dev/eye-lab/?mode=clinic){target="_blank" rel="noopener"}**.
 
 | Other vision problem | What is wrong | What can help |
 | --- | --- | --- |
