@@ -14,6 +14,7 @@ None of them need an account to watch or read. Links marked **Challenge** go pas
 
 - 🌐 **[Khan Academy](https://www.khanacademy.org/science){target="_blank" rel="noopener"}**: short videos with practice questions that check your answers. The "middle school" and "high school" courses both fit parts of Stage 5.
 - 🌐 **[PhET simulations](https://phet.colorado.edu/){target="_blank" rel="noopener"}**: free simulations from the University of Colorado Boulder. Many are already on the topic pages of this site.
+- 🌐 **[Open Lyceum](https://www.openlyceum.com/){target="_blank" rel="noopener"}**: more than 100 free simulations in physics, chemistry, astronomy, Earth science and maths. Try [Seismology Lab](https://openlyceum.github.io/SeismologyLab/){target="_blank" rel="noopener"} (real earthquake recordings) or [Transit Hunter](https://openlyceum.github.io/TransitHunter/){target="_blank" rel="noopener"} (find planets around other stars in real telescope data). **Challenge**: most are made for senior and university students.
 - 🌐 **[ABC Education](https://www.abc.net.au/education){target="_blank" rel="noopener"}**: Australian videos and articles matched to the Australian Curriculum.
 - 📺 **[FuseSchool](https://www.youtube.com/@fuseschool){target="_blank" rel="noopener"}**: short animated lessons in biology, chemistry and physics, at about the right level for Years 9 and 10.
 - 🌐 **[Crash Course](https://thecrashcourse.com/courses){target="_blank" rel="noopener"}**: fast, detailed video courses in [Biology](https://thecrashcourse.com/topic/biology/){target="_blank" rel="noopener"}, [Chemistry](https://thecrashcourse.com/topic/chemistry/){target="_blank" rel="noopener"}, [Physics](https://thecrashcourse.com/topic/physics/){target="_blank" rel="noopener"} and [Climate and Energy](https://thecrashcourse.com/topic/climate/){target="_blank" rel="noopener"}. **Challenge**: made for senior students, so pause often.
@@ -51,4 +52,4 @@ None of them need an account to watch or read. Links marked **Challenge** go pas
 - 📺 **[NASA](https://www.youtube.com/@NASA){target="_blank" rel="noopener"}**: missions, telescopes and real images of stars and galaxies. Good for [The Universe and stars](../earth-and-space/universe.md).
 
 !!! note "Links checked"
-    All links were checked in December 2026. If one stops working, tell your teacher.
+    All links were checked in December 2026 or January 2027. If one stops working, tell your teacher.
